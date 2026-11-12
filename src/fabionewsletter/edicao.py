@@ -25,7 +25,7 @@ from .dedup import deduplicar
 from .embeddings import Embeddings, ErroDeEmbedding
 from .estado import Estado, NovidadeEntregue
 from .filtro import filtrar
-from .fontes import deezer, espn, rss
+from .fontes import deezer, espn, musicbrainz, rss
 from .formato import Mensagem, formatar_edicao
 from .janela import FUSO, Janela, janela_da_edicao, tipo_da_edicao
 from .novidade import Novidade
@@ -37,7 +37,12 @@ log = logging.getLogger(__name__)
 Coletor = Callable[[Any, Seguido | None, Janela, httpx.Client], list[Novidade]]
 
 # Tipos de Fonte já implementados; os outros do YAML são pulados até ganharem coletor.
-COLETORES: dict[str, Coletor] = {"espn": espn.coletar, "rss": rss.coletar, "deezer": deezer.coletar}
+COLETORES: dict[str, Coletor] = {
+    "espn": espn.coletar,
+    "rss": rss.coletar,
+    "deezer": deezer.coletar,
+    "musicbrainz": musicbrainz.coletar,
+}
 # Os que publicam conteúdo com data e passam pelo acervo; o resto é consultado na hora.
 ACUMULAVEIS: frozenset[str] = frozenset({"rss"})
 

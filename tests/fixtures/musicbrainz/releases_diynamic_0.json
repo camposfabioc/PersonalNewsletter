@@ -1,0 +1,2702 @@
+{
+ "release-offset": 0,
+ "release-count": 282,
+ "releases": [
+  {
+   "id": "0106d63f-8638-4d11-9b18-038f70deebe6",
+   "title": "The Remix Sessions 07",
+   "status": "Official",
+   "date": "2011-03-28",
+   "country": null,
+   "artist-credit": [
+    {
+     "name": "H.O.S.H.",
+     "joinphrase": "",
+     "artist": {
+      "id": "a95f3055-d32b-4bc2-a138-54c639d61976",
+      "name": "HOSH"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "7d26a259-96b1-4a62-93d7-98da64d3becb",
+    "title": "The Remix Sessions 07",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2011-03-28"
+   }
+  },
+  {
+   "id": "0238320c-f319-453d-950c-eae0b756fead",
+   "title": "Nachrichten EP",
+   "status": "Official",
+   "date": "2006-12-24",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Solomun",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "dff718ca-db66-4ce5-98b3-9585935b3dd1",
+      "name": "Solomun"
+     }
+    },
+    {
+     "name": "Gebrüder Ton",
+     "joinphrase": "",
+     "artist": {
+      "id": "03cf43eb-71f9-4f52-bd96-ad3ee529dd66",
+      "name": "Gebrüder Ton"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "d82721f9-6599-4adb-947f-32bfcefa3d97",
+    "title": "Nachrichten EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2006-12-24"
+   }
+  },
+  {
+   "id": "088418bf-e7e7-4825-a01e-3c05c6da7e01",
+   "title": "Remix Session 03",
+   "status": "Official",
+   "date": "2009-06-03",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Stimming",
+     "joinphrase": "",
+     "artist": {
+      "id": "738f5d0d-3704-44db-823f-8ddad2dc1508",
+      "name": "Stimming"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "99af624f-31ec-41e1-94e9-d9e4cc54ee36",
+    "title": "Remix Session 03",
+    "primary-type": "Single",
+    "secondary-types": [
+     "Remix"
+    ],
+    "first-release-date": "2009-06-03"
+   }
+  },
+  {
+   "id": "09875b59-44d7-485f-a910-b51bdda40502",
+   "title": "Lophobia EP",
+   "status": "Official",
+   "date": "2013-10-14",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Adriatique",
+     "joinphrase": "",
+     "artist": {
+      "id": "252bc5e8-d8e7-4f79-af85-cb7546793405",
+      "name": "Adriatique"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "f4c85f8c-31f3-411e-af91-436447b3a8f3",
+    "title": "Lophobia EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2013-10-14"
+   }
+  },
+  {
+   "id": "0afb49e9-c175-4e02-9dd0-fd450c2ef22e",
+   "title": "Trilogy EP",
+   "status": "Official",
+   "date": "2008-02-11",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Stimming",
+     "joinphrase": " / ",
+     "artist": {
+      "id": "738f5d0d-3704-44db-823f-8ddad2dc1508",
+      "name": "Stimming"
+     }
+    },
+    {
+     "name": "H.O.S.H.",
+     "joinphrase": " / ",
+     "artist": {
+      "id": "a95f3055-d32b-4bc2-a138-54c639d61976",
+      "name": "HOSH"
+     }
+    },
+    {
+     "name": "Solomun",
+     "joinphrase": "",
+     "artist": {
+      "id": "dff718ca-db66-4ce5-98b3-9585935b3dd1",
+      "name": "Solomun"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "5fff7192-20b0-4df0-adca-c30c287f5627",
+    "title": "Trilogy EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2008-02-11"
+   }
+  },
+  {
+   "id": "0b449300-0d25-45a0-b9f1-6c56ae220728",
+   "title": "Saturday, I'm In Love - Chapter.01",
+   "status": null,
+   "date": "2008-11-24",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "0274bdaf-89b4-4f80-8855-81c2e9b38049",
+    "title": "Saturday, I'm In Love - Chapter.01",
+    "primary-type": "EP",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2008-11-24"
+   }
+  },
+  {
+   "id": "0be28fdf-0f21-44ca-b8cf-3f4dbc4f2d96",
+   "title": "5 Years Diynamic",
+   "status": "Official",
+   "date": "2012-07-16",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "277cb986-950a-4e93-b531-62f586279353",
+    "title": "5 Years Diynamic",
+    "primary-type": "Album",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2012-07-16"
+   }
+  },
+  {
+   "id": "10251f8c-82ed-4a41-883f-a2be7038e5fc",
+   "title": "Bodymovin EP",
+   "status": "Official",
+   "date": "2012-07-30",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Adriatique",
+     "joinphrase": "",
+     "artist": {
+      "id": "252bc5e8-d8e7-4f79-af85-cb7546793405",
+      "name": "Adriatique"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "9a76d8f9-7aa9-4a29-b817-50d4b6a3d627",
+    "title": "Bodymovin EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2012-07-30"
+   }
+  },
+  {
+   "id": "10e0ae62-d8c8-4dbe-8814-3e51c9710de2",
+   "title": "D - UA EP",
+   "status": "Official",
+   "date": "2009-01-26",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Amt8",
+     "joinphrase": " / ",
+     "artist": {
+      "id": "bfb66b77-245a-4412-98ea-40a4424160e1",
+      "name": "Amt8"
+     }
+    },
+    {
+     "name": "Drive D",
+     "joinphrase": ", ",
+     "artist": {
+      "id": "4678bc7a-4aae-4402-8aae-adc9b7e2a131",
+      "name": "Drive D"
+     }
+    },
+    {
+     "name": "Goshva",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "a1feb343-a512-4347-adf8-de2bdf2d830f",
+      "name": "Goshva"
+     }
+    },
+    {
+     "name": "West Boy",
+     "joinphrase": "",
+     "artist": {
+      "id": "c86eb8dd-6a4c-41d7-9774-8d5ec0b8cc46",
+      "name": "Westboy"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "280c26f2-3f7c-4cbf-ade9-9bfc5e394435",
+    "title": "D - UA EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2009-01-23"
+   }
+  },
+  {
+   "id": "13e4edfc-3c81-4656-a6a5-acca8d432f59",
+   "title": "D-UA EP",
+   "status": "Official",
+   "date": "2009-01-23",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "AMT8",
+     "joinphrase": " / ",
+     "artist": {
+      "id": "bfb66b77-245a-4412-98ea-40a4424160e1",
+      "name": "Amt8"
+     }
+    },
+    {
+     "name": "Goshva",
+     "joinphrase": ", ",
+     "artist": {
+      "id": "a1feb343-a512-4347-adf8-de2bdf2d830f",
+      "name": "Goshva"
+     }
+    },
+    {
+     "name": "Drive D",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "4678bc7a-4aae-4402-8aae-adc9b7e2a131",
+      "name": "Drive D"
+     }
+    },
+    {
+     "name": "WestBoy",
+     "joinphrase": "",
+     "artist": {
+      "id": "c86eb8dd-6a4c-41d7-9774-8d5ec0b8cc46",
+      "name": "Westboy"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "280c26f2-3f7c-4cbf-ade9-9bfc5e394435",
+    "title": "D - UA EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2009-01-23"
+   }
+  },
+  {
+   "id": "15a2f541-336a-4ab3-a64c-d21b3748e361",
+   "title": "Cajun Lunch",
+   "status": "Official",
+   "date": "2010-06-28",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Ost & Kjex",
+     "joinphrase": "",
+     "artist": {
+      "id": "f9889b21-b830-4018-8573-d19565c7801c",
+      "name": "Ost & Kjex"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "f4c28026-8ac4-42b0-bd37-b1879f7e66f4",
+    "title": "Cajun Lunch",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2010-05"
+   }
+  },
+  {
+   "id": "172043ec-c3e4-494a-b1be-73b6eed18eb9",
+   "title": "Oelkersallee EP",
+   "status": "Official",
+   "date": "2006-10",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Solomun",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "dff718ca-db66-4ce5-98b3-9585935b3dd1",
+      "name": "Solomun"
+     }
+    },
+    {
+     "name": "H.O.S.H.",
+     "joinphrase": "",
+     "artist": {
+      "id": "a95f3055-d32b-4bc2-a138-54c639d61976",
+      "name": "HOSH"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "3c3a0c80-7c07-4846-aaa3-42e55fdd2653",
+    "title": "Oelkersallee EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2006-10"
+   }
+  },
+  {
+   "id": "195f85aa-44bb-429c-b565-7a62c8c21bf6",
+   "title": "Uner & Friends EP",
+   "status": null,
+   "date": "2009-12-14",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Uner",
+     "joinphrase": "",
+     "artist": {
+      "id": "1417d7d2-1070-4e04-a766-a6741b34f0e0",
+      "name": "Uner"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "e7ea63c1-5b72-4ea3-93b8-050c482b77e5",
+    "title": "Uner & Friends EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2009-12-14"
+   }
+  },
+  {
+   "id": "1a98dac1-2f01-48a1-80c9-00486a478f6a",
+   "title": "Bassboot EP",
+   "status": "Official",
+   "date": "2011-02-07",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Uner",
+     "joinphrase": "",
+     "artist": {
+      "id": "1417d7d2-1070-4e04-a766-a6741b34f0e0",
+      "name": "Uner"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "b81e9a58-7066-4162-994a-8df2e40c8bc4",
+    "title": "Bassboot EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2011-02-07"
+   }
+  },
+  {
+   "id": "205a7f05-d686-4478-bdc7-05208fcf3c03",
+   "title": "Tune 432",
+   "status": "Official",
+   "date": "2014-02-03",
+   "country": "US",
+   "artist-credit": [
+    {
+     "name": "Uner",
+     "joinphrase": "",
+     "artist": {
+      "id": "1417d7d2-1070-4e04-a766-a6741b34f0e0",
+      "name": "Uner"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "7bd8f0e3-3469-4bf9-8c34-cc6bc461c633",
+    "title": "Tune 432",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2014-02-03"
+   }
+  },
+  {
+   "id": "220f3f6c-09da-417c-9e28-1223a1fc2ca6",
+   "title": "Themes, Rhythms & Harmonies / Jazzkantine",
+   "status": "Official",
+   "date": "2007-07",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "H.O.S.H.",
+     "joinphrase": "",
+     "artist": {
+      "id": "a95f3055-d32b-4bc2-a138-54c639d61976",
+      "name": "HOSH"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "5ff11cf7-017b-4cf5-a407-112f9db2ed4d",
+    "title": "Themes, Rhythms & Harmonies / Jazzkantine",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2007-07"
+   }
+  },
+  {
+   "id": "229ccec2-a924-4a89-a125-b02f6976dcd3",
+   "title": "Hit Parade 1950",
+   "status": "Official",
+   "date": "2009-11-30",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "b1370fbc-a186-4b70-9c9b-b3c8294bb226",
+    "title": "Hit Parade 1950",
+    "primary-type": null,
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2009-11-30"
+   }
+  },
+  {
+   "id": "283cda49-0b54-4964-b266-36260751d3f2",
+   "title": "Hello Spring EP",
+   "status": null,
+   "date": "2010-05-03",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "f233bf0a-8fa7-49e3-a290-aeea83cf7b5b",
+    "title": "Hello Spring EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2010-05-03"
+   }
+  },
+  {
+   "id": "29535e3d-ca17-4dd2-a43f-494fc8f45631",
+   "title": "Hit Parade 1943",
+   "status": "Official",
+   "date": "2009-11-30",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "0c68d29e-2d06-4078-9256-f0137c664db2",
+    "title": "Hit Parade 1943",
+    "primary-type": null,
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2009-11-30"
+   }
+  },
+  {
+   "id": "2a13b364-43d2-453c-96c8-d11cba304643",
+   "title": "Under A Fig Tree EP",
+   "status": "Official",
+   "date": "2008-11-16",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "H.O.S.H.",
+     "joinphrase": "",
+     "artist": {
+      "id": "a95f3055-d32b-4bc2-a138-54c639d61976",
+      "name": "HOSH"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "cdfbf8c6-b68a-447c-9e7e-a1cec8f8cfc2",
+    "title": "Under A Fig Tree EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2008-11-16"
+   }
+  },
+  {
+   "id": "2bb2e5be-63ce-4bd2-8686-f6e42a8e6e88",
+   "title": "You Got to Love Me",
+   "status": "Official",
+   "date": "2011-12-11",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "David August",
+     "joinphrase": "",
+     "artist": {
+      "id": "e4f6fdb4-8b31-4947-848e-5b6586ad4b60",
+      "name": "David August"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "5280be7b-7e1e-406e-a00d-615f2cce5aa7",
+    "title": "You Got to Love Me",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2011-12-11"
+   }
+  },
+  {
+   "id": "2d61f2b6-b734-4a80-bdbf-51140aff5ff3",
+   "title": "There's Confetti in My Shoe",
+   "status": "Official",
+   "date": "2011-05-16",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "DJ Phono",
+     "joinphrase": "",
+     "artist": {
+      "id": "6eb8d579-2bf8-4df3-af50-aa5952706638",
+      "name": "Phono"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "ecbca673-a9d7-4f23-99c5-03d6a9addc8e",
+    "title": "There's Confetti in My Shoe",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2011-05-16"
+   }
+  },
+  {
+   "id": "32803339-9af6-4ebc-a3a8-2f4a01a1b33a",
+   "title": "Do It Yourself EP",
+   "status": "Official",
+   "date": "2006-08-01",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Solomun",
+     "joinphrase": "",
+     "artist": {
+      "id": "dff718ca-db66-4ce5-98b3-9585935b3dd1",
+      "name": "Solomun"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "7c990461-4a68-4031-a21e-0b5e4400df4c",
+    "title": "Do It Yourself EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2006-08-01"
+   }
+  },
+  {
+   "id": "33ccfc5a-7dc8-4cb6-b0ea-f4f86219ee3f",
+   "title": "Feuer & Eis EP",
+   "status": "Official",
+   "date": "2007-04-25",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Solomun",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "dff718ca-db66-4ce5-98b3-9585935b3dd1",
+      "name": "Solomun"
+     }
+    },
+    {
+     "name": "Stimming",
+     "joinphrase": "",
+     "artist": {
+      "id": "738f5d0d-3704-44db-823f-8ddad2dc1508",
+      "name": "Stimming"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "d6741cec-f90a-3439-8011-a3b702768bb4",
+    "title": "Feuer & Eis EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2007-04-20"
+   }
+  },
+  {
+   "id": "341ec42c-5c4d-43b1-b33b-1e50477a4558",
+   "title": "Window Shopping EP",
+   "status": "Official",
+   "date": "2012-03-05",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Stimming",
+     "joinphrase": "",
+     "artist": {
+      "id": "738f5d0d-3704-44db-823f-8ddad2dc1508",
+      "name": "Stimming"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "4e0b567b-4c07-48d6-ba31-bc9d7e0780cc",
+    "title": "Window Shopping EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2012-03-05"
+   }
+  },
+  {
+   "id": "37578dfc-f049-4b17-b03b-bfddab49f1fc",
+   "title": "D‐Ua",
+   "status": "Official",
+   "date": "2009-01-26",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "280c26f2-3f7c-4cbf-ade9-9bfc5e394435",
+    "title": "D - UA EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2009-01-23"
+   }
+  },
+  {
+   "id": "3914db05-27ea-4934-afa7-6510a95d833d",
+   "title": "Remix Session 02",
+   "status": "Official",
+   "date": "2008-06-09",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Solomun",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "dff718ca-db66-4ce5-98b3-9585935b3dd1",
+      "name": "Solomun"
+     }
+    },
+    {
+     "name": "Stimming",
+     "joinphrase": "",
+     "artist": {
+      "id": "738f5d0d-3704-44db-823f-8ddad2dc1508",
+      "name": "Stimming"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "48762631-6ede-4289-a0be-df257eb611b0",
+    "title": "Remix Session 02",
+    "primary-type": "EP",
+    "secondary-types": [
+     "Remix"
+    ],
+    "first-release-date": "2008-06-09"
+   }
+  },
+  {
+   "id": "3992e0cb-b731-437f-a585-10b2c7351e54",
+   "title": "Feel It",
+   "status": "Official",
+   "date": "2012-12",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Karmon",
+     "joinphrase": " feat. ",
+     "artist": {
+      "id": "43bb6649-e852-4036-807e-68b209a6ce3e",
+      "name": "Karmon"
+     }
+    },
+    {
+     "name": "Terry Shand",
+     "joinphrase": "",
+     "artist": {
+      "id": "31e2a7b0-d852-4930-98b3-ee318b836a45",
+      "name": "Terry Shand"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "21f42205-4df2-4581-b2c1-3f6bcc141316",
+    "title": "Feel It",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2012-12"
+   }
+  },
+  {
+   "id": "3b42abfd-8be3-4352-a162-805ee93f30b7",
+   "title": "Silver Wedding EP",
+   "status": "Official",
+   "date": "2009-04-27",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "7e93b320-0411-4857-a552-ffa3f4691b32",
+    "title": "Silver Wedding EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2009-04-27"
+   }
+  },
+  {
+   "id": "3d8f01f3-202b-4ee6-b6f1-8920e2ac7a83",
+   "title": "YesNoMaybe",
+   "status": "Official",
+   "date": "2013-06-10",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Solomun",
+     "joinphrase": "",
+     "artist": {
+      "id": "dff718ca-db66-4ce5-98b3-9585935b3dd1",
+      "name": "Solomun"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "607613dd-7b99-4c3c-8c60-e7566cfd3ef6",
+    "title": "YesNoMaybe",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2013-06-10"
+   }
+  },
+  {
+   "id": "40314bb9-dc49-47a7-969f-eb2b61f7df29",
+   "title": "Nachrichten EP",
+   "status": "Official",
+   "date": "2006-12",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Solomun",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "dff718ca-db66-4ce5-98b3-9585935b3dd1",
+      "name": "Solomun"
+     }
+    },
+    {
+     "name": "Gebrüder Ton",
+     "joinphrase": "",
+     "artist": {
+      "id": "03cf43eb-71f9-4f52-bd96-ad3ee529dd66",
+      "name": "Gebrüder Ton"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "d82721f9-6599-4adb-947f-32bfcefa3d97",
+    "title": "Nachrichten EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2006-12-24"
+   }
+  },
+  {
+   "id": "42a21bf4-76b2-40af-8ce2-474d66a8dc4f",
+   "title": "Wowshit",
+   "status": "Official",
+   "date": "2012-06-18",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Betoko",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "fc466131-3307-48d0-b3ad-fec952db24db",
+      "name": "Betoko"
+     }
+    },
+    {
+     "name": "NTFO",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "e531c7bf-7d68-4300-ab4c-82829b1d0fc1",
+      "name": "NTFO"
+     }
+    },
+    {
+     "name": "Karmon",
+     "joinphrase": "",
+     "artist": {
+      "id": "43bb6649-e852-4036-807e-68b209a6ce3e",
+      "name": "Karmon"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "b355b6c6-00a0-4d4c-aaac-cab3fdeeb46a",
+    "title": "Wowshit EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2012-06-18"
+   }
+  },
+  {
+   "id": "4536c262-8fc0-45f8-a5fd-1ca93fe4a6a5",
+   "title": "Una Pena",
+   "status": "Official",
+   "date": "2009-05-08",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Stimming",
+     "joinphrase": " feat. ",
+     "artist": {
+      "id": "738f5d0d-3704-44db-823f-8ddad2dc1508",
+      "name": "Stimming"
+     }
+    },
+    {
+     "name": "Paulo Olarte",
+     "joinphrase": "",
+     "artist": {
+      "id": "cfec5d5a-1e1f-4567-9e17-8031c95f454c",
+      "name": "Paulo Olarte"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "11c5c1a1-3cc2-44d4-996b-1ac2bdb414b1",
+    "title": "Una Pena",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2008-08-25"
+   }
+  },
+  {
+   "id": "487722c5-0886-49f9-8325-938b5fc310f3",
+   "title": "Nordisch By Nature EP",
+   "status": "Official",
+   "date": "2008-10-14",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Solomun",
+     "joinphrase": " vs. ",
+     "artist": {
+      "id": "dff718ca-db66-4ce5-98b3-9585935b3dd1",
+      "name": "Solomun"
+     }
+    },
+    {
+     "name": "Ost & Kjex",
+     "joinphrase": "",
+     "artist": {
+      "id": "f9889b21-b830-4018-8573-d19565c7801c",
+      "name": "Ost & Kjex"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "c4926718-ed02-4114-8abe-717a6635c62f",
+    "title": "Federgewicht EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2008-10-14"
+   }
+  },
+  {
+   "id": "51013446-57aa-46ed-8d96-593f18b9c532",
+   "title": "Welcome to Wherever You’re Not",
+   "status": "Official",
+   "date": "2011-06-14",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "DJ Phono",
+     "joinphrase": "",
+     "artist": {
+      "id": "6eb8d579-2bf8-4df3-af50-aa5952706638",
+      "name": "Phono"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "cfc30fca-ddf7-40cd-ab39-55b18040a964",
+    "title": "Welcome to Wherever You’re Not",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2011-06-14"
+   }
+  },
+  {
+   "id": "51a61515-4b0a-4fcd-9c6c-b3b1f03633a0",
+   "title": "Saturday, I'm in Love - Chapter.01",
+   "status": "Official",
+   "date": "2008-10",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "68d839f6-16d3-3979-8bc2-038e72b786f6",
+    "title": "Saturday, I'm in Love - Chapter.01",
+    "primary-type": "Album",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2008-10"
+   }
+  },
+  {
+   "id": "534afaa1-68c1-453e-a1cf-4afafff6aa9a",
+   "title": "H.O.S.H. Presents Forever Young",
+   "status": "Official",
+   "date": "2014-07-21",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "HOSH",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "a95f3055-d32b-4bc2-a138-54c639d61976",
+      "name": "HOSH"
+     }
+    },
+    {
+     "name": "andhim",
+     "joinphrase": "",
+     "artist": {
+      "id": "957146db-0f9f-471b-a9d6-8dc899de3f10",
+      "name": "andhim"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "ab79a105-b7eb-4d96-b87e-85dca0b6dcf1",
+    "title": "H.O.S.H. Presents Forever Young",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2014-07-21"
+   }
+  },
+  {
+   "id": "5600ef03-8504-47d4-adcd-59d8cab8d7d8",
+   "title": "Abenteuer Alltag EP",
+   "status": "Official",
+   "date": "2007-10-22",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Kollektiv Turmstrasse",
+     "joinphrase": "",
+     "artist": {
+      "id": "68205877-7c7b-45c7-adb6-2edb9b380e2f",
+      "name": "Kollektiv Turmstrasse"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "8f7b5e1e-53fc-3cb7-af75-8429cc0779b3",
+    "title": "Abenteuer Alltag EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2007-10-22"
+   }
+  },
+  {
+   "id": "564ff6f2-9a75-4fa7-bade-aac92b7a9cc4",
+   "title": "Connecting the Dots",
+   "status": "Official",
+   "date": "2010-11-01",
+   "country": "US",
+   "artist-credit": [
+    {
+     "name": "HOSH",
+     "joinphrase": "",
+     "artist": {
+      "id": "a95f3055-d32b-4bc2-a138-54c639d61976",
+      "name": "HOSH"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "6a04e9b2-6709-493a-837c-c9e346b4bcf6",
+    "title": "Connecting Tthe Dots",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2010-10"
+   }
+  },
+  {
+   "id": "5bdc34e4-64c6-451c-8c5a-6e2f1e4b9cb4",
+   "title": "Remix:Session 05",
+   "status": "Official",
+   "date": "2010-03-29",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Solomun",
+     "joinphrase": "",
+     "artist": {
+      "id": "dff718ca-db66-4ce5-98b3-9585935b3dd1",
+      "name": "Solomun"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "01ca5a33-a4eb-455d-985f-1e5c5d6cc00f",
+    "title": "Remix:Session 05",
+    "primary-type": "EP",
+    "secondary-types": [
+     "Remix"
+    ],
+    "first-release-date": "2010-03-29"
+   }
+  },
+  {
+   "id": "5ceb6ec4-becc-4fe3-ae3f-af1a925d3b15",
+   "title": "Wowshit EP",
+   "status": "Official",
+   "date": "2012-06-18",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "NTFO",
+     "joinphrase": ", ",
+     "artist": {
+      "id": "e531c7bf-7d68-4300-ab4c-82829b1d0fc1",
+      "name": "NTFO"
+     }
+    },
+    {
+     "name": "Karmon",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "43bb6649-e852-4036-807e-68b209a6ce3e",
+      "name": "Karmon"
+     }
+    },
+    {
+     "name": "Betoko",
+     "joinphrase": "",
+     "artist": {
+      "id": "fc466131-3307-48d0-b3ad-fec952db24db",
+      "name": "Betoko"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "b355b6c6-00a0-4d4c-aaac-cab3fdeeb46a",
+    "title": "Wowshit EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2012-06-18"
+   }
+  },
+  {
+   "id": "5dc3b882-a006-49e4-a2d0-1fa31aae5df7",
+   "title": "Reckless Lady",
+   "status": "Official",
+   "date": "2012-06",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Hunter/Game",
+     "joinphrase": "",
+     "artist": {
+      "id": "3cd753bd-7cbb-441d-990f-c0245fec3a85",
+      "name": "Hunter/Game"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "59b82e1c-c1b9-4549-afc9-3c1a3adac84b",
+    "title": "Reckless Lady",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2012-06"
+   }
+  },
+  {
+   "id": "6377a5fc-f5cd-4b5a-b44c-fcec72f23ffb",
+   "title": "Hit Parade 1942",
+   "status": "Official",
+   "date": "2009-11-30",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "8310eb92-bc09-4399-aec5-2a013561b26f",
+    "title": "Hit Parade 1942",
+    "primary-type": "Album",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2009-11-30"
+   }
+  },
+  {
+   "id": "6436bf88-8c6f-4bb7-9034-29d8a784a122",
+   "title": "Window Shopping EP",
+   "status": "Official",
+   "date": "2012-03-05",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Stimming",
+     "joinphrase": "",
+     "artist": {
+      "id": "738f5d0d-3704-44db-823f-8ddad2dc1508",
+      "name": "Stimming"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "4e0b567b-4c07-48d6-ba31-bc9d7e0780cc",
+    "title": "Window Shopping EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2012-03-05"
+   }
+  },
+  {
+   "id": "6672f5ea-f2ca-46d0-b066-231154a06a38",
+   "title": "Diynamic Neon Nights Sampler, Part 2",
+   "status": "Official",
+   "date": "2013-02-14",
+   "country": "XE",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "c611b20f-55dc-47ee-aee2-1632a5c82135",
+    "title": "Diynamic Neon Nights Sampler, Part 2",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2013-02-14"
+   }
+  },
+  {
+   "id": "689422a5-8c19-494d-be70-7fd0dcc9f0c1",
+   "title": "Liquorice",
+   "status": "Official",
+   "date": "2011-03-28",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Stimming",
+     "joinphrase": "",
+     "artist": {
+      "id": "738f5d0d-3704-44db-823f-8ddad2dc1508",
+      "name": "Stimming"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "0504b853-2229-445c-927f-43013e508407",
+    "title": "Liquorice",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2011-03-28"
+   }
+  },
+  {
+   "id": "69c36a5d-aa85-42db-b40b-f4a6b8031adc",
+   "title": "Change EP",
+   "status": "Official",
+   "date": "2010-11-01",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Stimming",
+     "joinphrase": "",
+     "artist": {
+      "id": "738f5d0d-3704-44db-823f-8ddad2dc1508",
+      "name": "Stimming"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "87964102-230f-49ee-b9a8-0dec3a3e3444",
+    "title": "Change EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2010-11-01"
+   }
+  },
+  {
+   "id": "6cf58ff9-e60f-45bd-871e-a40acd845a63",
+   "title": "Hit Parade 1947",
+   "status": "Official",
+   "date": "2009-11-30",
+   "country": null,
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "c3986125-62cd-4d20-aa04-b44fb0caeeb9",
+    "title": "Hit Parade 1947",
+    "primary-type": null,
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2009-11-30"
+   }
+  },
+  {
+   "id": "6e0b5791-f019-49b2-968d-b9f34f905dd4",
+   "title": "Dance Baby",
+   "status": "Official",
+   "date": "2009-10-26",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Solomun",
+     "joinphrase": "",
+     "artist": {
+      "id": "dff718ca-db66-4ce5-98b3-9585935b3dd1",
+      "name": "Solomun"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "0a6e97e0-e178-4728-bc7a-1f24502afe56",
+    "title": "Dance Baby",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2009-10-26"
+   }
+  },
+  {
+   "id": "733bbf7a-edde-44a2-a293-824ab7fd180f",
+   "title": "Wowshit EP",
+   "status": "Official",
+   "date": "2012-07-02",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "b355b6c6-00a0-4d4c-aaac-cab3fdeeb46a",
+    "title": "Wowshit EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2012-06-18"
+   }
+  },
+  {
+   "id": "785a8f11-e839-4746-ba22-f4ae0be4cf69",
+   "title": "Remix:Sessions 04",
+   "status": "Official",
+   "date": "2010-01-12",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Solomun",
+     "joinphrase": "",
+     "artist": {
+      "id": "dff718ca-db66-4ce5-98b3-9585935b3dd1",
+      "name": "Solomun"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "01d3f00f-4148-43f6-933d-fbc8a2f63962",
+    "title": "Remix:Sessions 04",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2010-01-12"
+   }
+  },
+  {
+   "id": "7931c9e7-0eff-4724-8800-188e848e672e",
+   "title": "Dislodged EP",
+   "status": null,
+   "date": "2008-08",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Paulo Olarte",
+     "joinphrase": "",
+     "artist": {
+      "id": "cfec5d5a-1e1f-4567-9e17-8031c95f454c",
+      "name": "Paulo Olarte"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "e89aa8e7-926b-46df-978f-f8d4f5b35d2a",
+    "title": "Dislodged EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2008-08"
+   }
+  },
+  {
+   "id": "7a01cdae-dc59-45ac-87ad-684be5f14109",
+   "title": "5 Years Diynamic",
+   "status": "Official",
+   "date": "2012-07-16",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "277cb986-950a-4e93-b531-62f586279353",
+    "title": "5 Years Diynamic",
+    "primary-type": "Album",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2012-07-16"
+   }
+  },
+  {
+   "id": "800c5649-a896-4de6-800e-029bc117c367",
+   "title": "Challenge Everyday",
+   "status": "Official",
+   "date": "2011-09-12",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Solomun",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "dff718ca-db66-4ce5-98b3-9585935b3dd1",
+      "name": "Solomun"
+     }
+    },
+    {
+     "name": "Stimming",
+     "joinphrase": "",
+     "artist": {
+      "id": "738f5d0d-3704-44db-823f-8ddad2dc1508",
+      "name": "Stimming"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "a06f0fb3-dcd5-413b-b680-275e0a5068b2",
+    "title": "Challenge Everyday",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2011-09-12"
+   }
+  },
+  {
+   "id": "81d22535-efaf-4bd4-b584-ed49af436b7b",
+   "title": "Raw Sweat EP",
+   "status": "Official",
+   "date": "2009-07-20",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Uner",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "1417d7d2-1070-4e04-a766-a6741b34f0e0",
+      "name": "Uner"
+     }
+    },
+    {
+     "name": "Coyu",
+     "joinphrase": "",
+     "artist": {
+      "id": "96ed77cf-e118-4314-8e53-32a5ab859519",
+      "name": "Coyu"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "626d3e05-bb03-4ed8-a018-9796c7250da2",
+    "title": "Raw Sweat EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2009-07-20"
+   }
+  },
+  {
+   "id": "913869da-f9ff-421f-b003-ff098d9f1e40",
+   "title": "Hit Parade 1945",
+   "status": "Official",
+   "date": "2009-11-30",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "2be99a25-43ee-4fdb-915c-99b12e231d69",
+    "title": "Hit Parade 1945",
+    "primary-type": "Album",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2009-11-30"
+   }
+  },
+  {
+   "id": "929df90b-774f-40ee-a754-606c7114b0d4",
+   "title": "Extra02",
+   "status": "Official",
+   "date": "2009-09-28",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "ddc58829-59a8-4a54-afed-23fe33ece19d",
+    "title": "Extra.02",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2009-09-14"
+   }
+  },
+  {
+   "id": "94d9e0a4-514c-4dc6-8b30-86b18c5197f6",
+   "title": "Hit Parade 1949",
+   "status": "Official",
+   "date": "2009-11-30",
+   "country": null,
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "cb658431-dfb9-45f6-a6d4-717874bab857",
+    "title": "Hit Parade 1949",
+    "primary-type": null,
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2009-11-30"
+   }
+  },
+  {
+   "id": "98c429b9-253d-4f0f-9413-9eda15a41ace",
+   "title": "Four Seasons EP",
+   "status": "Official",
+   "date": "2007-12-01",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "H.O.S.H.",
+     "joinphrase": ", ",
+     "artist": {
+      "id": "a95f3055-d32b-4bc2-a138-54c639d61976",
+      "name": "HOSH"
+     }
+    },
+    {
+     "name": "Gruber & Nürnberg",
+     "joinphrase": ", ",
+     "artist": {
+      "id": "b442cccf-7228-4bad-96b5-2fe2477129f4",
+      "name": "Gruber & Nürnberg"
+     }
+    },
+    {
+     "name": "Stimming",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "738f5d0d-3704-44db-823f-8ddad2dc1508",
+      "name": "Stimming"
+     }
+    },
+    {
+     "name": "Solomun",
+     "joinphrase": "",
+     "artist": {
+      "id": "dff718ca-db66-4ce5-98b3-9585935b3dd1",
+      "name": "Solomun"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "f86e48a0-f577-4c47-a5d1-bd379e384dfb",
+    "title": "Four Seasons EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2007-12-01"
+   }
+  },
+  {
+   "id": "9a498885-529b-4bd9-8343-647638e679dc",
+   "title": "Mesdames EP",
+   "status": "Official",
+   "date": "2008-05-19",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Stimming",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "738f5d0d-3704-44db-823f-8ddad2dc1508",
+      "name": "Stimming"
+     }
+    },
+    {
+     "name": "Einmusik",
+     "joinphrase": "",
+     "artist": {
+      "id": "a951f565-f3d0-4324-a3f9-3ab24617075b",
+      "name": "Einmusik"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "6a546803-aa83-4d2c-8444-4d02b0dc3d69",
+    "title": "Mesdames EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2008-05-19"
+   }
+  },
+  {
+   "id": "9c2685c6-3ff4-4db3-aa8f-207b680fca40",
+   "title": "Stormdrum EP",
+   "status": "Official",
+   "date": "2009-09-28",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Stimming",
+     "joinphrase": "",
+     "artist": {
+      "id": "738f5d0d-3704-44db-823f-8ddad2dc1508",
+      "name": "Stimming"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "b0d0d137-a3a9-4fb3-b46c-6a5cdaecdd1c",
+    "title": "Stormdrum EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2009-09-28"
+   }
+  },
+  {
+   "id": "a2062616-ba2f-4708-9607-e71802eda9cf",
+   "title": "Stimming",
+   "status": "Official",
+   "date": "2013-06-07",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Stimming",
+     "joinphrase": "",
+     "artist": {
+      "id": "738f5d0d-3704-44db-823f-8ddad2dc1508",
+      "name": "Stimming"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "49b6f267-c38c-4340-a06f-08e0d13d7006",
+    "title": "Stimming",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2013-06-03"
+   }
+  },
+  {
+   "id": "a3de51f0-bda7-4e21-8efa-7cac5b211be7",
+   "title": "Welcome to Wherever You’re Not",
+   "status": "Official",
+   "date": "2011-06-17",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "DJ Phono",
+     "joinphrase": "",
+     "artist": {
+      "id": "6eb8d579-2bf8-4df3-af50-aa5952706638",
+      "name": "Phono"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "cfc30fca-ddf7-40cd-ab39-55b18040a964",
+    "title": "Welcome to Wherever You’re Not",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2011-06-14"
+   }
+  },
+  {
+   "id": "a45bbcdf-6fb4-4063-844d-c3a323b198e3",
+   "title": "Remix Session 01",
+   "status": "Official",
+   "date": "2008-03-10",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "H.O.S.H.",
+     "joinphrase": "",
+     "artist": {
+      "id": "a95f3055-d32b-4bc2-a138-54c639d61976",
+      "name": "HOSH"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "5d31b79c-1db6-414d-94a5-32c6328c5c13",
+    "title": "Remix Session 01",
+    "primary-type": "Single",
+    "secondary-types": [
+     "Remix"
+    ],
+    "first-release-date": "2008-03-10"
+   }
+  },
+  {
+   "id": "a953cf3b-37b6-49d7-965e-b5bb1bfd4fa0",
+   "title": "Hit Parade 1946",
+   "status": "Official",
+   "date": "2009-11-30",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "a9295e15-b9c0-4bd2-bc2b-4db62dedc4c7",
+    "title": "Hit Parade 1946",
+    "primary-type": "Album",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2009-11-30"
+   }
+  },
+  {
+   "id": "aaafb162-33e1-4b32-aa40-7bb50234d018",
+   "title": "Like the First Day",
+   "status": "Official",
+   "date": "2009-11-06",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Kollektiv Turmstrasse",
+     "joinphrase": "",
+     "artist": {
+      "id": "68205877-7c7b-45c7-adb6-2edb9b380e2f",
+      "name": "Kollektiv Turmstrasse"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "b4c0efb8-a70e-43d1-9065-0904eacaccc7",
+    "title": "Like the First Day",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2009-11-06"
+   }
+  },
+  {
+   "id": "ac8155b9-13d3-4489-9f53-4dce3ea9549e",
+   "title": "Neon EP",
+   "status": "Official",
+   "date": "2012-10-05",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "HOSH",
+     "joinphrase": "",
+     "artist": {
+      "id": "a95f3055-d32b-4bc2-a138-54c639d61976",
+      "name": "HOSH"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "0b909683-78ee-4c2d-a216-c09e559d0ca1",
+    "title": "Neon EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2012-10-05"
+   }
+  },
+  {
+   "id": "ad69f88b-7692-4690-a68c-1dd8e650cbbb",
+   "title": "Federgewicht EP",
+   "status": "Official",
+   "date": "2008-10-17",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Solomun",
+     "joinphrase": " vs ",
+     "artist": {
+      "id": "dff718ca-db66-4ce5-98b3-9585935b3dd1",
+      "name": "Solomun"
+     }
+    },
+    {
+     "name": "Ost & Kjex",
+     "joinphrase": "",
+     "artist": {
+      "id": "f9889b21-b830-4018-8573-d19565c7801c",
+      "name": "Ost & Kjex"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "c4926718-ed02-4114-8abe-717a6635c62f",
+    "title": "Federgewicht EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2008-10-14"
+   }
+  },
+  {
+   "id": "aeead601-7762-46c7-984a-0db2bbdaf910",
+   "title": "Just for You (Essential Collection)",
+   "status": "Official",
+   "date": "2011-01-07",
+   "country": null,
+   "artist-credit": [
+    {
+     "name": "Liberace",
+     "joinphrase": "",
+     "artist": {
+      "id": "0ee4b304-4e38-4e84-94d7-41a639ab5d8b",
+      "name": "Liberace"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "566ba16d-820b-4eae-971c-f61ecbc228a1",
+    "title": "Just for You (Essential Collection)",
+    "primary-type": "Album",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2011-01-07"
+   }
+  },
+  {
+   "id": "b4a6f89f-00ba-4b7d-809f-54267b14a582",
+   "title": "Better & Sweet EP",
+   "status": "Official",
+   "date": "2009-06",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "H.O.S.H.",
+     "joinphrase": "",
+     "artist": {
+      "id": "a95f3055-d32b-4bc2-a138-54c639d61976",
+      "name": "HOSH"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "62f31ef4-179b-4a3e-9d6a-d405435476f9",
+    "title": "Better & Sweet EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2009-06"
+   }
+  },
+  {
+   "id": "b675791f-942c-40c6-96cd-50ded88f0290",
+   "title": "Extra.02",
+   "status": "Official",
+   "date": "2009-09-14",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "ddc58829-59a8-4a54-afed-23fe33ece19d",
+    "title": "Extra.02",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2009-09-14"
+   }
+  },
+  {
+   "id": "b7f7be46-7873-4933-b160-192f9150c551",
+   "title": "Cajun Lunch",
+   "status": "Official",
+   "date": "2010-06-14",
+   "country": "NO",
+   "artist-credit": [
+    {
+     "name": "Ost & Kjex",
+     "joinphrase": "",
+     "artist": {
+      "id": "f9889b21-b830-4018-8573-d19565c7801c",
+      "name": "Ost & Kjex"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "f4c28026-8ac4-42b0-bd37-b1879f7e66f4",
+    "title": "Cajun Lunch",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2010-05"
+   }
+  },
+  {
+   "id": "ba912bcc-73c4-4ac5-a779-b6ff747c6007",
+   "title": "Welcome to Wherever You’re Not",
+   "status": "Official",
+   "date": "2011-06-14",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "DJ Phono",
+     "joinphrase": "",
+     "artist": {
+      "id": "6eb8d579-2bf8-4df3-af50-aa5952706638",
+      "name": "Phono"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "cfc30fca-ddf7-40cd-ab39-55b18040a964",
+    "title": "Welcome to Wherever You’re Not",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2011-06-14"
+   }
+  },
+  {
+   "id": "c06d1a53-037b-473e-a2b6-3084d7e35cc6",
+   "title": "Reflections",
+   "status": "Official",
+   "date": "2009-04-06",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Stimming",
+     "joinphrase": "",
+     "artist": {
+      "id": "738f5d0d-3704-44db-823f-8ddad2dc1508",
+      "name": "Stimming"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "3792a1eb-521a-4743-a183-22459fcef6f7",
+    "title": "Reflections",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2009-04-06"
+   }
+  },
+  {
+   "id": "c0ac46c7-7abd-46b6-9339-aadac155623a",
+   "title": "Solomun EP",
+   "status": "Official",
+   "date": "2006",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Solomun",
+     "joinphrase": " / ",
+     "artist": {
+      "id": "dff718ca-db66-4ce5-98b3-9585935b3dd1",
+      "name": "Solomun"
+     }
+    },
+    {
+     "name": "Gebrüder Ton",
+     "joinphrase": " / ",
+     "artist": {
+      "id": "03cf43eb-71f9-4f52-bd96-ad3ee529dd66",
+      "name": "Gebrüder Ton"
+     }
+    },
+    {
+     "name": "Adriano",
+     "joinphrase": "",
+     "artist": {
+      "id": "7bd44a44-fdee-4d14-8a2b-de473c3f147e",
+      "name": "Adriano Trolio"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "82a82413-17cf-4814-aa89-a66e5dec38d6",
+    "title": "Solomun EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2006"
+   }
+  },
+  {
+   "id": "c4694e44-bc36-4f27-aa4e-2b446e57521a",
+   "title": "Cabaret EP",
+   "status": "Official",
+   "date": "2009-08",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "iO",
+     "joinphrase": "",
+     "artist": {
+      "id": "0e75382d-d747-41e0-8ee9-b5215e3c5883",
+      "name": "iO"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "0860464e-1dc9-4e92-82f3-897e2dc4ced4",
+    "title": "Cabaret EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2009-08"
+   }
+  },
+  {
+   "id": "c4f6c80b-576e-4dbd-a468-1ebe4b22de68",
+   "title": "Saturday, I'm In Love (Chapter.01)",
+   "status": "Official",
+   "date": "2008-12-08",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "aaca9e63-24ca-453f-a5ac-9bad478430d6",
+    "title": "Saturday, I'm In Love (Chapter.01)",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2008-12-08"
+   }
+  },
+  {
+   "id": "c650c77c-4d05-4e0c-a39d-da9566ad4502",
+   "title": "Funkworm EP",
+   "status": "Official",
+   "date": "2007-08",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Stimming",
+     "joinphrase": "",
+     "artist": {
+      "id": "738f5d0d-3704-44db-823f-8ddad2dc1508",
+      "name": "Stimming"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "80940c51-8e5e-486b-a60f-7d118cecd3ed",
+    "title": "Funkworm EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2007-08"
+   }
+  },
+  {
+   "id": "ca529279-0446-469b-9b5f-a4ccb0baa170",
+   "title": "Times",
+   "status": "Official",
+   "date": "2013-04-22",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "David August",
+     "joinphrase": "",
+     "artist": {
+      "id": "e4f6fdb4-8b31-4947-848e-5b6586ad4b60",
+      "name": "David August"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "02bcea99-9082-4721-8287-91fb11fdc402",
+    "title": "Times",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2013-04-22"
+   }
+  },
+  {
+   "id": "cc4f07be-3dfb-489c-9989-19a7c5823c82",
+   "title": "Una Pena EP",
+   "status": "Official",
+   "date": "2008-08-25",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Stimming",
+     "joinphrase": "",
+     "artist": {
+      "id": "738f5d0d-3704-44db-823f-8ddad2dc1508",
+      "name": "Stimming"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "11c5c1a1-3cc2-44d4-996b-1ac2bdb414b1",
+    "title": "Una Pena",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2008-08-25"
+   }
+  },
+  {
+   "id": "cc81bb57-d25a-47e9-85d7-effc26412b32",
+   "title": "Hit Parade 1944",
+   "status": "Official",
+   "date": "2009-11-30",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "3560cd1e-50e4-4bfd-8633-0037ed6fe198",
+    "title": "Hit Parade 1944",
+    "primary-type": null,
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2009-11-30"
+   }
+  },
+  {
+   "id": "d2b3290f-1a4b-4de2-8e37-a9825bdc54ee",
+   "title": "Connecting the Dots",
+   "status": "Official",
+   "date": "2010-10",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "H.O.S.H.",
+     "joinphrase": "",
+     "artist": {
+      "id": "a95f3055-d32b-4bc2-a138-54c639d61976",
+      "name": "HOSH"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "6a04e9b2-6709-493a-837c-c9e346b4bcf6",
+    "title": "Connecting Tthe Dots",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2010-10"
+   }
+  },
+  {
+   "id": "d3e06366-48ee-4e80-826e-ccf3cc222353",
+   "title": "Silver Wedding EP",
+   "status": "Official",
+   "date": "2009-04-28",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "7e93b320-0411-4857-a552-ffa3f4691b32",
+    "title": "Silver Wedding EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2009-04-27"
+   }
+  },
+  {
+   "id": "d4a3fae7-6ebc-4317-b002-f0ea3873317b",
+   "title": "Diynamic Revisited",
+   "status": "Official",
+   "date": "2014-09-01",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "David August",
+     "joinphrase": "",
+     "artist": {
+      "id": "e4f6fdb4-8b31-4947-848e-5b6586ad4b60",
+      "name": "David August"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "f66e0f94-9e0d-4a78-95ee-43aafc693862",
+    "title": "Diynamic Revisited",
+    "primary-type": "EP",
+    "secondary-types": [
+     "Remix"
+    ],
+    "first-release-date": "2014-09-01"
+   }
+  },
+  {
+   "id": "d6e62794-d191-465f-b57d-60ba7ee1dade",
+   "title": "That’s Amore: Dean Martin’s Greatest Love Songs",
+   "status": "Official",
+   "date": "2008-10-07",
+   "country": "US",
+   "artist-credit": [
+    {
+     "name": "Dean Martin",
+     "joinphrase": "",
+     "artist": {
+      "id": "5e6c760b-42e0-4df4-a221-0269355da00a",
+      "name": "Dean Martin"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "62c0510b-c8af-4cd1-a782-629b7be07271",
+    "title": "That’s Amore: Dean Martin’s Greatest Love Songs",
+    "primary-type": "Album",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2008-10-07"
+   }
+  },
+  {
+   "id": "d7dd7888-d676-42b8-a077-b96d944aa2bd",
+   "title": "Hit Parade 1948",
+   "status": "Official",
+   "date": "2009-11-30",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "7bc492c7-9c5c-4e2d-b75f-e7d173238dbd",
+    "title": "Hit Parade 1948",
+    "primary-type": null,
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2009-11-30"
+   }
+  },
+  {
+   "id": "d8f028f1-5823-41e0-bd02-9f7fa956655c",
+   "title": "Samson",
+   "status": "Official",
+   "date": "2014-04-16",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Solomun",
+     "joinphrase": "",
+     "artist": {
+      "id": "dff718ca-db66-4ce5-98b3-9585935b3dd1",
+      "name": "Solomun"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "3fa5ea7d-3ec0-4194-ad3e-bdde3d259005",
+    "title": "Samson",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2014-04-16"
+   }
+  },
+  {
+   "id": "dadc7497-11d8-4b58-8773-c83aa992660f",
+   "title": "Instant Harmony EP",
+   "status": "Official",
+   "date": "2010-07-26",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "David August",
+     "joinphrase": "",
+     "artist": {
+      "id": "e4f6fdb4-8b31-4947-848e-5b6586ad4b60",
+      "name": "David August"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "4f351998-883e-4659-aed9-f7c53c825a2f",
+    "title": "Instant Harmony EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2010-07-26"
+   }
+  },
+  {
+   "id": "dc5b80a7-81b6-40cd-923a-876e15deb10c",
+   "title": "H.O.S.H. Presents Forever Young 4",
+   "status": null,
+   "date": "2014-07-22",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "H.O.S.H.",
+     "joinphrase": "",
+     "artist": {
+      "id": "a95f3055-d32b-4bc2-a138-54c639d61976",
+      "name": "HOSH"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "effc1450-2226-41db-a4af-5668285d1565",
+    "title": "H.O.S.H. Presents Forever Young 4",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2014-07-22"
+   }
+  },
+  {
+   "id": "df4a1882-461c-4f0e-9441-f8f6d6446e4d",
+   "title": "United EP",
+   "status": null,
+   "date": "2010-02-22",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "5998983e-c014-4848-a21d-8d9caa84648d",
+    "title": "United EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2010-02-22"
+   }
+  },
+  {
+   "id": "e256e0dc-dc04-4892-9c6e-acb10cab7c6a",
+   "title": "Boungaville EP",
+   "status": "Official",
+   "date": "2010-10-13",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Fausto Messina",
+     "joinphrase": "",
+     "artist": {
+      "id": "8f246075-f01d-4b6d-902b-e7fc4dffa3de",
+      "name": "Fausto Messina"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "688301ef-c1a1-4084-8708-d9d6280037de",
+    "title": "Boungaville EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2010-10-13"
+   }
+  },
+  {
+   "id": "e4ccbe03-0a44-43be-ae5c-eb79c06c8409",
+   "title": "October Nightingale",
+   "status": "Official",
+   "date": "2009-03-03",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Isolée",
+     "joinphrase": "",
+     "artist": {
+      "id": "4c99c0b4-5d46-44d2-8c49-ba47a522b016",
+      "name": "Isolée"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "d6bbdfbb-8540-36b7-9662-124a33eae4ed",
+    "title": "October Nightingale",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2009-03-03"
+   }
+  },
+  {
+   "id": "eb255d51-2a69-422f-ac60-7423ea99a3ec",
+   "title": "Cash The Chord EP",
+   "status": "Official",
+   "date": "2010-09-27",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "H.O.S.H.",
+     "joinphrase": "",
+     "artist": {
+      "id": "a95f3055-d32b-4bc2-a138-54c639d61976",
+      "name": "HOSH"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "de904f44-e3d8-48ac-8197-c80a1f318444",
+    "title": "Cash The Chord EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2010-09-27"
+   }
+  },
+  {
+   "id": "ef9a5af0-d812-4836-88a9-fdd2c81b70f6",
+   "title": "Mischwaren EP",
+   "status": "Official",
+   "date": "2007-03-05",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Solomun",
+     "joinphrase": " / ",
+     "artist": {
+      "id": "dff718ca-db66-4ce5-98b3-9585935b3dd1",
+      "name": "Solomun"
+     }
+    },
+    {
+     "name": "H.O.S.H.",
+     "joinphrase": "",
+     "artist": {
+      "id": "a95f3055-d32b-4bc2-a138-54c639d61976",
+      "name": "HOSH"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "1c2bbd78-dc27-41fb-a348-a1270bd3e85a",
+    "title": "Mischwaren EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2007-03-05"
+   }
+  },
+  {
+   "id": "f32b0a41-b2f9-48a4-bfd8-83fb0bf9dbf7",
+   "title": "Flying Pics EP",
+   "status": "Official",
+   "date": "2008-04-14",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Solomun",
+     "joinphrase": "",
+     "artist": {
+      "id": "dff718ca-db66-4ce5-98b3-9585935b3dd1",
+      "name": "Solomun"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "8d0dfce7-18d9-418d-8fd8-3b05c15c8eea",
+    "title": "Flying Pics EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2008-04-14"
+   }
+  },
+  {
+   "id": "f35ce86b-6895-4fa6-b05a-bb893e44988c",
+   "title": "Cajun Lunch",
+   "status": "Official",
+   "date": "2010-05",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Ost & Kjex",
+     "joinphrase": "",
+     "artist": {
+      "id": "f9889b21-b830-4018-8573-d19565c7801c",
+      "name": "Ost & Kjex"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "f4c28026-8ac4-42b0-bd37-b1879f7e66f4",
+    "title": "Cajun Lunch",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2010-05"
+   }
+  },
+  {
+   "id": "f7d95761-98b2-467b-b17a-271c1a56ec89",
+   "title": "Peace of Conscience EP",
+   "status": "Official",
+   "date": "2011-01",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "David August",
+     "joinphrase": "",
+     "artist": {
+      "id": "e4f6fdb4-8b31-4947-848e-5b6586ad4b60",
+      "name": "David August"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "3260a918-f863-4519-9246-d9c1d8f5bd7d",
+    "title": "Peace of Conscience EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2011-01"
+   }
+  },
+  {
+   "id": "fa076c96-1110-44ec-8cd7-7ffb2f23bcee",
+   "title": "Feuer & Eis EP",
+   "status": "Official",
+   "date": "2007-04-20",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Solomun",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "dff718ca-db66-4ce5-98b3-9585935b3dd1",
+      "name": "Solomun"
+     }
+    },
+    {
+     "name": "Stimming",
+     "joinphrase": "",
+     "artist": {
+      "id": "738f5d0d-3704-44db-823f-8ddad2dc1508",
+      "name": "Stimming"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "d6741cec-f90a-3439-8011-a3b702768bb4",
+    "title": "Feuer & Eis EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2007-04-20"
+   }
+  },
+  {
+   "id": "fb351b19-e239-4c6c-84be-274b715c6670",
+   "title": "Life Is Music Is Life EP",
+   "status": "Official",
+   "date": "2012",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "H.O.S.H.",
+     "joinphrase": "",
+     "artist": {
+      "id": "a95f3055-d32b-4bc2-a138-54c639d61976",
+      "name": "HOSH"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "c36758e9-f7ca-48da-a67c-ce2e00dcc67c",
+    "title": "Life Is Music Is Life EP",
+    "primary-type": null,
+    "secondary-types": [],
+    "first-release-date": "2012"
+   }
+  },
+  {
+   "id": "fb6ec311-6304-45c1-bbbb-c634d05ffd3b",
+   "title": "Stimming",
+   "status": "Official",
+   "date": "2013-06-03",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Stimming",
+     "joinphrase": "",
+     "artist": {
+      "id": "738f5d0d-3704-44db-823f-8ddad2dc1508",
+      "name": "Stimming"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "49b6f267-c38c-4340-a06f-08e0d13d7006",
+    "title": "Stimming",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2013-06-03"
+   }
+  }
+ ]
+}

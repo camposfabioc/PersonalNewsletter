@@ -1,0 +1,2684 @@
+{
+ "release-offset": 0,
+ "release-count": 176,
+ "releases": [
+  {
+   "id": "00f92f6b-b22e-4009-88cb-6052fa1e2227",
+   "title": "Y.O.U.D.",
+   "status": "Official",
+   "date": "2014-10-06",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Culoe de Song",
+     "joinphrase": "",
+     "artist": {
+      "id": "23c1b0a0-f9d0-43fc-b823-2bbbbae6f24c",
+      "name": "Culoe de Song"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "7b423fd3-8c98-4518-aa2a-78f80913707a",
+    "title": "Y.O.U.D.",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2014-10-06"
+   }
+  },
+  {
+   "id": "024e8fe6-522c-4926-8a84-74a9c0499aea",
+   "title": "D.P.O.M.B. EP",
+   "status": "Official",
+   "date": "2008-07-28",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Henrik Schwarz",
+     "joinphrase": " / ",
+     "artist": {
+      "id": "e8a5a0c1-d076-47f4-b468-2b1ad9c1b71b",
+      "name": "Henrik Schwarz"
+     }
+    },
+    {
+     "name": "Âme",
+     "joinphrase": " / ",
+     "artist": {
+      "id": "3bbdd45f-5654-47f3-b6c0-d806752b9fcf",
+      "name": "Âme"
+     }
+    },
+    {
+     "name": "Dixon",
+     "joinphrase": "",
+     "artist": {
+      "id": "f912d0c6-52c6-4b0b-8aaa-975a9afdfee3",
+      "name": "Dixon"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "4e48cbf1-c56b-356c-b33d-5e6c387825f9",
+    "title": "D.P.O.M.B. EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2008-07-28"
+   }
+  },
+  {
+   "id": "02b76080-0d62-4bef-b4fb-7674767ba6c2",
+   "title": "PSY EP",
+   "status": "Official",
+   "date": "2014-03-17",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Recondite",
+     "joinphrase": "",
+     "artist": {
+      "id": "54152285-386d-4681-8054-fb9c02cecbad",
+      "name": "Recondite"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "92a545f4-6051-4157-9df8-06aa0c9769c5",
+    "title": "PSY EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2014-03-17"
+   }
+  },
+  {
+   "id": "038ba16b-6978-4694-8b45-b1a02654920a",
+   "title": "Secret Weapons, Part 8",
+   "status": "Official",
+   "date": "2016-09-23",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "2c1b3495-fdb9-4aaa-bce5-f4bb976bc625",
+    "title": "Secret Weapons, Part 8",
+    "primary-type": "EP",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2016-09-23"
+   }
+  },
+  {
+   "id": "04110363-c146-4aec-928a-793819d3669b",
+   "title": "Secret Weapons EP (Part Five)",
+   "status": "Official",
+   "date": "2013-02-11",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "1003cbaa-95dc-4923-b5e7-38d33134e9f2",
+    "title": "Secret Weapons, Part 5",
+    "primary-type": "EP",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2013-02-11"
+   }
+  },
+  {
+   "id": "04f7c677-3c2c-4cde-8ade-e7626c4b9540",
+   "title": "Live",
+   "status": "Official",
+   "date": "2012-05-04",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Âme",
+     "joinphrase": "",
+     "artist": {
+      "id": "3bbdd45f-5654-47f3-b6c0-d806752b9fcf",
+      "name": "Âme"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "5c608a29-054b-4e38-9ce0-ff37fee20857",
+    "title": "Live",
+    "primary-type": "Album",
+    "secondary-types": [
+     "Compilation",
+     "Live",
+     "DJ-mix"
+    ],
+    "first-release-date": "2012-05-04"
+   }
+  },
+  {
+   "id": "063315c6-4342-44af-83c1-2c07442c74ce",
+   "title": "Florista",
+   "status": "Official",
+   "date": "2016-12-09",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Trikk",
+     "joinphrase": "",
+     "artist": {
+      "id": "e54ff6a7-88f3-41c7-b2d3-0247ddf4a283",
+      "name": "Trikk"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "e855badc-5af6-4ccf-a199-7d043ac8f1ef",
+    "title": "Florista",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2016-12-09"
+   }
+  },
+  {
+   "id": "0bcbffd3-c7b3-453b-88ec-1a6ea6f2175f",
+   "title": "Live",
+   "status": "Official",
+   "date": "2012",
+   "country": null,
+   "artist-credit": [
+    {
+     "name": "Âme",
+     "joinphrase": "",
+     "artist": {
+      "id": "3bbdd45f-5654-47f3-b6c0-d806752b9fcf",
+      "name": "Âme"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "5c608a29-054b-4e38-9ce0-ff37fee20857",
+    "title": "Live",
+    "primary-type": "Album",
+    "secondary-types": [
+     "Compilation",
+     "Live",
+     "DJ-mix"
+    ],
+    "first-release-date": "2012-05-04"
+   }
+  },
+  {
+   "id": "0c7a930c-7706-4f37-a1e6-645c031d3cf8",
+   "title": "Where We At EP",
+   "status": "Official",
+   "date": "2006-03-19",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Henrik Schwarz",
+     "joinphrase": " / ",
+     "artist": {
+      "id": "e8a5a0c1-d076-47f4-b468-2b1ad9c1b71b",
+      "name": "Henrik Schwarz"
+     }
+    },
+    {
+     "name": "Âme",
+     "joinphrase": " / ",
+     "artist": {
+      "id": "3bbdd45f-5654-47f3-b6c0-d806752b9fcf",
+      "name": "Âme"
+     }
+    },
+    {
+     "name": "Dixon",
+     "joinphrase": " feat. ",
+     "artist": {
+      "id": "f912d0c6-52c6-4b0b-8aaa-975a9afdfee3",
+      "name": "Dixon"
+     }
+    },
+    {
+     "name": "Derrick L. Carter",
+     "joinphrase": "",
+     "artist": {
+      "id": "46edaad9-80b0-4d05-95cd-aebafb090263",
+      "name": "Derrick Carter"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "165ebe7c-f76a-3ced-bc6c-beed4e9fd83c",
+    "title": "Where We At EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2006-03-19"
+   }
+  },
+  {
+   "id": "0ddaa126-d256-496b-9964-7f1eb867de05",
+   "title": "Caballero EP",
+   "status": null,
+   "date": "2009-12-07",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Tokyo Black Star",
+     "joinphrase": "",
+     "artist": {
+      "id": "0a11a593-bbdb-4a88-9d11-ded315176d58",
+      "name": "Tokyo Black Star"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "a1240bc8-6769-471b-983e-54aef06de025",
+    "title": "Caballero EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2009-12-07"
+   }
+  },
+  {
+   "id": "0df1c10f-b880-4856-b652-a9609cc36dbb",
+   "title": "Secret Weapons, Part 8",
+   "status": "Official",
+   "date": "2016-09-23",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "2c1b3495-fdb9-4aaa-bce5-f4bb976bc625",
+    "title": "Secret Weapons, Part 8",
+    "primary-type": "EP",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2016-09-23"
+   }
+  },
+  {
+   "id": "0fc7b092-d241-42b9-8e27-3cc0e5a458c6",
+   "title": "Tatischeff EP",
+   "status": "Official",
+   "date": "2013-11-11",
+   "country": null,
+   "artist-credit": [
+    {
+     "name": "Âme",
+     "joinphrase": "",
+     "artist": {
+      "id": "3bbdd45f-5654-47f3-b6c0-d806752b9fcf",
+      "name": "Âme"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "5ffbb944-c184-41a1-a42d-32f5d8d88dcc",
+    "title": "Tatischeff EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2013-11-11"
+   }
+  },
+  {
+   "id": "1195fa9d-b5e3-4934-b3d9-ad7a19277b75",
+   "title": "Fuse - Âme & Dixon Remixes",
+   "status": null,
+   "date": "2009-10-09",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "The Machine",
+     "joinphrase": "",
+     "artist": {
+      "id": "eb6dc96c-7d8b-49d2-bd9a-c23822972703",
+      "name": "The Machine"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "ff56be6f-5b42-49cc-bede-27d8f3f70be9",
+    "title": "Fuse - Âme & Dixon Remixes",
+    "primary-type": null,
+    "secondary-types": [],
+    "first-release-date": "2009-10-09"
+   }
+  },
+  {
+   "id": "147c779a-fd33-42cb-9457-a9502e9a9d32",
+   "title": "Secret Weapons, Part 5",
+   "status": "Official",
+   "date": "2013-02-25",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "1003cbaa-95dc-4923-b5e7-38d33134e9f2",
+    "title": "Secret Weapons, Part 5",
+    "primary-type": "EP",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2013-02-11"
+   }
+  },
+  {
+   "id": "181853b2-bc5b-4ae8-b53b-d089b5e01611",
+   "title": "Back to My Roots EP",
+   "status": "Official",
+   "date": "2008-05-26",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Laurent Garnier",
+     "joinphrase": "",
+     "artist": {
+      "id": "ec477866-bfaa-48e0-affd-1c151ef61b7b",
+      "name": "Laurent Garnier"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "58a1c825-5922-391c-8757-eac3b0925804",
+    "title": "Back to My Roots EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2008-05-26"
+   }
+  },
+  {
+   "id": "1b5f6bf4-b97d-43eb-b7ce-376814f739fc",
+   "title": "I Exist Because of You Versions",
+   "status": "Official",
+   "date": "2008-04-14",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Henrik Schwarz",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "e8a5a0c1-d076-47f4-b468-2b1ad9c1b71b",
+      "name": "Henrik Schwarz"
+     }
+    },
+    {
+     "name": "Amampondo",
+     "joinphrase": "",
+     "artist": {
+      "id": "04371f27-8ca7-46bb-b597-12d9bc5b4b81",
+      "name": "Amampondo"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "13190127-c3ed-33d2-850b-02d06b78d056",
+    "title": "I Exist Because of You Versions",
+    "primary-type": "EP",
+    "secondary-types": [
+     "Remix"
+    ],
+    "first-release-date": "2008-04-14"
+   }
+  },
+  {
+   "id": "1e35c7f4-e6de-416c-bebf-641d15448822",
+   "title": "Lost in a Moment EP",
+   "status": "Official",
+   "date": "2012-06-18",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Matthew Dekay",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "6be238d9-3253-47f1-b62e-af4e9c47b901",
+      "name": "Matthew Dekay"
+     }
+    },
+    {
+     "name": "Lee Burridge",
+     "joinphrase": "",
+     "artist": {
+      "id": "42f83694-9fcc-496f-815a-aa9d140c56ba",
+      "name": "Lee Burridge"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "f67f4f6b-e0cf-4a2a-b380-6dba53a64a46",
+    "title": "Lost in a Moment EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2012-06-18"
+   }
+  },
+  {
+   "id": "1faa78b7-6f54-443f-8570-2df9d67008f9",
+   "title": "Too Much Information (Remixes)",
+   "status": "Official",
+   "date": "2015-12-11",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Dele Sosimi Afrobeat Orchestra",
+     "joinphrase": "",
+     "artist": {
+      "id": "0e6425cd-9b82-46cd-b10e-74afd4194f4d",
+      "name": "Dele Sosimi Afrobeat Orchestra"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "9e771a00-8bb8-42f5-830b-5f08933a8bf9",
+    "title": "Too Much Information (Remixes)",
+    "primary-type": "Single",
+    "secondary-types": [
+     "Remix"
+    ],
+    "first-release-date": "2015-12-11"
+   }
+  },
+  {
+   "id": "2ce43043-1e64-45fb-8d16-e0bb071791a3",
+   "title": "Singing (Dixon Mixes)",
+   "status": "Official",
+   "date": "2011-11-18",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Agoria",
+     "joinphrase": " feat. ",
+     "artist": {
+      "id": "90ba97be-5daf-4365-8704-9a74b780591b",
+      "name": "Agoria"
+     }
+    },
+    {
+     "name": "Scalde",
+     "joinphrase": "",
+     "artist": {
+      "id": "67f48b32-b3e2-48e0-8453-3a1fdb565ff0",
+      "name": "Scalde"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "1d0b4425-ff88-43bc-b982-a964b59b176c",
+    "title": "Singing (Dixon Mixes)",
+    "primary-type": "Single",
+    "secondary-types": [
+     "Remix"
+    ],
+    "first-release-date": "2011-11-18"
+   }
+  },
+  {
+   "id": "2d52c3d1-ce89-44fb-83ab-1b0f18d357c6",
+   "title": "Osa EP",
+   "status": "Official",
+   "date": "2016-06-24",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Recondite",
+     "joinphrase": "",
+     "artist": {
+      "id": "54152285-386d-4681-8054-fb9c02cecbad",
+      "name": "Recondite"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "a4cfea84-313a-4d37-9714-70d8048b1890",
+    "title": "Osa EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2016-06-24"
+   }
+  },
+  {
+   "id": "31783823-9f63-4438-88fa-ddcfb32862a3",
+   "title": "Primary Structures",
+   "status": "Official",
+   "date": "2011",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Âme",
+     "joinphrase": "",
+     "artist": {
+      "id": "3bbdd45f-5654-47f3-b6c0-d806752b9fcf",
+      "name": "Âme"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "60081ae4-13d5-4859-a99d-dca01b413e97",
+    "title": "Primary Structures",
+    "primary-type": "Album",
+    "secondary-types": [
+     "Compilation",
+     "DJ-mix"
+    ],
+    "first-release-date": "2011"
+   }
+  },
+  {
+   "id": "323fe046-a96d-4f42-a00f-075b4798d7f7",
+   "title": "Muwekma EP",
+   "status": "Official",
+   "date": "2013-01-03",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Marcus Worgull",
+     "joinphrase": "",
+     "artist": {
+      "id": "5a2cda42-e4c1-4bff-824b-bd1b0a2fb6cf",
+      "name": "Marcus Worgull"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "d287c56f-0525-4b28-b796-ee804334e4a3",
+    "title": "Muwekma EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2012-12"
+   }
+  },
+  {
+   "id": "33e00c36-7a4f-42f8-aab1-401ee6e3823e",
+   "title": "Secret Weapons, Part 2",
+   "status": "Official",
+   "date": "2008-03-10",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "3154d90b-7ed9-44b4-9f82-a2aa1840d06f",
+    "title": "Secret Weapons, Part 2",
+    "primary-type": "EP",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2008-03-10"
+   }
+  },
+  {
+   "id": "34a9d6f9-bb1d-4759-b510-1d365b121658",
+   "title": "Tatischeff EP",
+   "status": "Official",
+   "date": "2013-11-25",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Âme",
+     "joinphrase": "",
+     "artist": {
+      "id": "3bbdd45f-5654-47f3-b6c0-d806752b9fcf",
+      "name": "Âme"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "5ffbb944-c184-41a1-a42d-32f5d8d88dcc",
+    "title": "Tatischeff EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2013-11-11"
+   }
+  },
+  {
+   "id": "34c0baba-fa4d-4e77-a8a8-dd3d054a0af3",
+   "title": "Howling (Âme Remix)",
+   "status": "Official",
+   "date": "2012-07-27",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Howling",
+     "joinphrase": "",
+     "artist": {
+      "id": "77a678b8-b848-4c08-bbff-f838aea3ad1f",
+      "name": "Howling"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "bce48d2d-3049-4d2e-9da9-51ac56c88a0d",
+    "title": "Howling (Âme Remix)",
+    "primary-type": "Single",
+    "secondary-types": [
+     "Remix"
+    ],
+    "first-release-date": "2012-07-27"
+   }
+  },
+  {
+   "id": "3972943b-9c42-4680-8a81-40047d01eed9",
+   "title": "Webaba EP",
+   "status": "Official",
+   "date": "2010-11-10",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Culoe de Song",
+     "joinphrase": "",
+     "artist": {
+      "id": "23c1b0a0-f9d0-43fc-b823-2bbbbae6f24c",
+      "name": "Culoe de Song"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "f44ba581-1bfa-4185-87d3-16faae86269e",
+    "title": "Webaba EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2010-11-10"
+   }
+  },
+  {
+   "id": "3c5d6d58-e461-456a-bd79-134e25dd05dc",
+   "title": "The Journey",
+   "status": "Official",
+   "date": "2015-01-26",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Rancido",
+     "joinphrase": "",
+     "artist": {
+      "id": "a8f1b71e-4734-4030-8bae-66fe26b593f3",
+      "name": "Rancido"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "f9580798-72dd-4517-a91c-41e96d068b6d",
+    "title": "The Journey",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2015-01-26"
+   }
+  },
+  {
+   "id": "40349aac-3075-4e3f-8ab2-95dbba92fbe2",
+   "title": "Spellbound EP",
+   "status": "Official",
+   "date": "2007-10-07",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Marcus Worgull",
+     "joinphrase": "",
+     "artist": {
+      "id": "5a2cda42-e4c1-4bff-824b-bd1b0a2fb6cf",
+      "name": "Marcus Worgull"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "da002e58-44ac-3d4c-894f-0b8485d1db74",
+    "title": "Spellbound EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2007-10-07"
+   }
+  },
+  {
+   "id": "40f32529-3040-438a-8d13-6c1ab3fcc311",
+   "title": "The Bright Forest",
+   "status": "Official",
+   "date": "2009-03-23",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Culoe de Song",
+     "joinphrase": "",
+     "artist": {
+      "id": "23c1b0a0-f9d0-43fc-b823-2bbbbae6f24c",
+      "name": "Culoe de Song"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "469ad96c-b8d8-3e42-b812-3ab54a7663f2",
+    "title": "The Bright Forest",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2009-03-23"
+   }
+  },
+  {
+   "id": "41a563c8-9754-4776-8631-e34fb1b304d2",
+   "title": "For Real EP",
+   "status": "Official",
+   "date": "2006-07-17",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Atjazz",
+     "joinphrase": "",
+     "artist": {
+      "id": "db739044-9d17-4ebf-afcc-99613a47ab4e",
+      "name": "Atjazz"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "75b49f7d-3705-41b8-81a5-6c694b32e70d",
+    "title": "For Real EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2006-07-17"
+   }
+  },
+  {
+   "id": "4670c413-2576-449e-a75d-48494583fdd2",
+   "title": "A Critical Mass Live EP",
+   "status": "Official",
+   "date": "2010",
+   "country": null,
+   "artist-credit": [
+    {
+     "name": "Henrik Schwarz",
+     "joinphrase": ", ",
+     "artist": {
+      "id": "e8a5a0c1-d076-47f4-b468-2b1ad9c1b71b",
+      "name": "Henrik Schwarz"
+     }
+    },
+    {
+     "name": "Âme",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "3bbdd45f-5654-47f3-b6c0-d806752b9fcf",
+      "name": "Âme"
+     }
+    },
+    {
+     "name": "Dixon",
+     "joinphrase": "",
+     "artist": {
+      "id": "f912d0c6-52c6-4b0b-8aaa-975a9afdfee3",
+      "name": "Dixon"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "4b00bba1-eca6-47dc-9d2d-e0419f4fca13",
+    "title": "A Critical Mass Live EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2010-02-08"
+   }
+  },
+  {
+   "id": "4dc12659-7270-44bf-8e1f-390b177ca658",
+   "title": "Where We At EP",
+   "status": "Official",
+   "date": "2006-03-20",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Henrik Schwarz",
+     "joinphrase": " / ",
+     "artist": {
+      "id": "e8a5a0c1-d076-47f4-b468-2b1ad9c1b71b",
+      "name": "Henrik Schwarz"
+     }
+    },
+    {
+     "name": "Âme",
+     "joinphrase": " / ",
+     "artist": {
+      "id": "3bbdd45f-5654-47f3-b6c0-d806752b9fcf",
+      "name": "Âme"
+     }
+    },
+    {
+     "name": "Dixon",
+     "joinphrase": " feat. ",
+     "artist": {
+      "id": "f912d0c6-52c6-4b0b-8aaa-975a9afdfee3",
+      "name": "Dixon"
+     }
+    },
+    {
+     "name": "Derrick L. Carter",
+     "joinphrase": "",
+     "artist": {
+      "id": "46edaad9-80b0-4d05-95cd-aebafb090263",
+      "name": "Derrick Carter"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "165ebe7c-f76a-3ced-bc6c-beed4e9fd83c",
+    "title": "Where We At EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2006-03-19"
+   }
+  },
+  {
+   "id": "514c4714-5e11-4fed-8b9d-fdbfa7db44c0",
+   "title": "Lenoix EP",
+   "status": "Official",
+   "date": "2013-12-16",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Marcus Worgull",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "5a2cda42-e4c1-4bff-824b-bd1b0a2fb6cf",
+      "name": "Marcus Worgull"
+     }
+    },
+    {
+     "name": "Peter Pardeike",
+     "joinphrase": "",
+     "artist": {
+      "id": "47ce538c-56c2-4c95-bcf7-2e3ecd001b1b",
+      "name": "Peter Pardeike"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "5890ca71-918e-44e6-a069-d22c59d5e2c9",
+    "title": "Lenoix EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2013-12-16"
+   }
+  },
+  {
+   "id": "54139cd4-8625-435b-a78d-a47f8811fc17",
+   "title": "Levo EP",
+   "status": "Official",
+   "date": "2014-10-27",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Recondite",
+     "joinphrase": "",
+     "artist": {
+      "id": "54152285-386d-4681-8054-fb9c02cecbad",
+      "name": "Recondite"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "972d84bd-42ea-4afc-94d7-79488db7b0fa",
+    "title": "Levo EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2014-10-27"
+   }
+  },
+  {
+   "id": "55d82320-d64d-405f-8153-8ada5313201f",
+   "title": "Temporary Secretary (Dixon Edits)",
+   "status": "Official",
+   "date": "2009",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Dixon",
+     "joinphrase": "",
+     "artist": {
+      "id": "f912d0c6-52c6-4b0b-8aaa-975a9afdfee3",
+      "name": "Dixon"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "45a4e5cf-e5db-4fa4-af4d-844535bad0f0",
+    "title": "Temporary Secretary (Dixon Edits)",
+    "primary-type": "Single",
+    "secondary-types": [
+     "Remix"
+    ],
+    "first-release-date": "2009"
+   }
+  },
+  {
+   "id": "56ebffed-7d21-4ba0-8087-7be494a85914",
+   "title": "Save EP",
+   "status": "Official",
+   "date": "2014-03-31",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Frankey and Sandrino",
+     "joinphrase": "",
+     "artist": {
+      "id": "4a057e4d-afa7-4b91-897f-28017a4c7e51",
+      "name": "Frankey & Sandrino"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "188b8338-1067-41fc-8a5c-3957d8223ac8",
+    "title": "Save EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2014-03-31"
+   }
+  },
+  {
+   "id": "58823dba-dc0e-4645-baed-524438b9e1aa",
+   "title": "Rrose Sélavy / Junggesellenmaschine",
+   "status": "Official",
+   "date": "2010-07-12",
+   "country": null,
+   "artist-credit": [
+    {
+     "name": "Âme",
+     "joinphrase": "",
+     "artist": {
+      "id": "3bbdd45f-5654-47f3-b6c0-d806752b9fcf",
+      "name": "Âme"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "52282686-9c46-4482-b262-fffc72b3b216",
+    "title": "Rrose Sélavy EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2010-07-12"
+   }
+  },
+  {
+   "id": "5f196284-c567-4377-82ca-050b306a7947",
+   "title": "Singing",
+   "status": "Official",
+   "date": "2011-12-12",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Agoria",
+     "joinphrase": "",
+     "artist": {
+      "id": "90ba97be-5daf-4365-8704-9a74b780591b",
+      "name": "Agoria"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "1dabaf37-0bde-4bbe-baf2-4214117b85c7",
+    "title": "Singing",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2011-12-12"
+   }
+  },
+  {
+   "id": "62a3bd00-830c-465c-accc-1c57d72f6a2d",
+   "title": "Gotham EP",
+   "status": "Official",
+   "date": "2013-05-27",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Ten Walls",
+     "joinphrase": "",
+     "artist": {
+      "id": "c167313f-1922-485a-960e-72614ea93006",
+      "name": "Ten Walls"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "184940e1-6b79-4669-ae46-e07df2bda535",
+    "title": "Gotham",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2013-05-27"
+   }
+  },
+  {
+   "id": "64ad6038-07f8-4c83-b9f4-af696b95eddb",
+   "title": "Leaving The Comfort Zone EP",
+   "status": "Official",
+   "date": "2015-09-11",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "André Lodemann",
+     "joinphrase": "",
+     "artist": {
+      "id": "40f828cd-2c76-45e4-90a4-f5caea67c99c",
+      "name": "André Lodemann"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "2adda45b-da6d-4a8c-b7ea-7727bc9086d2",
+    "title": "Leaving The Comfort Zone EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2015-09-11"
+   }
+  },
+  {
+   "id": "6c95f19a-2bd2-47e2-9527-0f34610bee00",
+   "title": "Psyche Dance EP",
+   "status": "Official",
+   "date": "2005-07-04",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Tokyo Black Star",
+     "joinphrase": "",
+     "artist": {
+      "id": "0a11a593-bbdb-4a88-9d11-ded315176d58",
+      "name": "Tokyo Black Star"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "608b111c-7214-451b-9fa2-7966e1185f20",
+    "title": "Psyche Dance EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2005-07-04"
+   }
+  },
+  {
+   "id": "6dc58ace-e749-4a2c-a301-acaa31235311",
+   "title": "Acamar EP",
+   "status": "Official",
+   "date": "2015-06-29",
+   "country": null,
+   "artist-credit": [
+    {
+     "name": "Frankey & Sandrino",
+     "joinphrase": "",
+     "artist": {
+      "id": "4a057e4d-afa7-4b91-897f-28017a4c7e51",
+      "name": "Frankey & Sandrino"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "e96a682a-3a95-451c-b19e-0fedc8081e1f",
+    "title": "Acamar",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2015-06-29"
+   }
+  },
+  {
+   "id": "6e41a176-b131-4d3c-a958-2aa1ce60de17",
+   "title": "Baroque EP",
+   "status": "Official",
+   "date": "2006-11-13",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Château Flight",
+     "joinphrase": "",
+     "artist": {
+      "id": "4435aee5-9787-437f-a710-861fcf2a1c7d",
+      "name": "Château Flight"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "26953ecd-c8d5-339d-b148-c029008abb35",
+    "title": "Baroque EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2006-11-13"
+   }
+  },
+  {
+   "id": "6f958436-8d4a-4f3e-a9e9-35cbb0bb07cf",
+   "title": "Hall of Violence",
+   "status": "Official",
+   "date": "2017-05-26",
+   "country": null,
+   "artist-credit": [
+    {
+     "name": "Rampa",
+     "joinphrase": "",
+     "artist": {
+      "id": "8a0a4b30-a611-42a9-8716-f530f99cb869",
+      "name": "Rampa"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "1b06f51f-57b1-4808-9103-f1d3a90b5969",
+    "title": "Hall of Violence",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2017-05-26"
+   }
+  },
+  {
+   "id": "7037ca75-90eb-473a-9be5-f24baf1e89ce",
+   "title": "Trivia EP",
+   "status": "Official",
+   "date": "2015-06-15",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Marcus Worgull",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "5a2cda42-e4c1-4bff-824b-bd1b0a2fb6cf",
+      "name": "Marcus Worgull"
+     }
+    },
+    {
+     "name": "Peter Pardeike",
+     "joinphrase": "",
+     "artist": {
+      "id": "47ce538c-56c2-4c95-bcf7-2e3ecd001b1b",
+      "name": "Peter Pardeike"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "6f73a844-a392-4ae4-acb4-1cbad06a6bbe",
+    "title": "Trivia EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2015-06-15"
+   }
+  },
+  {
+   "id": "714bdba1-710c-4ce1-a7e6-541e12dfe5ea",
+   "title": "Singing (Dixon Mixes)",
+   "status": "Official",
+   "date": "2011-12-12",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Agoria",
+     "joinphrase": " feat. ",
+     "artist": {
+      "id": "90ba97be-5daf-4365-8704-9a74b780591b",
+      "name": "Agoria"
+     }
+    },
+    {
+     "name": "Scalde",
+     "joinphrase": "",
+     "artist": {
+      "id": "67f48b32-b3e2-48e0-8453-3a1fdb565ff0",
+      "name": "Scalde"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "1d0b4425-ff88-43bc-b982-a964b59b176c",
+    "title": "Singing (Dixon Mixes)",
+    "primary-type": "Single",
+    "secondary-types": [
+     "Remix"
+    ],
+    "first-release-date": "2011-11-18"
+   }
+  },
+  {
+   "id": "7245bebc-0468-4e49-8297-1b0c39686669",
+   "title": "The Bright Forest",
+   "status": null,
+   "date": "2009-03-23",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Culoe De Song",
+     "joinphrase": "",
+     "artist": {
+      "id": "23c1b0a0-f9d0-43fc-b823-2bbbbae6f24c",
+      "name": "Culoe de Song"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "315defd8-6e96-4321-8b39-ef567d7fad47",
+    "title": "The Bright Forest",
+    "primary-type": null,
+    "secondary-types": [],
+    "first-release-date": "2009-03-23"
+   }
+  },
+  {
+   "id": "72be25fb-917f-4cd2-87e8-879ed79619e8",
+   "title": "Epikur",
+   "status": "Official",
+   "date": "2014-03-31",
+   "country": "FR",
+   "artist-credit": [
+    {
+     "name": "David August",
+     "joinphrase": "",
+     "artist": {
+      "id": "e4f6fdb4-8b31-4947-848e-5b6586ad4b60",
+      "name": "David August"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "9f6c179c-95b3-44ce-8682-c1adf9ab9be8",
+    "title": "Epikur",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2014-03-31"
+   }
+  },
+  {
+   "id": "769bce11-52bc-4978-b014-f72892b31839",
+   "title": "Toukan EP",
+   "status": "Official",
+   "date": "2017-07-14",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Manoo",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "da7575b7-1965-4a30-9b9e-560490bb1d66",
+      "name": "Manoo"
+     }
+    },
+    {
+     "name": "Mr Raoul K",
+     "joinphrase": "",
+     "artist": {
+      "id": "2db3b28c-d762-4f2f-ae9f-db089e33863a",
+      "name": "Mr Raoul K"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "4336f055-760f-4ef8-ae66-16dddd9fbdd3",
+    "title": "Toukan EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2017-07-14"
+   }
+  },
+  {
+   "id": "7832b174-158f-4e3b-9483-a2b1af774919",
+   "title": "Rrose Sélavy EP",
+   "status": "Official",
+   "date": "2010-07",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Âme",
+     "joinphrase": "",
+     "artist": {
+      "id": "3bbdd45f-5654-47f3-b6c0-d806752b9fcf",
+      "name": "Âme"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "52282686-9c46-4482-b262-fffc72b3b216",
+    "title": "Rrose Sélavy EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2010-07-12"
+   }
+  },
+  {
+   "id": "7e63025d-b6e1-498a-baad-494b9e57970e",
+   "title": "Back And Forth EP",
+   "status": "Official",
+   "date": "2006-06-26",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Franck Roger",
+     "joinphrase": "",
+     "artist": {
+      "id": "c785d2dc-e24d-414c-823c-de51cff3dde6",
+      "name": "Franck Roger"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "1c20f344-f004-464c-bf52-37c1bcd09d85",
+    "title": "Back And Forth EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2006-06-26"
+   }
+  },
+  {
+   "id": "7f09fe3f-6d4a-459b-be83-c0c0c74c22b5",
+   "title": "CompuRhythm EP",
+   "status": "Official",
+   "date": "2012-11-19",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Ian Pooley",
+     "joinphrase": "",
+     "artist": {
+      "id": "2c68a581-5b3a-45b8-a0b1-39c40873277a",
+      "name": "Ian Pooley"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "46d0bc37-63b7-475c-8318-d1e1c67ac045",
+    "title": "CompuRhythm EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2012-11-19"
+   }
+  },
+  {
+   "id": "848d44c6-c5af-4f0b-a0f0-fa0fdcce2b2d",
+   "title": "Ku Kanjani EP",
+   "status": null,
+   "date": "2011",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Âme",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "3bbdd45f-5654-47f3-b6c0-d806752b9fcf",
+      "name": "Âme"
+     }
+    },
+    {
+     "name": "Amampondo",
+     "joinphrase": "",
+     "artist": {
+      "id": "04371f27-8ca7-46bb-b597-12d9bc5b4b81",
+      "name": "Amampondo"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "8b89c0b5-2b10-431f-a1ff-c0a3527e6b5a",
+    "title": "Ku Kanjani EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2000"
+   }
+  },
+  {
+   "id": "84ad69f1-a13f-43cb-a926-2ac04271e44d",
+   "title": "Balandine EP",
+   "status": "Official",
+   "date": "2007",
+   "country": null,
+   "artist-credit": [
+    {
+     "name": "Âme",
+     "joinphrase": "",
+     "artist": {
+      "id": "3bbdd45f-5654-47f3-b6c0-d806752b9fcf",
+      "name": "Âme"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "0f24afe3-753f-351d-976a-1020bc6f17c6",
+    "title": "Balandine EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2007-05-28"
+   }
+  },
+  {
+   "id": "8df6db4a-b579-484e-8f36-2e1198b6f8d8",
+   "title": "Setsa / Ensor",
+   "status": "Official",
+   "date": "2009-04-27",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Âme",
+     "joinphrase": "",
+     "artist": {
+      "id": "3bbdd45f-5654-47f3-b6c0-d806752b9fcf",
+      "name": "Âme"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "56510fad-d0c4-4290-8731-780a242a7ccc",
+    "title": "Setsa / Ensor",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2009-04-27"
+   }
+  },
+  {
+   "id": "912a6058-bd8c-4e69-886a-e6204ad70b2d",
+   "title": "Scala EP",
+   "status": "Official",
+   "date": "2013-09",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Agoria",
+     "joinphrase": "",
+     "artist": {
+      "id": "90ba97be-5daf-4365-8704-9a74b780591b",
+      "name": "Agoria"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "2fdfbf8a-21a7-4af6-a508-95c11d971573",
+    "title": "Scala EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2013-09-09"
+   }
+  },
+  {
+   "id": "92787cbb-33d1-4ff7-8f70-238fe0335da0",
+   "title": "Back to My Roots EP",
+   "status": "Official",
+   "date": "2008-05-26",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Laurent Garnier",
+     "joinphrase": "",
+     "artist": {
+      "id": "ec477866-bfaa-48e0-affd-1c151ef61b7b",
+      "name": "Laurent Garnier"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "58a1c825-5922-391c-8757-eac3b0925804",
+    "title": "Back to My Roots EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2008-05-26"
+   }
+  },
+  {
+   "id": "951bf482-f04b-4f24-aa7b-81d0ac2ae9fc",
+   "title": "Texel EP",
+   "status": "Official",
+   "date": "2005-11-20",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Marcus Worgull",
+     "joinphrase": "",
+     "artist": {
+      "id": "5a2cda42-e4c1-4bff-824b-bd1b0a2fb6cf",
+      "name": "Marcus Worgull"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "c9fe0855-652a-3dc4-a468-a3b4ca12f1b5",
+    "title": "Texel EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2005-11-20"
+   }
+  },
+  {
+   "id": "95cbf7e4-1efb-3b82-828c-d0e0ce232dbf",
+   "title": "Rej EP",
+   "status": "Official",
+   "date": "2005-09-26",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Âme",
+     "joinphrase": "",
+     "artist": {
+      "id": "3bbdd45f-5654-47f3-b6c0-d806752b9fcf",
+      "name": "Âme"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "8cd7f36a-6d41-3444-95bb-f53dec2e77a9",
+    "title": "Rej EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2005-09-26"
+   }
+  },
+  {
+   "id": "96c789da-b7b3-4aaa-bf3b-d20bcb18123b",
+   "title": "Long Way/Coppa",
+   "status": "Official",
+   "date": "2011-06-06",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Marcus Worgull",
+     "joinphrase": "",
+     "artist": {
+      "id": "5a2cda42-e4c1-4bff-824b-bd1b0a2fb6cf",
+      "name": "Marcus Worgull"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "63cd4ccf-e03f-423b-a391-a2174967468f",
+    "title": "Long Way/Coppa",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2011-06-06"
+   }
+  },
+  {
+   "id": "9d610f04-e200-4d3a-b589-552718ce4868",
+   "title": "Levo EP",
+   "status": "Official",
+   "date": "2014-10-27",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Recondite",
+     "joinphrase": "",
+     "artist": {
+      "id": "54152285-386d-4681-8054-fb9c02cecbad",
+      "name": "Recondite"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "972d84bd-42ea-4afc-94d7-79488db7b0fa",
+    "title": "Levo EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2014-10-27"
+   }
+  },
+  {
+   "id": "9feb6f70-d715-4f96-8e64-64faf629cdba",
+   "title": "Floris",
+   "status": null,
+   "date": "2014-09-08",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Ian Pooley",
+     "joinphrase": "",
+     "artist": {
+      "id": "2c68a581-5b3a-45b8-a0b1-39c40873277a",
+      "name": "Ian Pooley"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "f914e8e4-5204-494e-886c-79d318d46594",
+    "title": "Floris",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2014-09-08"
+   }
+  },
+  {
+   "id": "a39f2659-7b08-4065-b1a2-d992f88fc75a",
+   "title": "A Critical Mass Live EP",
+   "status": "Official",
+   "date": "2010-02-08",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Henrik Schwarz",
+     "joinphrase": " / ",
+     "artist": {
+      "id": "e8a5a0c1-d076-47f4-b468-2b1ad9c1b71b",
+      "name": "Henrik Schwarz"
+     }
+    },
+    {
+     "name": "Âme",
+     "joinphrase": " / ",
+     "artist": {
+      "id": "3bbdd45f-5654-47f3-b6c0-d806752b9fcf",
+      "name": "Âme"
+     }
+    },
+    {
+     "name": "Dixon",
+     "joinphrase": "",
+     "artist": {
+      "id": "f912d0c6-52c6-4b0b-8aaa-975a9afdfee3",
+      "name": "Dixon"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "4b00bba1-eca6-47dc-9d2d-e0419f4fca13",
+    "title": "A Critical Mass Live EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2010-02-08"
+   }
+  },
+  {
+   "id": "a428771f-2309-4458-8efa-46acf374153d",
+   "title": "Secret Weapons EP (Part Three)",
+   "status": null,
+   "date": "2009",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "884b7343-0791-4dd1-a8ad-1917c609ad21",
+    "title": "Secret Weapons, Part 3",
+    "primary-type": "EP",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2009-03-01"
+   }
+  },
+  {
+   "id": "a70b05f0-9d5e-4830-be10-3193de0d7512",
+   "title": "Secret Weapons, Part 6",
+   "status": "Official",
+   "date": "2014-07-28",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "737e412e-b58d-47ee-bfe0-9cc6ede873d6",
+    "title": "Secret Weapons, Part 6",
+    "primary-type": "Album",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2014-07-28"
+   }
+  },
+  {
+   "id": "a93904fa-110d-4ec9-a4ce-412fb1c1c878",
+   "title": "Muwekma EP",
+   "status": null,
+   "date": "2012-12",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Marcus Worgull",
+     "joinphrase": "",
+     "artist": {
+      "id": "5a2cda42-e4c1-4bff-824b-bd1b0a2fb6cf",
+      "name": "Marcus Worgull"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "d287c56f-0525-4b28-b796-ee804334e4a3",
+    "title": "Muwekma EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2012-12"
+   }
+  },
+  {
+   "id": "ab00bb05-f117-4a20-866c-e513ed13e182",
+   "title": "Basement Tracks EP",
+   "status": null,
+   "date": "2008-09-22",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Lil' Tony",
+     "joinphrase": " / ",
+     "artist": {
+      "id": "b6ede5f6-f0c0-4a06-87f2-2ab983e238f5",
+      "name": "Toni Rantanen"
+     }
+    },
+    {
+     "name": "Boola",
+     "joinphrase": "",
+     "artist": {
+      "id": "cd585470-ea96-41c0-8246-da5bc50df19e",
+      "name": "Boola"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "5644c47a-9a56-4f09-8c75-50ee1c073e36",
+    "title": "Basement Tracks EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2008-09-22"
+   }
+  },
+  {
+   "id": "b0d00656-5a2b-4473-a186-1da32b9c0e20",
+   "title": "Balandine EP",
+   "status": "Official",
+   "date": "2007-05-28",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Âme",
+     "joinphrase": "",
+     "artist": {
+      "id": "3bbdd45f-5654-47f3-b6c0-d806752b9fcf",
+      "name": "Âme"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "0f24afe3-753f-351d-976a-1020bc6f17c6",
+    "title": "Balandine EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2007-05-28"
+   }
+  },
+  {
+   "id": "b0e3b2ad-7419-4b9c-8f21-adc0d1f652e2",
+   "title": "Black Ships",
+   "status": "Official",
+   "date": "2009-03-30",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Tokyo Black Star",
+     "joinphrase": "",
+     "artist": {
+      "id": "0a11a593-bbdb-4a88-9d11-ded315176d58",
+      "name": "Tokyo Black Star"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "011e49bb-c8d9-3951-bcb8-6a6ff4344296",
+    "title": "Black Ships",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2009-03-30"
+   }
+  },
+  {
+   "id": "b15a503b-222a-4e7a-9f4b-f7c577a550c7",
+   "title": "D.P.O.M.B. EP",
+   "status": "Official",
+   "date": "2008",
+   "country": null,
+   "artist-credit": [
+    {
+     "name": "Henrik Schwarz",
+     "joinphrase": ", ",
+     "artist": {
+      "id": "e8a5a0c1-d076-47f4-b468-2b1ad9c1b71b",
+      "name": "Henrik Schwarz"
+     }
+    },
+    {
+     "name": "Âme",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "3bbdd45f-5654-47f3-b6c0-d806752b9fcf",
+      "name": "Âme"
+     }
+    },
+    {
+     "name": "Dixon",
+     "joinphrase": "",
+     "artist": {
+      "id": "f912d0c6-52c6-4b0b-8aaa-975a9afdfee3",
+      "name": "Dixon"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "4e48cbf1-c56b-356c-b33d-5e6c387825f9",
+    "title": "D.P.O.M.B. EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2008-07-28"
+   }
+  },
+  {
+   "id": "b2074eaa-33e7-4c3b-abbf-e4ee1c592134",
+   "title": "Silence Has Come EP",
+   "status": "Official",
+   "date": "2016-11-04",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Toto Chiavetta",
+     "joinphrase": "",
+     "artist": {
+      "id": "806b9260-9d72-49be-ba24-d1e75c36a3ed",
+      "name": "Toto Chiavetta"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "8e619349-231f-4f02-ba74-acd41678a48a",
+    "title": "Silence Has Come EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2016-11-04"
+   }
+  },
+  {
+   "id": "b224069a-df00-4bc0-93b3-fa9fd871ef3d",
+   "title": "Howling",
+   "status": "Official",
+   "date": "2012-07-26",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Ry",
+     "joinphrase": " / ",
+     "artist": {
+      "id": "3b4cd16e-3a25-4c7b-ada6-33f5ea91e1b1",
+      "name": "RY X"
+     }
+    },
+    {
+     "name": "Frank Wiedemann",
+     "joinphrase": "",
+     "artist": {
+      "id": "b346f237-cc3f-4250-bca6-64bf845c7ddb",
+      "name": "Frank Wiedemann"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "d73826e5-4577-4725-9d8d-3c48bbe47306",
+    "title": "Howling",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2012-07-26"
+   }
+  },
+  {
+   "id": "b2f26663-ba5f-4a1a-a7bf-b4ce85e435d0",
+   "title": "Envision Remixes",
+   "status": "Official",
+   "date": "2011-08-01",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Osunlade",
+     "joinphrase": "",
+     "artist": {
+      "id": "ee001f96-7671-42a4-89bf-281e12121066",
+      "name": "Osunlade"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "376631e5-4763-45ba-a768-21a8d563182d",
+    "title": "Envision",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2011-08-01"
+   }
+  },
+  {
+   "id": "b6d04e96-f3df-4dc2-b733-c1c919f53f9c",
+   "title": "Iffy",
+   "status": "Official",
+   "date": "2014-11-11",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Recondite",
+     "joinphrase": "",
+     "artist": {
+      "id": "54152285-386d-4681-8054-fb9c02cecbad",
+      "name": "Recondite"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "e0062d24-70a6-4a02-b301-b82845ae7a5f",
+    "title": "Iffy",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2014-11-10"
+   }
+  },
+  {
+   "id": "b7f20b51-38b6-40d7-8d9e-2333946ed4f7",
+   "title": "Iffy",
+   "status": "Official",
+   "date": "2014-11-10",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Recondite",
+     "joinphrase": "",
+     "artist": {
+      "id": "54152285-386d-4681-8054-fb9c02cecbad",
+      "name": "Recondite"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "e0062d24-70a6-4a02-b301-b82845ae7a5f",
+    "title": "Iffy",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2014-11-10"
+   }
+  },
+  {
+   "id": "bb3cebff-b041-4101-a7d7-e44b899f85c5",
+   "title": "Endless EP",
+   "status": null,
+   "date": "2014-03",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Orson Wells",
+     "joinphrase": "",
+     "artist": {
+      "id": "b79cc88d-e9e8-427f-b670-da1f05904b4d",
+      "name": "Orson Wells"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "ca4ad3ef-6e36-41f2-856e-566aacb50e45",
+    "title": "Endless EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2014-03"
+   }
+  },
+  {
+   "id": "bc49e892-533e-4c09-beff-20cf74f2390f",
+   "title": "Still Sequence EP",
+   "status": "Official",
+   "date": "2007-07-23",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Tokyo Black Star",
+     "joinphrase": "",
+     "artist": {
+      "id": "0a11a593-bbdb-4a88-9d11-ded315176d58",
+      "name": "Tokyo Black Star"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "92797638-b227-486f-99ca-7ca2735e27bf",
+    "title": "Still Sequence EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2007-07-23"
+   }
+  },
+  {
+   "id": "bc84d163-a47d-4020-8822-e5786c77f708",
+   "title": "Sleepy Hollow EP",
+   "status": "Official",
+   "date": "2006-09",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Stefan Goldmann",
+     "joinphrase": "",
+     "artist": {
+      "id": "904c08c6-e66f-443a-9199-fafaace8f7a9",
+      "name": "Stefan Goldmann"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "4db33b3d-6318-3cfd-a9fd-c2d66283c604",
+    "title": "Sleepy Hollow EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2006-09"
+   }
+  },
+  {
+   "id": "bf8e16c6-caf5-4d34-bca1-75e2cbcf1503",
+   "title": "Beyond The Future EP",
+   "status": "Official",
+   "date": "2005-12-12",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Tokyo Blackstar",
+     "joinphrase": "",
+     "artist": {
+      "id": "0a11a593-bbdb-4a88-9d11-ded315176d58",
+      "name": "Tokyo Black Star"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "f5291dfd-45b0-4e2a-8fe9-a36e291a1af6",
+    "title": "Beyond The Future EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2005-12-12"
+   }
+  },
+  {
+   "id": "c130fc21-6fb2-4cf4-af3f-cfb1339809eb",
+   "title": "Setsa / Ensor",
+   "status": "Official",
+   "date": "2009-05-03",
+   "country": null,
+   "artist-credit": [
+    {
+     "name": "Âme",
+     "joinphrase": "",
+     "artist": {
+      "id": "3bbdd45f-5654-47f3-b6c0-d806752b9fcf",
+      "name": "Âme"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "56510fad-d0c4-4290-8731-780a242a7ccc",
+    "title": "Setsa / Ensor",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2009-04-27"
+   }
+  },
+  {
+   "id": "c29f10a8-d0fc-498f-9ca8-030954295283",
+   "title": "Moorthon",
+   "status": "Official",
+   "date": "2016-03-18",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Frank Wiedemann",
+     "joinphrase": "",
+     "artist": {
+      "id": "b346f237-cc3f-4250-bca6-64bf845c7ddb",
+      "name": "Frank Wiedemann"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "7f69ec53-4993-4954-bfd6-90e8e70be93b",
+    "title": "Moorthon",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2016-03-18"
+   }
+  },
+  {
+   "id": "cbb24a32-4ae6-4651-b1db-4a15cb9d2d11",
+   "title": "Secret Weapons, Part 4",
+   "status": "Official",
+   "date": "2010-05-16",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "19ef9b01-e057-40e1-a537-3701901e5992",
+    "title": "Secret Weapons, Part 4",
+    "primary-type": "EP",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2010-05-16"
+   }
+  },
+  {
+   "id": "ccbe5ea1-0b9d-44ea-ba0a-cc167d0983ac",
+   "title": "Texel EP",
+   "status": "Official",
+   "date": "2005-11-21",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Marcus Worgull",
+     "joinphrase": "",
+     "artist": {
+      "id": "5a2cda42-e4c1-4bff-824b-bd1b0a2fb6cf",
+      "name": "Marcus Worgull"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "c9fe0855-652a-3dc4-a468-a3b4ca12f1b5",
+    "title": "Texel EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2005-11-20"
+   }
+  },
+  {
+   "id": "ce2e3074-4a23-4990-abed-dbc6821a1f1b",
+   "title": "Gotham EP",
+   "status": "Official",
+   "date": "2013-06-10",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Ten Walls",
+     "joinphrase": "",
+     "artist": {
+      "id": "c167313f-1922-485a-960e-72614ea93006",
+      "name": "Ten Walls"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "184940e1-6b79-4669-ae46-e07df2bda535",
+    "title": "Gotham",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2013-05-27"
+   }
+  },
+  {
+   "id": "d7380c98-3346-48c0-830e-e6125cc8bb83",
+   "title": "The Bright Forest",
+   "status": "Official",
+   "date": "2009-03-23",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Culoe de Song",
+     "joinphrase": "",
+     "artist": {
+      "id": "23c1b0a0-f9d0-43fc-b823-2bbbbae6f24c",
+      "name": "Culoe de Song"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "469ad96c-b8d8-3e42-b812-3ab54a7663f2",
+    "title": "The Bright Forest",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2009-03-23"
+   }
+  },
+  {
+   "id": "d8ebf2f3-53e8-46cd-8436-cbd41901778e",
+   "title": "Scala EP",
+   "status": "Official",
+   "date": "2013-09-09",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Agoria",
+     "joinphrase": "",
+     "artist": {
+      "id": "90ba97be-5daf-4365-8704-9a74b780591b",
+      "name": "Agoria"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "2fdfbf8a-21a7-4af6-a508-95c11d971573",
+    "title": "Scala EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2013-09-09"
+   }
+  },
+  {
+   "id": "d9346b00-4716-48f6-823a-7c718ac905bf",
+   "title": "Bit Commander EP",
+   "status": null,
+   "date": "2008-12-01",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Tokyo Black Star",
+     "joinphrase": "",
+     "artist": {
+      "id": "0a11a593-bbdb-4a88-9d11-ded315176d58",
+      "name": "Tokyo Black Star"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "9b968849-3b81-4c27-be1a-e23573af85ff",
+    "title": "Bit Commander EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2008-12-01"
+   }
+  },
+  {
+   "id": "dc3af006-395b-4212-9963-28bbd392c1a0",
+   "title": "Secret Weapons, Part 1",
+   "status": "Official",
+   "date": "2007-02-26",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "eec5745a-f507-4c8c-9d9d-fb9391f91ba9",
+    "title": "Secret Weapons, Part 1",
+    "primary-type": "EP",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2007-02-26"
+   }
+  },
+  {
+   "id": "dcc612a7-e930-4dfb-83db-cd89ac904868",
+   "title": "Shortline (Frank Wiedemann Remix) Single",
+   "status": "Official",
+   "date": "2013-06-26",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "RY",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "7264acf1-af9e-40f7-a788-443d2b78604d",
+      "name": "RY"
+     }
+    },
+    {
+     "name": "Frank Wiedemann",
+     "joinphrase": "pres. „",
+     "artist": {
+      "id": "b346f237-cc3f-4250-bca6-64bf845c7ddb",
+      "name": "Frank Wiedemann"
+     }
+    },
+    {
+     "name": "The Howling",
+     "joinphrase": "",
+     "artist": {
+      "id": "77a678b8-b848-4c08-bbff-f838aea3ad1f",
+      "name": "Howling"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "cf31fc1d-56a6-43c7-b767-35917b96f205",
+    "title": "Shortline (Frank Wiedemann Remix) Single",
+    "primary-type": "Single",
+    "secondary-types": [
+     "Remix"
+    ],
+    "first-release-date": "2013-06-26"
+   }
+  },
+  {
+   "id": "e19b185b-9372-4b97-9b5c-9bb9644aac8e",
+   "title": "Rrose Sélavy / Junggesellenmaschine",
+   "status": "Official",
+   "date": "2010-07-12",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Âme",
+     "joinphrase": "",
+     "artist": {
+      "id": "3bbdd45f-5654-47f3-b6c0-d806752b9fcf",
+      "name": "Âme"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "52282686-9c46-4482-b262-fffc72b3b216",
+    "title": "Rrose Sélavy EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2010-07-12"
+   }
+  },
+  {
+   "id": "e2974885-f65e-46eb-b4fd-63443942d1b4",
+   "title": "Secret Weapons EP (Part One)",
+   "status": "Official",
+   "date": "2007-02-26",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "eec5745a-f507-4c8c-9d9d-fb9391f91ba9",
+    "title": "Secret Weapons, Part 1",
+    "primary-type": "EP",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2007-02-26"
+   }
+  },
+  {
+   "id": "e2ebffb4-ac81-4976-a753-26ff1967935d",
+   "title": "Kuar",
+   "status": "Official",
+   "date": "2010-10-05",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Emmanuel Jal",
+     "joinphrase": "",
+     "artist": {
+      "id": "0ca5108c-fd3b-4de7-93a0-da7666a39c3e",
+      "name": "Emmanuel Jal"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "cba281a0-8b53-4120-b7c2-137d06691b29",
+    "title": "Kuar",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2010-10-05"
+   }
+  },
+  {
+   "id": "e380d485-0640-4aa6-98e5-c99425895daf",
+   "title": "Lost in a Moment EP",
+   "status": "Official",
+   "date": "2012",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Matthew Dekay",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "6be238d9-3253-47f1-b62e-af4e9c47b901",
+      "name": "Matthew Dekay"
+     }
+    },
+    {
+     "name": "Lee Burridge",
+     "joinphrase": "",
+     "artist": {
+      "id": "42f83694-9fcc-496f-815a-aa9d140c56ba",
+      "name": "Lee Burridge"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "f67f4f6b-e0cf-4a2a-b380-6dba53a64a46",
+    "title": "Lost in a Moment EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2012-06-18"
+   }
+  },
+  {
+   "id": "e596c609-d6d2-4fa9-ad01-d5d607ace953",
+   "title": "Rej EP",
+   "status": "Official",
+   "date": "2005",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Âme",
+     "joinphrase": "",
+     "artist": {
+      "id": "3bbdd45f-5654-47f3-b6c0-d806752b9fcf",
+      "name": "Âme"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "8cd7f36a-6d41-3444-95bb-f53dec2e77a9",
+    "title": "Rej EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2005-09-26"
+   }
+  },
+  {
+   "id": "e5ef2c2c-4f30-419d-996b-5404501a6323",
+   "title": "Iffy",
+   "status": "Official",
+   "date": "2014-11-10",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Recondite",
+     "joinphrase": "",
+     "artist": {
+      "id": "54152285-386d-4681-8054-fb9c02cecbad",
+      "name": "Recondite"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "e0062d24-70a6-4a02-b301-b82845ae7a5f",
+    "title": "Iffy",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2014-11-10"
+   }
+  },
+  {
+   "id": "e9b9f47e-3030-4cb3-a87e-25eba8d74bf6",
+   "title": "Secret Weapons, Part 9",
+   "status": "Official",
+   "date": "2017-03-31",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "87276159-dd1a-4b8d-b9ef-2e278afe534f",
+    "title": "Secret Weapons, Part 9",
+    "primary-type": "Album",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2017-03-31"
+   }
+  },
+  {
+   "id": "ed99b713-0c89-4dfe-8825-3c8211963ea7",
+   "title": "Temporary Secretary",
+   "status": "Official",
+   "date": "2009-10-09",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Dixon",
+     "joinphrase": "",
+     "artist": {
+      "id": "f912d0c6-52c6-4b0b-8aaa-975a9afdfee3",
+      "name": "Dixon"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "538a8a96-d770-4b8a-93aa-377d5211f4fe",
+    "title": "Temporary Secretary",
+    "primary-type": "Album",
+    "secondary-types": [
+     "Compilation",
+     "DJ-mix"
+    ],
+    "first-release-date": "2009-10-09"
+   }
+  },
+  {
+   "id": "f5d37e1c-52fb-4cdc-af6d-08eefcad7869",
+   "title": "Secret Weapons, Part 3",
+   "status": "Official",
+   "date": "2009-03-01",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "884b7343-0791-4dd1-a8ad-1917c609ad21",
+    "title": "Secret Weapons, Part 3",
+    "primary-type": "EP",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2009-03-01"
+   }
+  },
+  {
+   "id": "f6fee839-2302-43b1-b0a6-f0279a2ec635",
+   "title": "Ku Kanjani EP",
+   "status": "Official",
+   "date": "2000",
+   "country": null,
+   "artist-credit": [
+    {
+     "name": "Âme",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "3bbdd45f-5654-47f3-b6c0-d806752b9fcf",
+      "name": "Âme"
+     }
+    },
+    {
+     "name": "Amampondo",
+     "joinphrase": "",
+     "artist": {
+      "id": "04371f27-8ca7-46bb-b597-12d9bc5b4b81",
+      "name": "Amampondo"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "8b89c0b5-2b10-431f-a1ff-c0a3527e6b5a",
+    "title": "Ku Kanjani EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2000"
+   }
+  },
+  {
+   "id": "fb7ede82-7e4e-4e09-b0e0-f61ec2ab06f8",
+   "title": "Secret Weapons, Part 7",
+   "status": "Official",
+   "date": "2015-03-30",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "9a13ebb3-ecf5-49e7-92dc-8201efebdc87",
+    "title": "Secret Weapons, Part 7",
+    "primary-type": "EP",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2015-03-30"
+   }
+  }
+ ]
+}

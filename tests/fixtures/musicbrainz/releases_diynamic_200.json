@@ -1,0 +1,2176 @@
+{
+ "release-offset": 200,
+ "release-count": 282,
+ "releases": [
+  {
+   "id": "0330200c-40a3-493b-938e-9663b7d46160",
+   "title": "Four to the Floor 43",
+   "status": "Official",
+   "date": "2025-04-11",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "443776e7-042b-4334-be39-d8d5b688d81b",
+    "title": "Four to the Floor 43",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2025-04-11"
+   }
+  },
+  {
+   "id": "04c0f568-e6e4-4dfe-815d-09e0e715a8bb",
+   "title": "Raw Motion EP",
+   "status": "Official",
+   "date": "2025-04-18",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Disfreq",
+     "joinphrase": "",
+     "artist": {
+      "id": "68690d0c-2403-45d4-af48-df408038776c",
+      "name": "Disfreq"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "413bc8be-8892-43ea-ade8-56464f3d310a",
+    "title": "Raw Motion EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2025-04-18"
+   }
+  },
+  {
+   "id": "05cdc564-fced-45ed-b8b1-77e1f1c1d51a",
+   "title": "Do You EP",
+   "status": "Official",
+   "date": "2025-07-25",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Vintage Culture",
+     "joinphrase": "",
+     "artist": {
+      "id": "17978ff5-140c-43b7-85c6-d602a88af6c4",
+      "name": "Vintage Culture"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "2a65e507-dc66-4157-8237-5f45148e7dae",
+    "title": "Do You EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2025-07-25"
+   }
+  },
+  {
+   "id": "0683610e-f2ca-4676-b0b4-aff46b8ae5c0",
+   "title": "Freak",
+   "status": "Official",
+   "date": "2025-02-21",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "GENESI",
+     "joinphrase": ", ",
+     "artist": {
+      "id": "92b50146-bfa8-4cde-903e-7419fe412f2a",
+      "name": "GENESI"
+     }
+    },
+    {
+     "name": "MEDUZA",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "016b6741-a443-492c-ae7f-fb0378d3270e",
+      "name": "MEDUZA"
+     }
+    },
+    {
+     "name": "Aya Anne",
+     "joinphrase": "",
+     "artist": {
+      "id": "0b3f82ef-78dc-4ee2-915d-751c2552b71f",
+      "name": "Aya Anne"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "d720c867-59b2-4a02-b9b5-b7fbc771e2f0",
+    "title": "Freak",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2025-02-21"
+   }
+  },
+  {
+   "id": "0da48715-3742-4552-97d8-9e4d35cc7441",
+   "title": "Dirty Circle EP",
+   "status": "Official",
+   "date": "2025-04-04",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Jonathan",
+     "joinphrase": "",
+     "artist": {
+      "id": "58cf7b25-c32d-4379-99f4-8826c9ed8d06",
+      "name": "Jonathan"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "ea2919f8-fc10-4c4d-ba91-24c00f8710f7",
+    "title": "Dirty Circle EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2025-04-04"
+   }
+  },
+  {
+   "id": "1097b0d8-4d82-41a3-a57c-2d0eed2405a4",
+   "title": "Four To The Floor 49",
+   "status": "Official",
+   "date": "2026-05-29",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "8ce2a752-cbe7-4c34-a0b0-5319a619f524",
+    "title": "Four To The Floor 49",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2026-05-29"
+   }
+  },
+  {
+   "id": "10b80c21-ab70-4e13-952d-18e3e5c4acaf",
+   "title": "Four to the Floor 35",
+   "status": "Official",
+   "date": "2024-05-24",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "6338f16f-b965-4775-a650-510f6ab17555",
+    "title": "Four to the Floor 35",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2024-05-24"
+   }
+  },
+  {
+   "id": "164d146a-92dd-4bd7-aaed-fcde4bcc6e2b",
+   "title": "Trilogy EP",
+   "status": "Official",
+   "date": "2024-09-13",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Rafael Cerato",
+     "joinphrase": ", ",
+     "artist": {
+      "id": "80d8ffab-11c9-4a99-86c6-43930ddcfa90",
+      "name": "Rafael Cerato"
+     }
+    },
+    {
+     "name": "Andrew Meller",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "ce1c0f2b-987f-4cc9-a2eb-f6864a4d9d3d",
+      "name": "Andrew Meller"
+     }
+    },
+    {
+     "name": "Laherte",
+     "joinphrase": "",
+     "artist": {
+      "id": "9b61047e-e2ab-476a-8ff2-91f2269bf0ce",
+      "name": "Laherte"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "7c374d34-45db-4918-b5d5-19ec3db31308",
+    "title": "Trilogy EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2024-09-13"
+   }
+  },
+  {
+   "id": "1acba9e0-4d01-46d8-8c2b-8bb735962f36",
+   "title": "Four Your Head",
+   "status": "Official",
+   "date": "2025-01-24",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "REBRN",
+     "joinphrase": "",
+     "artist": {
+      "id": "6210d671-b2d0-41b6-a30d-f3c80c6683c5",
+      "name": "REBRN"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "04d37471-bed8-455d-972c-9148beeb133d",
+    "title": "Four Your Head",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2025-01-24"
+   }
+  },
+  {
+   "id": "1b5453e4-28e8-4574-9764-f1f09ebc88df",
+   "title": "Vitamin E",
+   "status": "Official",
+   "date": "2025-01-10",
+   "country": "US",
+   "artist-credit": [
+    {
+     "name": "Tigerblind",
+     "joinphrase": "",
+     "artist": {
+      "id": "4247153b-b759-48a6-a5d2-e3a2e6c53c14",
+      "name": "Tigerblind"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "0c808090-9277-4170-a53f-6215bf57d8eb",
+    "title": "Vitamin E",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2025-01-10"
+   }
+  },
+  {
+   "id": "206ebf16-ff6e-4cc2-b703-33c2b3c27920",
+   "title": "Till I Die",
+   "status": "Official",
+   "date": "2025-11-07",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Anyma",
+     "joinphrase": ", ",
+     "artist": {
+      "id": "788307a8-ca6a-4775-b9a2-8d27d2af71ce",
+      "name": "Anyma"
+     }
+    },
+    {
+     "name": "Solomun",
+     "joinphrase": " feat. ",
+     "artist": {
+      "id": "dff718ca-db66-4ce5-98b3-9585935b3dd1",
+      "name": "Solomun"
+     }
+    },
+    {
+     "name": "Claudia Valentina",
+     "joinphrase": "",
+     "artist": {
+      "id": "100d14c3-1dae-438d-ae11-7e609f7c3216",
+      "name": "Claudia Valentina"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "f118eed3-1124-42e1-b3f6-41b782649e64",
+    "title": "Till I Die",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2025-11-07"
+   }
+  },
+  {
+   "id": "279230b5-d372-4453-b606-afd6afc1bcbc",
+   "title": "Citizen 99 EP",
+   "status": "Official",
+   "date": "2024-06-21",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Notre Dame",
+     "joinphrase": "",
+     "artist": {
+      "id": "97b80342-9f98-4b7d-820c-8c537ac7fda3",
+      "name": "Notre Dame"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "063f2114-872e-4e09-860b-5bdba4e6da28",
+    "title": "Citizen 99 EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2024-06-21"
+   }
+  },
+  {
+   "id": "2c4e45c0-e976-44bb-a94f-1d37113c64c1",
+   "title": "Step on the Lead EP",
+   "status": "Official",
+   "date": "2023-08-18",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Rafael Cerato",
+     "joinphrase": "",
+     "artist": {
+      "id": "80d8ffab-11c9-4a99-86c6-43930ddcfa90",
+      "name": "Rafael Cerato"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "3950a5c3-4d71-4714-9ddb-f585aa2ad041",
+    "title": "Step on the Lead EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2023-08-18"
+   }
+  },
+  {
+   "id": "2d15fd2e-ea77-4cfe-b63a-e17795666915",
+   "title": "Tell Me How You Want It",
+   "status": "Official",
+   "date": "2026-08-28",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Magdalena",
+     "joinphrase": "",
+     "artist": {
+      "id": "8d1a44f4-8abc-4046-81bd-ac15fc1bb991",
+      "name": "Magdalena"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "ce0643a5-b625-4aa6-8b92-7edcf615c4e7",
+    "title": "Tell Me How You Want It",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2026-08-28"
+   }
+  },
+  {
+   "id": "2dc2722a-614b-49e9-928f-148976279427",
+   "title": "Don't Stop EP",
+   "status": "Official",
+   "date": "2025-01-31",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Max Styler",
+     "joinphrase": "",
+     "artist": {
+      "id": "d7d6d740-ac1d-49be-bcb7-047db7943acc",
+      "name": "Max Styler"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "3b4c1ce5-6ab5-4543-8843-c9f0d0276509",
+    "title": "Don't Stop EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2025-01-31"
+   }
+  },
+  {
+   "id": "2f1e0228-3bff-4b46-b4f7-f59e75e4860e",
+   "title": "Follow Me",
+   "status": "Official",
+   "date": "2024-05-24",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Max Styler",
+     "joinphrase": "",
+     "artist": {
+      "id": "d7d6d740-ac1d-49be-bcb7-047db7943acc",
+      "name": "Max Styler"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "a46943f5-f5d1-4e32-bf78-1c9b82677d87",
+    "title": "Follow Me",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2024-05-24"
+   }
+  },
+  {
+   "id": "2f8819d3-730a-4691-a96b-77a229532af8",
+   "title": "Four to the Floor 35",
+   "status": "Official",
+   "date": "2024-05-24",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "6338f16f-b965-4775-a650-510f6ab17555",
+    "title": "Four to the Floor 35",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2024-05-24"
+   }
+  },
+  {
+   "id": "320aadb1-575a-4393-ab27-8e92354fab56",
+   "title": "Dance With Ibiza",
+   "status": "Official",
+   "date": "2023-07-21",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Ugo Banchi",
+     "joinphrase": "",
+     "artist": {
+      "id": "6a739019-119e-4ad7-a9ee-2730c637ced0",
+      "name": "Ugo Banchi"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "ba861d0f-ee98-48a2-aedb-87162e6684cc",
+    "title": "Dance With Ibiza",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2023-07-21"
+   }
+  },
+  {
+   "id": "33243ede-4630-468c-9802-ef3bc1c78167",
+   "title": "Movimento EP",
+   "status": "Official",
+   "date": "2024-05-31",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Laherte",
+     "joinphrase": "",
+     "artist": {
+      "id": "9b61047e-e2ab-476a-8ff2-91f2269bf0ce",
+      "name": "Laherte"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "0b6d47f2-cae4-4e6d-afb1-811e8a57f427",
+    "title": "Movimento EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2024-05-31"
+   }
+  },
+  {
+   "id": "3a2523e5-a54e-454e-ac5b-b910de9fcbdd",
+   "title": "Rumpta",
+   "status": "Official",
+   "date": "2026-07-01",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Solomun",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "dff718ca-db66-4ce5-98b3-9585935b3dd1",
+      "name": "Solomun"
+     }
+    },
+    {
+     "name": "Skrillex",
+     "joinphrase": "",
+     "artist": {
+      "id": "ae002c5d-aac6-490b-a39a-30aa9e2edf2b",
+      "name": "Skrillex"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "a1d8ffcd-a2bf-459c-8136-dfd5d585e7ef",
+    "title": "Rumpta",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2026-07-01"
+   }
+  },
+  {
+   "id": "3f8b04da-6476-497e-8690-e4be52c5fe44",
+   "title": "Kinesphere",
+   "status": "Official",
+   "date": "2026-03-06",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Solomun",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "dff718ca-db66-4ce5-98b3-9585935b3dd1",
+      "name": "Solomun"
+     }
+    },
+    {
+     "name": "Coco Nancy",
+     "joinphrase": "",
+     "artist": {
+      "id": "69bd1820-68a0-4da8-b44c-f83572a35a59",
+      "name": "Coco Nancy"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "5e4799c4-548a-4c30-9802-fa7c293c3f27",
+    "title": "Kinesphere",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2026-03-06"
+   }
+  },
+  {
+   "id": "41730d34-d751-4329-afa4-067936bbff09",
+   "title": "No Rules EP",
+   "status": "Official",
+   "date": "2026-05-01",
+   "country": null,
+   "artist-credit": [
+    {
+     "name": "Notre Dame",
+     "joinphrase": "",
+     "artist": {
+      "id": "97b80342-9f98-4b7d-820c-8c537ac7fda3",
+      "name": "Notre Dame"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "aece615f-2e20-479d-af52-4dc49336063c",
+    "title": "No Rules EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2026-05-01"
+   }
+  },
+  {
+   "id": "4566d4aa-bba1-4936-bc17-a55088d5b60d",
+   "title": "Wild Things",
+   "status": "Official",
+   "date": "2025-08-15",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Josh Gigante",
+     "joinphrase": "",
+     "artist": {
+      "id": "887cad73-3f23-434b-b3cf-0275c4ed6dcb",
+      "name": "Josh Gigante"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "1ffd5ea8-7510-44b7-bea5-fd739a70cbb7",
+    "title": "Wild Things",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2025-08-15"
+   }
+  },
+  {
+   "id": "49c95db8-8d68-4092-a719-70fbd95f57fb",
+   "title": "Feels Like A Jungle",
+   "status": "Official",
+   "date": "2024-09-27",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Solomun",
+     "joinphrase": " feat. ",
+     "artist": {
+      "id": "dff718ca-db66-4ce5-98b3-9585935b3dd1",
+      "name": "Solomun"
+     }
+    },
+    {
+     "name": "NOVAA",
+     "joinphrase": "",
+     "artist": {
+      "id": "78e4596c-9d3c-4f93-8c2f-ce56a429e7a2",
+      "name": "NOVAA"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "513109da-ebfc-4b4c-8fbe-0a83de075fb6",
+    "title": "Feels Like a Jungle",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2024-09-27"
+   }
+  },
+  {
+   "id": "51e16d75-4b17-4caf-a7ff-460bd0fa96b6",
+   "title": "Four To The Floor 44",
+   "status": "Official",
+   "date": "2025-05-30",
+   "country": null,
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "e15b076c-1702-4696-a85f-646aa727c6dd",
+    "title": "Four To The Floor 44",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2025-05-30"
+   }
+  },
+  {
+   "id": "539595ae-d5c9-446e-bb62-b02186705009",
+   "title": "76 Cutie EP",
+   "status": "Official",
+   "date": "2024-02-23",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Darco",
+     "joinphrase": "",
+     "artist": {
+      "id": "d7f77945-6a4a-4120-8f2b-b91a3a50de3d",
+      "name": "Darco"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "330085b1-f96a-40c8-8c00-c0ecba24fc0c",
+    "title": "76 Cutie EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2024-02-23"
+   }
+  },
+  {
+   "id": "5bb78066-5b01-43b6-9a86-460b2465ee90",
+   "title": "Raider on the Storm",
+   "status": "Official",
+   "date": "2026-08-07",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Solomun",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "dff718ca-db66-4ce5-98b3-9585935b3dd1",
+      "name": "Solomun"
+     }
+    },
+    {
+     "name": "Inéz",
+     "joinphrase": "",
+     "artist": {
+      "id": "d4e2f307-bc85-4504-9019-0bb0d6efa239",
+      "name": "Inéz"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "629a02b8-1d72-4849-82d5-fec4f69ee846",
+    "title": "Raider on the Storm",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2026-08-07"
+   }
+  },
+  {
+   "id": "5f0f5695-6362-44a3-b552-3f70ea71d139",
+   "title": "Rover",
+   "status": "Official",
+   "date": "2024-02-16",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Leisan",
+     "joinphrase": "",
+     "artist": {
+      "id": "99bac639-59b5-439f-a397-2d41b4e96c2f",
+      "name": "Leisan"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "bdfbcdbc-34b8-4098-b9ae-229beba721ec",
+    "title": "Rover",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2024-02-16"
+   }
+  },
+  {
+   "id": "5fa8841a-47c5-4e9f-ae2f-296ca91cfaf9",
+   "title": "Cusp Generation",
+   "status": "Official",
+   "date": "2026-05-29",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Indie Elephant",
+     "joinphrase": "",
+     "artist": {
+      "id": "5a62e75f-cb3f-4175-a1e9-649e37f2af9b",
+      "name": "Indie Elephant"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "8dca8f96-42eb-43fb-aef6-a9fde3bdfb5f",
+    "title": "Cusp Generation",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2026-05-29"
+   }
+  },
+  {
+   "id": "619c5f0f-4e74-4077-8279-62501998ea04",
+   "title": "Hold Me",
+   "status": "Official",
+   "date": "2023-08-04",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Shiba San",
+     "joinphrase": "",
+     "artist": {
+      "id": "748e8144-2636-4f9d-b2ae-2d743781376a",
+      "name": "Shiba San"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "52c4b750-e8f4-4a3b-a202-ffc220dfce3c",
+    "title": "Hold Me",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2023-08-04"
+   }
+  },
+  {
+   "id": "6900df65-0692-4128-9cfb-205ecdb131cb",
+   "title": "La Isla",
+   "status": "Official",
+   "date": "2026-06-12",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Catta",
+     "joinphrase": "",
+     "artist": {
+      "id": "c04df752-e3db-4a70-bf42-114d83d5efa7",
+      "name": "Catta"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "f5322f8f-917d-4e9e-a68f-e00f667958a1",
+    "title": "La Isla",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2026-06-12"
+   }
+  },
+  {
+   "id": "6ab1a8b6-d2a3-47e6-9d43-119bc83ae4b2",
+   "title": "Don't Stop EP",
+   "status": "Official",
+   "date": "2025-01-31",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Max Styler",
+     "joinphrase": "",
+     "artist": {
+      "id": "d7d6d740-ac1d-49be-bcb7-047db7943acc",
+      "name": "Max Styler"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "3b4c1ce5-6ab5-4543-8843-c9f0d0276509",
+    "title": "Don't Stop EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2025-01-31"
+   }
+  },
+  {
+   "id": "6b4bc07f-6390-4ceb-a4bb-207061ba7731",
+   "title": "Rumpta",
+   "status": "Official",
+   "date": "2026-07-01",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Solomun",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "dff718ca-db66-4ce5-98b3-9585935b3dd1",
+      "name": "Solomun"
+     }
+    },
+    {
+     "name": "Skrillex",
+     "joinphrase": "",
+     "artist": {
+      "id": "ae002c5d-aac6-490b-a39a-30aa9e2edf2b",
+      "name": "Skrillex"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "a1d8ffcd-a2bf-459c-8136-dfd5d585e7ef",
+    "title": "Rumpta",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2026-07-01"
+   }
+  },
+  {
+   "id": "6f049bb7-85dc-4946-bd03-264223d83211",
+   "title": "Picture: Rafael Cerato",
+   "status": "Official",
+   "date": "2024-03-01",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Rafael Cerato",
+     "joinphrase": "",
+     "artist": {
+      "id": "80d8ffab-11c9-4a99-86c6-43930ddcfa90",
+      "name": "Rafael Cerato"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "f728e9f1-d156-4949-967c-c3b2ffedd3c7",
+    "title": "Picture: Rafael Cerato",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2024-03-01"
+   }
+  },
+  {
+   "id": "7599f3d7-ac04-44c2-ab31-7bce4f2ca7ed",
+   "title": "Woop Woop EP",
+   "status": "Official",
+   "date": "2026-10-16",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Space Motion",
+     "joinphrase": "",
+     "artist": {
+      "id": "31bf7c23-a50c-4e8a-9cd7-6a4f062d50c9",
+      "name": "Space Motion"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "2fb98db3-3907-4040-8203-b75123368c23",
+    "title": "Woop Woop EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2026-10-16"
+   }
+  },
+  {
+   "id": "7b3bca74-7d7b-4e91-9eb4-7c2d301148e9",
+   "title": "No Fear EP",
+   "status": "Official",
+   "date": "2024-10-11",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Kimonos",
+     "joinphrase": "",
+     "artist": {
+      "id": "0909ab3a-4ed8-4af2-8641-21d80708ca49",
+      "name": "The Kimonos"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "6d176387-165d-4d1e-a5ff-8f93d1b58786",
+    "title": "No Fear EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2024-10-11"
+   }
+  },
+  {
+   "id": "7e67796d-1751-4388-8c34-50a53599b863",
+   "title": "So Divine EP",
+   "status": "Official",
+   "date": "2026-03-13",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Deer Jade",
+     "joinphrase": "",
+     "artist": {
+      "id": "efb37b6d-f86a-47a7-a456-f0b7e76019a2",
+      "name": "Deer Jade"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "e3261a8c-2e74-47f5-ab95-635797bdda6f",
+    "title": "So Divine EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2026-03-13"
+   }
+  },
+  {
+   "id": "820744ea-ae11-4e35-bac5-be891918a7f6",
+   "title": "Keep Moving",
+   "status": "Official",
+   "date": "2026-04-24",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Knorst",
+     "joinphrase": "",
+     "artist": {
+      "id": "23be9b80-5dcc-4e05-9b9d-18adae811402",
+      "name": "Knorst"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "1c8e11fa-f05a-427d-ac73-c83fa68a615f",
+    "title": "Keep Moving",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2026-04-24"
+   }
+  },
+  {
+   "id": "837a113c-8ff5-4b56-9084-8ad35cdbb740",
+   "title": "Just Like That EP",
+   "status": "Official",
+   "date": "2026-07-24",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "GENESI",
+     "joinphrase": ", ",
+     "artist": {
+      "id": "92b50146-bfa8-4cde-903e-7419fe412f2a",
+      "name": "GENESI"
+     }
+    },
+    {
+     "name": "ESSENTIA",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "b6feb78d-4e5c-488c-b3d0-f7d033fb33c3",
+      "name": "Essentia"
+     }
+    },
+    {
+     "name": "Franksy",
+     "joinphrase": "",
+     "artist": {
+      "id": "670ed4e9-c233-4772-bc2e-662a5fc1fd0b",
+      "name": "Franksy"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "a7aca01d-7a21-410d-8f52-f6b9dba36e69",
+    "title": "Just Like That EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2026-07-24"
+   }
+  },
+  {
+   "id": "8903d68d-fb66-4c56-a845-e5622fcb0d40",
+   "title": "Ghost EP",
+   "status": "Official",
+   "date": "2024-05-10",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Marsellie",
+     "joinphrase": "",
+     "artist": {
+      "id": "ee1eae18-205e-4734-81c6-3c89dabcbc8c",
+      "name": "Marsellie"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "d6990c57-bc0a-41c8-b46f-6d9f231f57a3",
+    "title": "Ghost EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2024-05-10"
+   }
+  },
+  {
+   "id": "8ef0a175-7dfe-402a-ab14-333901cd788b",
+   "title": "Time EP",
+   "status": "Official",
+   "date": "2023-09-29",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Clüb De Combat",
+     "joinphrase": "",
+     "artist": {
+      "id": "b1fcc4a9-ac04-4886-ab56-abe38e2e9b86",
+      "name": "Clüb De Combat"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "06c616f6-57e1-4a93-a63d-601a2c054ddf",
+    "title": "Time EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2023-09-29"
+   }
+  },
+  {
+   "id": "8f17a8e8-5f8f-4a01-a5dd-6e786484fd1b",
+   "title": "Brake EP",
+   "status": "Official",
+   "date": "2023-09-15",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Laherte",
+     "joinphrase": "",
+     "artist": {
+      "id": "9b61047e-e2ab-476a-8ff2-91f2269bf0ce",
+      "name": "Laherte"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "2a11b262-15ab-4b4d-a802-09cc85ea43ef",
+    "title": "Brake EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2023-09-15"
+   }
+  },
+  {
+   "id": "8f76aeba-fec1-4de1-8590-97322615c631",
+   "title": "Four To The Floor 32",
+   "status": "Official",
+   "date": "2023-11-24",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "dad9afa5-ffeb-4679-ae86-1c1e899a6ec7",
+    "title": "Four To The Floor 32",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2023-11-24"
+   }
+  },
+  {
+   "id": "9236fe1c-7eb8-4327-ae2d-febecabc304a",
+   "title": "Gentle Dance EP",
+   "status": "Official",
+   "date": "2026-02-20",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Fedele",
+     "joinphrase": "",
+     "artist": {
+      "id": "47647054-70ae-43ef-9d43-22a92e2947ce",
+      "name": "Fedele"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "7a7d7bec-e2fc-43b2-872e-b43e0e925542",
+    "title": "Gentle Dance EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2026-02-20"
+   }
+  },
+  {
+   "id": "94d33061-0b6a-4906-9666-b488932fe013",
+   "title": "Say Nothing",
+   "status": "Official",
+   "date": "2025-12-12",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Solomun",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "dff718ca-db66-4ce5-98b3-9585935b3dd1",
+      "name": "Solomun"
+     }
+    },
+    {
+     "name": "Denis Sulta",
+     "joinphrase": "",
+     "artist": {
+      "id": "fb89b67a-841d-4a4d-8c28-4d2baf9b7c55",
+      "name": "Denis Sulta"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "6534ea0e-ad15-4b2b-924d-e12231aefcad",
+    "title": "Say Nothing",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2025-12-12"
+   }
+  },
+  {
+   "id": "9732da90-146f-4011-9c69-bc9e83ef8b65",
+   "title": "Four To The Floor 31",
+   "status": "Official",
+   "date": "2023-10-13",
+   "country": null,
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "82443004-96a4-4e85-95f1-790833d861b5",
+    "title": "Four To The Floor 31",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2023-10-13"
+   }
+  },
+  {
+   "id": "9b5787fd-652f-487a-b872-a69bc5b45351",
+   "title": "Nobody Told Me EP",
+   "status": "Official",
+   "date": "2025-08-08",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Notre Dame",
+     "joinphrase": "",
+     "artist": {
+      "id": "97b80342-9f98-4b7d-820c-8c537ac7fda3",
+      "name": "Notre Dame"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "2280a6b0-ae44-4bed-97d4-9aa47f211b82",
+    "title": "Nobody Told Me EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2025-08-08"
+   }
+  },
+  {
+   "id": "9ba64169-3b4f-4baf-94cc-248c60e87b82",
+   "title": "1997",
+   "status": "Official",
+   "date": "2023-10-06",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Paul Ursin",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "ccfceeee-ff2c-4199-a229-68b49e671d23",
+      "name": "Paul Ursin"
+     }
+    },
+    {
+     "name": "Afterwards",
+     "joinphrase": "",
+     "artist": {
+      "id": "fb6cfd1c-8a51-4ca4-9bdc-e586eb756f87",
+      "name": "Afterwards"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "f6041c20-3e4f-45fe-8c9e-1b8708c027f9",
+    "title": "1997",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2023-10-06"
+   }
+  },
+  {
+   "id": "a3ccdd90-4e12-46a9-8c5d-768f1696ae1c",
+   "title": "♡☮EP",
+   "status": "Official",
+   "date": "2026-08-05",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Johannes Brecht",
+     "joinphrase": "",
+     "artist": {
+      "id": "ebf205a5-4cb6-450f-818e-834c1e0a881c",
+      "name": "Johannes Brecht"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "a312b895-b3c5-41ba-8390-389a41653b21",
+    "title": "♡☮EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2026-08-05"
+   }
+  },
+  {
+   "id": "a7dc14e7-6ccf-4c7c-8240-f10eda256c4b",
+   "title": "More Chaos",
+   "status": "Official",
+   "date": "2026-10-23",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Teenage Mutants",
+     "joinphrase": "",
+     "artist": {
+      "id": "40d67770-9dcc-49b8-b15e-f26183bea8bf",
+      "name": "Teenage Mutants"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "577fa5a5-c65c-4733-960a-b4a6ae3385f6",
+    "title": "More Chaos",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2026-10-23"
+   }
+  },
+  {
+   "id": "a92c027f-0f53-4452-a672-2ad91226ffd2",
+   "title": "Booty Roll",
+   "status": "Official",
+   "date": "2026-07-31",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "SEBS",
+     "joinphrase": "",
+     "artist": {
+      "id": "ad909c0a-1ccb-4854-8052-c02a8e3c6d97",
+      "name": "SEBS"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "21a9d638-a7f3-4226-8e20-e9217fd950ae",
+    "title": "Booty Roll",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2026-07-31"
+   }
+  },
+  {
+   "id": "abbc6e63-56c0-449b-b44b-8a2d5d6d602c",
+   "title": "Can't Do It Like Me",
+   "status": "Official",
+   "date": "2024-11-15",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Alexander Delanois",
+     "joinphrase": "",
+     "artist": {
+      "id": "f7c50c5d-a1d4-409e-862c-75e3735cc430",
+      "name": "Alexander Delanois"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "bb950c75-9f1c-4c86-8619-e50ef9cd17fb",
+    "title": "Can't Do It Like Me",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2024-11-15"
+   }
+  },
+  {
+   "id": "abd90eae-27c3-4b06-95ce-f64c482b3a39",
+   "title": "Wanna Make Love EP",
+   "status": "Official",
+   "date": "2025-11-14",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "MAXI MERAKI",
+     "joinphrase": "",
+     "artist": {
+      "id": "2220aad3-3784-46ba-b121-e5222df70ba2",
+      "name": "MAXI MERAKI"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "405f040a-0df6-41d5-a178-2eb5a0290077",
+    "title": "Wanna Make Love EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2025-11-14"
+   }
+  },
+  {
+   "id": "abdcece0-3eb0-40da-9931-ece5a935674a",
+   "title": "Hyper EP",
+   "status": "Official",
+   "date": "2025-06-27",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "GENESI",
+     "joinphrase": "",
+     "artist": {
+      "id": "92b50146-bfa8-4cde-903e-7419fe412f2a",
+      "name": "GENESI"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "5ed71164-274e-4047-9e47-51d7f7c940e0",
+    "title": "Hyper EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2025-06-27"
+   }
+  },
+  {
+   "id": "aca9732f-589c-4c11-9a35-54d581b8a5e3",
+   "title": "Me Me Me",
+   "status": "Official",
+   "date": "2023-09-01",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Catz ’n Dogz",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "adf5fc4f-dbb7-4385-805f-5c1e56b1aa4d",
+      "name": "Catz ’n Dogz"
+     }
+    },
+    {
+     "name": "Nala",
+     "joinphrase": "",
+     "artist": {
+      "id": "14164a1a-0fd4-47ec-9e73-584045559026",
+      "name": "Nala"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "2b5a9136-8b5e-4431-9100-9c0c6df2d1ec",
+    "title": "Me Me Me",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2023-09-01"
+   }
+  },
+  {
+   "id": "b37ff8ec-8baa-44db-80cf-d8ddccb00ec4",
+   "title": "Rave Love",
+   "status": "Official",
+   "date": "2024-03-08",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "WAHM",
+     "joinphrase": "",
+     "artist": {
+      "id": "316da88c-d65b-4b84-b534-4be5bb575d8e",
+      "name": "WAHM"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "7a63f59b-69f4-429b-a712-190c922a86ed",
+    "title": "Rave Love",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2024-03-08"
+   }
+  },
+  {
+   "id": "b420fdda-6e03-47f5-a560-6addb0c0637f",
+   "title": "Nobody Told Me EP",
+   "status": "Official",
+   "date": "2025-08-08",
+   "country": null,
+   "artist-credit": [
+    {
+     "name": "Notre Dame",
+     "joinphrase": "",
+     "artist": {
+      "id": "97b80342-9f98-4b7d-820c-8c537ac7fda3",
+      "name": "Notre Dame"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "2280a6b0-ae44-4bed-97d4-9aa47f211b82",
+    "title": "Nobody Told Me EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2025-08-08"
+   }
+  },
+  {
+   "id": "b5757bde-9d8e-436d-b6e0-e2a14fe691d4",
+   "title": "Four To The Floor 34",
+   "status": "Official",
+   "date": "2024-03-28",
+   "country": "CY",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "a5e7ff25-e392-4db5-b284-c574f42be520",
+    "title": "Four To The Floor 34",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2024-03-28"
+   }
+  },
+  {
+   "id": "bc683fdf-0a7f-49e4-b2e9-8e01e3c2a742",
+   "title": "Cash Is King EP",
+   "status": "Official",
+   "date": "2025-12-19",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Massano",
+     "joinphrase": "",
+     "artist": {
+      "id": "e330895d-3862-4ef0-815e-be76dbdaec1f",
+      "name": "Massano"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "234cafc6-7c96-449b-9fca-05a7f4f61c80",
+    "title": "Cash Is King EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2025-12-19"
+   }
+  },
+  {
+   "id": "bc722492-bbab-49a0-9776-ec67c1a0d552",
+   "title": "Movement EP",
+   "status": "Official",
+   "date": "2026-10-09",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Linska",
+     "joinphrase": ", ",
+     "artist": {
+      "id": "dd1b2ce6-4a8e-4dc6-919d-d984cd8ed21c",
+      "name": "Linska"
+     }
+    },
+    {
+     "name": "DEPARTAMENTO",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "93f7e2fd-d963-4d96-9742-4e73e8316c4b",
+      "name": "DEPARTAMENTO"
+     }
+    },
+    {
+     "name": "Chris Avantgarde",
+     "joinphrase": "",
+     "artist": {
+      "id": "bbc8350d-11e8-4be4-9337-45cf283e2f8d",
+      "name": "Chris Avantgarde"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "237e2435-31ca-4105-9f83-79bf4e96d9f6",
+    "title": "Movement EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2026-10-09"
+   }
+  },
+  {
+   "id": "c0ea15db-e544-4ea9-9999-56c843f34f8f",
+   "title": "Four To The Floor 46",
+   "status": "Official",
+   "date": "2025-10-24",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "19c6d0b4-d030-470a-8ad9-ef4e17da7727",
+    "title": "Four To The Floor 46",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2025-10-24"
+   }
+  },
+  {
+   "id": "c9942a4e-9b14-41db-b7b0-39706722f9fa",
+   "title": "Strings Anthem",
+   "status": "Official",
+   "date": "2026-05-29",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Leblanc",
+     "joinphrase": "",
+     "artist": {
+      "id": "80941cb2-8375-4d19-8709-9d68a33bf424",
+      "name": "Leblanc"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "63f3ccb9-ec14-4a5b-a57c-04619354ee9c",
+    "title": "Strings Anthem",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2026-05-29"
+   }
+  },
+  {
+   "id": "cfa4c859-2a79-4930-a3bd-e031df7d88b4",
+   "title": "Freak",
+   "status": "Official",
+   "date": "2025-02-21",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "GENESI",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "92b50146-bfa8-4cde-903e-7419fe412f2a",
+      "name": "GENESI"
+     }
+    },
+    {
+     "name": "MEDUZA",
+     "joinphrase": "",
+     "artist": {
+      "id": "016b6741-a443-492c-ae7f-fb0378d3270e",
+      "name": "MEDUZA"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "53df6514-ee1c-4dee-9286-231de4e2ee9c",
+    "title": "Freak",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2025-02-21"
+   }
+  },
+  {
+   "id": "d25221da-3972-45a6-bcb7-2d700ed44117",
+   "title": "Late Night Visions",
+   "status": "Official",
+   "date": "2024-11-22",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Ivory",
+     "joinphrase": "",
+     "artist": {
+      "id": "36b2be26-2785-42e0-a8d4-08ab9e1ef150",
+      "name": "Ivory"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "0192a2e0-7e04-4cef-aa9f-959e83ab10d2",
+    "title": "Late Night Visions",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2024-11-22"
+   }
+  },
+  {
+   "id": "d2a8ee0d-b897-4428-9ab7-f0a5a001d4d5",
+   "title": "♡☮",
+   "status": null,
+   "date": "2026-05-08",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Johannes Brecht",
+     "joinphrase": "",
+     "artist": {
+      "id": "ebf205a5-4cb6-450f-818e-834c1e0a881c",
+      "name": "Johannes Brecht"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "5a8af659-71e9-46f5-b535-815d02ac0ddb",
+    "title": "♡☮",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2026-05-08"
+   }
+  },
+  {
+   "id": "d453ee63-76c2-4926-8283-9b1aa9cfb159",
+   "title": "Four To The Floor 33",
+   "status": "Official",
+   "date": "2024-02-16",
+   "country": null,
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "054a7e64-d1d6-4110-ad9e-dcd7fd9c51a9",
+    "title": "Four To The Floor 33",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2024-02-16"
+   }
+  },
+  {
+   "id": "d77cbf38-fa28-4bde-8171-1cd7c7cc9426",
+   "title": "Too Big for B‐Side",
+   "status": "Official",
+   "date": "2025-05-23",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Mau P",
+     "joinphrase": "",
+     "artist": {
+      "id": "429ea265-e9d0-40fc-b193-e1e4b6b7fbdf",
+      "name": "Mau P"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "8b4c78e4-6b86-4055-ad54-5766dd2a1381",
+    "title": "Too Big for B‐Side",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2025-05-23"
+   }
+  },
+  {
+   "id": "d7847f41-5be9-40f5-a8c1-0d94b4c60e63",
+   "title": "Four To The Floor 30",
+   "status": "Official",
+   "date": "2023-08-04",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "b8c046e2-1250-4469-a23b-a13b46228855",
+    "title": "Four To The Floor 30",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2023-08-04"
+   }
+  },
+  {
+   "id": "dc74b872-01ae-4d79-aa12-3ebeb5f5ad8e",
+   "title": "2004 EP",
+   "status": "Official",
+   "date": "2025-08-22",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Pippi Ciez",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "01d80a4a-64e2-4117-a296-337cbc515955",
+      "name": "Pippi Ciez"
+     }
+    },
+    {
+     "name": "ASKAR",
+     "joinphrase": "",
+     "artist": {
+      "id": "5a49d8e8-dd42-4b5a-a795-25bfee2a9c35",
+      "name": "ASKAR"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "34d07218-6dc3-4078-9745-fc4edcc5964f",
+    "title": "2004 EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2025-08-22"
+   }
+  },
+  {
+   "id": "e0e39b77-e7a6-4d77-b74c-ad9d78029230",
+   "title": "Picture: Volkoder",
+   "status": "Official",
+   "date": "2026-02-06",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Volkoder",
+     "joinphrase": "",
+     "artist": {
+      "id": "aa84afd8-0823-457d-af4e-c0d0f0a937c5",
+      "name": "Volkoder"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "699b82f1-8642-40e1-8a52-bcd6fe2a8445",
+    "title": "Picture: Volkoder",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2026-02-06"
+   }
+  },
+  {
+   "id": "e3ac6bc9-07ff-479e-96bb-5bdf7a8eb73c",
+   "title": "Landlords Nightmare",
+   "status": "Official",
+   "date": "2026-09-09",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "CamelPhat",
+     "joinphrase": "",
+     "artist": {
+      "id": "61314ff2-7b52-4296-a0b8-af61dc08bdd1",
+      "name": "CamelPhat"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "62da2501-6439-43f6-ac8f-fda386187c3d",
+    "title": "Landlords Nightmare",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2026-09-09"
+   }
+  },
+  {
+   "id": "e3af518f-079a-4dd8-b0a3-b2d8ebb6673e",
+   "title": "Picture: Aladag",
+   "status": "Official",
+   "date": "2023-08-11",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "ALADAG",
+     "joinphrase": "",
+     "artist": {
+      "id": "66417dbb-cab3-4bf4-ae81-5fc9725193c0",
+      "name": "ALADAG"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "ff14614a-8ff6-4dc0-8997-2652c21702c5",
+    "title": "Picture: Aladag",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2023-08-11"
+   }
+  },
+  {
+   "id": "e4e51777-b2c4-4a63-84f8-0b89373ea4ed",
+   "title": "Rumpta",
+   "status": "Official",
+   "date": "2026-07-01",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Solomun",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "dff718ca-db66-4ce5-98b3-9585935b3dd1",
+      "name": "Solomun"
+     }
+    },
+    {
+     "name": "Skrillex",
+     "joinphrase": "",
+     "artist": {
+      "id": "ae002c5d-aac6-490b-a39a-30aa9e2edf2b",
+      "name": "Skrillex"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "a1d8ffcd-a2bf-459c-8136-dfd5d585e7ef",
+    "title": "Rumpta",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2026-07-01"
+   }
+  },
+  {
+   "id": "ead36f62-bb96-42d5-8f30-5465ebdba048",
+   "title": "Every Night",
+   "status": "Official",
+   "date": "2025-08-29",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Max Styler",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "d7d6d740-ac1d-49be-bcb7-047db7943acc",
+      "name": "Max Styler"
+     }
+    },
+    {
+     "name": "Deomid",
+     "joinphrase": "",
+     "artist": {
+      "id": "e677e5df-57e1-4e9d-bce7-b28a481211fe",
+      "name": "Deomid"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "e7d4b4a4-e577-4eae-a34e-15ef865fb2b3",
+    "title": "Every Night",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2025-08-29"
+   }
+  },
+  {
+   "id": "ebfcc037-a836-45b4-b35a-3b3f82eec452",
+   "title": "Club Report EP",
+   "status": "Official",
+   "date": "2024-12-13",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Catz'n Dogz",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "adf5fc4f-dbb7-4385-805f-5c1e56b1aa4d",
+      "name": "Catz ’n Dogz"
+     }
+    },
+    {
+     "name": "Busola",
+     "joinphrase": "",
+     "artist": {
+      "id": "b429086e-5bff-4ace-a841-755c923aab18",
+      "name": "Busola"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "349ada99-7b17-415b-9f15-d8c9129d1bfd",
+    "title": "Club Report EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2024-12-13"
+   }
+  },
+  {
+   "id": "ed94180d-92a9-4e86-a636-3b0a4ac30aaa",
+   "title": "Four To The Floor 32",
+   "status": "Official",
+   "date": "2023-11-24",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "dad9afa5-ffeb-4679-ae86-1c1e899a6ec7",
+    "title": "Four To The Floor 32",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2023-11-24"
+   }
+  },
+  {
+   "id": "edcb909b-1e9c-4d3a-bace-32e0250024aa",
+   "title": "Hype Over Magic City EP",
+   "status": "Official",
+   "date": "2024-08-23",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Giza DJs",
+     "joinphrase": "",
+     "artist": {
+      "id": "ec758d6d-ac66-4f50-8dbf-53e00f64a20c",
+      "name": "Giza DJs"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "4df2363c-8c0a-4299-9866-9994a3753467",
+    "title": "Hype Over Magic City EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2024-08-23"
+   }
+  },
+  {
+   "id": "ee673960-0414-4495-915f-ada6ff9efe8b",
+   "title": "Freak",
+   "status": "Official",
+   "date": "2025-02-21",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "GENESI",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "92b50146-bfa8-4cde-903e-7419fe412f2a",
+      "name": "GENESI"
+     }
+    },
+    {
+     "name": "MEDUZA",
+     "joinphrase": "",
+     "artist": {
+      "id": "016b6741-a443-492c-ae7f-fb0378d3270e",
+      "name": "MEDUZA"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "53df6514-ee1c-4dee-9286-231de4e2ee9c",
+    "title": "Freak",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2025-02-21"
+   }
+  },
+  {
+   "id": "ee6fd731-8398-4fa4-a116-99f177fd3ef3",
+   "title": "Feel Something EP",
+   "status": "Official",
+   "date": "2026-01-16",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Son of Son",
+     "joinphrase": "",
+     "artist": {
+      "id": "dd3a2bc1-378f-425b-8add-75c85407cdbd",
+      "name": "Son of Son"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "76a03927-9ef5-4dc9-b168-65352c81bf0f",
+    "title": "Feel Something EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2026-01-16"
+   }
+  },
+  {
+   "id": "f05e4537-5bdc-47ab-a7dd-817bab14b366",
+   "title": "Four to the Floor 42",
+   "status": null,
+   "date": "2025-02-14",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "ae2cff51-0c2d-4542-8269-38ec8b00d46e",
+    "title": "Four to the Floor 42",
+    "primary-type": "EP",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2025-02-14"
+   }
+  },
+  {
+   "id": "f8354cad-a229-488f-bb57-37687157e6ab",
+   "title": "Four to the Floor 36",
+   "status": "Official",
+   "date": "2024-06-14",
+   "country": null,
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "af301594-f3f1-4f34-ac2c-e902dfe5e540",
+    "title": "Four to the Floor 36",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2024-06-14"
+   }
+  },
+  {
+   "id": "fbc32e1d-b87b-4c7c-9eb1-b0eee2345937",
+   "title": "Till I Die",
+   "status": "Official",
+   "date": "2025-11-07",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Solomun",
+     "joinphrase": ", ",
+     "artist": {
+      "id": "dff718ca-db66-4ce5-98b3-9585935b3dd1",
+      "name": "Solomun"
+     }
+    },
+    {
+     "name": "Anyma",
+     "joinphrase": "",
+     "artist": {
+      "id": "788307a8-ca6a-4775-b9a2-8d27d2af71ce",
+      "name": "Anyma"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "f118eed3-1124-42e1-b3f6-41b782649e64",
+    "title": "Till I Die",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2025-11-07"
+   }
+  }
+ ]
+}

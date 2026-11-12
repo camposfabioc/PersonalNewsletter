@@ -1,0 +1,2541 @@
+{
+ "release-offset": 100,
+ "release-count": 282,
+ "releases": [
+  {
+   "id": "0302734f-56c1-4e38-ae58-13c8b658b42f",
+   "title": "Four to the Floor 29",
+   "status": "Official",
+   "date": "2023-07-21",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "e5de33b1-5c84-41f9-9d3a-d57116cec58c",
+    "title": "Four to the Floor 29",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2023-07-21"
+   }
+  },
+  {
+   "id": "038e555b-c91e-40bb-85a1-a30422c61fa5",
+   "title": "Picture: Denis Horvat",
+   "status": null,
+   "date": "2019-02-15",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Denis Horvat",
+     "joinphrase": "",
+     "artist": {
+      "id": "f6d0de52-91be-48b6-a998-67cd3d582229",
+      "name": "Denis Horvat"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "d37360a4-a676-4e65-89b6-a7a4159f8a0e",
+    "title": "Picture: Denis Horvat",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2019-02-15"
+   }
+  },
+  {
+   "id": "06bac059-619a-416c-bc12-669063ae9678",
+   "title": "Free (H.O.S.H. Edit)",
+   "status": "Official",
+   "date": "2018-09-07",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Tone Depth",
+     "joinphrase": " feat. ",
+     "artist": {
+      "id": "4d8bc0f3-45e4-4a0f-a28e-478bec817f31",
+      "name": "Tone Depth"
+     }
+    },
+    {
+     "name": "Johannes Brecht",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "ebf205a5-4cb6-450f-818e-834c1e0a881c",
+      "name": "Johannes Brecht"
+     }
+    },
+    {
+     "name": "Fetsum",
+     "joinphrase": "",
+     "artist": {
+      "id": "219e34bd-9dd0-4a80-9da1-2847bb204596",
+      "name": "Fetsum"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "3b900fdb-e53e-4c3c-bcba-90ea02c5d1e1",
+    "title": "Free (H.O.S.H. Edit)",
+    "primary-type": "Single",
+    "secondary-types": [
+     "Remix"
+    ],
+    "first-release-date": "2018-09-07"
+   }
+  },
+  {
+   "id": "083287dd-c1e7-4c6b-82ab-1398a101c099",
+   "title": "Four to the Floor 11",
+   "status": "Official",
+   "date": "2017-11-17",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "568d7191-4a5d-43f5-a6b5-cfe9ed8f5227",
+    "title": "Four to the Floor 11",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2017-11-17"
+   }
+  },
+  {
+   "id": "0909991b-a458-4b23-a1b3-007515ebb42f",
+   "title": "Four to the Floor 06",
+   "status": "Official",
+   "date": "2016-02-05",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "bb397f06-f9cb-430f-9783-289ca581e104",
+    "title": "Four to the Floor 06",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2016-02-05"
+   }
+  },
+  {
+   "id": "13aee5e9-93bc-45c9-861d-d5a9527010d9",
+   "title": "Four to the Floor 02",
+   "status": "Official",
+   "date": "2014-11-24",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "1d820c33-8ed8-4f66-9037-a60476c38e0c",
+    "title": "Four to the Floor 02",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2014-11-24"
+   }
+  },
+  {
+   "id": "168a62ca-9532-447a-bee7-a01ad12da493",
+   "title": "Sudden Impact",
+   "status": "Official",
+   "date": "2019-03-01",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Chloé",
+     "joinphrase": "",
+     "artist": {
+      "id": "871ba173-eda6-40f2-9e44-4c9d371a965a",
+      "name": "Chloé"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "f9c38bf3-0da0-42ab-abc1-d1fde506d2f3",
+    "title": "Sudden Impact",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2019-03-01"
+   }
+  },
+  {
+   "id": "198fbe07-dbec-425b-a2a4-7f2777c504ee",
+   "title": "Four to the Floor 25",
+   "status": "Official",
+   "date": "2022-11-25",
+   "country": null,
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "84eacefe-7123-4c2b-87f1-a515540c95d2",
+    "title": "Four to the Floor 25",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2022-11-25"
+   }
+  },
+  {
+   "id": "1e4734c7-c437-4e8b-9915-a0ee339e5c53",
+   "title": "Last Call / Hour After Hour",
+   "status": "Official",
+   "date": "2015-05-18",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Kollektiv Turmstrasse",
+     "joinphrase": "",
+     "artist": {
+      "id": "68205877-7c7b-45c7-adb6-2edb9b380e2f",
+      "name": "Kollektiv Turmstrasse"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "c15abdc9-90f1-4b15-90c9-74be16848629",
+    "title": "Last Call / Hour After Hour",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2015-05-18"
+   }
+  },
+  {
+   "id": "21bc9282-0aed-4c13-a535-d3f3fd75204f",
+   "title": "Sudden Impact",
+   "status": "Official",
+   "date": "2019-04-18",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Chloé",
+     "joinphrase": "",
+     "artist": {
+      "id": "871ba173-eda6-40f2-9e44-4c9d371a965a",
+      "name": "Chloé"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "f9c38bf3-0da0-42ab-abc1-d1fde506d2f3",
+    "title": "Sudden Impact",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2019-03-01"
+   }
+  },
+  {
+   "id": "2386174c-aec0-4ab6-9010-fdec50a09b7d",
+   "title": "Stekker EP",
+   "status": "Official",
+   "date": "2015-10-30",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Stimming",
+     "joinphrase": ", ",
+     "artist": {
+      "id": "738f5d0d-3704-44db-823f-8ddad2dc1508",
+      "name": "Stimming"
+     }
+    },
+    {
+     "name": "Johannes Brecht",
+     "joinphrase": "",
+     "artist": {
+      "id": "ebf205a5-4cb6-450f-818e-834c1e0a881c",
+      "name": "Johannes Brecht"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "5138a81f-20ce-4378-8217-56daf53e3fe1",
+    "title": "Stekker EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2015-10-16"
+   }
+  },
+  {
+   "id": "25176f8b-51d7-4630-a5d7-a0ecf03840a3",
+   "title": "Alpe Lusia",
+   "status": "Official",
+   "date": "2016-04-29",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Stimming",
+     "joinphrase": "",
+     "artist": {
+      "id": "738f5d0d-3704-44db-823f-8ddad2dc1508",
+      "name": "Stimming"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "5599b263-978f-4223-baa1-cce40ccccd51",
+    "title": "Alpe Lusia",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2016-04-29"
+   }
+  },
+  {
+   "id": "25caced5-4e81-43fd-9ef7-25659b9f2c52",
+   "title": "10 Years Diynamic",
+   "status": "Official",
+   "date": "2016-09-16",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "5eb0bcbc-e346-4a51-8498-ffc40e86b445",
+    "title": "10 Years Diynamic",
+    "primary-type": "Album",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2016-09-16"
+   }
+  },
+  {
+   "id": "26b372fd-9f92-4b78-88e0-91e56281478d",
+   "title": "Picture: Moscoman",
+   "status": "Official",
+   "date": "2018",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Moscoman",
+     "joinphrase": "",
+     "artist": {
+      "id": "e778c0c3-7e7b-43a8-a0be-01613a48ed51",
+      "name": "Moscoman"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "b788bcec-d862-496d-bca1-f8f073f0b188",
+    "title": "Picture: Moscoman",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2018-09-28"
+   }
+  },
+  {
+   "id": "28a8ca5d-ae43-451f-a49c-585558bff238",
+   "title": "Four to the Floor 15",
+   "status": "Official",
+   "date": "2019-09-13",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "36f4fd44-6260-42b2-b963-6b6d006bff09",
+    "title": "Four to the Floor 15",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2019-09-13"
+   }
+  },
+  {
+   "id": "2a102197-5b4f-4125-a387-c96dd1ead179",
+   "title": "Picture: Sasha Carassi",
+   "status": "Official",
+   "date": "2019-12-13",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Sasha Carassi",
+     "joinphrase": "",
+     "artist": {
+      "id": "2ccc3b58-0405-4220-94ab-9cd25903f40c",
+      "name": "Sasha Carassi"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "5b0827fe-429a-4698-a1c4-02d3d36cfe25",
+    "title": "Picture: Sasha Carassi",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2019-12-13"
+   }
+  },
+  {
+   "id": "2a75aa1b-5636-4350-8fdc-f916595f10e0",
+   "title": "Elementum EP",
+   "status": null,
+   "date": "2018-06",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Magdalena",
+     "joinphrase": "",
+     "artist": {
+      "id": "8d1a44f4-8abc-4046-81bd-ac15fc1bb991",
+      "name": "Magdalena"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "6991d00c-44d8-482d-abe6-b4f705688d31",
+    "title": "Elementum EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2018-05-11"
+   }
+  },
+  {
+   "id": "2c642272-cf06-4c37-9b38-9f2533f5ec3a",
+   "title": "Freedom Wig",
+   "status": "Official",
+   "date": "2015-11-13",
+   "country": "NO",
+   "artist-credit": [
+    {
+     "name": "Ost & Kjex",
+     "joinphrase": "",
+     "artist": {
+      "id": "f9889b21-b830-4018-8573-d19565c7801c",
+      "name": "Ost & Kjex"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "4d1709fe-9f16-4b1a-8fed-3a7c12fcabbf",
+    "title": "Freedom Wig",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2015-11-13"
+   }
+  },
+  {
+   "id": "2e223c1b-613f-4fb8-8735-a6cf65f29e2a",
+   "title": "Selected Remixes 2009 – 2015",
+   "status": "Official",
+   "date": "2016",
+   "country": "XE",
+   "artist-credit": [
+    {
+     "name": "Solomun",
+     "joinphrase": "",
+     "artist": {
+      "id": "dff718ca-db66-4ce5-98b3-9585935b3dd1",
+      "name": "Solomun"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "0c4abb0c-a738-4c1c-be83-c37fd251a6dc",
+    "title": "Selected Remixes 2009 – 2015",
+    "primary-type": "Album",
+    "secondary-types": [
+     "Compilation",
+     "Remix"
+    ],
+    "first-release-date": "2016-07-01"
+   }
+  },
+  {
+   "id": "2ef072d1-566f-4171-9179-72b6b84ea26d",
+   "title": "Picture: Karmon",
+   "status": "Official",
+   "date": "2018-01-25",
+   "country": null,
+   "artist-credit": [
+    {
+     "name": "Karmon",
+     "joinphrase": "",
+     "artist": {
+      "id": "43bb6649-e852-4036-807e-68b209a6ce3e",
+      "name": "Karmon"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "c074cc0e-2ae1-4fa0-911d-b9126bcdfc09",
+    "title": "Picture: Karmon",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2018-01-25"
+   }
+  },
+  {
+   "id": "3071caec-3645-411a-a235-89dc2e4e9973",
+   "title": "Cabora",
+   "status": "Official",
+   "date": "2019-10-11",
+   "country": null,
+   "artist-credit": [
+    {
+     "name": "Angelov",
+     "joinphrase": "",
+     "artist": {
+      "id": "fbadffd9-121b-4eed-aed3-cf86aa60220c",
+      "name": "Angelov"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "056b1131-a3a8-4501-b20d-a9484bf1283d",
+    "title": "Cabora",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2019-10-11"
+   }
+  },
+  {
+   "id": "318dbc24-fa3f-46a2-8c63-1b1718c73743",
+   "title": "Upperground EP",
+   "status": "Official",
+   "date": "2019-01-04",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "ARTBAT",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "f812b317-6cd1-4083-9798-b6a4e5f97400",
+      "name": "ARTBAT"
+     }
+    },
+    {
+     "name": "Dino Lenny",
+     "joinphrase": "",
+     "artist": {
+      "id": "a3956413-ed78-4f3f-9a65-71ede69bcfa6",
+      "name": "Dino Lenny"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "fea057fb-25e7-4350-84d3-2b002dd25b8e",
+    "title": "Upperground",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2019-01-04"
+   }
+  },
+  {
+   "id": "37a30c11-6dc5-41ad-ae7b-2bde2e327a1b",
+   "title": "Picture: Tunnelvisions",
+   "status": "Official",
+   "date": "2020-07-10",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Tunnelvisions",
+     "joinphrase": "",
+     "artist": {
+      "id": "4397a1ad-8332-478e-8938-6ae1760e3072",
+      "name": "Tunnelvisions"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "66dd2a42-f61e-41d1-8566-d3ebd49658b2",
+    "title": "Picture: Tunnelvisions",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2020-07-10"
+   }
+  },
+  {
+   "id": "382a396e-f6e2-40f1-9301-478a81acee44",
+   "title": "Four to the Floor 16",
+   "status": "Official",
+   "date": "2019-11-08",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "98b3d4a8-14d0-4eae-ac39-56a87711093c",
+    "title": "Four to the Floor 16",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2019-11-08"
+   }
+  },
+  {
+   "id": "3b5b4953-2551-464a-bfb2-400b7d564e3a",
+   "title": "The Unknown",
+   "status": "Official",
+   "date": "2022-01-21",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Tal Fussman",
+     "joinphrase": "",
+     "artist": {
+      "id": "e1d70844-e4bb-495f-95f6-344fe873b774",
+      "name": "Tal Fussman"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "afb66dfe-9638-43b6-9817-f784d8785cc3",
+    "title": "The Unknown",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2022-01-21"
+   }
+  },
+  {
+   "id": "3ccd0de6-cf05-412f-84a4-3089556bc4c1",
+   "title": "Four to the Floor 12",
+   "status": "Official",
+   "date": "2018-08-10",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "834da20f-8fbd-412e-be53-67f5d44aff9a",
+    "title": "Four to the Floor 12",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2018-08-10"
+   }
+  },
+  {
+   "id": "4053b7a3-c676-4349-b1bc-ca7d0301ecf9",
+   "title": "Four to the Floor 07",
+   "status": "Official",
+   "date": "2016-10-14",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "3056e781-2e22-46d9-aef8-a60dde855b05",
+    "title": "Four to the Floor 07",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2016-10-14"
+   }
+  },
+  {
+   "id": "45688614-a852-484d-9fcb-70bd3904a333",
+   "title": "Dreams EP",
+   "status": "Official",
+   "date": "2019-03-29",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Andy Bros",
+     "joinphrase": "",
+     "artist": {
+      "id": "be88ad8a-13df-47b9-9782-af46b0866650",
+      "name": "Andy Bros"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "4f092d16-8749-4059-a8e2-68030201ba77",
+    "title": "Dreams EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2019-03-29"
+   }
+  },
+  {
+   "id": "4a9e5a35-b3c0-4af5-b5c3-bfbd3a9da31b",
+   "title": "Planeta EP",
+   "status": "Official",
+   "date": "2018-02-09",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "ARTBAT",
+     "joinphrase": "",
+     "artist": {
+      "id": "f812b317-6cd1-4083-9798-b6a4e5f97400",
+      "name": "ARTBAT"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "cd4baa92-b481-4fdc-8387-ec33e8d87ab3",
+    "title": "Planeta EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2018-02-09"
+   }
+  },
+  {
+   "id": "4c41f693-06c2-49ab-b370-ea8e6eb583c0",
+   "title": "Four to the Floor 09",
+   "status": "Official",
+   "date": "2017-05-05",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "698bc4f2-363d-4a9b-8485-ba2bf1275245",
+    "title": "Four to the Floor 09",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2017-05-05"
+   }
+  },
+  {
+   "id": "5040f534-9cc9-48d2-aa81-00476726934e",
+   "title": "Picture: Moscoman",
+   "status": "Official",
+   "date": "2018-09-28",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Moscoman",
+     "joinphrase": "",
+     "artist": {
+      "id": "e778c0c3-7e7b-43a8-a0be-01613a48ed51",
+      "name": "Moscoman"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "b788bcec-d862-496d-bca1-f8f073f0b188",
+    "title": "Picture: Moscoman",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2018-09-28"
+   }
+  },
+  {
+   "id": "51607dd3-7480-4aca-9181-981020016eeb",
+   "title": "Solomun: Selected Remixes 2009 2015",
+   "status": "Official",
+   "date": "2016-07-01",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "0c4abb0c-a738-4c1c-be83-c37fd251a6dc",
+    "title": "Selected Remixes 2009 – 2015",
+    "primary-type": "Album",
+    "secondary-types": [
+     "Compilation",
+     "Remix"
+    ],
+    "first-release-date": "2016-07-01"
+   }
+  },
+  {
+   "id": "5207e97b-8401-42bd-9d92-eeac94bf015b",
+   "title": "Page Blanche",
+   "status": "Official",
+   "date": "2019-01-25",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Johannes Brecht",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "ebf205a5-4cb6-450f-818e-834c1e0a881c",
+      "name": "Johannes Brecht"
+     }
+    },
+    {
+     "name": "Christian Prommer",
+     "joinphrase": "",
+     "artist": {
+      "id": "acd30a82-1f69-45bc-8641-590aef1bdcc4",
+      "name": "Christian Prommer"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "29788b80-1802-4694-9673-29909e120cf6",
+    "title": "Page Blanche",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2019-01-25"
+   }
+  },
+  {
+   "id": "52570463-d68c-40eb-9a86-5de4fd608247",
+   "title": "Chemicals",
+   "status": "Official",
+   "date": "2022-10-14",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Third Culture",
+     "joinphrase": "",
+     "artist": {
+      "id": "95d5b143-9576-434a-b8c8-076c80b7c0ad",
+      "name": "Third Culture (USA)"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "39fca4bd-53a9-4bef-9c5b-4bf89c9d28ea",
+    "title": "Chemicals",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2022-10-14"
+   }
+  },
+  {
+   "id": "573e6971-0fb1-492d-a371-4d8e3a87b87a",
+   "title": "Four to the Floor 08",
+   "status": "Official",
+   "date": "2017-03-17",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "b76af5a1-530a-4a84-92ed-7475c44c5df2",
+    "title": "Four to the Floor 08",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2017-03-17"
+   }
+  },
+  {
+   "id": "575a604f-8046-4238-afe0-4a29ab9b187f",
+   "title": "Four to the Floor 03",
+   "status": "Official",
+   "date": "2014-12-08",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "ecf2b5e1-8d1b-434c-9695-5e67b4763266",
+    "title": "Four to the Floor 03",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2014-12-08"
+   }
+  },
+  {
+   "id": "584725ba-19e2-4e57-aae8-742bf4e03cbd",
+   "title": "Versaro EP",
+   "status": "Official",
+   "date": "2020-10-15",
+   "country": null,
+   "artist-credit": [
+    {
+     "name": "Angelov",
+     "joinphrase": "",
+     "artist": {
+      "id": "fbadffd9-121b-4eed-aed3-cf86aa60220c",
+      "name": "Angelov"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "2a333a22-0f24-4fe6-a6f4-94622ce9ceb5",
+    "title": "Versaro EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2020-10-15"
+   }
+  },
+  {
+   "id": "5a0fd407-521d-4456-a0dd-647e17cecbc0",
+   "title": "Alpe Lusia",
+   "status": "Official",
+   "date": "2016-04-29",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Stimming",
+     "joinphrase": "",
+     "artist": {
+      "id": "738f5d0d-3704-44db-823f-8ddad2dc1508",
+      "name": "Stimming"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "5599b263-978f-4223-baa1-cce40ccccd51",
+    "title": "Alpe Lusia",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2016-04-29"
+   }
+  },
+  {
+   "id": "5be95538-c8b4-4635-8c28-905cf30cc830",
+   "title": "Freedom Wig Remixed EP",
+   "status": "Official",
+   "date": "2016-04-15",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Ost & Kjex",
+     "joinphrase": "",
+     "artist": {
+      "id": "f9889b21-b830-4018-8573-d19565c7801c",
+      "name": "Ost & Kjex"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "e1911a02-a723-428b-b64e-932f30158eeb",
+    "title": "Freedom Wig Remixed EP",
+    "primary-type": "EP",
+    "secondary-types": [
+     "Remix"
+    ],
+    "first-release-date": "2016-04-15"
+   }
+  },
+  {
+   "id": "5d08db41-aa02-483e-921f-c0e8b790eecf",
+   "title": "Four To The Floor 26",
+   "status": "Official",
+   "date": "2023-03-17",
+   "country": "CY",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "06c31707-1e13-4022-a34d-9eefe5d3d166",
+    "title": "Four To The Floor 26",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2023-03-17"
+   }
+  },
+  {
+   "id": "60714f2a-c3bd-4c07-8864-025b543bc3a6",
+   "title": "Frozen EP",
+   "status": "Official",
+   "date": "2019-07-05",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Blindsmyth",
+     "joinphrase": "",
+     "artist": {
+      "id": "3f0459e4-5b1f-4fa6-966d-e9124f75453b",
+      "name": "Blindsmyth"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "992002f1-154b-4e21-bd2d-2752c29cb66c",
+    "title": "Frozen EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2019-07-05"
+   }
+  },
+  {
+   "id": "67ec579f-404f-4a93-a228-db74f910ebb0",
+   "title": "Voix Grave",
+   "status": "Official",
+   "date": "2016-12-09",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Johannes Brecht",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "ebf205a5-4cb6-450f-818e-834c1e0a881c",
+      "name": "Johannes Brecht"
+     }
+    },
+    {
+     "name": "Christian Prommer",
+     "joinphrase": "",
+     "artist": {
+      "id": "acd30a82-1f69-45bc-8641-590aef1bdcc4",
+      "name": "Christian Prommer"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "2e92fd49-3776-4b2e-82ea-5695f20a13cd",
+    "title": "Voix Grave",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2016-12-09"
+   }
+  },
+  {
+   "id": "6845676b-f78a-4589-819b-3ac075a37bca",
+   "title": "Four to the Floor 24",
+   "status": "Official",
+   "date": "2022-09-02",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "88edc964-f714-4ac5-a04d-86acb568fb19",
+    "title": "Four to the Floor 24",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2022-09-02"
+   }
+  },
+  {
+   "id": "6a6341bc-ba11-4380-aab0-b20b65cc7657",
+   "title": "Four to the Floor 20",
+   "status": "Official",
+   "date": "2021-09-10",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "2fff4dbf-a226-4ad3-8be1-db1f2d2acc68",
+    "title": "Four to the Floor 20",
+    "primary-type": "EP",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2021-09-10"
+   }
+  },
+  {
+   "id": "71adc800-4337-4515-979f-023b53e99f7f",
+   "title": "Picture: Undercatt",
+   "status": null,
+   "date": "2018-04-20",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Undercatt",
+     "joinphrase": "",
+     "artist": {
+      "id": "d549710c-07ff-4bc4-a52c-dab69afece11",
+      "name": "Undercatt"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "eb4e54ad-3f75-416d-9efb-5dc543a1a250",
+    "title": "Picture: Undercatt",
+    "primary-type": null,
+    "secondary-types": [],
+    "first-release-date": "2018-04-20"
+   }
+  },
+  {
+   "id": "787054a7-63e6-44cb-aa03-69c293b55cf7",
+   "title": "Picture: Adana Twins",
+   "status": "Official",
+   "date": "2019-08-16",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Adana Twins",
+     "joinphrase": "",
+     "artist": {
+      "id": "833ac212-c786-4d62-99bb-7a164083b658",
+      "name": "Adana Twins"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "cbc3b2a9-eb8a-4c19-a414-6547d43a2e9b",
+    "title": "Picture: Adana Twins",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2019-08-16"
+   }
+  },
+  {
+   "id": "78daaef6-7682-4439-9f36-449bbe115e95",
+   "title": "Rollox",
+   "status": "Official",
+   "date": "2014-10-14",
+   "country": "IN",
+   "artist-credit": [
+    {
+     "name": "Adriatique",
+     "joinphrase": "",
+     "artist": {
+      "id": "252bc5e8-d8e7-4f79-af85-cb7546793405",
+      "name": "Adriatique"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "938cd18b-f7b4-4817-b1d4-2cfa4a3d9cb9",
+    "title": "Rollox",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2014-10-14"
+   }
+  },
+  {
+   "id": "895837a3-ed2b-4267-9732-a4bcf35d7c8b",
+   "title": "Magnetik",
+   "status": "Official",
+   "date": "2019-04-12",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Malandra Jr",
+     "joinphrase": "",
+     "artist": {
+      "id": "44ae8afc-fcaa-4a96-806e-f00ebc0869be",
+      "name": "Malandra Jr"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "bb608a47-ace3-4cd2-8df2-5501f85c6a41",
+    "title": "Magnetik",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2019-04-12"
+   }
+  },
+  {
+   "id": "89b82929-02ef-4bd8-9381-11c60c5718b2",
+   "title": "Four to the Floor 13",
+   "status": "Official",
+   "date": "2018-12-14",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "8f7433fb-fa28-4cb9-98ac-e9b47825f5da",
+    "title": "Four to the Floor 13",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2018-12-14"
+   }
+  },
+  {
+   "id": "8a22e9b6-6574-477f-8228-bb62c1943640",
+   "title": "Fluid",
+   "status": "Official",
+   "date": "2017-06-02",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Robot Koch",
+     "joinphrase": "",
+     "artist": {
+      "id": "7afac455-1d9e-4439-a971-674653231e1f",
+      "name": "Robot Koch"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "ae87a726-bd68-41df-9cfa-89aa9009f8a2",
+    "title": "Fluid",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2017-06-02"
+   }
+  },
+  {
+   "id": "8cfb67e1-0781-41e2-8953-794cb0f34b52",
+   "title": "Four to the Floor 01",
+   "status": "Official",
+   "date": "2014-11-10",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "d0493e74-1fce-463d-906f-ee0a3ee59526",
+    "title": "Four to the Floor 01",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2014-11-10"
+   }
+  },
+  {
+   "id": "9463f316-06e8-45fd-a49a-baa53a1be25f",
+   "title": "Yumi EP",
+   "status": "Official",
+   "date": "2022-11-15",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Notre Dame",
+     "joinphrase": "",
+     "artist": {
+      "id": "97b80342-9f98-4b7d-820c-8c537ac7fda3",
+      "name": "Notre Dame"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "1cd4e9d8-36e8-4c94-b734-5b84fedd5699",
+    "title": "Yumi EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2022-11-15"
+   }
+  },
+  {
+   "id": "94c70180-51df-4adc-bd27-a1718f4b194c",
+   "title": "Discoteca italiana",
+   "status": "Official",
+   "date": "2021-06-04",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Musumeci",
+     "joinphrase": "",
+     "artist": {
+      "id": "c0191bff-3055-4f23-bcf4-9d48e19ea42f",
+      "name": "Musumeci"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "3e2df400-3968-410a-8dcc-28f5e2407a43",
+    "title": "Discoteca italiana",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2021-06-04"
+   }
+  },
+  {
+   "id": "95fe865e-75c5-45ac-8aec-48651226d769",
+   "title": "Zora EP",
+   "status": "Official",
+   "date": "2015-07-31",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Solomun",
+     "joinphrase": "",
+     "artist": {
+      "id": "dff718ca-db66-4ce5-98b3-9585935b3dd1",
+      "name": "Solomun"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "3787b0c2-25da-4f9f-8056-7743218f83ea",
+    "title": "Zora EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2015-07-31"
+   }
+  },
+  {
+   "id": "96701b8b-3887-4eb1-92a1-f42f2d03819f",
+   "title": "Selected Remixes 2009 - 2015",
+   "status": "Official",
+   "date": "2016-07-11",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Solomun",
+     "joinphrase": "",
+     "artist": {
+      "id": "dff718ca-db66-4ce5-98b3-9585935b3dd1",
+      "name": "Solomun"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "0c4abb0c-a738-4c1c-be83-c37fd251a6dc",
+    "title": "Selected Remixes 2009 – 2015",
+    "primary-type": "Album",
+    "secondary-types": [
+     "Compilation",
+     "Remix"
+    ],
+    "first-release-date": "2016-07-01"
+   }
+  },
+  {
+   "id": "98624b7e-465c-419b-9e5d-1485ae39f314",
+   "title": "Arrival",
+   "status": "Official",
+   "date": "2019-07-26",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "GHEIST",
+     "joinphrase": "",
+     "artist": {
+      "id": "f93cf1ea-c491-433e-bb36-825cdc20f78c",
+      "name": "GHEIST"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "8af37de7-7349-4bd2-815f-130d2033b982",
+    "title": "Arrival",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2019-07-26"
+   }
+  },
+  {
+   "id": "9b71f9e8-c59f-4acf-8e44-9708dd4811ff",
+   "title": "Tarantela EP",
+   "status": "Official",
+   "date": "2022-12-16",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Alphadog",
+     "joinphrase": "",
+     "artist": {
+      "id": "90a899e8-e9a7-49a1-99a5-f4524892450c",
+      "name": "Alphadog"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "dcde8adb-36a7-4521-afb0-62c7f0979eef",
+    "title": "Tarantela EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2022-12-16"
+   }
+  },
+  {
+   "id": "9bf9f188-3c0a-497a-90a2-0745feac6609",
+   "title": "Four to the Floor 14",
+   "status": "Official",
+   "date": "2019-06-21",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "062f60b6-2057-4622-9454-c91c6a900d88",
+    "title": "Four to the Floor 14",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2019-06-21"
+   }
+  },
+  {
+   "id": "9c8829f4-692f-476f-b0ca-047df962f84f",
+   "title": "Combinations EP",
+   "status": "Official",
+   "date": "2023-03-10",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Grigore",
+     "joinphrase": "",
+     "artist": {
+      "id": "bbc8a8ae-ece9-4277-a15b-b4f0493d14cd",
+      "name": "Grigoré"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "debf8ff9-fbe7-4c96-84a5-c0053db618d7",
+    "title": "Combinations EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2023-03-10"
+   }
+  },
+  {
+   "id": "9f69ffee-8329-4084-988f-4031de9cb642",
+   "title": "Four to the Floor 18",
+   "status": "Official",
+   "date": "2021-04-22",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "7b9225e0-1f41-43cd-bb5d-408c1527429c",
+    "title": "Four to the Floor 18",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2021-04-22"
+   }
+  },
+  {
+   "id": "9f6a4284-e669-4645-ac3c-8551182ebd39",
+   "title": "Butch Loves You EP",
+   "status": "Official",
+   "date": "2021-10-08",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Butch",
+     "joinphrase": "",
+     "artist": {
+      "id": "fb2fce00-ab43-4017-8d03-d1da2533ab85",
+      "name": "Butch"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "059fc269-3099-4dbc-ae74-ea82ded53b4f",
+    "title": "Butch Loves You EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2021-10-08"
+   }
+  },
+  {
+   "id": "a1c1c113-ab94-4661-b90c-180ce3bbf715",
+   "title": "Four to the Floor 22",
+   "status": "Official",
+   "date": "2022-01-07",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "57b7d4b8-6240-473a-8f78-1619dad51f06",
+    "title": "Four to the Floor 22",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2022-01-07"
+   }
+  },
+  {
+   "id": "a5898813-51a1-4ace-a613-14a0e7ffc6fd",
+   "title": "Transmission 1",
+   "status": "Official",
+   "date": "2018-08-24",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Alex Metric",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "286021ca-b6eb-42eb-80b9-502f14e16ce6",
+      "name": "Alex Metric"
+     }
+    },
+    {
+     "name": "Ten Ven",
+     "joinphrase": "",
+     "artist": {
+      "id": "25b0bda3-2ea1-4acc-8b67-8b0d649d1a1d",
+      "name": "Ten Ven"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "e8e89bc6-b339-44fc-a06b-bb191dc4d29e",
+    "title": "Transmission 1",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2018-08-24"
+   }
+  },
+  {
+   "id": "a86aabab-de95-437b-ae5a-8af03981ed0f",
+   "title": "Four to the Floor 04",
+   "status": "Official",
+   "date": "2014-12-22",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "e74f83f5-1b76-4bf0-84bf-617cc40d94fa",
+    "title": "Four to the Floor 04",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2014-12-22"
+   }
+  },
+  {
+   "id": "a9c473a1-d741-4cf2-bf9b-dc645b99245f",
+   "title": "Planet 9 EP",
+   "status": "Official",
+   "date": "2018-10-19",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Adam Port",
+     "joinphrase": "",
+     "artist": {
+      "id": "870549f3-6266-496f-a019-5762aadb713c",
+      "name": "Adam Port"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "230a7a0a-ff3f-44eb-bf30-694563cbed28",
+    "title": "Planet 9 EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2018-10-19"
+   }
+  },
+  {
+   "id": "aaabe63a-7ee7-47e5-9a61-8b733ddc12bc",
+   "title": "Four to the Floor 23",
+   "status": "Official",
+   "date": "2022-05-06",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "3d52b09d-90f2-47f8-baa9-4072fe48f1db",
+    "title": "Four to the Floor 23",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2022-05-06"
+   }
+  },
+  {
+   "id": "ab05aa68-33fe-44f3-92cd-fb543dde5ce0",
+   "title": "Solomun (Selected Remixes 2009–2015)",
+   "status": "Official",
+   "date": "2016-07-01",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "0c4abb0c-a738-4c1c-be83-c37fd251a6dc",
+    "title": "Selected Remixes 2009 – 2015",
+    "primary-type": "Album",
+    "secondary-types": [
+     "Compilation",
+     "Remix"
+    ],
+    "first-release-date": "2016-07-01"
+   }
+  },
+  {
+   "id": "b1efefa6-78ab-459d-bda4-f272b1695d72",
+   "title": "Sry I’m Late EP",
+   "status": "Official",
+   "date": "2015-05-18",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Kollektiv Turmstrasse",
+     "joinphrase": "",
+     "artist": {
+      "id": "68205877-7c7b-45c7-adb6-2edb9b380e2f",
+      "name": "Kollektiv Turmstrasse"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "346e35d0-8df3-479c-b662-4f45f92321f1",
+    "title": "Sry I’m Late EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2015-05-18"
+   }
+  },
+  {
+   "id": "b35c3cff-60a2-4f5b-ad13-f750daf7270a",
+   "title": "Picture: Lehar",
+   "status": "Official",
+   "date": "2017-10-13",
+   "country": "XE",
+   "artist-credit": [
+    {
+     "name": "Lehar",
+     "joinphrase": "",
+     "artist": {
+      "id": "f7557565-8b2f-402c-bf31-7db1a738d24a",
+      "name": "Lehar"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "2832638b-df34-412c-b618-ccb58a0ceb18",
+    "title": "Picture: Lehar",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2017-10-13"
+   }
+  },
+  {
+   "id": "b3cdac11-1dcc-4199-8eb0-f1b9eaffbfb8",
+   "title": "Four to the Floor 15",
+   "status": "Official",
+   "date": "2019-09-13",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "36f4fd44-6260-42b2-b963-6b6d006bff09",
+    "title": "Four to the Floor 15",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2019-09-13"
+   }
+  },
+  {
+   "id": "b3d6d9da-f486-4c11-a28e-da2bf14b20b7",
+   "title": "Britannia",
+   "status": null,
+   "date": "2018-04-20",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Undercatt",
+     "joinphrase": "",
+     "artist": {
+      "id": "d549710c-07ff-4bc4-a52c-dab69afece11",
+      "name": "Undercatt"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "c2e33fde-5ca6-4c33-8964-3126a58d8831",
+    "title": "Britannia",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2018-04-20"
+   }
+  },
+  {
+   "id": "b4cc4917-b92c-4209-8bc0-16c38a7e4df4",
+   "title": "Page Blanche",
+   "status": "Official",
+   "date": "2019-04",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Johannes Brecht",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "ebf205a5-4cb6-450f-818e-834c1e0a881c",
+      "name": "Johannes Brecht"
+     }
+    },
+    {
+     "name": "Christian Prommer",
+     "joinphrase": "",
+     "artist": {
+      "id": "acd30a82-1f69-45bc-8641-590aef1bdcc4",
+      "name": "Christian Prommer"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "29788b80-1802-4694-9673-29909e120cf6",
+    "title": "Page Blanche",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2019-01-25"
+   }
+  },
+  {
+   "id": "b93b124b-766f-40c3-a1c2-6fb2496158e2",
+   "title": "Mannequin EP",
+   "status": "Official",
+   "date": "2022-03-04",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Far&High",
+     "joinphrase": "",
+     "artist": {
+      "id": "7a7a413a-683e-40f0-b05d-eb0c60f8d35a",
+      "name": "Far&High"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "403c2f9f-d4f9-40ca-8d48-0c679b292a63",
+    "title": "Mannequin EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2022-03-04"
+   }
+  },
+  {
+   "id": "bb9dbad6-36d4-43cb-93c3-2906b20dea4d",
+   "title": "Iris",
+   "status": "Official",
+   "date": "2023-06-30",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Mumbai Science",
+     "joinphrase": "",
+     "artist": {
+      "id": "97eb2d6d-3fed-4816-bc7a-3e20d2894e05",
+      "name": "Mumbai Science"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "061ca539-b531-4456-8c4d-b8ad34f139e6",
+    "title": "Iris",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2023-06-30"
+   }
+  },
+  {
+   "id": "c2045830-bad2-4a48-83bc-f500abcd7ebf",
+   "title": "Alpe Lusia",
+   "status": "Official",
+   "date": "2016-04-29",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Stimming",
+     "joinphrase": "",
+     "artist": {
+      "id": "738f5d0d-3704-44db-823f-8ddad2dc1508",
+      "name": "Stimming"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "5599b263-978f-4223-baa1-cce40ccccd51",
+    "title": "Alpe Lusia",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2016-04-29"
+   }
+  },
+  {
+   "id": "c2e43ee6-da8f-4cab-881c-0cf145198d5d",
+   "title": "Four to the Floor 05",
+   "status": "Official",
+   "date": "2015-07-03",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "8d4851b4-93fd-4b25-a24e-e2739a19e9cc",
+    "title": "Four to the Floor 05",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2015-07-03"
+   }
+  },
+  {
+   "id": "c4d18b75-a984-4055-991d-b334b3515f95",
+   "title": "Duologue",
+   "status": null,
+   "date": "2015-04-20",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Undercatt",
+     "joinphrase": ", ",
+     "artist": {
+      "id": "d549710c-07ff-4bc4-a52c-dab69afece11",
+      "name": "Undercatt"
+     }
+    },
+    {
+     "name": "Roberto Calzetta",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "e7f7306e-2938-497f-b4ed-91da05c13567",
+      "name": "Roberto Calzetta"
+     }
+    },
+    {
+     "name": "Twin Soul",
+     "joinphrase": "",
+     "artist": {
+      "id": "e2cb9b35-aaa9-4b79-8e8f-520d19f0cb98",
+      "name": "Twin Soul"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "62fb3754-28df-42a3-86d1-6bcebf4d5c58",
+    "title": "Duologue",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2015-04-20"
+   }
+  },
+  {
+   "id": "c4df43e0-0a2c-4f26-8f4e-33ba5c184728",
+   "title": "Selected Remixes 2009 - 2015",
+   "status": "Promotion",
+   "date": "2016",
+   "country": "XE",
+   "artist-credit": [
+    {
+     "name": "Solomun",
+     "joinphrase": "",
+     "artist": {
+      "id": "dff718ca-db66-4ce5-98b3-9585935b3dd1",
+      "name": "Solomun"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "0c4abb0c-a738-4c1c-be83-c37fd251a6dc",
+    "title": "Selected Remixes 2009 – 2015",
+    "primary-type": "Album",
+    "secondary-types": [
+     "Compilation",
+     "Remix"
+    ],
+    "first-release-date": "2016-07-01"
+   }
+  },
+  {
+   "id": "ca6318da-eed4-49f2-8fd8-b6188d3de10a",
+   "title": "Void",
+   "status": "Official",
+   "date": "2018-12-14",
+   "country": null,
+   "artist-credit": [
+    {
+     "name": "Anden",
+     "joinphrase": "",
+     "artist": {
+      "id": "781f2020-b0c8-4a9d-be0d-c21470abfbca",
+      "name": "Anden"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "2c14ae54-3bfb-4d23-a6bc-10298c3eef63",
+    "title": "Void",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2018-12-14"
+   }
+  },
+  {
+   "id": "cb441ec3-2f8c-4a71-ab95-037648004bb4",
+   "title": "Picture: Johannes Brecht",
+   "status": "Official",
+   "date": "2021-12-10",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Johannes Brecht",
+     "joinphrase": "",
+     "artist": {
+      "id": "ebf205a5-4cb6-450f-818e-834c1e0a881c",
+      "name": "Johannes Brecht"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "eb22a0f2-86af-4685-b236-d9377951ab50",
+    "title": "Picture: Johannes Brecht",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2021-12-10"
+   }
+  },
+  {
+   "id": "cb68ddb9-a36c-470b-98ab-bf349df24753",
+   "title": "The Feeling EP",
+   "status": "Official",
+   "date": "2023-07-14",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "DJ T.",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "8f2eb66e-7baf-4a04-95af-0a52f22d0257",
+      "name": "DJ T."
+     }
+    },
+    {
+     "name": "Emanuel Satie",
+     "joinphrase": "",
+     "artist": {
+      "id": "3cccffea-122e-499f-89bb-6069fab5d21f",
+      "name": "Emanuel Satie"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "dc1d9255-bb7e-4d65-a6a1-0c7f1843a9c0",
+    "title": "The Feeling EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2023-07-14"
+   }
+  },
+  {
+   "id": "cc864b52-1a1f-4dc0-8b78-1d79af643884",
+   "title": "1983",
+   "status": "Official",
+   "date": "2021-08-27",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Adana Twins",
+     "joinphrase": "",
+     "artist": {
+      "id": "833ac212-c786-4d62-99bb-7a164083b658",
+      "name": "Adana Twins"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "612cc5ce-a721-4fec-a597-733cfd286e3f",
+    "title": "1983",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2021-08-27"
+   }
+  },
+  {
+   "id": "d02f18f5-8d45-478f-aa46-2b812d3d5399",
+   "title": "Picture: Christian Nielsen",
+   "status": "Official",
+   "date": "2022-06-03",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Christian Nielsen",
+     "joinphrase": "",
+     "artist": {
+      "id": "19fe456e-79e3-43f9-b9da-4b23202a0121",
+      "name": "Christian Nielsen"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "6584dce9-14ca-438b-a856-618e0b9bc280",
+    "title": "Picture: Christian Nielsen",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2022-06-03"
+   }
+  },
+  {
+   "id": "d8403403-858a-4420-92a2-bb62ee351c06",
+   "title": "Upperground - EP",
+   "status": "Official",
+   "date": "2019-01-04",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Artbat",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "f812b317-6cd1-4083-9798-b6a4e5f97400",
+      "name": "ARTBAT"
+     }
+    },
+    {
+     "name": "Dino Lenny",
+     "joinphrase": "",
+     "artist": {
+      "id": "a3956413-ed78-4f3f-9a65-71ede69bcfa6",
+      "name": "Dino Lenny"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "fea057fb-25e7-4350-84d3-2b002dd25b8e",
+    "title": "Upperground",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2019-01-04"
+   }
+  },
+  {
+   "id": "d87643fc-90c7-45cf-8d43-c7d7c6a78aea",
+   "title": "Four to the Floor 10",
+   "status": "Official",
+   "date": "2017-09-01",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "f32caea2-0ca7-4466-a08b-3b1c6f2ce5d0",
+    "title": "Four to the Floor 10",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2017-09-01"
+   }
+  },
+  {
+   "id": "d8a8977a-86f6-4dbd-ac1a-833eaf45047a",
+   "title": "Easy EP",
+   "status": "Official",
+   "date": "2015-10-02",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Ost & Kjex",
+     "joinphrase": " feat. ",
+     "artist": {
+      "id": "f9889b21-b830-4018-8573-d19565c7801c",
+      "name": "Ost & Kjex"
+     }
+    },
+    {
+     "name": "Jens Carelius",
+     "joinphrase": "",
+     "artist": {
+      "id": "1984648f-f682-455f-944e-75cd579bb556",
+      "name": "Jens Carelius"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "a54b94cb-0870-44fd-8df3-eae1eeeccd04",
+    "title": "Easy EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2015-10-02"
+   }
+  },
+  {
+   "id": "d8d36c34-7e63-41b8-afab-6b5c73cecce5",
+   "title": "Customer Is King EP",
+   "status": "Official",
+   "date": "2018-07-13",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Solomun",
+     "joinphrase": "",
+     "artist": {
+      "id": "dff718ca-db66-4ce5-98b3-9585935b3dd1",
+      "name": "Solomun"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "5c0a0fa4-ff03-4816-9ec0-529ea6fe67cb",
+    "title": "Customer Is King EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2018-07-13"
+   }
+  },
+  {
+   "id": "e88249b3-78c9-474c-84fb-1aa1d9549436",
+   "title": "Only Man EP",
+   "status": "Official",
+   "date": "2023-04-06",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Airwolf Paradise",
+     "joinphrase": "",
+     "artist": {
+      "id": "7795ce82-3977-4ec8-b1f2-216fe6c5504c",
+      "name": "Airwolf Paradise"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "44256812-9028-4809-bf83-d680fde705a1",
+    "title": "Only Man EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2023-04-06"
+   }
+  },
+  {
+   "id": "e9aaf31c-a01a-4ee5-9cf2-5ac3e41c4290",
+   "title": "Interstellar Destiny",
+   "status": "Official",
+   "date": "2015",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Thyladomid",
+     "joinphrase": "",
+     "artist": {
+      "id": "8fbe16aa-b044-4738-a345-2ce07e94b0b7",
+      "name": "Thyladomid"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "06f91828-3061-43ee-b2ea-42408356e12f",
+    "title": "Interstellar Destiny",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2015"
+   }
+  },
+  {
+   "id": "eb4d0614-1265-4833-a487-a1b6cca6e5fb",
+   "title": "Cilantrophy EP",
+   "status": "Official",
+   "date": "2015-09-11",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "H.O.S.H.",
+     "joinphrase": "",
+     "artist": {
+      "id": "a95f3055-d32b-4bc2-a138-54c639d61976",
+      "name": "HOSH"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "f21f9841-71c0-4137-a777-43f4100f854a",
+    "title": "Cilantrophy EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2015-09-11"
+   }
+  },
+  {
+   "id": "ec6483d7-334f-4545-a85e-7d983343949a",
+   "title": "Four To The Floor 28",
+   "status": "Official",
+   "date": "2023-05-19",
+   "country": null,
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "edf65119-2838-4891-ac64-44de48e93bf3",
+    "title": "Four To The Floor 28",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2023-05-19"
+   }
+  },
+  {
+   "id": "ed612251-b410-46ae-826c-eb336cccd81a",
+   "title": "Four to the Floor 21",
+   "status": "Official",
+   "date": "2021-11-05",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "248a7ac2-de32-4285-b3b1-dd8e1b153963",
+    "title": "Four to the Floor 21",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2021-11-05"
+   }
+  },
+  {
+   "id": "ed6ba0cb-e31a-473d-9fad-a41ff4e54082",
+   "title": "Anti Loudness EP",
+   "status": "Official",
+   "date": "2020-10-30",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Toto Chiavetta",
+     "joinphrase": "",
+     "artist": {
+      "id": "806b9260-9d72-49be-ba24-d1e75c36a3ed",
+      "name": "Toto Chiavetta"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "99282e48-5098-4955-aa60-fe836831e2f5",
+    "title": "Anti Loudness EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2020-10-30"
+   }
+  },
+  {
+   "id": "f12c3a7e-7d63-4b0e-b32e-725d1a87b5b6",
+   "title": "Four to the Floor 17",
+   "status": "Official",
+   "date": "2020-02-21",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "43c5d1d5-1dbc-4f32-94d1-354e6a9cb365",
+    "title": "Four to the Floor 17",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2020-02-21"
+   }
+  },
+  {
+   "id": "f46c2c1d-639b-4608-b4e9-7fdd2ba82bb8",
+   "title": "Winter in America",
+   "status": "Official",
+   "date": "2020-12-11",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Johannes Brecht",
+     "joinphrase": "",
+     "artist": {
+      "id": "ebf205a5-4cb6-450f-818e-834c1e0a881c",
+      "name": "Johannes Brecht"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "4a19cbb0-1bfa-4893-ac0a-1038831e0dc9",
+    "title": "Winter in America",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2020-12-11"
+   }
+  },
+  {
+   "id": "f55ecb76-b0e2-43ef-967f-9fe965f8d702",
+   "title": "Diytalism EP",
+   "status": "Official",
+   "date": "2022-03-25",
+   "country": "FR",
+   "artist-credit": [
+    {
+     "name": "Digitalism",
+     "joinphrase": "",
+     "artist": {
+      "id": "7b52603c-a84c-4a76-8dc8-899bb4dd9fa7",
+      "name": "Digitalism"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "85738c30-5cbe-4e91-8238-b0c77dd46704",
+    "title": "Diytalism EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2022-03-25"
+   }
+  },
+  {
+   "id": "f873e136-c81f-4d36-972e-1b9c9086a51c",
+   "title": "Four to the Floor 19",
+   "status": "Official",
+   "date": "2021-06-25",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "df4a98b9-054d-4ae0-8038-db9f28561ba4",
+    "title": "Four to the Floor 19",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2021-06-25"
+   }
+  },
+  {
+   "id": "fb0b9c4d-0c42-40fc-ab8b-bf6afe3837fe",
+   "title": "Elementum EP",
+   "status": "Official",
+   "date": "2018-05-11",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Magdalena",
+     "joinphrase": "",
+     "artist": {
+      "id": "8d1a44f4-8abc-4046-81bd-ac15fc1bb991",
+      "name": "Magdalena"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "6991d00c-44d8-482d-abe6-b4f705688d31",
+    "title": "Elementum EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2018-05-11"
+   }
+  },
+  {
+   "id": "ffda20a1-2a1d-42a6-86c5-28c9f44972ed",
+   "title": "Planet 9 EP",
+   "status": "Official",
+   "date": "2018-11-09",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Adam Port",
+     "joinphrase": "",
+     "artist": {
+      "id": "870549f3-6266-496f-a019-5762aadb713c",
+      "name": "Adam Port"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "230a7a0a-ff3f-44eb-bf30-694563cbed28",
+    "title": "Planet 9 EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2018-10-19"
+   }
+  },
+  {
+   "id": "ffedae14-63ab-4e3f-8111-9a1e44f9223f",
+   "title": "Stekker EP",
+   "status": "Official",
+   "date": "2015-10-16",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Stimming",
+     "joinphrase": ", ",
+     "artist": {
+      "id": "738f5d0d-3704-44db-823f-8ddad2dc1508",
+      "name": "Stimming"
+     }
+    },
+    {
+     "name": "Johannes Brecht",
+     "joinphrase": "",
+     "artist": {
+      "id": "ebf205a5-4cb6-450f-818e-834c1e0a881c",
+      "name": "Johannes Brecht"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "5138a81f-20ce-4378-8217-56daf53e3fe1",
+    "title": "Stekker EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2015-10-16"
+   }
+  }
+ ]
+}

@@ -273,8 +273,10 @@ seguidos:
   - {id: jamie-jones, nome: Jamie Jones, assunto: musica, fontes: [{tipo: deezer, artista_id: 15419}]}
 
   # --- Selos (lançamentos em Música, eventos em Shows) -------------------------------------
-  - {id: innervisions, nome: Innervisions, assunto: musica, paises: ["*"]}
-  - {id: diynamic, nome: Diynamic, assunto: musica, paises: [NL, BR]}
+  # `selo_mbid`: id do selo no MusicBrainz (passo 2.7b).
+  - {id: innervisions, nome: Innervisions, assunto: musica, paises: ["*"], fontes: [{tipo: musicbrainz, selo_mbid: 2185e2e7-55d9-4778-94d7-e303383a10f9}]}
+  - {id: diynamic, nome: Diynamic, assunto: musica, paises: [NL, BR], fontes: [{tipo: musicbrainz, selo_mbid: 44c2df2a-1fd6-42a0-a4f4-1b0897509866}]}
+  - {id: slacker-85, nome: Slacker 85, assunto: musica, fontes: [{tipo: musicbrainz, selo_mbid: f92bf0f7-551f-41b4-9d5e-9a956671c44e}]}  # selo do Seth Troxler; MusicBrainz com poucos lançamentos (8 de 64 da Deezer em 12/11)
 
   # --- Festivais e festas (Shows) ----------------------------------------------------------
   - {id: awakenings, nome: Awakenings, assunto: shows}

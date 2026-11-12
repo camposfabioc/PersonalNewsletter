@@ -1,0 +1,224 @@
+{
+ "release-offset": 0,
+ "release-count": 8,
+ "releases": [
+  {
+   "id": "192b16b6-02e9-47ab-9e74-7925c9f91261",
+   "title": "The Operator EP",
+   "status": "Official",
+   "date": "2023-09-22",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Danny Daze",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "734968e2-c3eb-4d98-a16e-3fc8f652942a",
+      "name": "Danny Daze"
+     }
+    },
+    {
+     "name": "D33",
+     "joinphrase": "",
+     "artist": {
+      "id": "cc5907b2-e91d-4940-a3ff-4ee3d8dff510",
+      "name": "D33"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "d49ccd1f-d034-4b50-ba7f-cb2ef765cdaa",
+    "title": "The Operator EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2023-09-22"
+   }
+  },
+  {
+   "id": "213ad76c-0b78-4ca3-a0b6-b9af040aa948",
+   "title": "Coco Loco",
+   "status": "Official",
+   "date": "2026-09-02",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Bautista",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "191a33c4-42ad-46c7-9c1e-7a3ebd8f2ef0",
+      "name": "Bautista"
+     }
+    },
+    {
+     "name": "Gama",
+     "joinphrase": "",
+     "artist": {
+      "id": "9cf10323-458a-4089-b859-b25e960be284",
+      "name": "Gama"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "b2888ef8-5b78-44c0-8722-64edaa6d25a9",
+    "title": "Coco Loco",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2026-09-02"
+   }
+  },
+  {
+   "id": "38cddad7-9179-4197-85be-e6e238dc17c2",
+   "title": "Funky Bassline",
+   "status": "Official",
+   "date": "2026-03-20",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Marc Houle",
+     "joinphrase": "",
+     "artist": {
+      "id": "f4ec402a-fb08-4c49-953a-911b5985077d",
+      "name": "Marc Houle"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "5ce0e3ee-f759-474e-99fd-913f31e0c621",
+    "title": "Funky Bassline",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2026-03-20"
+   }
+  },
+  {
+   "id": "55fe7f30-d22e-461a-8d20-39c97d35330f",
+   "title": "Bring It Back",
+   "status": "Official",
+   "date": "2024-10-02",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Ewan McVicar",
+     "joinphrase": "",
+     "artist": {
+      "id": "e5173653-a587-4cb4-8f74-f9e3c403586f",
+      "name": "Ewan McVicar"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "aaf38b01-a10c-4fa9-ac30-2a5470122ee2",
+    "title": "Bring It Back",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2024-10-02"
+   }
+  },
+  {
+   "id": "874411ea-82d0-4b2e-bd2f-980f849347a5",
+   "title": "Breakfastless Behavior",
+   "status": "Official",
+   "date": "2026-07-01",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Groovy Loff",
+     "joinphrase": "",
+     "artist": {
+      "id": "c0b7e8b4-02c2-4c94-aec1-634d4fb2f0b1",
+      "name": "Groovy Loff"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "bcedc5a7-2bcd-47bc-8b0f-40db8f8e9aae",
+    "title": "Breakfastless Behavior",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2026-07-01"
+   }
+  },
+  {
+   "id": "93ea5f6c-745c-42c8-9c34-4aaaf192270f",
+   "title": "TB‐203",
+   "status": "Official",
+   "date": "2026-10-02",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "TB‐203",
+     "joinphrase": "",
+     "artist": {
+      "id": "a0e4da7b-7e3d-41f7-bae8-d5388f8cb97b",
+      "name": "TB‐203"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "d7ef40b8-5ef3-40e0-91c0-b4805a60b03d",
+    "title": "TB‐203",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2026-10-02"
+   }
+  },
+  {
+   "id": "ac228ba4-692c-4f11-9ba3-dbea92d9db7c",
+   "title": "Funky Bassline (Beltran Remix)",
+   "status": "Official",
+   "date": "2026-03-20",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Marc Houle",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "f4ec402a-fb08-4c49-953a-911b5985077d",
+      "name": "Marc Houle"
+     }
+    },
+    {
+     "name": "Beltran",
+     "joinphrase": "",
+     "artist": {
+      "id": "355be781-1147-41d9-8ac7-5690ea1578c3",
+      "name": "Beltran"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "47c06548-2bcc-400e-ad0c-5ec4bdd46aeb",
+    "title": "Funky Bassline (Beltran Remix)",
+    "primary-type": "Single",
+    "secondary-types": [
+     "Remix"
+    ],
+    "first-release-date": "2026-03-20"
+   }
+  },
+  {
+   "id": "f0988220-0d97-40d2-9ef7-045af8004302",
+   "title": "Light Months Will Fly Over Us – Deluxe Version",
+   "status": "Official",
+   "date": "2026-04-26",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Addy Weitzman",
+     "joinphrase": "",
+     "artist": {
+      "id": "ffc37898-bed1-4049-aee2-bfb601edafb1",
+      "name": "Addy Weitzman"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "b3d05567-2466-4915-9504-e29afebb095f",
+    "title": "Light Months Will Fly Over Us – Deluxe Version",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2026-04-26"
+   }
+  }
+ ]
+}

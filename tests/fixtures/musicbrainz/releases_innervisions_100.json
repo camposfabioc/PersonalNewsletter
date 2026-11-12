@@ -1,0 +1,2053 @@
+{
+ "release-offset": 100,
+ "release-count": 176,
+ "releases": [
+  {
+   "id": "01a372c1-ebe0-44bd-ad4d-27e492122518",
+   "title": "Dream House",
+   "status": "Official",
+   "date": "2018-06-01",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Âme",
+     "joinphrase": "",
+     "artist": {
+      "id": "3bbdd45f-5654-47f3-b6c0-d806752b9fcf",
+      "name": "Âme"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "8a3a5936-37d5-476b-8c02-4ca8aa270a23",
+    "title": "Dream House",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2018-06-01"
+   }
+  },
+  {
+   "id": "072e423f-89dc-49e9-ac9f-221fc921fa15",
+   "title": "Asa",
+   "status": "Official",
+   "date": "2024-07-12",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Âme",
+     "joinphrase": "",
+     "artist": {
+      "id": "3bbdd45f-5654-47f3-b6c0-d806752b9fcf",
+      "name": "Âme"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "1f4fb4f0-cc94-426e-83cf-1a1aac57b4f0",
+    "title": "Asa",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2024-07-12"
+   }
+  },
+  {
+   "id": "0dc2faf5-5862-49d1-9152-4ada01ddc37e",
+   "title": "Together EP",
+   "status": "Official",
+   "date": "2020-03-20",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Henrik Schwarz",
+     "joinphrase": "",
+     "artist": {
+      "id": "e8a5a0c1-d076-47f4-b468-2b1ad9c1b71b",
+      "name": "Henrik Schwarz"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "d7a56b03-267e-4026-90f8-d20f08ad478a",
+    "title": "Together EP",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2020-03-20"
+   }
+  },
+  {
+   "id": "0dfdcfa0-7653-4893-ab6a-b1c25954633b",
+   "title": "Harmonia",
+   "status": "Official",
+   "date": "2025-04-25",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Trikk",
+     "joinphrase": "",
+     "artist": {
+      "id": "e54ff6a7-88f3-41c7-b2d3-0247ddf4a283",
+      "name": "Trikk"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "d22337a0-2e50-474a-a0e1-6f9df0da88a9",
+    "title": "Harmonia",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2025-04-25"
+   }
+  },
+  {
+   "id": "143d3773-22e5-471c-aaa6-f27ae908513e",
+   "title": "Feelin'",
+   "status": "Official",
+   "date": "2022-11-11",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Ivory",
+     "joinphrase": "",
+     "artist": {
+      "id": "36b2be26-2785-42e0-a8d4-08ab9e1ef150",
+      "name": "Ivory"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "672928e6-66eb-4324-825b-89162cf9bbc4",
+    "title": "Feelin'",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2022-11-11"
+   }
+  },
+  {
+   "id": "1975baf1-eece-4531-a720-04642a79faad",
+   "title": "Secret Weapons, Part 13",
+   "status": "Official",
+   "date": "2021-11-05",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "255f6697-9fec-448c-9785-c496261c272c",
+    "title": "Secret Weapons, Part 13",
+    "primary-type": "EP",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2021-11-05"
+   }
+  },
+  {
+   "id": "1e892b45-4283-46b0-8658-dd769c2fa918",
+   "title": "Kuar Remix EP",
+   "status": null,
+   "date": "2020-01-20",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Emmanuel Jal",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "0ca5108c-fd3b-4de7-93a0-da7666a39c3e",
+      "name": "Emmanuel Jal"
+     }
+    },
+    {
+     "name": "Henrik Schwarz",
+     "joinphrase": "",
+     "artist": {
+      "id": "e8a5a0c1-d076-47f4-b468-2b1ad9c1b71b",
+      "name": "Henrik Schwarz"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "48098321-591c-4053-b403-d68a9279643c",
+    "title": "Kuar Remix EP",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2020-01-20"
+   }
+  },
+  {
+   "id": "254808e1-8c34-4138-84af-a20135728179",
+   "title": "Dream House Remixes, Part II",
+   "status": "Official",
+   "date": "2019-08-09",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Âme",
+     "joinphrase": "",
+     "artist": {
+      "id": "3bbdd45f-5654-47f3-b6c0-d806752b9fcf",
+      "name": "Âme"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "da42c204-58ac-4ca2-8586-22efe9f76ad0",
+    "title": "Dream House Remixes, Part II",
+    "primary-type": "EP",
+    "secondary-types": [
+     "Remix"
+    ],
+    "first-release-date": "2019-08-09"
+   }
+  },
+  {
+   "id": "26ed497e-27ab-486d-946c-35b2772c10f3",
+   "title": "The Line",
+   "status": "Official",
+   "date": "2018-05-02",
+   "country": null,
+   "artist-credit": [
+    {
+     "name": "Âme",
+     "joinphrase": " feat. ",
+     "artist": {
+      "id": "3bbdd45f-5654-47f3-b6c0-d806752b9fcf",
+      "name": "Âme"
+     }
+    },
+    {
+     "name": "Matthew Herbert",
+     "joinphrase": "",
+     "artist": {
+      "id": "20587005-7a2a-4b96-8f34-bc643bc4b60a",
+      "name": "Matthew Herbert"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "ad66acd2-f304-4abe-8950-2a4aa78992ab",
+    "title": "The Line",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2018-05-02"
+   }
+  },
+  {
+   "id": "2961f906-6d87-4813-83f0-bc9abb4e87b9",
+   "title": "Secret Weapons, Part 17",
+   "status": "Official",
+   "date": "2026-01-23",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "a513d1f2-8772-4d4a-b98a-ee325115064e",
+    "title": "Secret Weapons, Part 17",
+    "primary-type": "Album",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2026-01-20"
+   }
+  },
+  {
+   "id": "2b9bee69-8bc0-4b48-a6d0-812c87dc46b8",
+   "title": "Raiva",
+   "status": "Official",
+   "date": "2025-03-14",
+   "country": null,
+   "artist-credit": [
+    {
+     "name": "Trikk",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "e54ff6a7-88f3-41c7-b2d3-0247ddf4a283",
+      "name": "Trikk"
+     }
+    },
+    {
+     "name": "MEUTE",
+     "joinphrase": "",
+     "artist": {
+      "id": "51692530-fb26-4626-9ca1-703aac6f2bc4",
+      "name": "MEUTE"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "e26d6723-ebbf-4f9e-ac0f-b42e76f35b38",
+    "title": "Raiva",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2025-03-14"
+   }
+  },
+  {
+   "id": "2ff1faa9-a141-410a-8ae2-5c8c88704f59",
+   "title": "Rewarped",
+   "status": "Official",
+   "date": "2023-06-02",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Skatman",
+     "joinphrase": "",
+     "artist": {
+      "id": "ef1db926-689c-4ce2-ba36-f4bbfd34ef4c",
+      "name": "Skatman"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "510d6382-cdad-43e2-b938-8113f89c6bb0",
+    "title": "Rewarped",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2023-06-02"
+   }
+  },
+  {
+   "id": "344d911b-69e7-42d9-8323-67cb5a6ff4c0",
+   "title": "Prana EP",
+   "status": "Official",
+   "date": "2020-05-08",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Aera",
+     "joinphrase": "",
+     "artist": {
+      "id": "54fb9ec8-486f-41c2-9142-513afdf2c607",
+      "name": "Aera"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "716a81a5-1a3a-4a76-879a-899ec725e578",
+    "title": "Prana EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2020-05-08"
+   }
+  },
+  {
+   "id": "3c24daef-1342-4696-82d4-b8a2fb55ce97",
+   "title": "Harmonia",
+   "status": "Official",
+   "date": "2025-04-25",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Trikk",
+     "joinphrase": "",
+     "artist": {
+      "id": "e54ff6a7-88f3-41c7-b2d3-0247ddf4a283",
+      "name": "Trikk"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "d22337a0-2e50-474a-a0e1-6f9df0da88a9",
+    "title": "Harmonia",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2025-04-25"
+   }
+  },
+  {
+   "id": "3e282820-7993-45c0-9115-285c660406a3",
+   "title": "Dream House",
+   "status": "Official",
+   "date": "2018-06-01",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Âme",
+     "joinphrase": "",
+     "artist": {
+      "id": "3bbdd45f-5654-47f3-b6c0-d806752b9fcf",
+      "name": "Âme"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "8a3a5936-37d5-476b-8c02-4ca8aa270a23",
+    "title": "Dream House",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2018-06-01"
+   }
+  },
+  {
+   "id": "4731ba08-2179-4423-960c-2a181b095f9a",
+   "title": "Secret Weapons Part 13",
+   "status": null,
+   "date": "2022",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "255f6697-9fec-448c-9785-c496261c272c",
+    "title": "Secret Weapons, Part 13",
+    "primary-type": "EP",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2021-11-05"
+   }
+  },
+  {
+   "id": "478f669c-7ed8-49d1-9a61-3aa5f1528e11",
+   "title": "Asa",
+   "status": "Official",
+   "date": "2024-07-12",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Âme",
+     "joinphrase": "",
+     "artist": {
+      "id": "3bbdd45f-5654-47f3-b6c0-d806752b9fcf",
+      "name": "Âme"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "1f4fb4f0-cc94-426e-83cf-1a1aac57b4f0",
+    "title": "Asa",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2024-07-12"
+   }
+  },
+  {
+   "id": "48bb35ed-6365-4f9f-adf8-532700a1a56e",
+   "title": "Harmonia",
+   "status": "Official",
+   "date": "2025-04-25",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Trikk",
+     "joinphrase": "",
+     "artist": {
+      "id": "e54ff6a7-88f3-41c7-b2d3-0247ddf4a283",
+      "name": "Trikk"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "d22337a0-2e50-474a-a0e1-6f9df0da88a9",
+    "title": "Harmonia",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2025-04-25"
+   }
+  },
+  {
+   "id": "49c7385f-9ecb-4148-9c17-e81705b2c2e5",
+   "title": "WORK/OUT",
+   "status": null,
+   "date": "2026-02-27",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Tri/xon",
+     "joinphrase": "",
+     "artist": {
+      "id": "53132bad-b48a-426c-8cdd-da51e8cdff3f",
+      "name": "Tri/xon"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "6cb16050-379e-4d85-ad1d-ca6cdf2e4635",
+    "title": "WORK/OUT",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2026-02-27"
+   }
+  },
+  {
+   "id": "4de01d04-4d76-4cab-a74d-c99187274008",
+   "title": "Secret Weapons, Part 17",
+   "status": "Official",
+   "date": "2026-01-20",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "a513d1f2-8772-4d4a-b98a-ee325115064e",
+    "title": "Secret Weapons, Part 17",
+    "primary-type": "Album",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2026-01-20"
+   }
+  },
+  {
+   "id": "51e75d5a-3bad-4d9a-9143-2a67132d67d9",
+   "title": "Pha Na Pha",
+   "status": "Official",
+   "date": "2025-11-21",
+   "country": null,
+   "artist-credit": [
+    {
+     "name": "Âme",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "3bbdd45f-5654-47f3-b6c0-d806752b9fcf",
+      "name": "Âme"
+     }
+    },
+    {
+     "name": "Busiswa",
+     "joinphrase": "",
+     "artist": {
+      "id": "07b800a1-cd69-4e16-a7f7-02064ecd396b",
+      "name": "Busiswa"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "7ca1ee14-a3a8-4ba7-9b84-6a37c41cd7dc",
+    "title": "Pha Na Pha",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2025-11-21"
+   }
+  },
+  {
+   "id": "53e54fc8-18f3-42d3-8cab-0b63cb4a38f0",
+   "title": "Versions",
+   "status": "Official",
+   "date": "2022-09-16",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Aera",
+     "joinphrase": "",
+     "artist": {
+      "id": "54fb9ec8-486f-41c2-9142-513afdf2c607",
+      "name": "Aera"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "251c913a-ecf5-468a-9f02-0a1386d22664",
+    "title": "Versions",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2022-09-16"
+   }
+  },
+  {
+   "id": "67e17ff4-d4b6-4d3f-818c-d0f53d65bdc8",
+   "title": "Secret Weapons, Part 11",
+   "status": "Official",
+   "date": "2019-01-18",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "5a25dd6a-09e4-4cdd-acaa-a87eefdaad26",
+    "title": "Secret Weapons, Part 11",
+    "primary-type": "Album",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2019-01-18"
+   }
+  },
+  {
+   "id": "69fb122d-1e50-4708-b1fd-20f766d487cc",
+   "title": "Whisper to Me",
+   "status": "Official",
+   "date": "2026-07-24",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Jimi Jules",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "90b935ec-7ea3-48d9-969d-fc7797487946",
+      "name": "Jimi Jules"
+     }
+    },
+    {
+     "name": "Modern Tales",
+     "joinphrase": "",
+     "artist": {
+      "id": "f208ef2f-574b-4cb6-88fc-4f057c02942b",
+      "name": "Modern Tales"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "96d2efcd-4233-4ce0-9a77-1d4d253b690e",
+    "title": "Whisper to Me",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2026-07-24"
+   }
+  },
+  {
+   "id": "6b18a989-d984-4f33-90f8-dd71db9411b5",
+   "title": "Secret Weapons, Part 12",
+   "status": "Official",
+   "date": "2020-02-07",
+   "country": "AL",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "574ed209-d564-4ced-a918-42d7ac69479c",
+    "title": "Secret Weapons, Part 12",
+    "primary-type": "Album",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2020-02-07"
+   }
+  },
+  {
+   "id": "6d00e780-1a20-4bc3-a2b4-13c4d532a94a",
+   "title": "+",
+   "status": "Official",
+   "date": "2022-03-25",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Jimi Jules",
+     "joinphrase": "",
+     "artist": {
+      "id": "90b935ec-7ea3-48d9-969d-fc7797487946",
+      "name": "Jimi Jules"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "42b608c1-2603-44ea-9940-c61c02a7e458",
+    "title": "+",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2021-11-26"
+   }
+  },
+  {
+   "id": "6dd2f1e4-0014-4c65-858f-7d5cd921ecc2",
+   "title": "Secret Weapons Part 15",
+   "status": "Official",
+   "date": "2023-06-16",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "5bec1f38-3438-4717-8ee3-24aec6fa946a",
+    "title": "Secret Weapons, Part 15",
+    "primary-type": "Album",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2023-03-24"
+   }
+  },
+  {
+   "id": "70524908-c938-45f3-9878-81a92d34d588",
+   "title": "Night Versions EP",
+   "status": "Official",
+   "date": "2021-02-19",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Echonomist",
+     "joinphrase": "",
+     "artist": {
+      "id": "0dfa46cc-eaff-4621-95d0-c5f2102844c7",
+      "name": "Echonomist"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "ada33adc-288e-48e1-8927-d55c351876e4",
+    "title": "Night Versions EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2021-02-19"
+   }
+  },
+  {
+   "id": "715becef-9e14-4d03-b949-49b04140d932",
+   "title": "Shadow of Love",
+   "status": "Official",
+   "date": "2024-10-04",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Âme",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "3bbdd45f-5654-47f3-b6c0-d806752b9fcf",
+      "name": "Âme"
+     }
+    },
+    {
+     "name": "Curses",
+     "joinphrase": "",
+     "artist": {
+      "id": "3701bcce-0fec-4c9b-9473-f8024d43cdd4",
+      "name": "Curses"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "9c155c5b-bd07-4fd8-b78f-5f28bd7025e9",
+    "title": "Shadow of Love",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2024-10-04"
+   }
+  },
+  {
+   "id": "718c1bad-0851-4af4-9aec-859522612bee",
+   "title": "+",
+   "status": "Official",
+   "date": "2022-03-25",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Jimi Jules",
+     "joinphrase": "",
+     "artist": {
+      "id": "90b935ec-7ea3-48d9-969d-fc7797487946",
+      "name": "Jimi Jules"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "42b608c1-2603-44ea-9940-c61c02a7e458",
+    "title": "+",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2021-11-26"
+   }
+  },
+  {
+   "id": "72549760-4d21-4315-9b04-ada399bebc5f",
+   "title": "Love Is the Dance",
+   "status": "Official",
+   "date": "2026-11-06",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Âme",
+     "joinphrase": "",
+     "artist": {
+      "id": "3bbdd45f-5654-47f3-b6c0-d806752b9fcf",
+      "name": "Âme"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "18d23d69-3a3c-4b49-a77d-72d52cc23436",
+    "title": "Love Is the Dance",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2026-11-06"
+   }
+  },
+  {
+   "id": "72bc6f5c-4b4e-4c12-9bea-dd140e038c80",
+   "title": "Shadow of Love (Echonomist remix)",
+   "status": null,
+   "date": "2025-03-28",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Âme",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "3bbdd45f-5654-47f3-b6c0-d806752b9fcf",
+      "name": "Âme"
+     }
+    },
+    {
+     "name": "Curses",
+     "joinphrase": "",
+     "artist": {
+      "id": "3701bcce-0fec-4c9b-9473-f8024d43cdd4",
+      "name": "Curses"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "9c155c5b-bd07-4fd8-b78f-5f28bd7025e9",
+    "title": "Shadow of Love",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2024-10-04"
+   }
+  },
+  {
+   "id": "772d4158-c72d-4a14-b941-f9ecd9794ec6",
+   "title": "Tell Me",
+   "status": "Official",
+   "date": "2023-08-18",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Nandu",
+     "joinphrase": "",
+     "artist": {
+      "id": "1d58af9e-923c-4345-aac9-32f301996ca7",
+      "name": "Nandu"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "e1aad024-4be2-4063-96a6-0af9d0c3a3f1",
+    "title": "Tell Me",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2023-08-18"
+   }
+  },
+  {
+   "id": "79bc1da0-70c3-44b0-a611-119f75fb77eb",
+   "title": "Shadow of Love",
+   "status": "Official",
+   "date": "2024-10-04",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Âme",
+     "joinphrase": ", ",
+     "artist": {
+      "id": "3bbdd45f-5654-47f3-b6c0-d806752b9fcf",
+      "name": "Âme"
+     }
+    },
+    {
+     "name": "Curses",
+     "joinphrase": "",
+     "artist": {
+      "id": "3701bcce-0fec-4c9b-9473-f8024d43cdd4",
+      "name": "Curses"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "9c155c5b-bd07-4fd8-b78f-5f28bd7025e9",
+    "title": "Shadow of Love",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2024-10-04"
+   }
+  },
+  {
+   "id": "7af76f4a-4c16-40ae-b17a-0f02aeab4695",
+   "title": "Versions",
+   "status": "Official",
+   "date": "2022-09-16",
+   "country": "AF",
+   "artist-credit": [
+    {
+     "name": "Aera",
+     "joinphrase": "",
+     "artist": {
+      "id": "54fb9ec8-486f-41c2-9142-513afdf2c607",
+      "name": "Aera"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "251c913a-ecf5-468a-9f02-0a1386d22664",
+    "title": "Versions",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2022-09-16"
+   }
+  },
+  {
+   "id": "7af7b76e-e237-4e29-9c1a-d52d10e5fb85",
+   "title": "Secret Weapons Part 18",
+   "status": "Official",
+   "date": "2026-05-22",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "d8b94a44-95d8-4865-a600-9467838e41ec",
+    "title": "Secret Weapons Part 18",
+    "primary-type": "Album",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2026-05-22"
+   }
+  },
+  {
+   "id": "7b43c3f5-ddfb-435d-9de8-3defa26d614b",
+   "title": "They Will EP",
+   "status": "Official",
+   "date": "2019-05-31",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Rampa",
+     "joinphrase": "",
+     "artist": {
+      "id": "8a0a4b30-a611-42a9-8716-f530f99cb869",
+      "name": "Rampa"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "f8317a62-17a8-4f00-b3b4-166dd3ac418a",
+    "title": "They Will EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2019-05-31"
+   }
+  },
+  {
+   "id": "7ed357c5-de24-46fd-ad20-42c1ce832ca0",
+   "title": "My City's On Fire (Notre Dame Remix)",
+   "status": "Official",
+   "date": "2022-11-04",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Jimi Jules",
+     "joinphrase": "",
+     "artist": {
+      "id": "90b935ec-7ea3-48d9-969d-fc7797487946",
+      "name": "Jimi Jules"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "e222c574-e93f-4a4b-a859-cf1f9d750490",
+    "title": "My City's On Fire (Notre Dame Remix)",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2022-11-04"
+   }
+  },
+  {
+   "id": "7f11c809-0af4-445a-9627-d10e2fe946a2",
+   "title": "Secret Weapons, Part 10",
+   "status": "Official",
+   "date": "2018-03-16",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "5ca20009-9b7b-45b3-b15c-5abafe449d49",
+    "title": "Secret Weapons, Part 10",
+    "primary-type": "Album",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2018-03-16"
+   }
+  },
+  {
+   "id": "847e7c0e-bbd0-4025-a79a-f12a9e11b61e",
+   "title": "Broad Horizons",
+   "status": "Official",
+   "date": "2018-01-19",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Marcus Worgull",
+     "joinphrase": "",
+     "artist": {
+      "id": "5a2cda42-e4c1-4bff-824b-bd1b0a2fb6cf",
+      "name": "Marcus Worgull"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "0e5fb182-ab3d-45a6-8f64-2aff36fd444d",
+    "title": "Broad Horizons",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2018-01-19"
+   }
+  },
+  {
+   "id": "8db8bff4-e0ef-4da3-bc94-56ca234875f6",
+   "title": "Secret Weapons, Part 17",
+   "status": "Official",
+   "date": "2026-01-23",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "a513d1f2-8772-4d4a-b98a-ee325115064e",
+    "title": "Secret Weapons, Part 17",
+    "primary-type": "Album",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2026-01-20"
+   }
+  },
+  {
+   "id": "93615722-71de-4619-ae9e-0eeebe87fb8d",
+   "title": "Looking For You",
+   "status": "Official",
+   "date": "2026-10-23",
+   "country": null,
+   "artist-credit": [
+    {
+     "name": "Jimi Jules",
+     "joinphrase": ", ",
+     "artist": {
+      "id": "90b935ec-7ea3-48d9-969d-fc7797487946",
+      "name": "Jimi Jules"
+     }
+    },
+    {
+     "name": "Tri/xon",
+     "joinphrase": ", ",
+     "artist": {
+      "id": "53132bad-b48a-426c-8cdd-da51e8cdff3f",
+      "name": "Tri/xon"
+     }
+    },
+    {
+     "name": "Dixon",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "f912d0c6-52c6-4b0b-8aaa-975a9afdfee3",
+      "name": "Dixon"
+     }
+    },
+    {
+     "name": "Trikk",
+     "joinphrase": "",
+     "artist": {
+      "id": "e54ff6a7-88f3-41c7-b2d3-0247ddf4a283",
+      "name": "Trikk"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "6b4fd336-e8ea-476f-bc3c-0b672327fd2f",
+    "title": "Looking For You",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2026-10-23"
+   }
+  },
+  {
+   "id": "95521f81-7740-46b4-a315-4bc800297ff5",
+   "title": "Raiva",
+   "status": "Official",
+   "date": "2025-03-14",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Trikk",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "e54ff6a7-88f3-41c7-b2d3-0247ddf4a283",
+      "name": "Trikk"
+     }
+    },
+    {
+     "name": "MEUTE",
+     "joinphrase": "",
+     "artist": {
+      "id": "51692530-fb26-4626-9ca1-703aac6f2bc4",
+      "name": "MEUTE"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "8fc55d78-4d65-4e84-ae99-3711438cd646",
+    "title": "Raiva",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2025-03-14"
+   }
+  },
+  {
+   "id": "9af1a917-2cd5-4c0b-ad1f-bc8f1ada826f",
+   "title": "Sassy",
+   "status": "Official",
+   "date": "2026-05-22",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Samantha Loveridge",
+     "joinphrase": "",
+     "artist": {
+      "id": "bf13e71a-cbf2-40a1-92fa-0e114f95788a",
+      "name": "Samantha Loveridge"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "488c1d25-f2bf-492b-a7ab-da92fbbecc14",
+    "title": "Sassy",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2026-05-22"
+   }
+  },
+  {
+   "id": "9df17849-32ff-47a7-a626-f9700e0e7c79",
+   "title": "Whisper To Me",
+   "status": "Official",
+   "date": "2026-07-24",
+   "country": null,
+   "artist-credit": [
+    {
+     "name": "Jimi Jules",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "90b935ec-7ea3-48d9-969d-fc7797487946",
+      "name": "Jimi Jules"
+     }
+    },
+    {
+     "name": "Modern Tales",
+     "joinphrase": "",
+     "artist": {
+      "id": "f208ef2f-574b-4cb6-88fc-4f057c02942b",
+      "name": "Modern Tales"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "4ec92008-1d66-4311-93d8-8d255f78eb26",
+    "title": "Whisper To Me",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2026-07-24"
+   }
+  },
+  {
+   "id": "9e25c11d-b91a-4ae9-a2b4-d9957935f84f",
+   "title": "Rej EP",
+   "status": "Official",
+   "date": "2020-08-07",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Âme",
+     "joinphrase": "",
+     "artist": {
+      "id": "3bbdd45f-5654-47f3-b6c0-d806752b9fcf",
+      "name": "Âme"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "8cd7f36a-6d41-3444-95bb-f53dec2e77a9",
+    "title": "Rej EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2005-09-26"
+   }
+  },
+  {
+   "id": "a018e6d5-4390-42da-913f-f9949865f128",
+   "title": "Don’t Waste My Time",
+   "status": "Official",
+   "date": "2025-07-11",
+   "country": null,
+   "artist-credit": [
+    {
+     "name": "Âme",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "3bbdd45f-5654-47f3-b6c0-d806752b9fcf",
+      "name": "Âme"
+     }
+    },
+    {
+     "name": "Trikk",
+     "joinphrase": " feat. ",
+     "artist": {
+      "id": "e54ff6a7-88f3-41c7-b2d3-0247ddf4a283",
+      "name": "Trikk"
+     }
+    },
+    {
+     "name": "Jens Kuross",
+     "joinphrase": "",
+     "artist": {
+      "id": "7ed712bf-df94-4764-9221-6c8b8ec5dcad",
+      "name": "Jens Kuross"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "1e200acd-57f5-4e89-9052-7f1e0cc72982",
+    "title": "Don’t Waste My Time",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2025-07-11"
+   }
+  },
+  {
+   "id": "a065eed4-ca5e-4754-b0e8-ed59edc054a0",
+   "title": "Silvio",
+   "status": "Official",
+   "date": "2024-10-25",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Mulya",
+     "joinphrase": "",
+     "artist": {
+      "id": "6b404e19-9483-4d60-af6f-b28aee10f683",
+      "name": "Mulya"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "d6939266-7775-4c49-8e2a-e1feab75e0a2",
+    "title": "Silvio",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2024-10-25"
+   }
+  },
+  {
+   "id": "a379e120-dda5-40ad-a8e6-863fb63889f6",
+   "title": "Mundo Ritual",
+   "status": "Official",
+   "date": "2017-10-13",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Trikk",
+     "joinphrase": "",
+     "artist": {
+      "id": "e54ff6a7-88f3-41c7-b2d3-0247ddf4a283",
+      "name": "Trikk"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "1e15e09f-05ab-4ce6-8cf1-1ce495c0d6c7",
+    "title": "Mundo Ritual",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2017-10-13"
+   }
+  },
+  {
+   "id": "a3c9bf65-cb66-486d-b764-26a162f0e37e",
+   "title": "Love Song",
+   "status": "Official",
+   "date": "2018-09-07",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Marcus Worgull",
+     "joinphrase": "",
+     "artist": {
+      "id": "5a2cda42-e4c1-4bff-824b-bd1b0a2fb6cf",
+      "name": "Marcus Worgull"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "d4f7b443-ef63-4602-8917-cdca45a4e49a",
+    "title": "Love Song",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2018-09-07"
+   }
+  },
+  {
+   "id": "a692d806-5f28-41cf-b3d1-1204de7460f0",
+   "title": "Burning",
+   "status": "Official",
+   "date": "2022-01-21",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Jimi Jules",
+     "joinphrase": "",
+     "artist": {
+      "id": "90b935ec-7ea3-48d9-969d-fc7797487946",
+      "name": "Jimi Jules"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "9b2ece25-13e2-473e-984b-93abbddc5459",
+    "title": "Burning",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2022-01-21"
+   }
+  },
+  {
+   "id": "a81df43d-0797-4e84-819d-04b2c5790a97",
+   "title": "Dixon Presents Transmoderna",
+   "status": "Official",
+   "date": "2020-04-02",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "24d19b76-17dc-4f9f-9140-a2ac5f7d82af",
+    "title": "Dixon Presents Transmoderna",
+    "primary-type": "Album",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2020-04-02"
+   }
+  },
+  {
+   "id": "a990d816-be31-42ea-af82-84571bf78476",
+   "title": "Feelin'",
+   "status": "Official",
+   "date": "2022-11-11",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Ivory",
+     "joinphrase": "",
+     "artist": {
+      "id": "36b2be26-2785-42e0-a8d4-08ab9e1ef150",
+      "name": "Ivory"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "672928e6-66eb-4324-825b-89162cf9bbc4",
+    "title": "Feelin'",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2022-11-11"
+   }
+  },
+  {
+   "id": "aadf02da-93af-4935-ad05-fee86e70a6ba",
+   "title": "LET'S GO",
+   "status": "Official",
+   "date": "2025-10-10",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Dixon",
+     "joinphrase": ", ",
+     "artist": {
+      "id": "f912d0c6-52c6-4b0b-8aaa-975a9afdfee3",
+      "name": "Dixon"
+     }
+    },
+    {
+     "name": "Trikk",
+     "joinphrase": ", ",
+     "artist": {
+      "id": "e54ff6a7-88f3-41c7-b2d3-0247ddf4a283",
+      "name": "Trikk"
+     }
+    },
+    {
+     "name": "Aunty Rayzor",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "90b79b41-bfbb-45c2-b81e-afac5a18d659",
+      "name": "Aunty Rayzor"
+     }
+    },
+    {
+     "name": "Tri/xon",
+     "joinphrase": "",
+     "artist": {
+      "id": "53132bad-b48a-426c-8cdd-da51e8cdff3f",
+      "name": "Tri/xon"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "eb2358a8-d305-4cb1-b900-ef2f91429af8",
+    "title": "LET'S GO",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2025-10-10"
+   }
+  },
+  {
+   "id": "af1a49dd-85c8-48f3-9679-959bd9c0cd9c",
+   "title": "Secret Weapons, Part 14",
+   "status": "Official",
+   "date": "2022-06-24",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "2b2c8382-e0b1-40ca-b1a9-c5376d4e20e8",
+    "title": "Secret Weapons, Part 14",
+    "primary-type": "Album",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2022-06-17"
+   }
+  },
+  {
+   "id": "b8d4306b-ad4e-4642-b1ff-5a82814f9b27",
+   "title": "Secret Weapons Part 14.2",
+   "status": "Official",
+   "date": "2022-06-24",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "2b2c8382-e0b1-40ca-b1a9-c5376d4e20e8",
+    "title": "Secret Weapons, Part 14",
+    "primary-type": "Album",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2022-06-17"
+   }
+  },
+  {
+   "id": "bbd5fac7-f6d9-4028-8857-befc3cf8c820",
+   "title": "Secret Weapons, Part 15",
+   "status": "Official",
+   "date": "2023-03-24",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "5bec1f38-3438-4717-8ee3-24aec6fa946a",
+    "title": "Secret Weapons, Part 15",
+    "primary-type": "Album",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2023-03-24"
+   }
+  },
+  {
+   "id": "bbfcea65-4d89-4315-bd5e-d9c89555e50d",
+   "title": "Secret Weapons Part 14.1",
+   "status": "Official",
+   "date": "2022-06-17",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "2b2c8382-e0b1-40ca-b1a9-c5376d4e20e8",
+    "title": "Secret Weapons, Part 14",
+    "primary-type": "Album",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2022-06-17"
+   }
+  },
+  {
+   "id": "ce59ecb5-6a59-4f56-948b-a32b2d88bf0e",
+   "title": "Secret Weapons Part 16",
+   "status": "Official",
+   "date": "2023-11-30",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "d8a6e10f-cd06-45eb-9d77-4851f9782b26",
+    "title": "Secret Weapons, Part 16",
+    "primary-type": "Album",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2023-11-30"
+   }
+  },
+  {
+   "id": "d0a56d35-8db8-49b2-aec0-097964a6b759",
+   "title": "Dream House Remixes, Part III",
+   "status": "Official",
+   "date": "2019-08-09",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Âme",
+     "joinphrase": "",
+     "artist": {
+      "id": "3bbdd45f-5654-47f3-b6c0-d806752b9fcf",
+      "name": "Âme"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "40418157-741d-4c7a-95a6-429b85e40941",
+    "title": "Dream House Remixes, Part III",
+    "primary-type": "EP",
+    "secondary-types": [
+     "Remix"
+    ],
+    "first-release-date": "2019-08-09"
+   }
+  },
+  {
+   "id": "d1edf9b2-0f29-43d6-90ab-7080829ef1ae",
+   "title": "Romantico Disco EP",
+   "status": "Official",
+   "date": "2018-10-12",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "61e0886e-7b63-427b-848c-388979ecf301",
+    "title": "Romantico Disco EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2018-10-12"
+   }
+  },
+  {
+   "id": "d2208be5-6f0c-4874-9dfe-4fe7e926c287",
+   "title": "Dixon & Ame present Limbo",
+   "status": "Official",
+   "date": "2020-12-18",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "c0aa67f8-83f2-4aea-bd59-393dbe9dcc5f",
+    "title": "Dixon & Ame present Limbo",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2020-12-18"
+   }
+  },
+  {
+   "id": "d2821899-0223-4b79-a9c9-8cd72688366a",
+   "title": "Tell Me",
+   "status": "Official",
+   "date": "2023-08-18",
+   "country": null,
+   "artist-credit": [
+    {
+     "name": "Nandu",
+     "joinphrase": " & ",
+     "artist": {
+      "id": "1d58af9e-923c-4345-aac9-32f301996ca7",
+      "name": "Nandu"
+     }
+    },
+    {
+     "name": "Ida Corr",
+     "joinphrase": "",
+     "artist": {
+      "id": "83185ddf-b036-4255-bc1f-114f4746202a",
+      "name": "Ida Corr"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "e1aad024-4be2-4063-96a6-0af9d0c3a3f1",
+    "title": "Tell Me",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2023-08-18"
+   }
+  },
+  {
+   "id": "d4415780-07c6-4cfe-b197-fd1fba6495ce",
+   "title": "Secret Weapons, Part 16",
+   "status": "Official",
+   "date": "2023-12-01",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "d8a6e10f-cd06-45eb-9d77-4851f9782b26",
+    "title": "Secret Weapons, Part 16",
+    "primary-type": "Album",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2023-11-30"
+   }
+  },
+  {
+   "id": "d79c5551-69d0-4585-8f2b-9691f9cf480d",
+   "title": "SW14",
+   "status": "Official",
+   "date": "2022-06-24",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Dixon",
+     "joinphrase": "",
+     "artist": {
+      "id": "f912d0c6-52c6-4b0b-8aaa-975a9afdfee3",
+      "name": "Dixon"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "f643335a-a769-4c10-a7b8-1de5510df836",
+    "title": "SW14",
+    "primary-type": "Album",
+    "secondary-types": [
+     "Compilation",
+     "DJ-mix"
+    ],
+    "first-release-date": "2022-06-24"
+   }
+  },
+  {
+   "id": "dbcad9ff-b194-4046-833a-d3670337ec81",
+   "title": "Where We At EP",
+   "status": "Official",
+   "date": "",
+   "country": null,
+   "artist-credit": [
+    {
+     "name": "Henrik Schwarz",
+     "joinphrase": " / ",
+     "artist": {
+      "id": "e8a5a0c1-d076-47f4-b468-2b1ad9c1b71b",
+      "name": "Henrik Schwarz"
+     }
+    },
+    {
+     "name": "Âme",
+     "joinphrase": " / ",
+     "artist": {
+      "id": "3bbdd45f-5654-47f3-b6c0-d806752b9fcf",
+      "name": "Âme"
+     }
+    },
+    {
+     "name": "Dixon",
+     "joinphrase": " feat. ",
+     "artist": {
+      "id": "f912d0c6-52c6-4b0b-8aaa-975a9afdfee3",
+      "name": "Dixon"
+     }
+    },
+    {
+     "name": "Derrick L. Carter",
+     "joinphrase": "",
+     "artist": {
+      "id": "46edaad9-80b0-4d05-95cd-aebafb090263",
+      "name": "Derrick Carter"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "165ebe7c-f76a-3ced-bc6c-beed4e9fd83c",
+    "title": "Where We At EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2006-03-19"
+   }
+  },
+  {
+   "id": "e1986109-08fe-450e-bd71-0c8a091c2977",
+   "title": "Secret Weapons, Part 18",
+   "status": "Official",
+   "date": "2026-05-22",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "b2d55089-d948-4b61-ad7f-79fee3cf8a7f",
+    "title": "Secret Weapons, Part 18",
+    "primary-type": "Album",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2026-05-22"
+   }
+  },
+  {
+   "id": "e674d3c7-1fbd-4681-8313-99320a06141a",
+   "title": "The Witness EP",
+   "status": "Official",
+   "date": "2021-09-03",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Âme",
+     "joinphrase": "",
+     "artist": {
+      "id": "3bbdd45f-5654-47f3-b6c0-d806752b9fcf",
+      "name": "Âme"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "fdcc0228-7a8d-4c10-b434-a8dd482d3184",
+    "title": "The Witness EP",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2021-09-03"
+   }
+  },
+  {
+   "id": "eb2f70d3-58f4-40a0-bb44-d166460bb90f",
+   "title": "Fauna & Flora",
+   "status": "Official",
+   "date": "2023-02-17",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Trikk",
+     "joinphrase": "",
+     "artist": {
+      "id": "e54ff6a7-88f3-41c7-b2d3-0247ddf4a283",
+      "name": "Trikk"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "bf6246b9-fef4-43e9-84ba-8791ee84f2d8",
+    "title": "Fauna & Flora",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2023-02-17"
+   }
+  },
+  {
+   "id": "ec114d6e-47b5-495b-83b4-7e1a7139900d",
+   "title": "Dream House - A Strollology",
+   "status": null,
+   "date": "2021-01-22",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Âme",
+     "joinphrase": "",
+     "artist": {
+      "id": "3bbdd45f-5654-47f3-b6c0-d806752b9fcf",
+      "name": "Âme"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "47db7fea-3cf6-4087-beae-1195e41657a7",
+    "title": "Dream House - A Strollology",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2021-01-22"
+   }
+  },
+  {
+   "id": "efb108b0-7cac-4a62-8824-c611d87d1891",
+   "title": "Dream House Remixes, Part I",
+   "status": "Official",
+   "date": "2019-08-09",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Âme",
+     "joinphrase": "",
+     "artist": {
+      "id": "3bbdd45f-5654-47f3-b6c0-d806752b9fcf",
+      "name": "Âme"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "a764caee-1e2e-495a-9e53-751a58adee6a",
+    "title": "Dream House Remixes, Part I",
+    "primary-type": "EP",
+    "secondary-types": [
+     "Remix"
+    ],
+    "first-release-date": "2019-08-09"
+   }
+  },
+  {
+   "id": "f05f31ac-8521-4b4d-af4b-fa4a3d094261",
+   "title": "My City's On Fire (Club Edit)",
+   "status": "Official",
+   "date": "2021-11-26",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Jimi Jules",
+     "joinphrase": "",
+     "artist": {
+      "id": "90b935ec-7ea3-48d9-969d-fc7797487946",
+      "name": "Jimi Jules"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "a57c67e0-8cf9-48fb-9875-842ec3c8add2",
+    "title": "My City's On Fire (Club Edit)",
+    "primary-type": "Single",
+    "secondary-types": [],
+    "first-release-date": "2021-11-26"
+   }
+  },
+  {
+   "id": "f382d77b-0844-4287-a96a-4ad41e43c538",
+   "title": "+",
+   "status": null,
+   "date": "2021-11-26",
+   "country": "FR",
+   "artist-credit": [
+    {
+     "name": "Jimi Jules",
+     "joinphrase": "",
+     "artist": {
+      "id": "90b935ec-7ea3-48d9-969d-fc7797487946",
+      "name": "Jimi Jules"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "42b608c1-2603-44ea-9940-c61c02a7e458",
+    "title": "+",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2021-11-26"
+   }
+  },
+  {
+   "id": "f87a9104-e493-42e0-ac0c-76b941ec6f9d",
+   "title": "Dream House",
+   "status": "Official",
+   "date": "2018-06-06",
+   "country": "DE",
+   "artist-credit": [
+    {
+     "name": "Âme",
+     "joinphrase": "",
+     "artist": {
+      "id": "3bbdd45f-5654-47f3-b6c0-d806752b9fcf",
+      "name": "Âme"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "8a3a5936-37d5-476b-8c02-4ca8aa270a23",
+    "title": "Dream House",
+    "primary-type": "Album",
+    "secondary-types": [],
+    "first-release-date": "2018-06-01"
+   }
+  },
+  {
+   "id": "fa402070-5fe6-4bb1-9217-9d8f0e9c48dc",
+   "title": "Children Of 95",
+   "status": "Official",
+   "date": "2023-09-15",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Tal Fussman",
+     "joinphrase": "",
+     "artist": {
+      "id": "e1d70844-e4bb-495f-95f6-344fe873b774",
+      "name": "Tal Fussman"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "3d1f620b-079f-4ea6-ab47-adff003f1710",
+    "title": "Children Of 95",
+    "primary-type": "EP",
+    "secondary-types": [],
+    "first-release-date": "2023-09-15"
+   }
+  },
+  {
+   "id": "fc485985-e42d-4e0d-bffc-514ff14089d5",
+   "title": "Secret Weapons, Part 18",
+   "status": "Official",
+   "date": "2026-05-22",
+   "country": "XW",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "release-group": {
+    "id": "b2d55089-d948-4b61-ad7f-79fee3cf8a7f",
+    "title": "Secret Weapons, Part 18",
+    "primary-type": "Album",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "first-release-date": "2026-05-22"
+   }
+  }
+ ]
+}

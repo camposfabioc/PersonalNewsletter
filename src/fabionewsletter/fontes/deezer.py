@@ -9,14 +9,12 @@
   dão todos os artistas e o selo.
 - Erros da Deezer vêm com HTTP 200 e `{"error": …}` (ex.: cota): viram erro da Fonte.
 
-Selos (Innervisions, Diynamic) ficam para depois: a busca por `label:` da Deezer não traz data e
-vem por relevância.
+Selos ficam no MusicBrainz (`musicbrainz.py`): a busca por `label:` da Deezer não traz data e vem
+por relevância.
 """
 
 from __future__ import annotations
 
-import re
-import unicodedata
 from collections.abc import Callable
 from datetime import date, datetime, time
 from typing import Any
@@ -25,7 +23,7 @@ import httpx
 
 from ..config import FonteDeezer, Seguido
 from ..janela import FUSO, Janela
-from ..novidade import Lancamento, Novidade
+from ..novidade import Lancamento, Novidade, chave_de_lancamento
 from . import ErroDeFonte, buscar_json
 
 BASE = "https://api.deezer.com"
@@ -66,7 +64,7 @@ def coletar(
         )
         novidades.append(
             Novidade(
-                chave=f"lancamento:{_normal(album['title'])}:{dia.isoformat()}",
+                chave=chave_de_lancamento(album["title"], dia),
                 tipo="lancamento",
                 assunto=seguido.assunto_da(fonte),
                 fonte=fonte.chave,
@@ -107,8 +105,3 @@ def _dia(texto: str | None) -> date | None:
         return date.fromisoformat(texto) if texto else None
     except ValueError:  # "0000-00-00" em lançamentos sem data
         return None
-
-
-def _normal(texto: str) -> str:
-    sem_acento = unicodedata.normalize("NFKD", texto).encode("ascii", "ignore").decode()
-    return re.sub(r"[^a-z0-9]+", "-", sem_acento.lower()).strip("-")

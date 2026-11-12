@@ -100,6 +100,15 @@ class FonteDeezer(_FonteBase):
         return f"deezer:{self.artista_id}"
 
 
+class FonteMusicBrainz(_FonteBase):
+    tipo: Literal["musicbrainz"]
+    selo_mbid: Annotated[str, Field(pattern=r"^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$")]
+
+    @property
+    def chave(self) -> str:
+        return f"musicbrainz:{self.selo_mbid}"
+
+
 class FonteRaArtista(_FonteBase):
     tipo: Literal["ra_artista"]
     artista_id: str
@@ -119,10 +128,10 @@ class FonteRaClub(_FonteBase):
 
 
 Fonte = Annotated[
-    FonteEspn | FonteRss | FonteDeezer | FonteRaArtista | FonteRaClub,
+    FonteEspn | FonteRss | FonteDeezer | FonteMusicBrainz | FonteRaArtista | FonteRaClub,
     Field(discriminator="tipo"),
 ]
-TIPOS_DE_FONTE = ("espn", "rss", "deezer", "ra_artista", "ra_club")
+TIPOS_DE_FONTE = ("espn", "rss", "deezer", "musicbrainz", "ra_artista", "ra_club")
 
 
 # --- Assuntos e Seguidos ------------------------------------------------------------------

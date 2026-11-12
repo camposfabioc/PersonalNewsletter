@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import re
+import unicodedata
 from dataclasses import asdict, dataclass
 from datetime import date, datetime
 from typing import Any, Literal
@@ -67,14 +69,25 @@ class Noticia:
 
 @dataclass(frozen=True)
 class Lancamento:
-    """Lançamento musical (Deezer, passo 2.7)."""
+    """Lançamento musical (Deezer, passo 2.7; selos pelo MusicBrainz, 2.7b)."""
 
-    album_id: str
+    album_id: str  # id do álbum na Deezer ou do release no MusicBrainz
     titulo: str
-    tipo: str  # record_type da Deezer: single, ep, album, compile
+    tipo: str  # nos nomes da Deezer (record_type): single, ep, album, compile
     artistas: tuple[str, ...]  # créditos principais
     data: date
     selo: str | None = None
+
+
+def chave_de_lancamento(titulo: str, dia: date) -> str:
+    """Título normalizado + data, sem o artista: o mesmo lançamento visto em vários Seguidos (e na
+    Deezer e no MusicBrainz) tem a mesma chave. Sem acento nem maiúsculas; qualquer outro
+    caractere vira separador (o MusicBrainz grafa "TB‐203" com hífen Unicode)."""
+    sem_acento = "".join(
+        c for c in unicodedata.normalize("NFKD", titulo) if not unicodedata.combining(c)
+    )
+    normal = re.sub(r"[^a-z0-9]+", "-", sem_acento.lower()).strip("-")
+    return f"lancamento:{normal}:{dia.isoformat()}"
 
 
 @dataclass(frozen=True)
