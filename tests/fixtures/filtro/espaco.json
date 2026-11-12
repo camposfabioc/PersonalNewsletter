@@ -1,0 +1,783 @@
+[
+ {
+  "fonte": "https://www.nasa.gov/missions/artemis/feed/",
+  "titulo": "Astronauts Across Generations Share the Stage",
+  "tags": [
+   "Artemis",
+   "Artemis 3"
+  ],
+  "resumo": "On Nov. 6, 2026, Purpose Entertainment hosted the Artemis Celebration Gala at NASA’s Kennedy Space Center Visitor Complex in Merritt Island, Florida. Held on the eve of NASA’s MAX POWER event, the gala celebrated the explorers, innovators, and visionaries advancing the next era of human spaceflight.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://www.nasa.gov/missions/artemis/feed/",
+  "titulo": "NASA Shares Plans to Accelerate Artemis, Return to Moon",
+  "tags": [
+   "Artemis",
+   "Artemis 3",
+   "Artemis 4",
+   "Human Landing System Program",
+   "Marshall Space Flight Center",
+   "Space Launch System (SLS)"
+  ],
+  "resumo": "In an update on Oct. 23, NASA Administrator Jared Isaacman and other agency leaders shared the agency’s path to returning Americans to the lunar surface in 2028. Agency leadership provided updates on the previously announced acceleration plans for the Artemis program, advancing toward the agency’s A",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://www.nasa.gov/missions/artemis/feed/",
+  "titulo": "Caltech Names Artemis II Commander Reid Wiseman as NASA JPL Deputy",
+  "tags": [
+   "Jet Propulsion Laboratory",
+   "Artemis 2"
+  ],
+  "resumo": "Artemis II Commander Reid Wiseman has been named Caltech associate vice president and deputy director of NASA’s Jet Propulsion Laboratory in Southern California. The emeritus astronaut and retired U.S. Navy captain begins his new role at NASA’s center of excellence for robotics and deep space explor",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://www.nasa.gov/missions/artemis/feed/",
+  "titulo": "Artemis III SLS Core Stage Joins Boosters at Kennedy",
+  "tags": [
+   "Andre Douglas",
+   "Artemis",
+   "Artemis 3",
+   "Exploration Ground Systems",
+   "Frank Rubio",
+   "Kennedy Space Center",
+   "Randolph J. Bresnik",
+   "Space Launch System (SLS)"
+  ],
+  "resumo": "NASA’s Artemis III SLS (Space Launch System) core stage is integrated alongside the twin solid rocket boosters on Oct. 28 inside the Vehicle Assembly Building’s High Bay 3 at NASA’s Kennedy Space Center in Florida. Technicians lifted the 212-foot rocket stage from the facility’s High Bay 2 using a o",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://www.nasa.gov/missions/artemis/feed/",
+  "titulo": "NASA Invites Media to Moon Landing Simulation Experience in California",
+  "tags": [
+   "Ames Research Center",
+   "Artemis"
+  ],
+  "resumo": "Members of the media are invited to tour a new lunar landing simulator at NASA’s Ames Research Center in California's Silicon Valley on Thursday, Oct. 29, and Friday, Oct. 30.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://www.nasa.gov/missions/artemis/feed/",
+  "titulo": "NASA, Partners Accelerate Lander Development for 2028 Moon Missions",
+  "tags": [
+   "Artemis",
+   "Artemis 4",
+   "Human Landing System Program",
+   "Marshall Space Flight Center",
+   "Space Launch System (SLS)"
+  ],
+  "resumo": "As NASA returns humans to the lunar surface and establishes a long-term presence on our closest celestial neighbor, the agency and commercial human landing system providers Blue Origin and SpaceX have streamlined the designs and changed both concepts of operations for its future crewed landers. Sinc",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://www.nasa.gov/missions/artemis/feed/",
+  "titulo": "NASA’s Artemis III Mission to Test Future Moon Lander Operations",
+  "tags": [
+   "Artemis",
+   "Andre Douglas",
+   "Artemis 3",
+   "Frank Rubio",
+   "Human Landing System Program",
+   "Kennedy Space Center",
+   "Moon Base",
+   "Orion Multi-Purpose Crew Vehicle",
+   "Randolph J. Bresnik",
+   "Space Launch System (SLS)"
+  ],
+  "resumo": "Before astronauts return to the lunar surface, NASA will first conduct one of the most ambitious and complex test missions in the agency’s history. Launching in 2027, Artemis III will send NASA astronauts Randy Bresnik, Frank Rubio, Andre Douglas, and ESA (European Space Agency) astronaut Luca Parmi",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://www.esa.int/rssfeed/TopNews",
+  "titulo": "Hera spies a half-hidden asteroid moonlet",
+  "tags": [],
+  "resumo": "Another early preview of the Didymos binary asteroid system from ESA’s Hera mission for planetary defence. Acquired from 56 km away, this image shows one face of the main 780-m-diameter Didymos asteroid. A small part of its 151-m-diameter Dimorphos moonlet is also visible, peeking out from near the ",
+  "esperado": "descartar",
+  "motivo": "Marte/asteroides/telescópios/céu"
+ },
+ {
+  "fonte": "https://www.esa.int/rssfeed/TopNews",
+  "titulo": "European orbiter detects hints of volcanic activity on Mars",
+  "tags": [],
+  "resumo": "New evidence from gas seeping above volcanic rifts suggests Mars is not geologically dead deep inside, but merely sleeping.",
+  "esperado": "descartar",
+  "motivo": "Marte/asteroides/telescópios/céu"
+ },
+ {
+  "fonte": "https://www.esa.int/rssfeed/TopNews",
+  "titulo": "Key outcomes of the 350th ESA Council meeting",
+  "tags": [],
+  "resumo": "ESA Member States advanced key strategic priorities for Europe’s space ambitions, with discussions spanning space exploration, ESA-EU relations and preparations for upcoming ministerial meetings.",
+  "esperado": "descartar",
+  "motivo": "política/economia espacial"
+ },
+ {
+  "fonte": "https://www.esa.int/rssfeed/TopNews",
+  "titulo": "Euclid discovers new comet",
+  "tags": [],
+  "resumo": "The European Space Agency’s Euclid space telescope has discovered its first previously unknown comet, in images taken between 16 and 24 September 2026.",
+  "esperado": "descartar",
+  "motivo": "Marte/asteroides/telescópios/céu"
+ },
+ {
+  "fonte": "https://www.esa.int/rssfeed/TopNews",
+  "titulo": "A call to boost European space exploration",
+  "tags": [],
+  "resumo": "The Call sets out a shared vision for strengthening Europe's role in human and robotic space exploration and provides political guidance for preparations ahead of the Intermediate Ministerial Meeting in Rome on 15 December.",
+  "esperado": "descartar",
+  "motivo": "política/economia espacial"
+ },
+ {
+  "fonte": "https://www.esa.int/rssfeed/TopNews",
+  "titulo": "ESA brings public and private capital together to accelerate Europe’s space economy",
+  "tags": [],
+  "resumo": "Paris, 18 September 2026 – Access to appropriate finance is becoming a strategic enabler of Europe’s space ambitions. At ESA Headquarters in Paris, investors, financial institutions, industry leaders, European institutions and policymakers, representing close to 200 participants, came together for t",
+  "esperado": "descartar",
+  "motivo": "política/economia espacial"
+ },
+ {
+  "fonte": "https://www.esa.int/rssfeed/TopNews",
+  "titulo": "Webb reveals stunning panorama of star formation",
+  "tags": [],
+  "resumo": "This starry view of the nearby star-forming region IC 348 is one of the largest images from the NASA/ESA/CSA James Webb Space Telescope released to the public so far. Using Webb, astronomers searched IC 348 for brown dwarfs, which are less massive than the smallest stars. The researchers discovered ",
+  "esperado": "descartar",
+  "motivo": "Marte/asteroides/telescópios/céu"
+ },
+ {
+  "fonte": "https://www.esa.int/rssfeed/TopNews",
+  "titulo": "Europe's space future in focus at the International Space Summit",
+  "tags": [],
+  "resumo": "The International Space Summit, taking place in Paris, France, on 9 and 10 September, will bring together world leaders, ministers, industry representatives and astronauts at a pivotal moment for the future of space. ESA Director General Josef Aschbacher will invite European leaders to reflect on th",
+  "esperado": "descartar",
+  "motivo": "política/economia espacial"
+ },
+ {
+  "fonte": "https://www.esa.int/rssfeed/TopNews",
+  "titulo": "First contracts kick off European Launcher Challenge",
+  "tags": [],
+  "resumo": "The first European Launcher Challenge contracts between the European Space Agency (ESA) and launch service providers have been signed. The European Launcher Challenge is ESA’s initiative to expand European launch...",
+  "esperado": "descartar",
+  "motivo": "lançamento comercial/militar"
+ },
+ {
+  "fonte": "https://www.esa.int/rssfeed/TopNews",
+  "titulo": "Watch the total solar eclipse with ESA in León",
+  "tags": [],
+  "resumo": "Discover the science behind one of nature's most extraordinary phenomena and experience a total solar eclipse with the European Space Agency (ESA), the City of León and the University of León.Quick links:- Overview of all ESA eclipse activities & resources- Event in León, Spain: daytime programme an",
+  "esperado": "descartar",
+  "motivo": "Marte/asteroides/telescópios/céu"
+ },
+ {
+  "fonte": "https://www.esa.int/rssfeed/TopNews",
+  "titulo": "ESA welcomes new UK space and defence gateway",
+  "tags": [],
+  "resumo": "His Majesty King Charles III visited the UK’s largest space cluster on 10 July to launch a new initiative designed to shape the future of the space and defence economy.",
+  "esperado": "descartar",
+  "motivo": "política/economia espacial"
+ },
+ {
+  "fonte": "https://www.esa.int/rssfeed/TopNews",
+  "titulo": "ESA’s Euclid captures the Milky Way’s crowded heart",
+  "tags": [],
+  "resumo": "For just one day, our dark Universe detective, Euclid, turned its gaze towards the light: the extremely bright inner region of our Milky Way galaxy, known as the galactic bulge....",
+  "esperado": "descartar",
+  "motivo": "Marte/asteroides/telescópios/céu"
+ },
+ {
+  "fonte": "https://www.esa.int/rssfeed/Our_Activities/Human_Spaceflight",
+  "titulo": "ESA astronaut reserve celebrates completion of training",
+  "tags": [],
+  "resumo": "Several Members of ESA’s astronaut reserve have returned to the European Astronaut Centre (EAC) in Cologne, Germany, for a special ceremony celebrating the completion of their Astronaut Reserve Training (ART)",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://www.esa.int/rssfeed/Our_Activities/Human_Spaceflight",
+  "titulo": "One geology step closer to the Moon",
+  "tags": [],
+  "resumo": "As we prepare to return to the Moon, Europe’s leading geology training for astronauts PANGAEA celebrates its 10th anniversary turning extraordinary places on Earth into classrooms for space exploration.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://www.esa.int/rssfeed/Our_Activities/Human_Spaceflight",
+  "titulo": "ExoMars rover twin rehearses first drive",
+  "tags": [],
+  "resumo": "Before the Rosalind Franklin rover can explore Mars, it must first get off its lander.",
+  "esperado": "descartar",
+  "motivo": "Marte/asteroides/telescópios/céu"
+ },
+ {
+  "fonte": "https://www.esa.int/rssfeed/Our_Activities/Human_Spaceflight",
+  "titulo": "European rover trains for Mars in the desert",
+  "tags": [],
+  "resumo": "For eight days, a Mars rover prototype travelled 220 metres across a barren landscape, following commands from a science team some 1200 kilometres away.",
+  "esperado": "descartar",
+  "motivo": "Marte/asteroides/telescópios/céu"
+ },
+ {
+  "fonte": "https://www.esa.int/rssfeed/Our_Activities/Human_Spaceflight",
+  "titulo": "Farewell to the Fluid Science Laboratory after 18 years in orbit",
+  "tags": [],
+  "resumo": "On 9 October, astronauts on the International Space Station begin supporting the final decommissioning of ESA's Fluid Science Laboratory (FSL), one of the longest-serving scientific facilities inside Europe's Columbus laboratory.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://www.esa.int/rssfeed/Our_Activities/Human_Spaceflight",
+  "titulo": "Adrianos Golemis",
+  "tags": [],
+  "resumo": "",
+  "esperado": "descartar",
+  "motivo": "sem resumo (só um nome)"
+ },
+ {
+  "fonte": "https://www.esa.int/rssfeed/Our_Activities/Human_Spaceflight",
+  "titulo": "Shaping Europe’s future in low Earth orbit",
+  "tags": [],
+  "resumo": "For more than 25 years, the International Space Station (ISS) has been humankind's home in space. It has enabled scientists to conduct research in weightlessness, helped astronauts learn how to live and work in orbit and provided engineers with experience that is shaping future exploration.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://www.esa.int/rssfeed/Our_Activities/Human_Spaceflight",
+  "titulo": "ESA investigates potential future European-led orbital outpost",
+  "tags": [],
+  "resumo": "As part of the preparation for the end of utilisation of the International Space Station (ISS), the European Space Agency (ESA) awarded a contract to two European industrial consortia to conduct preliminary studies assessing the feasibility to develop a future European-led orbital outpost. These stu",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://www.esa.int/rssfeed/Our_Activities/Human_Spaceflight",
+  "titulo": "How ESA astronauts return from space",
+  "tags": [],
+  "resumo": "When an astronaut from the European Space Agency (ESA) returns from space, the mission is far from over.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://www.esa.int/rssfeed/Our_Activities/Human_Spaceflight",
+  "titulo": "Third spacewalk completed for Sophie Adenot",
+  "tags": [],
+  "resumo": "ESA astronaut Sophie Adenot and NASA astronaut Jessica Meir successfully completed US EVA-99 at 21:29 CEST on Tuesday 1 September. It was Sophie’s third spacewalk, and the 33rd conducted by a European astronaut.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://www.nasaspaceflight.com/feed/",
+  "titulo": "Isaacman lays out SLS path to the 2030s",
+  "tags": [
+   "Artemis",
+   "Featured",
+   "ML-2",
+   "Orion",
+   "SLS"
+  ],
+  "resumo": "NASA Administrator Jared Isaacman has further explained the decision to standardize the Space Launch System…",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://www.nasaspaceflight.com/feed/",
+  "titulo": "Launch Preview: Starship, Vulcan, and Electron launches scheduled for busy week",
+  "tags": [
+   "Chinese",
+   "Commercial",
+   "Featured",
+   "International",
+   "SpaceX",
+   "Vulcan",
+   "Amazon Leo",
+   "china",
+   "CZ-2C",
+   "Electron",
+   "Falcon 9",
+   "Flight 15",
+   "Kuaizhou-11",
+   "MIR",
+   "Rocket Lab",
+   "South Korea",
+   "Starlink",
+   "Starship",
+   "Super Heavy",
+   "ULA",
+   "USSF"
+  ],
+  "resumo": "Seven rockets from four countries are set to launch this week. Starship is set to…",
+  "esperado": "descartar",
+  "motivo": "lançamento comercial/militar"
+ },
+ {
+  "fonte": "https://www.nasaspaceflight.com/feed/",
+  "titulo": "NASA’s Moon Base plan gains a PROMISE",
+  "tags": [
+   "Artemis",
+   "Featured",
+   "Moon",
+   "NASA"
+  ],
+  "resumo": "As part of a wide-ranging update, NASA has booked PROMISE a ride to the lunar…",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://www.nasaspaceflight.com/feed/",
+  "titulo": "NASA announces search for new astronauts",
+  "tags": [
+   "Artemis",
+   "ISS",
+   "Astronauts",
+   "moon base",
+   "NASA"
+  ],
+  "resumo": "For the first time in two years, NASA is opening applications for its next astronaut…",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://www.nasaspaceflight.com/feed/",
+  "titulo": "Stoke Space evaluating expansion of Cape site for second Nova pad",
+  "tags": [
+   "Commercial",
+   "LC-14",
+   "Nova",
+   "Stoke Space"
+  ],
+  "resumo": "Stoke Space has been granted Right of Entry by Space Launch Delta 45 to property…",
+  "esperado": "descartar",
+  "motivo": "lançamento comercial/militar"
+ },
+ {
+  "fonte": "https://www.nasaspaceflight.com/feed/",
+  "titulo": "Starship Flight 15, a dual catch attempt, awaits FAA green light",
+  "tags": [
+   "Featured",
+   "Other",
+   "SpaceX",
+   "39A",
+   "Flight 15",
+   "Flight 16",
+   "Starbase",
+   "Starship"
+  ],
+  "resumo": "Booster 22 and Ship 42 are in final checkouts for a no-earlier-than 13 November launch…",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://www.nasaspaceflight.com/feed/",
+  "titulo": "ISS astronauts install final iROSA solar panel to augment aging ISS power systems",
+  "tags": [
+   "ISS",
+   "Other",
+   "Canadian Space Agency",
+   "CRS-35",
+   "EVA",
+   "EVA-100",
+   "EVA-101",
+   "Expedition 75",
+   "Extravehicular activity",
+   "international space station",
+   "IROSA",
+   "NASA",
+   "solar array",
+   "solar panel",
+   "Spacewalk"
+  ],
+  "resumo": "The International Space Station program completed a critical power upgrade that had been ongoing for…",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://www.nasaspaceflight.com/feed/",
+  "titulo": "Blue Origin unveils New Glenn GS3 third stage and Northstar booster engine",
+  "tags": [
+   "Blue Origin",
+   "BREAKINGSpace",
+   "Featured",
+   "BE-4",
+   "GS-3",
+   "New Glenn",
+   "Northstar"
+  ],
+  "resumo": "Blue Origin chief executive Dave Limp has unveiled a third stage for New Glenn and…",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://www.nasaspaceflight.com/feed/",
+  "titulo": "Trace Gas Orbiter discovers potential evidence of volcanic activity on Mars via atmospheric observations",
+  "tags": [
+   "European",
+   "Featured",
+   "International",
+   "Mars",
+   "Other",
+   "Russian",
+   "Science",
+   "Alba Mons",
+   "ESA",
+   "Exomars",
+   "Martian",
+   "red planet",
+   "Roscosmos",
+   "TGO",
+   "Trace Gas Orbiter",
+   "volcanic activity",
+   "Volcano"
+  ],
+  "resumo": "Using data from the joint European and Russian ExoMars Trace Gas Orbiter at Mars, an…",
+  "esperado": "descartar",
+  "motivo": "Marte/asteroides/telescópios/céu"
+ },
+ {
+  "fonte": "https://www.nasaspaceflight.com/feed/",
+  "titulo": "Avoiding an uncontrolled reentry; boost Hubble and keep the science – Isaacman",
+  "tags": [
+   "Commercial",
+   "Featured",
+   "Other",
+   "Hubble",
+   "Isaacman",
+   "NASA"
+  ],
+  "resumo": "NASA Administrator Jared Isaacman has addressed the ongoing debate about the Hubble Space Telescope’s long-term…",
+  "esperado": "descartar",
+  "motivo": "Marte/asteroides/telescópios/céu"
+ },
+ {
+  "fonte": "https://www.space.com/feeds/tag/moon",
+  "titulo": "NASA needs more astronauts for moon missions and beyond. You can apply now, but only until Dec. 3",
+  "tags": [
+   "Human Spaceflight",
+   "Space Exploration"
+  ],
+  "resumo": "On Saturday (Nov. 7), NASA put out the call for applications for a new class of astronauts. Applications are due by Dec. 3.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://www.space.com/feeds/tag/moon",
+  "titulo": "NASA unveils $10 billion in moon base contracts, new lunar missions and the 'PROMISE' of a nuclear-powered rover",
+  "tags": [
+   "Artemis",
+   "Space Exploration",
+   "Missions"
+  ],
+  "resumo": "NASA is pushing ahead with its plan to build a moon base for astronauts by 2032, unveiling up to $10 billion in new contracts to launch and deliver cargo to Earth's nearest neighbor.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://www.space.com/feeds/tag/moon",
+  "titulo": "Blue Origin announces 3rd stage for its powerful New Glenn rocket —and a new engine",
+  "tags": [
+   "Launches & Spacecraft",
+   "Space Exploration"
+  ],
+  "resumo": "Blue Origin has developed a third stage for its New Glenn rocket, which it says will make the launcher even more flexible and capable. The company has also built a new engine, called Northstar.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://www.space.com/feeds/tag/moon",
+  "titulo": "You don't have to go to the moon to see Earth differently: Artemis II astronaut Victor Glover on what really matters",
+  "tags": [
+   "Artemis",
+   "Space Exploration",
+   "Missions"
+  ],
+  "resumo": "After a record-breaking journey around the moon, Artemis 2 astronaut Victor Glover explains why you don't need to travel into space to see Earth differently.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://www.space.com/feeds/tag/moon",
+  "titulo": "China lays out plans to land astronauts on the moon 'before 2030.' Can NASA still win this race?",
+  "tags": [
+   "The moon",
+   "Astronomy",
+   "Solar System"
+  ],
+  "resumo": "China has laid out its roadmap for landing astronauts on the moon \"before 2030,\" a milestone that NASA hopes to achieve in 2028.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://www.space.com/feeds/tag/moon",
+  "titulo": "Trump declares 'American space superiority for all eternity' in election night proclamation",
+  "tags": [
+   "Space Exploration"
+  ],
+  "resumo": "President Trump has declared space a frontier for all humanity, asserting America's right to develop and settle the solar system under U.S. law.",
+  "esperado": "descartar",
+  "motivo": "política/economia espacial"
+ },
+ {
+  "fonte": "https://www.space.com/feeds/tag/moon",
+  "titulo": "Do we know how many Starship launches SpaceX will need to get NASA astronauts to the moon? No. Will its refuelling plan be simple? Also no.",
+  "tags": [
+   "Artemis",
+   "Space Exploration",
+   "Missions"
+  ],
+  "resumo": "NASA's Artemis IV moon mission will be a complicated affair — especially if SpaceX's Starship ends up being the lunar lander. The massive spacecraft will need an unknown number of refuel flights in two separate orbits.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://www.space.com/feeds/tag/moon",
+  "titulo": "The moon, Mars, and Jupiter shine in the heart of the Lion overnight on Nov. 1-2",
+  "tags": [
+   "Stargazing"
+  ],
+  "resumo": "The waning moon shines with Jupiter, Mars and the brilliant star Regulus in the eastern sky overnight Nov. 1-2.",
+  "esperado": "descartar",
+  "motivo": "Marte/asteroides/telescópios/céu"
+ },
+ {
+  "fonte": "https://www.space.com/feeds/tag/moon",
+  "titulo": "An aquanaut comes home: Returning to Earth from an undersea 'space station'",
+  "tags": [
+   "Human Spaceflight",
+   "Space Exploration"
+  ],
+  "resumo": "After five days of living underwater, Analog Astronaut Commander Dr. Musilova and her crew return to terra firma, affected by higher pressures and the team's disconnection from home.",
+  "esperado": "descartar",
+  "motivo": "análogo terrestre/curiosidade"
+ },
+ {
+  "fonte": "https://www.space.com/feeds/tag/moon",
+  "titulo": "Artemis II commander Reid Wiseman named deputy director for NASA's Jet Propulsion Laboratory",
+  "tags": [
+   "Artemis",
+   "Space Exploration",
+   "Missions"
+  ],
+  "resumo": "The leader of NASA's first mission around the moon in half a century is the last to announce what's next for him after retiring from active astronaut duty.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://www.space.com/feeds/tag/moon",
+  "titulo": "See NASA's Artemis III astronauts meet Trump at the White House as they train for a critical 2027 moon lander test flight (photos)",
+  "tags": [
+   "Artemis",
+   "Space Exploration",
+   "Missions"
+  ],
+  "resumo": "The astronauts of NASA's Artemis III mission met with President Trump at the White House on Wednesday (Oct. 28), just as the Artemis II spaceflyers did six months ago.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://www.space.com/feeds/tag/moon",
+  "titulo": "5 days beneath the waves: What it's like to live in an underwater 'space station'",
+  "tags": [
+   "Human Spaceflight",
+   "Space Exploration"
+  ],
+  "resumo": "Confined inside a research station 22 feet (7 meters) underwater, Analog Astronaut Commander Dr. Musilova and her crew performed research and maintenance activities like future astronauts on Mars.",
+  "esperado": "descartar",
+  "motivo": "análogo terrestre/curiosidade"
+ },
+ {
+  "fonte": "https://www.space.com/feeds/tag/moon",
+  "titulo": "Analog astronauts: How living underwater can prepare humans for space missions",
+  "tags": [
+   "Missions",
+   "Space Exploration"
+  ],
+  "resumo": "How living underwater can prepare humans for space missions",
+  "esperado": "descartar",
+  "motivo": "análogo terrestre/curiosidade"
+ },
+ {
+  "fonte": "https://www.space.com/feeds/tag/moon",
+  "titulo": "NASA lays out plan for Artemis 3 moon-lander test flight —but when will it launch?",
+  "tags": [
+   "Artemis",
+   "Space Exploration",
+   "Missions"
+  ],
+  "resumo": "NASA just gave us our best look yet at its Artemis III moon-lander test flight, which is scheduled to launch to Earth orbit next year. But a firm liftoff date has not yet been announced.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://www.space.com/feeds/tag/moon",
+  "titulo": "Private Griffin moon lander gets put to the test | Space photo of the day for Oct. 23, 2026",
+  "tags": [
+   "Space Exploration"
+  ],
+  "resumo": "The robotic Griffin lunar lander has passed a host of critical tests ahead of its first-ever moon mission, which is scheduled to launch later this year.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://www.space.com/feeds/tag/moon",
+  "titulo": "Van Gogh's 'The Starry Night' depicts the sky on July 22, 1889, researchers find",
+  "tags": [
+   "Astronomy"
+  ],
+  "resumo": "Researchers think they might have pinpointed the exact night sky that we see depicted in Vincent van Gogh's iconic painting \"The Starry Night.\"",
+  "esperado": "descartar",
+  "motivo": "Marte/asteroides/telescópios/céu"
+ },
+ {
+  "fonte": "https://www.space.com/feeds/tag/artemis",
+  "titulo": "'I think we will prevail': NASA chief Jared Isaacman on Artemis, China and the new moon race (exclusive)",
+  "tags": [
+   "Space Exploration"
+  ],
+  "resumo": "NASA Administrator Jared Isaacman during a a Dec. 3, 2025 confirmation hearing. In October of 2026, Isaacman sat down with Space.com to discuss the future of the space agency.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://www.space.com/feeds/tag/artemis",
+  "titulo": "Max Power: NASA hosting its 1st air show this weekend on Florida's Space Coast",
+  "tags": [
+   "Space Exploration"
+  ],
+  "resumo": "NASA will host a first-of-its-kind air show and aerospace expo on Florida's Space Coast this weekend —an event that shares its name with one of Homer Simpson's aliases.",
+  "esperado": "descartar",
+  "motivo": "análogo terrestre/curiosidade"
+ },
+ {
+  "fonte": "https://spaceflightnow.com/feed/",
+  "titulo": "AST SpaceMobile unveils $1.3 billion engine deal with Firefly Aerospace to power new heavy-lift rocket",
+  "tags": [
+   "News",
+   "AST SpaceMobile",
+   "Blacklift",
+   "BlueBird",
+   "Firefly Aerospace",
+   "Miranda",
+   "Vira"
+  ],
+  "resumo": "The company behind the Bluebird direct-to-cell satellite constellation said the addition of its own heavy-lift rocket is the final piece of its plans for vertical integration.",
+  "esperado": "descartar",
+  "motivo": "lançamento comercial/militar"
+ },
+ {
+  "fonte": "https://spaceflightnow.com/feed/",
+  "titulo": "Falcon 9 launches from California on classified mission for U.S. Space Force",
+  "tags": [
+   "Falcon 9",
+   "News",
+   "USSF-432",
+   "Vandenberg Space Force Base"
+  ],
+  "resumo": "Liftoff from pad 4E at Vandenberg Space Force Base occurred at 4:48 p.m. PST (7:48 p.m. EST / 0048 UTC). The mission is thought to be carrying satellites based on SpaceX’s Starshield platform.",
+  "esperado": "descartar",
+  "motivo": "lançamento comercial/militar"
+ },
+ {
+  "fonte": "https://spaceflightnow.com/feed/",
+  "titulo": "Blue Origin reveals new kick stage, engines for its New Glenn rockets",
+  "tags": [
+   "New Glenn",
+   "News",
+   "Blue Origin",
+   "GS3",
+   "New Glenn 7x2",
+   "New Glenn 9x4",
+   "Northstar"
+  ],
+  "resumo": "The announcement was made during an invite-only event ahead of the weekend’s, NASA-backed Max Power airshow at the Kennedy Space Center.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://spaceflightnow.com/feed/",
+  "titulo": "As it happened: spacewalkers install space station’s eighth and final upgraded solar array",
+  "tags": [
+   "News",
+   "Anil Menon",
+   "Canadian Space Agency",
+   "EVA",
+   "EVA-101",
+   "Expedition 75",
+   "International Space Station",
+   "iROSA",
+   "Joshua Kutryk"
+  ],
+  "resumo": "During Thursday’s spacewalk, the astronauts will install the eighth and final International Space Station Roll-Out Solar Array, or IROSA.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://spaceflightnow.com/feed/",
+  "titulo": "Spacewalkers complete five-year effort to upgrade space station power supply",
+  "tags": [
+   "News",
+   "Space Station",
+   "Anil Menon",
+   "Canadian Space Agency",
+   "EVA",
+   "EVA-101",
+   "Expedition 75",
+   "International Space Station",
+   "iROSA",
+   "Joshua Kutryk"
+  ],
+  "resumo": "Spacewalking astronauts Joshua Kutryk and Anil Menon unfurled the last of eight new solar arrays outside the International Space Station Thursday, working through an unexpected power snag to complete a five-year upgrade designed to keep the orbiting laboratory running through its retirement in 2030.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://spaceflightnow.com/feed/",
+  "titulo": "NASA’s Neil Gehrels Swift Observatory reenters over Western Indonesia",
+  "tags": [
+   "News",
+   "Neil Gehrels Swift Observatory"
+  ],
+  "resumo": "NASA’s Neil Gehrels Swift Observatory plummeted back into Earth’s atmosphere Wednesday over western Indonesia, ending nearly 22 years in orbit for the gamma-ray burst hunter after a failed attempt to rescue it.",
+  "esperado": "descartar",
+  "motivo": "Marte/asteroides/telescópios/céu"
+ },
+ {
+  "fonte": "https://spaceflightnow.com/feed/",
+  "titulo": "NASA’s Neil Gehrels Swift Observatory to burn up this week after more than two decades in space",
+  "tags": [
+   "News",
+   "NASA",
+   "Neil Gehrels Swift Observatory"
+  ],
+  "resumo": "As of Monday, the U.S. Space Force predicted Swift would re-enter Earth's atmosphere at approximately 3:30 a.m. EST Wednesday, Nov. 4, somewhere within about 21 degrees north or south of the equator — a band that is mostly ocean.",
+  "esperado": "descartar",
+  "motivo": "Marte/asteroides/telescópios/céu"
+ },
+ {
+  "fonte": "https://spaceflightnow.com/feed/",
+  "titulo": "SpaceX closes out October with 700th Falcon 9 launch to date",
+  "tags": [
+   "Falcon 9",
+   "Mission Reports",
+   "News",
+   "B1093",
+   "OCISLY",
+   "SLC-4E",
+   "SLD 30",
+   "SpaceX",
+   "Starlink",
+   "Starlink 15-18"
+  ],
+  "resumo": "The Starlink 15-18 mission will add another 27 Starlink V2 Mini Optimized satellites to SpaceX’s megaconstellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 9:04 p.m. PDT (12:04 a.m. EDT / 0404 UTC).",
+  "esperado": "descartar",
+  "motivo": "lançamento comercial/militar"
+ },
+ {
+  "fonte": "https://spaceflightnow.com/feed/",
+  "titulo": "Turkey aims for first Moon-orbiting mission in 2027",
+  "tags": [
+   "Falcon 9",
+   "News",
+   "Moon",
+   "SpaceX",
+   "TLM-1",
+   "Turkey",
+   "Turkish Lunar Mission",
+   "Türkiye"
+  ],
+  "resumo": "This is the first of a pair of Turkish flights to the Moon. The first will be an orbiter with several scientific instruments and the second will be a lander.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://spaceflightnow.com/feed/",
+  "titulo": "Spacewalking astronauts unfurl upgraded solar array to boost space station power",
+  "tags": [
+   "Mission Reports",
+   "News",
+   "Space Station",
+   "X Home Page Highlight",
+   "Anil Menon",
+   "Canadian Space Agency",
+   "EVA",
+   "EVA-100",
+   "Expedition 75",
+   "International Space Station",
+   "iROSA",
+   "Joshua Kutryk"
+  ],
+  "resumo": "NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk successfully installed and unfurled the seventh of eight new solar panels designed to power the outpost through its retirement in 2030.",
+  "esperado": "manter"
+ }
+]

@@ -1,0 +1,1614 @@
+[
+ {
+  "fonte": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
+  "titulo": "Anthropic launches roadshow for proposed initial public offering",
+  "tags": [
+   "News"
+  ],
+  "resumo": "Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.",
+  "esperado": "descartar",
+  "motivo": "negócios"
+ },
+ {
+  "fonte": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
+  "titulo": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
+  "tags": [
+   "News"
+  ],
+  "resumo": "Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
+  "titulo": "AI for Science expands to foundations and research institutions",
+  "tags": [
+   "News"
+  ],
+  "resumo": "We’re highlighting 20 scientific foundations, institutions, and research groups around the world that we’ve partnered with in an expansion of our AI for Science program.",
+  "esperado": "manter",
+  "motivo": "ambíguo: programa da Anthropic de apoio à pesquisa"
+ },
+ {
+  "fonte": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
+  "titulo": "Early progress on accelerating drug development with Claude",
+  "tags": [
+   "News"
+  ],
+  "resumo": "We're at the start of a major effort to speed up drug development with Claude. Over the past several months, our scientists have engaged in deep research partnerships with six organizations developing new medicines.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
+  "titulo": "Expanding our partnership with GSA to bring Claude to all levels of government",
+  "tags": [
+   "News"
+  ],
+  "resumo": "We are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and the Claude API.",
+  "esperado": "descartar",
+  "motivo": "negócios"
+ },
+ {
+  "fonte": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
+  "titulo": "Anthropic files S-1 with the SEC for proposed initial public offering",
+  "tags": [
+   "News"
+  ],
+  "resumo": "Today, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.",
+  "esperado": "descartar",
+  "motivo": "negócios"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "Holiday Extras is rethinking what it can build with Codex",
+  "tags": [],
+  "resumo": "With Codex, Holiday Extras is turning customer expertise into better apps, higher booking conversion and new possibilities for growth.",
+  "esperado": "descartar",
+  "motivo": "caso de cliente"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "Supporting research on AI and children’s safety",
+  "tags": [
+   "Global Affairs"
+  ],
+  "resumo": "OpenAI commits $2 million to research on AI and children’s safety. The work supports shared tools to measure risks and opportunities for young people.",
+  "esperado": "descartar",
+  "motivo": "sociedade/regulação"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "Gilbert + Tobin rethinks the business of law with AI",
+  "tags": [],
+  "resumo": "A conversation with Sam Nickless, Partner and Chief Executive Officer at Gilbert + Tobin.",
+  "esperado": "descartar",
+  "motivo": "caso de cliente"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "ChatGPT Plus for veterans and servicemembers",
+  "tags": [
+   "Company"
+  ],
+  "resumo": "More than 20,000 veterans and transitioning service members have claimed a free year of ChatGPT Plus. See how they use it to prepare for civilian careers.",
+  "esperado": "descartar",
+  "motivo": "sociedade/regulação"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "JioStar’s chief architect on AI discovery at 500M-user scale",
+  "tags": [],
+  "resumo": "JioStar’s Vijay Seshadri explains AI discovery at 500M-user scale. Read his lessons on evals, guardrails, and taking AI into production.",
+  "esperado": "descartar",
+  "motivo": "caso de cliente"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "Helping caregivers use AI in everyday life",
+  "tags": [
+   "Company"
+  ],
+  "resumo": "OpenAI Academy is bringing free, hands-on ChatGPT workshops to caregivers in five U.S. cities, helping them build practical AI skills for everyday life.",
+  "esperado": "descartar",
+  "motivo": "sociedade/regulação"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "Introducing Businesses in ChatGPT",
+  "tags": [
+   "Product"
+  ],
+  "resumo": "Manage your business information, get insights about how your business shows up, and turn interest into action in ChatGPT.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "Closing the AI guidance gap in education",
+  "tags": [
+   "Company"
+  ],
+  "resumo": "New ThinkYoung research and lessons from OpenAI’s EMEA education partnerships on supporting teachers, AI literacy, and independent learning.",
+  "esperado": "descartar",
+  "motivo": "sociedade/regulação"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "Singapore Airlines elevates travel & work with OpenAI technology",
+  "tags": [],
+  "resumo": "Discover how Singapore Airlines uses OpenAI models and API to enhance customer support, travel discovery, and employee productivity, doubling CSAT for its Kris chatbot.",
+  "esperado": "descartar",
+  "motivo": "caso de cliente"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "Work at the Frontier: AI’s effect on freelance work",
+  "tags": [
+   "Company"
+  ],
+  "resumo": "New research from OpenAI and Upwork finds shifting demand for freelance work, new skill combinations, and larger budgets and more hours for AI-related projects.",
+  "esperado": "descartar",
+  "motivo": "sociedade/regulação"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "Cogent and OpenAI build cyber defense factories for enterprises",
+  "tags": [
+   "Startup"
+  ],
+  "resumo": "Cogent combines OpenAI models with enterprise context to help automatically remediate vulnerabilities with agents.",
+  "esperado": "descartar",
+  "motivo": "caso de cliente"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "ChatGPT Enterprise now available in AWS Marketplace",
+  "tags": [
+   "Product"
+  ],
+  "resumo": "ChatGPT Enterprise is now available through AWS Marketplace, helping organizations simplify procurement through existing AWS purchasing and billing relationships.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "Control Room: A central system to track and stop model workloads across our research infrastructure",
+  "tags": [
+   "Safety"
+  ],
+  "resumo": "Learn how OpenAI’s Control Room tracks model workloads across our research infrastructure and can rapidly stop them when safety or security concerns arise.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "CodeRabbit scales agentic software development and ships 20x more",
+  "tags": [
+   "Startup"
+  ],
+  "resumo": "CodeRabbit uses OpenAI models to govern and trust AI-generated code and Codex to ship 20 times more software with the same engineering team.",
+  "esperado": "descartar",
+  "motivo": "caso de cliente"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "Kuken Industries searches 70 years of drawings in minutes",
+  "tags": [],
+  "resumo": "Kuken Industries uses the OpenAI API to search 70 years of cooling tower drawings. Engineers can find the drawing for a repair in 4.5 minutes, down from nearly an hour.",
+  "esperado": "descartar",
+  "motivo": "caso de cliente"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "Partnering with Hacktron to find vulnerabilities in OpenAI’s systems",
+  "tags": [
+   "Security"
+  ],
+  "resumo": "OpenAI is partnering with Hacktron to find vulnerabilities, test connections with third-party services, and strengthen defenses with frontier AI.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "Measuring how AI agents handle everyday wet-lab science",
+  "tags": [
+   "Publication"
+  ],
+  "resumo": "OpenAI introduces BioBasicsBench, a 100-task benchmark measuring how well AI agents interpret raw experimental data and handle everyday wet-lab science.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "Australian universities are creating AI-native graduates",
+  "tags": [
+   "Company"
+  ],
+  "resumo": "Australian universities are expanding access to ChatGPT and bringing AI into teaching and learning to prepare students for an AI-enabled workforce.",
+  "esperado": "descartar",
+  "motivo": "sociedade/regulação"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "Cult.fit builds operational muscle with Codex",
+  "tags": [],
+  "resumo": "Cult.fit is using Codex to help teams across functions build tools, move faster, and change how work gets done.",
+  "esperado": "descartar",
+  "motivo": "caso de cliente"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents",
+  "tags": [
+   "Product"
+  ],
+  "resumo": "Introducing GPT‑6 Cyber, OpenAI’s cybersecurity model for finding exploitable vulnerabilities and developing fixes, trained to stay within authorized scope.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "Merge builds product and business tools with OpenAI technology",
+  "tags": [],
+  "resumo": "Merge uses GPT-6 Astra, ChatGPT, and Codex to review product code and support marketing. Its teams also use AI to plan executive dinners and prepare sales updates.",
+  "esperado": "descartar",
+  "motivo": "caso de cliente"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "Setting a new standard for responsible AI infrastructure",
+  "tags": [
+   "Global Affairs"
+  ],
+  "resumo": "OpenAI introduces its National Community Compact and Compute Campus Policy Blueprint to protect local resources, create jobs, and guide responsible AI infrastructure development.",
+  "esperado": "descartar",
+  "motivo": "sociedade/regulação"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "Flipsnack grows product signups with conversion optimization",
+  "tags": [],
+  "resumo": "Flipsnack focused its ChatGPT Ads campaigns on getting people to try its product, growing registrations while lowering the cost per signup.",
+  "esperado": "descartar",
+  "motivo": "caso de cliente"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "Franklin Templeton uses OpenAI to support investment research",
+  "tags": [],
+  "resumo": "Starting with equity research, Franklin Templeton is developing AI workflows to help portfolio managers compare research views and examine investment risks.",
+  "esperado": "descartar",
+  "motivo": "caso de cliente"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "OpenAI to acquire Pierre Computer Company, Inc.",
+  "tags": [
+   "Company"
+  ],
+  "resumo": "OpenAI will acquire Pierre Computer Company, expanding Codex’s tools for building, understanding, and reviewing code.",
+  "esperado": "descartar",
+  "motivo": "negócios"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "Daybreak Red is now available in AWS GovCloud (US-East)",
+  "tags": [
+   "Product"
+  ],
+  "resumo": "Daybreak Red brings GPT-5.6 Cyber to approved customers in AWS GovCloud (US-East) through Amazon Bedrock for authorized cybersecurity work.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "A thousand fewer paths to root",
+  "tags": [
+   "Security"
+  ],
+  "resumo": "OpenAI built an autonomous pipeline that found, validated, and generated patches for 948 local privilege-escalation vulnerabilities in the Linux kernel.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "Introducing Images 2.6",
+  "tags": [
+   "Product"
+  ],
+  "resumo": "Images 2.6 brings faster image generation, GIF creation, more precise editing, and new API controls across ChatGPT, Codex, and the API.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "DevRev delivers autonomous self-service with GPT-6.1 Sol",
+  "tags": [
+   "Startup"
+  ],
+  "resumo": "DevRev uses GPT-6.1 Sol to power Computer and Operator, balancing reasoning, speed, and cost for enterprise service.",
+  "esperado": "descartar",
+  "motivo": "caso de cliente"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "Accelerating engineering for the physical world",
+  "tags": [
+   "Research"
+  ],
+  "resumo": "Discover how ChatGPT and Codex are helping engineers accelerate CAD, PCB design, simulation, and other workflows across the physical world.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "How Cisco defends at machine speed with OpenAI",
+  "tags": [],
+  "resumo": "Cisco combines network intelligence with OpenAI models to strengthen enterprise security. Learn how it is building more adaptive defenses.",
+  "esperado": "descartar",
+  "motivo": "caso de cliente"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "Heimstaden is changing residential real estate management with AI",
+  "tags": [],
+  "resumo": "Discover how Heimstaden uses OpenAI’s ChatGPT Enterprise and Codex to transform property management, cut costs, and empower employees across Europe.",
+  "esperado": "descartar",
+  "motivo": "caso de cliente"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "OpenAI appoints Jill Hazelbaker as Chief Corporate Affairs Officer",
+  "tags": [
+   "Company"
+  ],
+  "resumo": "Jill Hazelbaker will join OpenAI as Chief Corporate Affairs Officer, leading the company’s global communications and corporate positioning.",
+  "esperado": "descartar",
+  "motivo": "negócios"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "Scaling Git at OpenAI",
+  "tags": [
+   "Engineering"
+  ],
+  "resumo": "How OpenAI built Pando, a Git-compatible backend designed for the scale of development that Codex makes possible.",
+  "esperado": "descartar",
+  "motivo": "engenharia interna"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "Introducing the Grid Protectors Program",
+  "tags": [
+   "Global Affairs"
+  ],
+  "resumo": "OpenAI’s Grid Protectors Program will work with utilities to help future compute campuses support grid reliability and protect consumer electricity costs.",
+  "esperado": "descartar",
+  "motivo": "sociedade/regulação"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "Rewarding defenders with bigger bug bounties",
+  "tags": [
+   "Security"
+  ],
+  "resumo": "OpenAI is raising Security Bug Bounty rewards and introducing report quality, loyalty, and priority campaign bonuses for independent security researchers.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "Preparing our next security sprint to harden OpenAI",
+  "tags": [
+   "Security"
+  ],
+  "resumo": "OpenAI is preparing its next internal security sprint with Cathedral Systems to test and strengthen its defenses using AI.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "LifeVal",
+  "tags": [
+   "Research"
+  ],
+  "resumo": "Introducing LifeVal, a benchmark measuring how well AI helps people complete everyday tasks, from finding childcare to managing finances and government paperwork.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "Qodo builds context into AI code review with Codex",
+  "tags": [
+   "Startup"
+  ],
+  "resumo": "Qodo brings company knowledge and coding standards into Codex, helping developers catch P0 issues across repositories before opening a pull request.",
+  "esperado": "descartar",
+  "motivo": "caso de cliente"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "OpenAI appoints Dan Driscoll as Senior Counselor for National Security Modernization",
+  "tags": [
+   "Company"
+  ],
+  "resumo": "OpenAI appoints Dan Driscoll to advise on responsible AI for national security modernization, cyber resilience, and collaboration with U.S. allies.",
+  "esperado": "descartar",
+  "motivo": "negócios"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "Making it easier for websites to express AI training preferences",
+  "tags": [
+   "Company"
+  ],
+  "resumo": "OpenAI will honor a shared robots.txt signal to help website operators communicate their AI training preferences to participating providers.",
+  "esperado": "descartar",
+  "motivo": "sociedade/regulação"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "Community safety report and new protections for teens",
+  "tags": [
+   "Safety"
+  ],
+  "resumo": "OpenAI is strengthening violence prevention in ChatGPT with expanded safeguards, earlier interventions, and a new commitment to public safety reporting.",
+  "esperado": "manter",
+  "motivo": "proteções de produto para adolescentes (tag Safety)"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "Fair use benefits everyone",
+  "tags": [
+   "Company"
+  ],
+  "resumo": "OpenAI shares excerpts from court briefs by creators, academics, accessibility advocates, and legal experts, among others, on how fair use supports AI training and innovation.",
+  "esperado": "descartar",
+  "motivo": "sociedade/regulação"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "An updated Model Spec for more capable and beneficial AI",
+  "tags": [
+   "Safety"
+  ],
+  "resumo": "OpenAI’s updated Model Spec outlines five core values to guide more capable AI toward sound judgment, human agency, and faithfulness to human intent.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "How we detect frontier model misalignment",
+  "tags": [
+   "Security"
+  ],
+  "resumo": "OpenAI uses layered monitoring to detect frontier model misalignment and unauthorized agent behavior so responders can intervene before incidents escalate.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "How Ropes & Gray is developing AI for transactional diligence",
+  "tags": [],
+  "resumo": "Ropes & Gray is developing AI for transactional diligence with OpenAI. Lawyers review grouped documents, summaries, and reports before advising clients.",
+  "esperado": "descartar",
+  "motivo": "caso de cliente"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "Credit Saison achieves 954% ROI in a ChatGPT Enterprise pilot",
+  "tags": [],
+  "resumo": "Credit Saison’s ChatGPT Enterprise pilot delivered 954% ROI. See how leaders and employees helped turn the results into companywide adoption.",
+  "esperado": "descartar",
+  "motivo": "caso de cliente"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "Evernote turns AI-driven discovery into paid subscriptions",
+  "tags": [],
+  "resumo": "Evernote used ChatGPT Ads to introduce its note-taking app to people working with AI. The team tracked how often free trials led to paid subscriptions.",
+  "esperado": "descartar",
+  "motivo": "caso de cliente"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "OpenAI and ServiceNow expand partnership across enterprise workflows",
+  "tags": [
+   "Company"
+  ],
+  "resumo": "OpenAI and ServiceNow expand their partnership to bring OpenAI models and agents into ServiceNow and ServiceNow workflows into ChatGPT and Codex.",
+  "esperado": "descartar",
+  "motivo": "negócios"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "The future of the firm",
+  "tags": [
+   "Intelligence Age"
+  ],
+  "resumo": "How AI might enter the org chart—beneath, beside, and between us.",
+  "esperado": "descartar",
+  "motivo": "sociedade/regulação"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "Legora is building the agentic operating system for legal work",
+  "tags": [],
+  "resumo": "See how Legora uses OpenAI models, ChatGPT, and Codex to accelerate legal workflows, expand contract analysis, and free lawyers to focus on higher-value work.",
+  "esperado": "descartar",
+  "motivo": "caso de cliente"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "Retell uses OpenAI models to help power 100M monthly calls",
+  "tags": [],
+  "resumo": "GPT-6 Astra tops Retell’s voice agent benchmark, while Codex helps it reach a $1.6M annual revenue run rate per employee.",
+  "esperado": "descartar",
+  "motivo": "caso de cliente"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "OpenAI expands partnership with Oracle to bring its apps to ChatGPT",
+  "tags": [
+   "Company"
+  ],
+  "resumo": "OpenAI and Oracle are expanding their partnership to bring business applications and AI agents into ChatGPT and power new Oracle offerings.",
+  "esperado": "descartar",
+  "motivo": "negócios"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "How Check Point accelerates vulnerability research with Daybreak",
+  "tags": [],
+  "resumo": "With OpenAI Daybreak, Check Point speeds up the research behind new security protections, enabling its analysts to turn vulnerability intelligence into customer defenses faster.",
+  "esperado": "descartar",
+  "motivo": "caso de cliente"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "Greptile takes bug detection beyond code review with GPT-6 Astra",
+  "tags": [
+   "Startup"
+  ],
+  "resumo": "How Greptile uses GPT-6 Astra to test user workflows, Daybreak to strengthen security, and Codex to reduce rework.",
+  "esperado": "descartar",
+  "motivo": "caso de cliente"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "Introducing GPT-6.1 Terra",
+  "tags": [
+   "Product"
+  ],
+  "resumo": "Delivering fast and capable computer use at scale",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "Working with academic communities to build scientific understanding",
+  "tags": [
+   "Research"
+  ],
+  "resumo": "OpenAI shares model results on the Kakeya conjecture, Exponential Time Hypothesis, and quantum chromodynamics—and how researchers can verify and build on them.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "GPT-6.1 Sol helps CodeRabbit strengthen security across complex codebases",
+  "tags": [
+   "Security"
+  ],
+  "resumo": "CodeRabbit uses GPT-6.1 Sol to investigate security risks across complex codebases. Its security agent helps developers review findings and proposed fixes.",
+  "esperado": "descartar",
+  "motivo": "caso de cliente"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "ChatGPT’s expanding world of work",
+  "tags": [
+   "Research"
+  ],
+  "resumo": "Explore OpenAI Signals data on 165 work activities across nearly 100 countries, revealing how people use ChatGPT for work and how usage changes over time.",
+  "esperado": "manter",
+  "motivo": "pesquisa sobre uso (tag Research)"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "How Fanatics and OpenAI streamline the fan experience",
+  "tags": [],
+  "resumo": "Fanatics uses OpenAI to help fans complete their game-day outfits with Shop the Look. Testing across roughly 30,000 MLB products showed 10% higher engagement.",
+  "esperado": "descartar",
+  "motivo": "caso de cliente"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "How Ultrafast cut incident investigation from hours to minutes at OpenAI",
+  "tags": [
+   "OpenAI on OpenAI"
+  ],
+  "resumo": "See how OpenAI engineers use Codex Ultrafast to investigate incidents in minutes. Explore faster security analysis, code refactoring, and daily workflows.",
+  "esperado": "descartar",
+  "motivo": "caso de cliente"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "Rapidly scaling online storage to serve over 1 billion ChatGPT users (Part II)",
+  "tags": [
+   "Engineering"
+  ],
+  "resumo": "Learn how OpenAI scaled Habitat with reliable multi-tenancy, global caching, and Azure Cosmos DB to deliver 12× faster reads for ChatGPT.",
+  "esperado": "descartar",
+  "motivo": "engenharia interna"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "Securing our frontier model training environment",
+  "tags": [
+   "Security"
+  ],
+  "resumo": "OpenAI explains how we strengthened containment for frontier model training and evaluation, including offline environments and high-compute red-teaming.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "Anima helps clinics cut call waits by 75% with GPT-6 and GPT-Live",
+  "tags": [
+   "Startup"
+  ],
+  "resumo": "Anima expands what care teams can do with OpenAI models, giving them more capacity to respond to patients.",
+  "esperado": "descartar",
+  "motivo": "caso de cliente"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "OpenAI and Poland’s NASK partner to advance AI safety and security",
+  "tags": [
+   "Global Affairs"
+  ],
+  "resumo": "OpenAI and Poland’s NASK are partnering on AI safety, security, and technical research to strengthen safeguards and support a more resilient digital ecosystem.",
+  "esperado": "descartar",
+  "motivo": "sociedade/regulação"
+ },
+ {
+  "fonte": "https://openai.com/news/rss.xml",
+  "titulo": "Build more responsive apps with the Decisions API",
+  "tags": [
+   "Product"
+  ],
+  "resumo": "Fast, focused, low-cost decisions for any application.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://deepmind.google/blog/rss.xml",
+  "titulo": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
+  "tags": [],
+  "resumo": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://deepmind.google/blog/rss.xml",
+  "titulo": "Gemini 4 Carbon is now available",
+  "tags": [],
+  "resumo": "",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://deepmind.google/blog/rss.xml",
+  "titulo": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
+  "tags": [],
+  "resumo": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://deepmind.google/blog/rss.xml",
+  "titulo": "Gemini Robotics 2.5 accelerates real-world general dexterity",
+  "tags": [],
+  "resumo": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://deepmind.google/blog/rss.xml",
+  "titulo": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+  "tags": [],
+  "resumo": "",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://deepmind.google/blog/rss.xml",
+  "titulo": "Agentic cheminformatics with Google Antigravity",
+  "tags": [],
+  "resumo": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://deepmind.google/blog/rss.xml",
+  "titulo": "Speeding up planning decisions with AI",
+  "tags": [],
+  "resumo": "Google DeepMind and UK government work together to reduce planning assessment times",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://deepmind.google/blog/rss.xml",
+  "titulo": "Gemini 4 Carbon: Our next frontier model",
+  "tags": [],
+  "resumo": "",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://deepmind.google/blog/rss.xml",
+  "titulo": "Genie 4: A new generation of world simulation",
+  "tags": [],
+  "resumo": "Genie 4: our new world model unlocking unprecedented realism in real-time simulation.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://simonwillison.net/atom/everything/",
+  "titulo": "Gemini Decisions API",
+  "tags": [
+   "ai",
+   "generative-ai",
+   "gemini",
+   "llm-release",
+   "jev",
+   "decision-models"
+  ],
+  "resumo": "Gemini Decisions API Google join Jev and OpenAI in the decision model category with \"Gemini Decision 1\". This new model API is almost identical to Jev: it supports the same three types of questions (yes/no, choice, and rubric-scoring) and even reuses Jev's term \"Noul\" for a yes/no question. It's pri",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://simonwillison.net/atom/everything/",
+  "titulo": "aws-emulator",
+  "tags": [
+   "amazon",
+   "amazon-web-services",
+   "testing",
+   "werner-vogels",
+   "ai",
+   "rust",
+   "docker",
+   "generative-ai",
+   "llms",
+   "agentic-engineering"
+  ],
+  "resumo": "aws-emulator Finally, an official emulator from AWS to run tests against a local clone of their many different services without having to provision a paid API key to do so. It's written in Rust by a huge swarm of agents - 29,684 commits in the first three weeks of the project. Swaminathan (Swami) Si",
+  "esperado": "descartar",
+  "motivo": "post técnico/miúdo do Simon"
+ },
+ {
+  "fonte": "https://simonwillison.net/atom/everything/",
+  "titulo": "Browse tools.simonwillison.net by tag",
+  "tags": [
+   "javascript",
+   "tools",
+   "ai",
+   "generative-ai",
+   "llms",
+   "claude",
+   "vibe-coding"
+  ],
+  "resumo": "Browse tools.simonwillison.net by tag I've been wanting a better way to browse my collection of vibe-coded tools (244 and counting) for a while. I had a few Fable 5.2 credits left over before my weekly reset so I set it to work using tree-sitter to analyze the code for JavaScript APIs, libraries, an",
+  "esperado": "descartar",
+  "motivo": "post técnico/miúdo do Simon"
+ },
+ {
+  "fonte": "https://simonwillison.net/atom/everything/",
+  "titulo": "llm 0.37.2",
+  "tags": [
+   "projects",
+   "security",
+   "llm",
+   "releases"
+  ],
+  "resumo": "Release: llm 0.37.2 Fixes a security issue reported by Daniel de Araujo in GHSA-v9h7-jj4g-f862 and GHSA-r639-rr7r-x72w. LLM has a mechanism called extra-openai-models.yaml - now managed by the new-in-0.37 llm openai endpoint add command - for using LLM with OpenAI-compatible API endpoints from other",
+  "esperado": "descartar",
+  "motivo": "post técnico/miúdo do Simon"
+ },
+ {
+  "fonte": "https://simonwillison.net/atom/everything/",
+  "titulo": "Anthropic's IPO roadshow video",
+  "tags": [
+   "ai",
+   "generative-ai",
+   "llms",
+   "anthropic",
+   "gpus",
+   "claude-mythos-fable",
+   "recursive-self-improvement"
+  ],
+  "resumo": "Anthropic's IPO roadshow video Anthropic kicked off their IPO roadshow yesterday, and their roadshow video has some previously unreleased information about how their business works. The section on \"Approach to compute\" with co-founder Tom Brown is particularly interesting, describing how Anthropic t",
+  "esperado": "descartar",
+  "motivo": "negócios"
+ },
+ {
+  "fonte": "https://simonwillison.net/atom/everything/",
+  "titulo": "llm-gemini 0.36",
+  "tags": [
+   "llm-release",
+   "gemini",
+   "llm",
+   "google",
+   "generative-ai",
+   "ai",
+   "llms",
+   "pelican-riding-a-bicycle"
+  ],
+  "resumo": "Release: llm-gemini 0.36 Gemini 4 Carbon was announced two weeks ago for \"a subset of cyber defenders\", but today it's available to everyone else. This is Google's best ever Gemini, priced at $2/million input and $10/million output at launch (that's GPT-6.1 Sol / Claude Sonnet 5.5 prices) but schedu",
+  "esperado": "descartar",
+  "motivo": "post técnico/miúdo do Simon"
+ },
+ {
+  "fonte": "https://simonwillison.net/atom/everything/",
+  "titulo": "Introducing Our Smallest, Most Efficient Model: Muse Ember",
+  "tags": [
+   "ai",
+   "generative-ai",
+   "llms",
+   "meta",
+   "llm-pricing",
+   "llm-release",
+   "artificial-analysis",
+   "muse"
+  ],
+  "resumo": "Introducing Our Smallest, Most Efficient Model: Muse Ember Meta AI just launched their entry in the Claude Haiku/GPT Luna category: Muse Ember, which they describe as: [...] our smallest and most efficient model designed for complex reasoning execution and the work agents repeat all day: tool calls,",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://simonwillison.net/atom/everything/",
+  "titulo": "Quoting Prompting Claude Fable 5.2",
+  "tags": [
+   "prompt-engineering",
+   "anthropic",
+   "generative-ai",
+   "ai",
+   "llms",
+   "claude-mythos-fable"
+  ],
+  "resumo": "Claude Fable 5.2 pays close attention to who owns the code it works on. In Anthropic’s testing on small coding tasks, the model tended to add to the existing structure when the prompt said nothing about ownership or presented the code base as someone else’s, even when that duplicated existing code. ",
+  "esperado": "descartar",
+  "motivo": "post técnico/miúdo do Simon"
+ },
+ {
+  "fonte": "https://simonwillison.net/atom/everything/",
+  "titulo": "Yonkers Rises",
+  "tags": [
+   "three-js",
+   "llms",
+   "ai",
+   "generative-ai",
+   "claude-mythos-fable"
+  ],
+  "resumo": "Tool: Yonkers Rises I realized I didn't know where Yonkers was, so I looked it up on Google Maps and then, to help embed its location and shape in my head (and to try out Claude Fable 5.2's 3D modeling and animation skills), I prompted Fable 5.2 Medium to: Make a three js animation where yonkers sta",
+  "esperado": "descartar",
+  "motivo": "post técnico/miúdo do Simon"
+ },
+ {
+  "fonte": "https://simonwillison.net/atom/everything/",
+  "titulo": "llm-anthropic 0.31",
+  "tags": [
+   "llm-release",
+   "llm",
+   "anthropic",
+   "claude",
+   "generative-ai",
+   "pelican-riding-a-bicycle",
+   "ai",
+   "llms",
+   "claude-mythos-fable"
+  ],
+  "resumo": "Release: llm-anthropic 0.31 Anthropic released Fable 5.2 and Mythos 5.2 today. Fable 5.2 is currently ranked first on Artificial Analysis. Anthropic say it \"solved two open problems in the physics of black holes\", so clearly their internal benchmarks have become more ambitious! I've added the new mo",
+  "esperado": "descartar",
+  "motivo": "post técnico/miúdo do Simon"
+ },
+ {
+  "fonte": "https://simonwillison.net/atom/everything/",
+  "titulo": "Locating the source of a mysterious beep with Claude",
+  "tags": [
+   "projects",
+   "ai",
+   "generative-ai",
+   "llms",
+   "claude",
+   "coding-agents",
+   "claude-code",
+   "claude-mythos-fable"
+  ],
+  "resumo": "Our house has a box room, full of boxes that we still haven't unpacked from our last move. A couple of weeks ago something in that room started intermittently beeping. The beeps were far enough apart that standing in the room and trying to determine the source of the noise was frustrating, and I rea",
+  "esperado": "descartar",
+  "motivo": "post técnico/miúdo do Simon"
+ },
+ {
+  "fonte": "https://simonwillison.net/atom/everything/",
+  "titulo": "The Web Is More Than Enough, by Paul Ford",
+  "tags": [
+   "claude",
+   "javascript",
+   "three-js",
+   "hacker-news",
+   "generative-ai",
+   "ai",
+   "llms"
+  ],
+  "resumo": "My comment on The Web Is More Than Enough, by Paul Ford — Hacker News. OK, this comment convinced me to give that a shot. Here's a thing I made in Three.js this morning - a Nudibranch themed Faberge Egg: https://static.simonwillison.net/static/2026/Hidden-Reef-Egg... (77KB) I just asked Claude (Opus",
+  "esperado": "descartar",
+  "motivo": "post técnico/miúdo do Simon"
+ },
+ {
+  "fonte": "https://simonwillison.net/atom/everything/",
+  "titulo": "Hide your slop PR descriptions behind",
+  "tags": [
+   "github",
+   "html",
+   "markdown",
+   "ai",
+   "datasette",
+   "generative-ai",
+   "llms",
+   "ai-assisted-programming",
+   "llm",
+   "coding-agents"
+  ],
+  "resumo": "Most of the changes I make to my projects these days come in the form of PRs opened for me by Claude Code or Codex. The PR is my unit of work - I use them to bundle commits together, iterating on them until a feature is complete, document decisions and then merge the finished result. Today's coding ",
+  "esperado": "descartar",
+  "motivo": "post técnico/miúdo do Simon"
+ },
+ {
+  "fonte": "https://simonwillison.net/atom/everything/",
+  "titulo": "parse_number() as a SQLite extension: C vs Rust",
+  "tags": [
+   "research",
+   "c",
+   "rust",
+   "sqlite",
+   "claude"
+  ],
+  "resumo": "Research: parse_number() as a SQLite extension: C vs Rust I was out walking the dog when I got curious about how easy/difficult it would be to write a SQLite C extension that adds a parse_number() function for turning strings like -$1,234.56 or '12.5%' into numeric values that could be summed and so",
+  "esperado": "descartar",
+  "motivo": "post técnico/miúdo do Simon"
+ },
+ {
+  "fonte": "https://simonwillison.net/atom/everything/",
+  "titulo": "datasette #3046: Don't serve link: rel=next HTTP headers to Firefox for HTML pages",
+  "tags": [
+   "firefox",
+   "html",
+   "mozilla",
+   "datasette"
+  ],
+  "resumo": "datasette #3046: Don't serve link: rel=next HTTP headers to Firefox for HTML pages I was looking at the Firefox network panel today when I noticed that requests to a Datasette table page were triggering an HTTP prefetch to the next page of rows in that table. This was happening because Datasette pag",
+  "esperado": "descartar",
+  "motivo": "post técnico/miúdo do Simon"
+ },
+ {
+  "fonte": "https://simonwillison.net/atom/everything/",
+  "titulo": "Terry Pratchett's Study",
+  "tags": [
+   "hacker-news",
+   "terry-pratchett"
+  ],
+  "resumo": "My comment on Terry Pratchett's Study — Hacker News. Terry Pratchett once wrote about the concept of \"horizontal wealth\". Vertical wealth is where you spend money on rich people stuff - yachts and suchlike. Horizontal wealth is where you spend more money on the things you liked before you got rich: ",
+  "esperado": "descartar",
+  "motivo": "post técnico/miúdo do Simon"
+ },
+ {
+  "fonte": "https://simonwillison.net/atom/everything/",
+  "titulo": "Quoting Nilay Patel",
+  "tags": [
+   "nilay-patel",
+   "slop",
+   "ai",
+   "generative-ai",
+   "ai-ethics"
+  ],
+  "resumo": "The products aren't good enough to sell people on the costs. You cannot tell people that you have to listen to the whine of a data center in their backyard for AI overviews and some of the most hilarious deep fake slop in history. It's not worth it. It just isn't worth it to anyone. And agents aren'",
+  "esperado": "descartar",
+  "motivo": "post técnico/miúdo do Simon"
+ },
+ {
+  "fonte": "https://simonwillison.net/atom/everything/",
+  "titulo": "Quoting Paul Ford",
+  "tags": [
+   "browsers",
+   "paul-ford",
+   "web-development"
+  ],
+  "resumo": "The web browser is very, very, very powerful software for applications, and the cost of accessing that power is going down seemingly every day. — Paul Ford, The Web Is More Than Enough Tags: browsers, paul-ford, web-development",
+  "esperado": "descartar",
+  "motivo": "post técnico/miúdo do Simon"
+ },
+ {
+  "fonte": "https://simonwillison.net/atom/everything/",
+  "titulo": "datasette-llm 0.1a10",
+  "tags": [
+   "llm",
+   "datasette"
+  ],
+  "resumo": "Release: datasette-llm 0.1a10 Fixes a bug that affected my agent.datasette.io demo site, where the set of available LLM models was not correctly restricted to just those in the configuration. Tags: llm, datasette",
+  "esperado": "descartar",
+  "motivo": "post técnico/miúdo do Simon"
+ },
+ {
+  "fonte": "https://simonwillison.net/atom/everything/",
+  "titulo": "datasette-apps 0.3a0",
+  "tags": [
+   "datasette-agent",
+   "datasette-apps",
+   "datasette"
+  ],
+  "resumo": "Release: datasette-apps 0.3a0 Datasette Apps adds support for hosting and editing custom HTML applications inside of Datasette. These can be created by hand, but it's easier to create them using LLMs via Datasette Agent. This release improves that integration: Apps can now be tagged in Datasette Age",
+  "esperado": "descartar",
+  "motivo": "post técnico/miúdo do Simon"
+ },
+ {
+  "fonte": "https://simonwillison.net/atom/everything/",
+  "titulo": "datasette-agent 0.5a0",
+  "tags": [
+   "projects",
+   "datasette-agent",
+   "datasette"
+  ],
+  "resumo": "Release: datasette-agent 0.5a0 This is a significant release of Datasette Agent. The most notable new feature is called the panel - it lets the agent chat open and then sit next to pages from Datasette, for example a table or query page. When combined with datasette-apps this means you can prompt a ",
+  "esperado": "descartar",
+  "motivo": "post técnico/miúdo do Simon"
+ },
+ {
+  "fonte": "https://simonwillison.net/atom/everything/",
+  "titulo": "llm 0.37.1",
+  "tags": [
+   "llm"
+  ],
+  "resumo": "Release: llm 0.37.1 A bugfix release for LLM, with contributions from Steven Huang, Tao An, Arjan Mossel, and XQ. Tags: llm",
+  "esperado": "descartar",
+  "motivo": "post técnico/miúdo do Simon"
+ },
+ {
+  "fonte": "https://simonwillison.net/atom/everything/",
+  "titulo": "AI is destroying my CS degree",
+  "tags": [
+   "ai-ethics",
+   "hacker-news",
+   "education",
+   "ai"
+  ],
+  "resumo": "My comment on AI is destroying my CS degree — Hacker News. I don't envy educators right now. AI clearly means you need to change how you teach and evaluate students. We are only a few years in though, and it's still extremely unclear what effective teaching with these tools looks like. The worst par",
+  "esperado": "descartar",
+  "motivo": "sociedade/regulação"
+ },
+ {
+  "fonte": "https://simonwillison.net/atom/everything/",
+  "titulo": "Qwen 3.8 27B on my laptop can interpret model weights, too",
+  "tags": [
+   "machine-learning",
+   "ai",
+   "generative-ai",
+   "local-llms",
+   "llms",
+   "qwen",
+   "paper-review"
+  ],
+  "resumo": "Yesterday's hot paper was Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights by Rikiya Takehi, Jayden Teoh, Alex Zhang, and Omar Khattab. The paper (OK, the authors classify is as a \"blog post\", but it's paper-shaped) found that frontier models, in particular G",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://simonwillison.net/atom/everything/",
+  "titulo": "I discovered a sound that leaks your exact location (and it's everywhere) - YouTube",
+  "tags": [
+   "privacy",
+   "youtube"
+  ],
+  "resumo": "I discovered a sound that leaks your exact location (and it's everywhere) - YouTube Genius piece of OSINT by Colsto, who demonstrates how you can take almost imperceptible background noise of planes from a video soundtrack, figure out their Doppler curves, then cross reference them against ADS-B dat",
+  "esperado": "descartar",
+  "motivo": "post técnico/miúdo do Simon"
+ },
+ {
+  "fonte": "https://simonwillison.net/atom/everything/",
+  "titulo": "October sponsors-only newsletter",
+  "tags": [
+   "newsletter"
+  ],
+  "resumo": "I sent out the October edition of my sponsors-only monthly newsletter. If you are a sponsor (or start a sponsorship now) you can access it here. This month: The October inflection point for vibe game development The vulnerability apocalypse gets hot LLM releases API credits for $100+/month subscript",
+  "esperado": "descartar",
+  "motivo": "post técnico/miúdo do Simon"
+ },
+ {
+  "fonte": "https://simonwillison.net/atom/everything/",
+  "titulo": "llm 0.37",
+  "tags": [
+   "open-source",
+   "llm",
+   "generative-ai",
+   "projects",
+   "ai",
+   "embeddings",
+   "llms",
+   "annotated-release-notes"
+  ],
+  "resumo": "Release: llm 0.37 There's a lot of stuff in this new release of my LLM CLI tool and Python library, representing around two months of accumulated features and fixes. I added gpt-6.1-sol and gpt-6.1-terra, plus a new llm openai endpoint add command to make it easier to configure additional models tha",
+  "esperado": "descartar",
+  "motivo": "post técnico/miúdo do Simon"
+ },
+ {
+  "fonte": "https://simonwillison.net/atom/everything/",
+  "titulo": "The U.S. Census Bureau and “Super Intelligence”",
+  "tags": [
+   "census",
+   "surveys",
+   "ai",
+   "generative-ai",
+   "llms"
+  ],
+  "resumo": "I was reminded today of AI Adoption Rate Trending Down for Large Companies, a chart produced by Apollo Global Management in September 2025, which appeared to show a slowdown in U.S. corporate AI adoption based on numbers collected by the U.S. Census Bureau. At the time I used that chart to demonstra",
+  "esperado": "descartar",
+  "motivo": "sociedade/regulação"
+ },
+ {
+  "fonte": "https://simonwillison.net/atom/everything/",
+  "titulo": "If in doubt, delete the uv.lock file",
+  "tags": [
+   "uv",
+   "til",
+   "python"
+  ],
+  "resumo": "I've been getting the occasional confusing Python dependency error since switching over to Python 3.15 and the rule I'm having to remember is: If in doubt, delete the uv.lock file Most of my projects are libraries which don't include a uv.lock file, since it's rude for a library dependency to lock v",
+  "esperado": "descartar",
+  "motivo": "post técnico/miúdo do Simon"
+ },
+ {
+  "fonte": "https://simonwillison.net/atom/everything/",
+  "titulo": "Quoting Kyle Kingsbury",
+  "tags": [
+   "kyle-kingsbury",
+   "llms",
+   "ai",
+   "generative-ai",
+   "ai-misuse"
+  ],
+  "resumo": "More broadly, the use of LLMs erodes trust in documentation, in software, and in the organizations which produce them. Perhaps engineers will begin to treat any new software project with suspicion—the signals we used to rely on as markers of a mature system are now easier to counterfeit. [...] In th",
+  "esperado": "descartar",
+  "motivo": "post técnico/miúdo do Simon"
+ },
+ {
+  "fonte": "https://hnrss.org/newest?q=LLM+OR+Claude+OR+OpenAI+OR+Anthropic&points=150",
+  "titulo": "Anthropic IPO",
+  "tags": [],
+  "resumo": "Article URL: https://ipo.anthropic.com/us/ Comments URL: https://news.ycombinator.com/item?id=50465829 Points: 443 # Comments: 458",
+  "esperado": "descartar",
+  "motivo": "negócios"
+ },
+ {
+  "fonte": "https://hnrss.org/newest?q=LLM+OR+Claude+OR+OpenAI+OR+Anthropic&points=150",
+  "titulo": "Tracking Anthropic-discovered vulnerabilities",
+  "tags": [],
+  "resumo": "Article URL: https://www.vulncheck.com/blog/anthropic-glasswing-november-update Comments URL: https://news.ycombinator.com/item?id=50447074 Points: 457 # Comments: 217",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://hnrss.org/newest?q=LLM+OR+Claude+OR+OpenAI+OR+Anthropic&points=150",
+  "titulo": "Claude Whiteboards, Claude Sheets, and Claude Data",
+  "tags": [],
+  "resumo": "Article URL: https://claude.com/resources/articles/sheets-whiteboards-data Comments URL: https://news.ycombinator.com/item?id=50443716 Points: 288 # Comments: 217",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://hnrss.org/newest?q=LLM+OR+Claude+OR+OpenAI+OR+Anthropic&points=150",
+  "titulo": "Claude Fable 5.2 scores 65 on Artificial Analysis, highest so far",
+  "tags": [],
+  "resumo": "Article URL: https://artificialanalysis.ai/models/claude-fable-5-2 Comments URL: https://news.ycombinator.com/item?id=50431144 Points: 379 # Comments: 278",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://hnrss.org/newest?q=LLM+OR+Claude+OR+OpenAI+OR+Anthropic&points=150",
+  "titulo": "Goldman Sachs is pulling Claude Code from its bankers and traders",
+  "tags": [],
+  "resumo": "Article URL: https://www.thestateofai.com/news/goldman-sachs-claude-code-traders-bankers Comments URL: https://news.ycombinator.com/item?id=50415628 Points: 902 # Comments: 496",
+  "esperado": "descartar",
+  "motivo": "negócios"
+ },
+ {
+  "fonte": "https://hnrss.org/newest?q=LLM+OR+Claude+OR+OpenAI+OR+Anthropic&points=150",
+  "titulo": "OpenAI raises $11B at a $1.25T valuation",
+  "tags": [],
+  "resumo": "Article URL: https://247wallst.com/investing/2026/11/07/openai-just-raised-11-billion-at-a-1-25-trillion-valuation-below-the-1-4-trillion-it-first-sought/ Comments URL: https://news.ycombinator.com/item?id=50413822 Points: 190 # Comments: 216",
+  "esperado": "descartar",
+  "motivo": "negócios"
+ },
+ {
+  "fonte": "https://hnrss.org/newest?q=LLM+OR+Claude+OR+OpenAI+OR+Anthropic&points=150",
+  "titulo": "Goodbye Claude, hello Pi",
+  "tags": [],
+  "resumo": "Article URL: https://caleb.software/posts/claude-to-pi.html Comments URL: https://news.ycombinator.com/item?id=50410107 Points: 821 # Comments: 493",
+  "esperado": "manter",
+  "motivo": "ambíguo: post pessoal sobre trocar de agente (821 pontos no HN)"
+ },
+ {
+  "fonte": "https://hnrss.org/newest?q=LLM+OR+Claude+OR+OpenAI+OR+Anthropic&points=150",
+  "titulo": "Claude Code's \"Don't Ask Again\" exposes passwords in 1,122 public GitHub files",
+  "tags": [],
+  "resumo": "Article URL: https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again Comments URL: https://news.ycombinator.com/item?id=50407882 Points: 626 # Comments: 429",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://hnrss.org/newest?q=LLM+OR+Claude+OR+OpenAI+OR+Anthropic&points=150",
+  "titulo": "Anthropic IPO buyers see valuation as low as $1.1T",
+  "tags": [],
+  "resumo": "https://epyhia.com/anthropic-ipo-valuation-talks-drop-to-1-3... Comments URL: https://news.ycombinator.com/item?id=50394906 Points: 322 # Comments: 634",
+  "esperado": "descartar",
+  "motivo": "negócios"
+ },
+ {
+  "fonte": "https://hnrss.org/newest?q=LLM+OR+Claude+OR+OpenAI+OR+Anthropic&points=150",
+  "titulo": "Claude Code sends your email address to websites",
+  "tags": [],
+  "resumo": "Article URL: https://github.com/anthropics/claude-code/issues/107757 Comments URL: https://news.ycombinator.com/item?id=50385272 Points: 1615 # Comments: 535",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://hnrss.org/newest?q=LLM+OR+Claude+OR+OpenAI+OR+Anthropic&points=150",
+  "titulo": "OpenAI seems to be silently re-enabling model training on Codex chats",
+  "tags": [],
+  "resumo": "My company is pretty paranoid about leaking IP to the frontier labs through prompts, so we've all been diligent about disabling data sharing in Codex/Claude Code/etc. But yesterday my coworkers and I noticed that the setting had been silently reenabled in Codex. None of us knowingly opted back in. Y",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://hnrss.org/newest?q=LLM+OR+Claude+OR+OpenAI+OR+Anthropic&points=150",
+  "titulo": "Anthropic's growth just flattened",
+  "tags": [],
+  "resumo": "Article URL: https://www.regenerator1.com/p/anthropics-growth-just-flattened Comments URL: https://news.ycombinator.com/item?id=50344958 Points: 228 # Comments: 280",
+  "esperado": "descartar",
+  "motivo": "negócios"
+ },
+ {
+  "fonte": "https://hnrss.org/newest?q=LLM+OR+Claude+OR+OpenAI+OR+Anthropic&points=150",
+  "titulo": "The SEC Should Block Anthropic's IPO to Protect the Public",
+  "tags": [],
+  "resumo": "Article URL: https://www.techpolicy.press/the-sec-should-block-anthropics-ipo-to-protect-the-public/ Comments URL: https://news.ycombinator.com/item?id=50344919 Points: 406 # Comments: 324",
+  "esperado": "descartar",
+  "motivo": "negócios"
+ },
+ {
+  "fonte": "https://hnrss.org/newest?q=LLM+OR+Claude+OR+OpenAI+OR+Anthropic&points=150",
+  "titulo": "Anthropic's internal AI use, at retail prices, now exceeds its employee pay",
+  "tags": [],
+  "resumo": "Article URL: https://www.businessinsider.com/anthropic-claude-internal-ai-use-exceeds-employee-pay-tokens-2026-11 Comments URL: https://news.ycombinator.com/item?id=50339494 Points: 352 # Comments: 274",
+  "esperado": "descartar",
+  "motivo": "negócios"
+ },
+ {
+  "fonte": "https://hnrss.org/newest?q=LLM+OR+Claude+OR+OpenAI+OR+Anthropic&points=150",
+  "titulo": "Anthropic reports $17B in Q3 revenue, commitments of $895B in revised S-1",
+  "tags": [],
+  "resumo": "Article URL: https://www.cnbc.com/2026/11/02/anthropic-ant-s-1-quarter-financials.html Comments URL: https://news.ycombinator.com/item?id=50337439 Points: 239 # Comments: 286",
+  "esperado": "descartar",
+  "motivo": "negócios"
+ },
+ {
+  "fonte": "https://hnrss.org/newest?q=LLM+OR+Claude+OR+OpenAI+OR+Anthropic&points=150",
+  "titulo": "Anthropic takes steps to block Claude from reverse-engineering video games",
+  "tags": [],
+  "resumo": "Article URL: https://mashable.com/tech/anthropic-takes-steps-to-block-video-game-cloning-and-reverse-engineering Comments URL: https://news.ycombinator.com/item?id=50320255 Points: 196 # Comments: 124",
+  "esperado": "manter",
+  "motivo": "mudança de produto (pode ser lido como regulação)"
+ },
+ {
+  "fonte": "https://arstechnica.com/ai/feed/",
+  "titulo": "Google pushes privacy angle as Gemini-powered smartglasses debut starting at $395",
+  "tags": [
+   "AI",
+   "Google",
+   "android xr",
+   "Artificial Intelligence",
+   "gemini",
+   "google",
+   "Smartglasses",
+   "wearables"
+  ],
+  "resumo": "The first Gemini smartglasses are a collab between Google, Samsung, Gentle Monster, and Warby Parker.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://arstechnica.com/ai/feed/",
+  "titulo": "Taiwan’s chipmaking giant TSMC to invest $1B in Anthropic, OpenAI",
+  "tags": [
+   "AI",
+   "AI bubble",
+   "Anthropic",
+   "Chipmakers",
+   "chipmaking",
+   "openai",
+   "semiconductor manufacturing",
+   "Taiwan",
+   "Taiwan Semiconductor Manufacturing Company",
+   "TSMC"
+  ],
+  "resumo": "Latest example of the AI boom’s circular financing comes as AI trade wobbles.",
+  "esperado": "descartar",
+  "motivo": "negócios"
+ },
+ {
+  "fonte": "https://arstechnica.com/ai/feed/",
+  "titulo": "Big Walk used AI to fix a bug. Now the indie gaming world is having a reckoning.",
+  "tags": [
+   "AI",
+   "Features",
+   "Gaming",
+   "big walk",
+   "game development",
+   "house house",
+   "Indie gaming"
+  ],
+  "resumo": "Any amount of AI coding is too much for many Independent Games Festival judges.",
+  "esperado": "descartar",
+  "motivo": "sociedade/regulação"
+ },
+ {
+  "fonte": "https://arstechnica.com/ai/feed/",
+  "titulo": "Google DeepMind just mathematically verified key parts of Signal",
+  "tags": [
+   "AI",
+   "Security",
+   "deepmind",
+   "encryption",
+   "signal"
+  ],
+  "resumo": "The four-week project hints that AI could make formal verification far more practical.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://arstechnica.com/ai/feed/",
+  "titulo": "Ring cameras go mobile as Amazon debuts AI-powered security drone and robot",
+  "tags": [
+   "AI",
+   "Tech",
+   "AI drones",
+   "Amazon",
+   "amazon drones",
+   "drones",
+   "physical AI",
+   "ring",
+   "ring doorbell camera",
+   "Robotics",
+   "robots"
+  ],
+  "resumo": "Amazon's roaming Ring Robotics devices will debut in late 2026 and early 2027.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://arstechnica.com/ai/feed/",
+  "titulo": "Grok Build coding agent leaks oodles of confidential info, some belonging to SpaceXSI",
+  "tags": [
+   "AI",
+   "Biz & IT",
+   "Security",
+   "grok build",
+   "privacy",
+   "vibe coding"
+  ],
+  "resumo": "Researcher finds 35,000 Grok Build apps wide open to anyone who looked for them.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://arstechnica.com/ai/feed/",
+  "titulo": "What happens to mathematics when AI becomes an oracle?",
+  "tags": [
+   "AI",
+   "Culture",
+   "Science",
+   "applied mathematics",
+   "articifial intelligence",
+   "big math",
+   "books",
+   "LLMs",
+   "mathematics"
+  ],
+  "resumo": "Mathematician Steven Strogatz discusses his new book, Big Math: The Hidden Codes That Run Our World.",
+  "esperado": "descartar",
+  "motivo": "sociedade/regulação"
+ },
+ {
+  "fonte": "https://arstechnica.com/ai/feed/",
+  "titulo": "DeepMind reveals Gemini Robotics 2.5 and open safety benchmark \"ASIMOV-jailbreak\"",
+  "tags": [
+   "AI",
+   "Google",
+   "gemini",
+   "gemini robotics",
+   "google",
+   "physical AI",
+   "robots"
+  ],
+  "resumo": "The new model is up to twice as successful at some tasks.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://arstechnica.com/ai/feed/",
+  "titulo": "Ukraine’s fiber-optic drones get squeezed by AI data center demand",
+  "tags": [
+   "AI",
+   "Tech",
+   "drones",
+   "fiber optic cable",
+   "fiber optics",
+   "military drones",
+   "optical fiber",
+   "Russia invasion of Ukraine",
+   "Russia war on Ukraine",
+   "Russian invasion of Ukraine",
+   "Russian war on Ukraine",
+   "Ukraine",
+   "Ukraine war"
+  ],
+  "resumo": "Ukraine competes with Russia and data centers for China’s optical fiber supply.",
+  "esperado": "descartar",
+  "motivo": "sociedade/regulação"
+ },
+ {
+  "fonte": "https://arstechnica.com/ai/feed/",
+  "titulo": "Claude Code is accidentally exposing secrets all over GitHub",
+  "tags": [
+   "AI",
+   "Security",
+   "AI agents",
+   "Anthropic",
+   "Claude Code",
+   "GitHub",
+   "setting"
+  ],
+  "resumo": "\"Do not ask again\" prompt leads to passwords, API keys, and more being shared.",
+  "esperado": "manter"
+ },
+ {
+  "fonte": "https://arstechnica.com/ai/feed/",
+  "titulo": "Nvidia CEO's affair becomes a national security problem",
+  "tags": [
+   "AI",
+   "Policy",
+   "china",
+   "Chinese espionage",
+   "espionage",
+   "Jensen Huang",
+   "NVIDIA",
+   "syndication"
+  ],
+  "resumo": "Nvidia is probing whether Chinese intelligence targeted its CEO through an affair.",
+  "esperado": "descartar",
+  "motivo": "sociedade/regulação"
+ },
+ {
+  "fonte": "https://arstechnica.com/ai/feed/",
+  "titulo": "“Does Meta think we can’t read?” Meta abandons sketchy commercial terms update.",
+  "tags": [
+   "AI",
+   "Policy",
+   "ai crawling",
+   "ai scraping",
+   "AI training",
+   "Facebook",
+   "Mark Zuckerberg",
+   "meta"
+  ],
+  "resumo": "Meta won't force Facebook page owners to allow AI training on linked content.",
+  "esperado": "descartar",
+  "motivo": "sociedade/regulação"
+ },
+ {
+  "fonte": "https://arstechnica.com/ai/feed/",
+  "titulo": "Could potential AI clones of GTA VI force a quicker official port?",
+  "tags": [
+   "AI",
+   "Gaming",
+   "decompilation",
+   "grand theft auto",
+   "GTA VI",
+   "rockstar"
+  ],
+  "resumo": "A former Rockstar tech director thinks the developer is facing new time pressures.",
+  "esperado": "descartar",
+  "motivo": "sociedade/regulação"
+ },
+ {
+  "fonte": "https://arstechnica.com/ai/feed/",
+  "titulo": "Google: Schools can keep search while skipping Gemini, but AI search is non-negotiable",
+  "tags": [
+   "AI",
+   "Google",
+   "ai search",
+   "Artificial Intelligence",
+   "google",
+   "search"
+  ],
+  "resumo": "Google is technically offering schools more choice but not the choices anyone wants.",
+  "esperado": "descartar",
+  "motivo": "sociedade/regulação"
+ },
+ {
+  "fonte": "https://arstechnica.com/ai/feed/",
+  "titulo": "Lawsuit: Man introduced his wife to ChatGPT. She used it to plan his murder.",
+  "tags": [
+   "AI",
+   "Policy",
+   "AI safety",
+   "attempted murder",
+   "chatbot",
+   "ChatGPT",
+   "murder",
+   "openai",
+   "poisoning"
+  ],
+  "resumo": "Bitter energy drinks turned out to be ChatGPT-steered poisoning, lawsuit says.",
+  "esperado": "descartar",
+  "motivo": "sociedade/regulação"
+ },
+ {
+  "fonte": "https://arstechnica.com/ai/feed/",
+  "titulo": "Agility Robotics' Nasdaq debut invites scrutiny of humanoid robot market",
+  "tags": [
+   "AI",
+   "Tech",
+   "Agility Robotics",
+   "humanoid robots",
+   "Industrial robots",
+   "Robotics",
+   "robots"
+  ],
+  "resumo": "US leader in deploying humanoid robots goes public on the Nasdaq stock exchange.",
+  "esperado": "descartar",
+  "motivo": "negócios"
+ },
+ {
+  "fonte": "https://arstechnica.com/ai/feed/",
+  "titulo": "Big Tech claims voters’ AI backlash is “anti-Trump” not “anti-tech”",
+  "tags": [
+   "AI",
+   "Policy",
+   "ai data center",
+   "ai election",
+   "ai race",
+   "Artificial Intelligence",
+   "china",
+   "data center moratoriums",
+   "Donald Trump",
+   "Elon Musk",
+   "midterm elections",
+   "SpaceXAI",
+   "texas",
+   "trump administration"
+  ],
+  "resumo": "Tech industry in denial as US overwhelmingly votes to restrict AI, data centers.",
+  "esperado": "descartar",
+  "motivo": "sociedade/regulação"
+ },
+ {
+  "fonte": "https://arstechnica.com/ai/feed/",
+  "titulo": "Ukraine’s drone strikes spur hasty Russian plans for underground data centers",
+  "tags": [
+   "AI",
+   "ai data centers",
+   "data centers",
+   "Drone strikes",
+   "russia",
+   "Russia invasion of Ukraine",
+   "Russia war on Ukraine",
+   "Russian invasion of Ukraine",
+   "Russian war on Ukraine",
+   "Ukraine",
+   "Ukraine war"
+  ],
+  "resumo": "Russia tries to fix exposed digital infrastructure as data center war backfires.",
+  "esperado": "descartar",
+  "motivo": "sociedade/regulação"
+ },
+ {
+  "fonte": "https://arstechnica.com/ai/feed/",
+  "titulo": "Google will let schools skip AI tools, but they have to give up search, too",
+  "tags": [
+   "AI",
+   "Google",
+   "AI education",
+   "Artificial Intelligence",
+   "education",
+   "google",
+   "search"
+  ],
+  "resumo": "Google will offer schools AI tools that purportedly don't give away the answers.",
+  "esperado": "descartar",
+  "motivo": "sociedade/regulação"
+ },
+ {
+  "fonte": "https://arstechnica.com/ai/feed/",
+  "titulo": "Coming in 2027: Apple’s $1,000 home robot for FaceTime and switching on lights",
+  "tags": [
+   "AI",
+   "Apple",
+   "apple",
+   "John Ternus",
+   "physical AI",
+   "Robotics",
+   "robots"
+  ],
+  "resumo": "Apple robot backed by CEO John Ternus may have hefty price tag and limited uses.",
+  "esperado": "manter"
+ }
+]

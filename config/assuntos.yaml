@@ -34,6 +34,34 @@ assuntos:
     edicoes:
       diaria: {teto: 3}
       sabado: {janela: semana}  # resumo da semana
+    # Decisões do leitor (12/11): entram modelos e produtos, pesquisa, segurança e incidentes,
+    # gadgets com AI; saem negócios, sociedade/regulação, casos de clientes e os posts técnicos
+    # do Simon fora de AI. Fixture: tests/fixtures/filtro/ai.json.
+    filtro:
+      excluir:
+        # negócios
+        - '\bipo\b|\bs-1\b|roadshow|valuation|raises \$|revenue|growth|invest(s|ment|ing)?\b|acquir|nasdaq|stock|\bshares\b|partnership|appoints|\bsec\b|pulling|employee pay'
+        # sociedade e regulação
+        - '\bpolicy\b|lawsuit|schools?\b|education|degree|children|veterans|caregivers|freelance|voters|election|ukraine|\bculture\b|census|gaming'
+    fontes:
+      - {tipo: rss, nome: Anthropic, url: "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml"}
+      - tipo: rss
+        nome: OpenAI
+        url: https://openai.com/news/rss.xml
+        filtro:
+          tags: [Product, Research, Publication, Safety, Security]  # sem tag = caso de cliente
+          excluir:
+            - '^[^\n]*\b(helps?|uses|builds|scales|cuts?|achieves|delivers|grows|turns|rethink\w*|elevates|streamlines?)\b'
+      - {tipo: rss, nome: Google DeepMind, url: "https://deepmind.google/blog/rss.xml"}
+      - tipo: rss
+        nome: Simon Willison
+        url: https://simonwillison.net/atom/everything/
+        filtro:
+          tags: [llm-release, local-llms, paper-review, prompt-injection, ai-security-research]
+          excluir:
+            - '^(quoting\b|(llm|datasette)[\w-]* \d)'  # citações e versões das ferramentas dele
+      - {tipo: rss, nome: Hacker News, url: "https://hnrss.org/newest?q=LLM+OR+Claude+OR+OpenAI+OR+Anthropic&points=150"}
+      - {tipo: rss, nome: Ars Technica, url: "https://arstechnica.com/ai/feed/"}
 
   projetos-ai:
     nome: Projetos de AI
@@ -70,6 +98,12 @@ assuntos:
         - 'por real|compre e pontue|mercado livre|magalu|camicado|shopping smiles|cashback|pointsback|pe[cç]a o cartao|abra (a|sua) conta'
         # cursos, guias, relatos
         - 'universidade das milhas|mundo avios|\budm\b|dicas e tutoriais|compartilhando emissoes'
+    fontes:
+      - {tipo: rss, nome: Passageiro de Primeira, idioma: pt, url: "https://passageirodeprimeira.com/categorias/promocoes/transferencia-de-pontos/feed/"}
+      - {tipo: rss, nome: Passageiro de Primeira, idioma: pt, url: "https://passageirodeprimeira.com/categorias/promocoes/compra-de-pontos/feed/"}
+      - {tipo: rss, nome: Passageiro de Primeira, idioma: pt, url: "https://passageirodeprimeira.com/categorias/promocoes/passagens-aereas/feed/"}
+      - {tipo: rss, nome: Pontos pra Voar, idioma: pt, url: "https://pontospravoar.com/feed/"}
+      - {tipo: rss, nome: Pontos pra Voar, idioma: pt, url: "https://pontospravoar.com/category/emissoes-com-pontos/feed/"}
 
   games:
     nome: Games
@@ -83,6 +117,31 @@ assuntos:
     emoji: 🚀
     edicoes:
       diaria:
+    # Decisão do leitor (12/11): Lua + voo tripulado (Artemis, base lunar, astronautas, ISS e os
+    # foguetes que vão à Lua). Fora Marte, asteroides, telescópios, lançamentos comerciais e
+    # militares, política espacial. Fixture: tests/fixtures/filtro/espaco.json.
+    filtro:
+      incluir:
+        - '\b(moon|lunar|artemis|sls|orion|gateway|clps|human landing system|chang.?e)\b'
+        - '\b(astronauts?|cosmonauts?|taikonauts?|spacewalk\w*|crew(ed)?|space station|iss|tiangong|shenzhou|starliner|soyuz)\b'
+        - '\b(starship|new glenn|low earth orbit|orbital outpost)\b'
+      excluir:
+        # ciência fora da Lua (a menos que a manchete cite a Lua)
+        - '(?s)^(?!.*\b(moon|lunar|artemis)\b).*\b(mars|exomars|asteroids?|comet|euclid|webb|hubble|telescope|observatory|galaxy|milky way|eclipse)\b'
+        # céu noturno, análogos na Terra, eventos
+        - 'stargazing|aquanaut|underwater|undersea|analog astronauts|air show|van gogh'
+        # lançamentos comerciais e militares
+        - 'launch preview|space force|classified|starlink|\d+(st|nd|rd|th) falcon 9|engine deal|stoke space|launcher challenge'
+        # política e economia espacial
+        - 'council|capital|summit|defen[cs]e|superiority|a call to'
+    fontes:
+      - {tipo: rss, nome: NASA Artemis, url: "https://www.nasa.gov/missions/artemis/feed/"}
+      - {tipo: rss, nome: ESA, url: "https://www.esa.int/rssfeed/TopNews"}
+      - {tipo: rss, nome: ESA, url: "https://www.esa.int/rssfeed/Our_Activities/Human_Spaceflight"}
+      - {tipo: rss, nome: NASASpaceflight, url: "https://www.nasaspaceflight.com/feed/"}
+      - {tipo: rss, nome: Space.com, url: "https://www.space.com/feeds/tag/moon"}
+      - {tipo: rss, nome: Space.com, url: "https://www.space.com/feeds/tag/artemis"}
+      - {tipo: rss, nome: Spaceflight Now, url: "https://spaceflightnow.com/feed/"}
 
   eindhoven:
     nome: Eindhoven

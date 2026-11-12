@@ -62,7 +62,7 @@ def coletar(
     for e in ler(http, fonte.url):
         if not janela.contem(e.publicado):
             continue
-        if not filtro.passa(fonte.filtro, "\n".join([e.titulo, " · ".join(e.tags)]), e.resumo):
+        if not filtro.passa(fonte.filtro, e.titulo, e.resumo, e.tags):
             continue
         url = url_limpa(e.url)
         novidades.append(

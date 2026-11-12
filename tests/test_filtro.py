@@ -8,7 +8,7 @@ import pytest
 from fabionewsletter import edicao
 from fabionewsletter.config import Config, Filtro, FonteRss, carregar
 from fabionewsletter.estado import Estado
-from fabionewsletter.filtro import filtrar, manchete_e_resumo, motivo, passa
+from fabionewsletter.filtro import filtrar, motivo, partes, passa
 from fabionewsletter.fontes import rss
 from fabionewsletter.janela import FUSO, janela_da_edicao
 from fabionewsletter.novidade import Noticia, Novidade
@@ -16,33 +16,54 @@ from fabionewsletter.novidade import Noticia, Novidade
 RAIZ = Path(__file__).parent.parent
 CFG = carregar(RAIZ / "config" / "assuntos.yaml")
 MILHAS = CFG.assuntos["milhas"].filtro
-ROTULADOS = json.loads((Path(__file__).parent / "fixtures" / "filtro" / "milhas.json").read_text())
+FIXTURES = Path(__file__).parent / "fixtures" / "filtro"
 
 
-def _manchete(item):
-    return "\n".join([item["titulo"], " · ".join(item["tags"])])
+def _rotulados(nome):
+    return json.loads((FIXTURES / f"{nome}.json").read_text())
 
 
-def _motivo(item):
-    return motivo(MILHAS, _manchete(item), item["resumo"])
+def _decide(assunto_id, item):
+    """O que a Edição faria com o item: Filtro da Fonte (se houver) e depois o do Assunto."""
+    assunto = CFG.assuntos[assunto_id]
+    fonte = next((f for f in assunto.fontes if f.url == item.get("fonte")), None)
+    args = (item["titulo"], item["resumo"], tuple(item["tags"]))
+    for f in (fonte.filtro if fonte else None, assunto.filtro):
+        if f is not None and not passa(f, *args):
+            return False, motivo(f, *args)
+    return True, motivo(assunto.filtro, *args)
 
 
-# --- o Filtro real de Milhas contra 162 itens reais rotulados ----------------------------
+# --- os Filtros reais contra itens reais rotulados com as decisões do leitor --------------
 
 
-def test_filtro_de_milhas_acerta_todos_os_itens_rotulados():
-    erros = [
-        f"{item['esperado']:>9}: {item['titulo']}  ← {_motivo(item)}"
-        for item in ROTULADOS
-        if passa(MILHAS, _manchete(item), item["resumo"]) != (item["esperado"] == "manter")
-    ]
+@pytest.mark.parametrize(
+    ("assunto_id", "fixture"), [("milhas", "milhas"), ("ai", "ai"), ("espaco", "espaco")]
+)
+def test_filtro_acerta_todos_os_itens_rotulados(assunto_id, fixture):
+    erros = []
+    for item in _rotulados(fixture):
+        manteve, por_que = _decide(assunto_id, item)
+        if manteve != (item["esperado"] == "manter"):
+            erros.append(f"{item['esperado']:>9}: {item['titulo']}  ← {por_que}")
     assert not erros, "\n".join(erros)
 
 
-def test_fixture_cobre_as_decisoes_do_leitor():
-    motivos = {item.get("motivo") for item in ROTULADOS if item["esperado"] == "descartar"}
-    assert {"hotel", "voo nacional", "Radar PPV", "assinatura/cadastro"} <= motivos
-    assert len(ROTULADOS) == 162
+def test_fixtures_cobrem_as_decisoes_do_leitor():
+    def motivos(nome):
+        return {i.get("motivo") for i in _rotulados(nome) if i["esperado"] == "descartar"}
+
+    assert {"hotel", "voo nacional", "Radar PPV", "assinatura/cadastro"} <= motivos("milhas")
+    assert {"negócios", "caso de cliente", "sociedade/regulação"} <= motivos("ai")
+    assert {"Marte/asteroides/telescópios/céu", "lançamento comercial/militar"} <= motivos("espaco")
+    assert [len(_rotulados(n)) for n in ("milhas", "ai", "espaco")] == [162, 147, 67]
+
+
+def test_toda_fonte_rotulada_existe_no_yaml():
+    # Se a URL de um feed mudar no YAML, o Filtro da Fonte deixaria de ser testado em silêncio.
+    for assunto_id, fixture in (("ai", "ai"), ("espaco", "espaco")):
+        urls = {f.url for f in CFG.assuntos[assunto_id].fontes}
+        assert {i["fonte"] for i in _rotulados(fixture)} <= urls
 
 
 @pytest.mark.parametrize(
@@ -73,6 +94,20 @@ def test_casos_que_tem_que_sair(titulo):
 
 
 # --- regras do Filtro ---------------------------------------------------------------------
+
+
+def test_tags_exigidas_comparam_a_tag_inteira_sem_acento_e_maiusculas():
+    f = Filtro(tags=["Research", "Promoções"])
+    assert passa(f, "x", tags=("research",))
+    assert passa(f, "x", tags=("PROMOCOES",))
+    assert not passa(f, "x", "research no resumo não conta", tags=("Company",))
+    assert not passa(f, "sem tags")
+    assert motivo(f, "x") == "descartado: sem nenhuma das tags exigidas"
+
+
+def test_exclusao_vale_mesmo_com_a_tag_exigida():
+    f = Filtro(tags=["Security"], excluir=["helps"])
+    assert not passa(f, "GPT helps CodeRabbit", tags=("Security",))
 
 
 def test_sem_acento_e_sem_maiusculas_dos_dois_lados():
@@ -125,8 +160,8 @@ def test_filtro_do_assunto_nao_vale_para_seguidos():
 
 def test_tags_contam_como_manchete():
     n = _noticia("Até 30% OFF", tags=("Compre e pontue",), resumo="milheiro a R$ 10")
-    assert manchete_e_resumo(n) == ("Até 30% OFF\nCompre e pontue", "milheiro a R$ 10")
-    assert filtrar([n], CFG) == []
+    assert partes(n) == ("Até 30% OFF", "milheiro a R$ 10", ("Compre e pontue",))
+    assert filtrar([n], CFG) == []  # "compre e pontue" na tag exclui, mesmo com "milheiro"
 
 
 def test_filtro_da_fonte_vale_dentro_da_coleta():

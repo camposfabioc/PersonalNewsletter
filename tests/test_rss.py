@@ -180,3 +180,21 @@ def test_ao_vivo_feeds_continuam_legiveis(url):
 
     with cliente_http() as http:
         assert rss.buscar_entradas(http, url)
+
+
+def _feeds_do_yaml():
+    from fabionewsletter.config import carregar
+
+    cfg = carregar(Path(__file__).parent.parent / "config" / "assuntos.yaml")
+    fontes = [f for a in cfg.assuntos.values() for f in a.fontes]
+    fontes += [f for s in cfg.seguidos for f in s.fontes]
+    return sorted({f.url for f in fontes if f.tipo == "rss"})
+
+
+@pytest.mark.live
+@pytest.mark.parametrize("url", _feeds_do_yaml())
+def test_ao_vivo_todo_feed_do_yaml_responde_com_entradas(url):
+    from fabionewsletter.fontes import cliente_http
+
+    with cliente_http() as http:
+        assert rss.buscar_entradas(http, url)

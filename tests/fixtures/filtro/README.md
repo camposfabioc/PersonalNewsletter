@@ -1,4 +1,20 @@
-# Fixture do Filtro de Milhas
+# Fixtures dos Filtros
+
+Itens reais rotulados `manter`/`descartar` com as decisões do leitor de 12/11/2026. O teste
+(`tests/test_filtro.py`) aplica o Filtro da Fonte (pelo campo `fonte`) e o do Assunto, e lista
+cada item que mudou de lado com o termo responsável.
+
+- `ai.json`: 147 itens de 3 semanas (Anthropic, OpenAI, DeepMind, Simon Willison, hnrss, Ars AI).
+  Entram modelos e produtos, pesquisa, segurança e incidentes, gadgets; saem negócios,
+  sociedade/regulação, casos de clientes e posts técnicos fora de AI.
+- `espaco.json`: 67 itens de 3 semanas (NASA Artemis, ESA, NASASpaceflight, Space.com,
+  Spaceflight Now). Lua e voo tripulado; fora Marte, asteroides, telescópios, lançamentos
+  comerciais/militares e política espacial.
+- `milhas.json`: abaixo.
+
+Os itens ambíguos têm `motivo` começando com "ambíguo".
+
+## Milhas
 
 `milhas.json`: 162 itens únicos (título, tags, resumo cortado em 200 caracteres) dos feeds abaixo,
 baixados em 12/11/2026, cada um com o rótulo `manter`/`descartar` e, quando ajuda, o `motivo`.

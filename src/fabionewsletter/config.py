@@ -37,12 +37,13 @@ class Filtro(_Modelo):
     """Termos (regex, sem diferenciar maiúsculas nem acentos) que decidem se um conteúdo vira
     Novidade.
 
-    Um conteúdo passa se casar com algum termo de `incluir` (ou se `incluir` estiver vazio)
-    e não casar com nenhum termo de `excluir`. Detalhes em `filtro.py`.
+    Um conteúdo passa se não casar com nenhum termo de `excluir`, tiver alguma das `tags` (se
+    houver) e casar com algum termo de `incluir` (se houver). Detalhes em `filtro.py`.
     """
 
     incluir: list[str] = []
     excluir: list[str] = []
+    tags: list[str] = []  # categorias exatas do feed; se houver, o conteúdo precisa de uma delas
 
     @field_validator("incluir", "excluir")
     @classmethod
