@@ -32,8 +32,8 @@ assuntos:
     nome: AI
     emoji: 🤖
     edicoes:
-      diaria: {teto: 3}
-      sabado: {janela: semana}  # resumo da semana
+      diaria: {teto: 5}
+      sabado: {janela: semana}  # o que ficou de fora na semana (o já entregue não volta)
     # Decisões do leitor (12/11): entram modelos e produtos, pesquisa, segurança e incidentes,
     # gadgets com AI; saem negócios, sociedade/regulação, casos de clientes e os posts técnicos
     # do Simon fora de AI. Fixture: tests/fixtures/filtro/ai.json.
