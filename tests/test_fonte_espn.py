@@ -62,7 +62,7 @@ def test_spurs_resultado_da_madrugada():
     assert n.assunto == "esportes" and n.seguido == "time"
     assert n.fonte == "espn:basketball/nba/sa"
     assert n.quando == datetime(2026, 11, 12, 1, 0, tzinfo=UTC)
-    assert n.titulo == "Chicago Bulls 119 × 124 San Antonio Spurs — NBA"
+    assert n.titulo == "Chicago Bulls 119 × 124 San Antonio Spurs"
     assert n.url.startswith("https://www.espn.com/nba/game")
 
     j = n.jogo
@@ -90,7 +90,7 @@ def test_psv_resultado_na_eredivisie():
 def test_varios_resultados_desde_a_ultima_edicao():
     # Última Edição na segunda 02/11; Spurs jogaram 03/11 02:30 e 05/11 03:30 (Amsterdam).
     novidades = _coletar(SPURS, _ams(2026, 11, 5, 8, 0), _ams(2026, 11, 2, 8, 0))
-    assert [n.titulo.split(" — ")[0] for n in novidades] == [
+    assert [n.titulo for n in novidades] == [
         "San Antonio Spurs 119 × 97 Utah Jazz",
         "San Antonio Spurs 112 × 111 Dallas Mavericks",
     ]
@@ -117,7 +117,7 @@ def test_spurs_jogo_da_proxima_madrugada_entra_como_jogo_de_hoje():
 
     assert n.tipo == "jogo_hoje"
     assert n.chave == "jogo_hoje:2026-11-14:24-9"
-    assert n.titulo == "San Antonio Spurs × Golden State Warriors — NBA"
+    assert n.titulo == "San Antonio Spurs × Golden State Warriors"
     assert n.jogo.nota == "NBA Cup - Group Play"
     assert not n.jogo.encerrado and n.jogo.placar_mandante is None
     assert n.jogo.inicio.astimezone(FUSO).hour == 3
@@ -126,7 +126,7 @@ def test_spurs_jogo_da_proxima_madrugada_entra_como_jogo_de_hoje():
 def test_chelsea_hoje_a_tarde():
     [n] = _coletar(CHELSEA, _ams(2026, 11, 21, 8, 0), _ams(2026, 11, 20, 8, 0))
     assert n.tipo == "jogo_hoje"
-    assert n.titulo == "Chelsea × Leeds United — English Premier League"
+    assert n.titulo == "Chelsea × Leeds United"
     assert n.jogo.inicio.astimezone(FUSO).strftime("%H:%M") == "16:00"
 
 
@@ -134,7 +134,7 @@ def test_sao_paulo_jogo_noturno_no_brasil_aparece_na_edicao_da_vespera():
     # 21:30 em Brasília = 01:30 do dia seguinte em Amsterdam.
     [n] = _coletar(SAO_PAULO, _ams(2026, 11, 19, 8, 0), _ams(2026, 11, 18, 8, 0))
     assert n.tipo == "jogo_hoje"
-    assert n.titulo == "São Paulo × Fluminense — Brazilian Serie A"
+    assert n.titulo == "São Paulo × Fluminense"
     assert n.jogo.inicio.astimezone(FUSO).strftime("%d %H:%M") == "20 01:30"
 
 

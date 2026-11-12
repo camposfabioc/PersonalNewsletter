@@ -195,7 +195,7 @@ def novidades(
                 assunto=assunto,
                 fonte=fonte.chave,
                 quando=jogo.inicio,
-                titulo=f"{titulo} — {jogo.competicao}",
+                titulo=titulo,
                 url=url,
                 seguido=seguido.id,
                 jogo=jogo,
