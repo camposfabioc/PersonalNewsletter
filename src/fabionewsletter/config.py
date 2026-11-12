@@ -68,6 +68,9 @@ class FonteEspn(_FonteBase):
     esporte: Literal["basketball", "soccer"]
     liga: str  # "nba", ou "all" para todas as competições de futebol
     time: str  # id ou abreviação na ESPN (ex.: "sa", "363")
+    # Feeds RSS com relato do jogo em português (ex.: Gazeta Esportiva do time). O título do
+    # relato vira a frase do resultado e o link aponta para a matéria.
+    relato_rss: list[Annotated[str, Field(pattern=r"^https?://")]] = []
 
     @property
     def chave(self) -> str:

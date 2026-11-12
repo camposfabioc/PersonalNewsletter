@@ -18,7 +18,7 @@ import httpx
 from ..config import FonteEspn, Seguido
 from ..janela import FUSO, Janela, dias_antes
 from ..novidade import Jogo, Novidade
-from . import ErroDeFonte, buscar_json
+from . import ErroDeFonte, buscar_json, relato
 
 log = logging.getLogger(__name__)
 
@@ -50,10 +50,29 @@ def coletar(
             raise ErroDeFonte(f"{url}: resposta sem `events`")
         for evento in resposta["events"]:
             eventos[str(evento.get("id"))] = evento
-    return [
+    saida = [
         _com_resumo(n, fonte, http, buscar) if n.tipo == "jogo" else n
         for n in novidades(eventos.values(), fonte, seguido, janela)
     ]
+    if fonte.relato_rss and any(n.tipo == "jogo" for n in saida):
+        saida = _com_relatos(saida, fonte, http)
+    return saida
+
+
+def _com_relatos(saida: list[Novidade], fonte: FonteEspn, http: httpx.Client) -> list[Novidade]:
+    candidatas: list[relato.Entrada] = []
+    for url in fonte.relato_rss:
+        try:
+            candidatas += relato.buscar_entradas(http, url)
+        except ErroDeFonte as e:
+            log.warning("relato: %s", e)
+    resultado = []
+    for n in saida:
+        achado = relato.encontrar_relato(candidatas, n.jogo) if n.tipo == "jogo" else None
+        if achado:
+            n = replace(n, url=achado.url, jogo=replace(n.jogo, frase=achado.titulo))
+        resultado.append(n)
+    return resultado
 
 
 # --- frase e destaques do jogo (passo 1.6) ------------------------------------------------

@@ -19,15 +19,15 @@ def cliente_http() -> httpx.Client:
     return httpx.Client(timeout=20, headers={"User-Agent": USER_AGENT}, follow_redirects=True)
 
 
-def buscar_json(
+def buscar(
     http: httpx.Client,
     url: str,
     params: dict[str, Any] | None = None,
     *,
     tentativas: int = 3,
     dormir: Callable[[float], None] = time.sleep,
-) -> Any:
-    """GET com novas tentativas em 429/5xx/falha de rede (espera 1 s, 2 s…)."""
+) -> httpx.Response:
+    """GET com novas tentativas em 429/5xx/falha de rede (espera 1 s, 2 s…); 4xx falha na hora."""
     erro = ""
     for tentativa in range(1, tentativas + 1):
         try:
@@ -40,10 +40,22 @@ def buscar_json(
             elif resposta.status_code >= 400:
                 raise ErroDeFonte(f"{url}: HTTP {resposta.status_code}")
             else:
-                try:
-                    return resposta.json()
-                except ValueError:
-                    raise ErroDeFonte(f"{url}: resposta não é JSON") from None
+                return resposta
         if tentativa < tentativas:
             dormir(float(tentativa))
     raise ErroDeFonte(f"{url}: {erro} após {tentativas} tentativas")
+
+
+def buscar_json(
+    http: httpx.Client,
+    url: str,
+    params: dict[str, Any] | None = None,
+    *,
+    tentativas: int = 3,
+    dormir: Callable[[float], None] = time.sleep,
+) -> Any:
+    resposta = buscar(http, url, params, tentativas=tentativas, dormir=dormir)
+    try:
+        return resposta.json()
+    except ValueError:
+        raise ErroDeFonte(f"{url}: resposta não é JSON") from None

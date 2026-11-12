@@ -95,7 +95,11 @@ seguidos:
     nome: São Paulo FC
     assunto: esportes
     fontes:
-      - {tipo: espn, esporte: soccer, liga: all, time: "2026"}
+      - tipo: espn
+        esporte: soccer
+        liga: all
+        time: "2026"
+        relato_rss: ["https://www.gazetaesportiva.com/times/sao-paulo/feed/"]  # relato em PT
 
   - id: psv
     nome: PSV
