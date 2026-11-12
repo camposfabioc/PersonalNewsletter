@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Ambientes virtuais
+.venv/
+venv/
+
+# Segredos e estado de execução
+.env
+secrets/
+data/
+*.sqlite
+*.sqlite3
+
+# Dados pessoais da triagem (nunca versionar)
+imports/
+following.json
+
+# Logs
+*.log
+logs/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+.DS_Store
