@@ -1,0 +1,299 @@
+"""Configuração versionada: Assuntos, Seguidos, Fontes, Filtros, prioridade e mapa Assunto × Edição.
+
+O arquivo é YAML (ver `config/assuntos.yaml`). `carregar()` lê e valida; qualquer problema vira
+`ErroDeConfiguracao` com uma linha por erro, apontando onde ele está no arquivo.
+"""
+
+from __future__ import annotations
+
+import re
+from pathlib import Path
+from typing import Annotated, Any, Literal
+
+import yaml
+from pydantic import (
+    BaseModel,
+    ConfigDict,
+    Field,
+    PositiveInt,
+    ValidationError,
+    field_validator,
+    model_validator,
+)
+
+Edicao = Literal["diaria", "sabado"]
+Slug = Annotated[str, Field(pattern=r"^[a-z0-9][a-z0-9_-]*$")]
+
+
+class ErroDeConfiguracao(Exception):
+    """A configuração não pôde ser lida ou não passou na validação."""
+
+
+class _Modelo(BaseModel):
+    model_config = ConfigDict(extra="forbid", frozen=True)
+
+
+class Filtro(_Modelo):
+    """Termos (regex, sem diferenciar maiúsculas) que decidem se um conteúdo vira Novidade.
+
+    Um conteúdo passa se casar com algum termo de `incluir` (ou se `incluir` estiver vazio)
+    e não casar com nenhum termo de `excluir`.
+    """
+
+    incluir: list[str] = []
+    excluir: list[str] = []
+
+    @field_validator("incluir", "excluir")
+    @classmethod
+    def _regex_valida(cls, termos: list[str]) -> list[str]:
+        for termo in termos:
+            try:
+                re.compile(termo)
+            except re.error as e:
+                raise ValueError(f"expressão inválida {termo!r}: {e}") from None
+        return termos
+
+
+# --- Fontes -------------------------------------------------------------------------------
+
+
+class _FonteBase(_Modelo):
+    # Só em Fontes de um Seguido: manda as Novidades dessa Fonte para outro Assunto
+    # (ex.: o DJ é Seguido em Música, mas os shows dele vão para Shows).
+    assunto: Slug | None = None
+
+
+class FonteEspn(_FonteBase):
+    tipo: Literal["espn"]
+    esporte: Literal["basketball", "soccer"]
+    liga: str  # "nba", ou "all" para todas as competições de futebol
+    time: str  # id ou abreviação na ESPN (ex.: "sa", "363")
+
+    @property
+    def chave(self) -> str:
+        return f"espn:{self.esporte}/{self.liga}/{self.time}"
+
+
+class FonteRss(_FonteBase):
+    tipo: Literal["rss"]
+    url: Annotated[str, Field(pattern=r"^https?://")]
+    nome: str | None = None
+    idioma: Literal["pt", "en", "nl"] = "en"
+    filtro: Filtro | None = None  # além do Filtro do Assunto
+
+    @property
+    def chave(self) -> str:
+        return f"rss:{self.url}"
+
+
+class FonteDeezer(_FonteBase):
+    tipo: Literal["deezer"]
+    artista_id: PositiveInt
+
+    @property
+    def chave(self) -> str:
+        return f"deezer:{self.artista_id}"
+
+
+class FonteRaArtista(_FonteBase):
+    tipo: Literal["ra_artista"]
+    artista_id: str
+
+    @property
+    def chave(self) -> str:
+        return f"ra_artista:{self.artista_id}"
+
+
+class FonteRaClub(_FonteBase):
+    tipo: Literal["ra_club"]
+    club_id: str
+
+    @property
+    def chave(self) -> str:
+        return f"ra_club:{self.club_id}"
+
+
+Fonte = Annotated[
+    FonteEspn | FonteRss | FonteDeezer | FonteRaArtista | FonteRaClub,
+    Field(discriminator="tipo"),
+]
+TIPOS_DE_FONTE = ("espn", "rss", "deezer", "ra_artista", "ra_club")
+
+
+# --- Assuntos e Seguidos ------------------------------------------------------------------
+
+
+class Participacao(_Modelo):
+    """Como um Assunto entra numa Edição."""
+
+    teto: PositiveInt | None = None  # máximo de Novidades do Assunto nessa Edição
+    so_seguidos: bool = False  # só Novidades de Seguidos (ex.: Games na Diária)
+    janela: Literal["desde_ultima", "semana"] = "desde_ultima"
+
+
+class Assunto(_Modelo):
+    nome: str
+    edicoes: Annotated[dict[Edicao, Participacao], Field(min_length=1)]
+    filtro: Filtro = Filtro()
+    fontes: list[Fonte] = []
+
+    @field_validator("edicoes", mode="before")
+    @classmethod
+    def _participacao_vazia(cls, valor: Any) -> Any:
+        # Permite `diaria:` (nulo) no YAML para "entra com os padrões".
+        if isinstance(valor, dict):
+            return {k: ({} if v is None or v is True else v) for k, v in valor.items()}
+        return valor
+
+
+class Seguido(_Modelo):
+    id: Slug
+    nome: str
+    assunto: Slug
+    instagram: str | None = None  # @ de origem na triagem, sem o "@"
+    fontes: list[Fonte] = []
+
+    def assunto_da(self, fonte: _FonteBase) -> str:
+        return fonte.assunto or self.assunto
+
+
+class Config(_Modelo):
+    orcamento_minutos: dict[Edicao, PositiveInt]
+    prioridade: list[Slug]  # ordem inicial dos Assuntos, do mais para o menos importante
+    assuntos: dict[Slug, Assunto]
+    seguidos: list[Seguido] = []
+
+    @field_validator("orcamento_minutos")
+    @classmethod
+    def _orcamento_completo(cls, valor: dict[str, int]) -> dict[str, int]:
+        faltando = [e for e in ("diaria", "sabado") if e not in valor]
+        if faltando:
+            raise ValueError(f"falta o orçamento de: {', '.join(faltando)}")
+        return valor
+
+    @model_validator(mode="after")
+    def _referencias(self) -> Config:
+        problemas: list[str] = []
+
+        vistos: set[str] = set()
+        for a in self.prioridade:
+            if a in vistos:
+                problemas.append(f"prioridade: Assunto '{a}' aparece mais de uma vez")
+            vistos.add(a)
+            if a not in self.assuntos:
+                problemas.append(f"prioridade: Assunto '{a}' não existe em `assuntos`")
+        for a in self.assuntos:
+            if a not in vistos:
+                problemas.append(f"prioridade: falta o Assunto '{a}'")
+
+        for a_id, assunto in self.assuntos.items():
+            for i, fonte in enumerate(assunto.fontes):
+                if fonte.assunto is not None:
+                    problemas.append(
+                        f"assuntos.{a_id}.fontes[{i}]: `assunto` só vale em Fontes de Seguidos"
+                    )
+
+        ids: set[str] = set()
+        for s in self.seguidos:
+            if s.id in ids:
+                problemas.append(f"seguidos: id '{s.id}' repetido")
+            ids.add(s.id)
+            if s.assunto not in self.assuntos:
+                problemas.append(f"Seguido '{s.id}': Assunto '{s.assunto}' não existe")
+            for i, fonte in enumerate(s.fontes):
+                if fonte.assunto is not None and fonte.assunto not in self.assuntos:
+                    problemas.append(
+                        f"Seguido '{s.id}', fontes[{i}]: Assunto '{fonte.assunto}' não existe"
+                    )
+
+        if problemas:
+            raise ValueError("\n".join(problemas))
+        return self
+
+    def seguidos_do(self, assunto_id: str) -> list[Seguido]:
+        return [s for s in self.seguidos if s.assunto == assunto_id]
+
+
+# --- Carregamento -------------------------------------------------------------------------
+
+
+class _LoaderSemChaveRepetida(yaml.SafeLoader):
+    """SafeLoader que recusa chaves repetidas (o padrão do PyYAML fica com a última, calado)."""
+
+    def construct_mapping(self, node, deep=False):
+        self.flatten_mapping(node)
+        vistas: set[Any] = set()
+        for chave_node, _ in node.value:
+            chave = self.construct_object(chave_node, deep=deep)
+            if chave in vistas:
+                raise yaml.constructor.ConstructorError(
+                    None, None, f"chave repetida {chave!r}", chave_node.start_mark
+                )
+            vistas.add(chave)
+        return super().construct_mapping(node, deep=deep)
+
+
+def carregar(caminho: Path | str) -> Config:
+    caminho = Path(caminho)
+    try:
+        dados = yaml.load(caminho.read_text(encoding="utf-8"), Loader=_LoaderSemChaveRepetida)
+    except OSError as e:
+        raise ErroDeConfiguracao(f"{caminho}: não consegui ler o arquivo: {e}") from None
+    except yaml.YAMLError as e:
+        raise ErroDeConfiguracao(f"{caminho}: YAML inválido: {e}") from None
+    if not isinstance(dados, dict):
+        raise ErroDeConfiguracao(f"{caminho}: o arquivo deve ser um mapa YAML no nível de cima")
+    try:
+        return Config.model_validate(dados)
+    except ValidationError as e:
+        linhas = "\n".join(f"  - {linha}" for linha in _descrever_erros(e, dados))
+        raise ErroDeConfiguracao(f"{caminho}: configuração inválida:\n{linhas}") from None
+
+
+def _descrever_erros(erro: ValidationError, dados: Any) -> list[str]:
+    linhas: list[str] = []
+    for e in erro.errors():
+        mensagem = _mensagem(e)
+        if not e["loc"]:  # erro do validador de referências: já vem com a localização
+            linhas.extend(mensagem.splitlines())
+        else:
+            linhas.append(f"{_onde(e['loc'], dados)}: {mensagem}")
+    return linhas
+
+
+def _mensagem(e: dict[str, Any]) -> str:
+    match e["type"]:
+        case "missing":
+            return "campo obrigatório"
+        case "extra_forbidden":
+            return "campo desconhecido"
+        case "union_tag_not_found":
+            return f"Fonte sem `tipo` (válidos: {', '.join(TIPOS_DE_FONTE)})"
+        case "union_tag_invalid":
+            return (
+                f"tipo de Fonte desconhecido {e['input'].get('tipo')!r} "
+                f"(válidos: {', '.join(TIPOS_DE_FONTE)})"
+            )
+        case "value_error":
+            return e["msg"].removeprefix("Value error, ")
+        case _:
+            return e["msg"]
+
+
+def _onde(loc: tuple[Any, ...], dados: Any) -> str:
+    """Caminho legível até o erro, com o nome dos itens de lista (ex.: `seguidos[2] (Chelsea)`)."""
+    partes: list[str] = []
+    atual = dados
+    for parte in loc:
+        if isinstance(parte, int):
+            texto = f"[{parte}]"
+            atual = atual[parte] if isinstance(atual, list) and parte < len(atual) else None
+            if isinstance(atual, dict) and (rotulo := atual.get("nome") or atual.get("id")):
+                texto += f" ({rotulo})"
+            partes.append(texto)
+            continue
+        if isinstance(atual, dict) and parte not in atual and parte == atual.get("tipo"):
+            continue  # pydantic põe a tag da união discriminada no caminho
+        partes.append(f".{parte}" if partes else str(parte))
+        atual = atual.get(parte) if isinstance(atual, dict) else None
+    return "".join(partes)
