@@ -19,8 +19,10 @@ from typing import Any, Protocol
 import httpx
 
 from . import acervo
+from .agrupamento import MEMORIA, Entregue, Raridade, agrupar
 from .config import Config, Participacao, Seguido
 from .dedup import deduplicar
+from .embeddings import Embeddings, ErroDeEmbedding
 from .estado import Estado, NovidadeEntregue
 from .filtro import filtrar
 from .fontes import espn, rss
@@ -106,6 +108,7 @@ def executar(
     forcar: bool = False,
     coletores: dict[str, Coletor] | None = None,
     acumulaveis: frozenset[str] = ACUMULAVEIS,
+    embeddings: Embeddings | None = None,  # sem ele, não há agrupamento de notícias
 ) -> Resultado:
     coletores = COLETORES if coletores is None else coletores
     diretos = {t: c for t, c in coletores.items() if t not in acumulaveis}
@@ -137,6 +140,7 @@ def executar(
         resultado.falhas.update(coleta.falhas)
         candidatas += _do_acervo(cfg, estado, tipo, janela, agora, coleta, coletores, acumulaveis)
         novidades = deduplicar(filtrar(candidatas, cfg), estado.ja_entregues)
+        novidades = _agrupar(cfg, estado, novidades, agora, embeddings, resultado.falhas)
         resultado.mensagens = formatar_edicao(novidades, cfg, agora)
         if dry_run:
             return resultado
@@ -246,6 +250,50 @@ def _do_acervo(
     return saida
 
 
+def _agrupar(
+    cfg: Config,
+    estado: Estado,
+    novidades: list[Novidade],
+    agora: datetime,
+    embeddings: Embeddings | None,
+    falhas: dict[str, str],
+) -> list[Novidade]:
+    """Agrupa a mesma história de Fontes diferentes. Se o Ollama falhar, a Edição sai sem
+    agrupamento (a falha vai para `falhas`, como a de uma Fonte)."""
+    sem = frozenset(a for a, assunto in cfg.assuntos.items() if not assunto.agrupar)
+    titulos = [n.titulo for n in novidades if n.tipo == "noticia" and n.assunto not in sem]
+    if embeddings is None or not titulos:
+        return novidades
+    entregues = [
+        Entregue(e.assunto, e.titulo)
+        for e in estado.noticias_entregues_desde(agora - MEMORIA)
+        if e.assunto not in sem
+    ]
+    todos = list(dict.fromkeys(titulos + [e.titulo for e in entregues]))
+    try:
+        vetores = dict(zip(todos, embeddings.vetores(todos, agora), strict=True))
+    except ErroDeEmbedding as e:
+        falhas["embeddings"] = str(e)
+        log.warning("sem agrupamento de notícias: %s", e)
+        return novidades
+    corpus = [n.titulo for n, _ in estado.candidatas(agora - acervo.RETENCAO, agora)] + todos
+    return agrupar(
+        novidades,
+        vetores,
+        Raridade(corpus),
+        ordem_das_fontes=_ordem_das_fontes(cfg),
+        sem_agrupamento=sem,
+        entregues=entregues,
+    )
+
+
+def _ordem_das_fontes(cfg: Config) -> dict[str, int]:
+    """Posição de cada Fonte no YAML: no grupo, fica o link da que vem primeiro."""
+    chaves = [f.chave for s in cfg.seguidos for f in s.fontes]
+    chaves += [f.chave for a in cfg.assuntos.values() for f in a.fontes]
+    return {c: i for i, c in reversed(list(enumerate(chaves)))}
+
+
 def _janela_da(participacao: Participacao, janela: Janela) -> Janela:
     """`janela: semana` (ex.: resumo de AI no sábado) olha os últimos 7 dias."""
     if participacao.janela == "semana":
@@ -262,17 +310,13 @@ def _registrar_saude(estado, cfg, tipo, coletores, falhas, agora) -> None:
 
 
 def _entregues(novidades: Iterable[Novidade]) -> list[NovidadeEntregue]:
-    return [
-        NovidadeEntregue(
-            chave=n.chave,
-            assunto=n.assunto,
-            tipo=n.tipo,
-            titulo=n.titulo,
-            url=n.url,
-            seguido=n.seguido,
-        )
-        for n in novidades
-    ]
+    """Inclui as outras Fontes de um grupo: a mesma história por outro link também não volta."""
+    saida = []
+    for n in novidades:
+        saida.append(NovidadeEntregue(n.chave, n.assunto, n.tipo, n.titulo, n.url, n.seguido))
+        for c in n.noticia.cobertura if n.noticia else ():
+            saida.append(NovidadeEntregue(c.chave, n.assunto, n.tipo, c.titulo, c.url, n.seguido))
+    return saida
 
 
 def _avisar(mensageiro: Mensageiro | None, erro: str) -> None:

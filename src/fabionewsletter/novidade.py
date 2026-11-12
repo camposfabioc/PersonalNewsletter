@@ -41,11 +41,28 @@ class Jogo:
 
 
 @dataclass(frozen=True)
+class Cobertura:
+    """A mesma história em outra Fonte (passo 2.5)."""
+
+    chave: str
+    fonte: str
+    veiculo: str
+    titulo: str
+    url: str | None = None
+
+
+@dataclass(frozen=True)
 class Noticia:
     veiculo: str  # nome da Fonte ("Ars Technica") ou o host do feed
     idioma: str  # "pt", "en", "nl": holandês é traduzido na formatação (spec 5.5)
     resumo: str = ""  # texto puro, cortado; para o Filtro e os embeddings
     tags: tuple[str, ...] = ()  # categorias do feed (o Filtro também olha aqui)
+    cobertura: tuple[Cobertura, ...] = ()  # outras Fontes com a mesma história
+
+    @property
+    def importancia(self) -> int:
+        """Em quantos veículos diferentes a história saiu."""
+        return len({self.veiculo, *(c.veiculo for c in self.cobertura)})
 
 
 @dataclass(frozen=True)
@@ -84,5 +101,12 @@ def de_dict(d: dict[str, Any]) -> Novidade:
             j["penaltis"] = tuple(j["penaltis"])
         d["jogo"] = Jogo(**j)
     if d.get("noticia"):
-        d["noticia"] = Noticia(**{**d["noticia"], "tags": tuple(d["noticia"]["tags"])})
+        n = d["noticia"]
+        d["noticia"] = Noticia(
+            **{
+                **n,
+                "tags": tuple(n["tags"]),
+                "cobertura": tuple(Cobertura(**c) for c in n.get("cobertura", ())),
+            }
+        )
     return Novidade(**d)

@@ -15,6 +15,7 @@ from dotenv import load_dotenv
 
 from . import edicao
 from .config import ErroDeConfiguracao, carregar
+from .embeddings import Embeddings, Ollama
 from .estado import CAMINHO_PADRAO, Estado
 from .fontes import cliente_http
 from .janela import FUSO
@@ -102,6 +103,9 @@ def _edition(args: argparse.Namespace) -> int:
                 mensageiro=mensageiro,
                 dry_run=args.dry_run,
                 forcar=args.forcar,
+                embeddings=Embeddings(
+                    Ollama.do_ambiente(http), estado, somente_leitura=args.dry_run
+                ),
             )
         except edicao.ErroDaEdicao as e:
             print(f"Edição falhou: {e}", file=sys.stderr)

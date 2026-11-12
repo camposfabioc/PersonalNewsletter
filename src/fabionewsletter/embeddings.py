@@ -25,8 +25,10 @@ from .estado import Estado
 
 URL_PADRAO = "http://localhost:11434"
 MODELO_PADRAO = "embeddinggemma:300m-qat-q8_0"
-# Prompt de tarefa do EmbeddingGemma para agrupamento (o modelo foi treinado com esses prefixos).
-PREFIXO = "task: clustering | query: "
+# Prompt de tarefa do EmbeddingGemma (o modelo foi treinado com esses prefixos). O de similaridade
+# de frases separou melhor "mesma história" de "história vizinha" que o de agrupamento
+# (docs/research/2026-11-12-agrupamento.md).
+PREFIXO = "task: sentence similarity | query: "
 LOTE = 32
 RETENCAO = timedelta(days=30)
 
@@ -86,9 +88,16 @@ class Embeddings:
     """Vetores com cache: só o que nunca foi calculado vai ao Ollama, em lotes."""
 
     def __init__(
-        self, calculador: Calculador, estado: Estado, prefixo: str = PREFIXO, lote: int = LOTE
+        self,
+        calculador: Calculador,
+        estado: Estado,
+        prefixo: str = PREFIXO,
+        lote: int = LOTE,
+        *,
+        somente_leitura: bool = False,  # dry-run: usa o cache mas não grava nada
     ) -> None:
         self.calculador, self.estado, self.prefixo, self.lote = calculador, estado, prefixo, lote
+        self.somente_leitura = somente_leitura
 
     def vetores(self, textos: Sequence[str], agora: datetime) -> list[Vetor]:
         """Um vetor por texto, na mesma ordem."""
@@ -97,7 +106,9 @@ class Embeddings:
         chaves = [_hash(p) for p in prompts]
         prontos = {
             h: _de_bytes(b)
-            for h, b in self.estado.embeddings_em_cache(modelo, set(chaves), agora).items()
+            for h, b in self.estado.embeddings_em_cache(
+                modelo, set(chaves), agora, marcar_uso=not self.somente_leitura
+            ).items()
         }
 
         faltam = list(
@@ -107,9 +118,10 @@ class Embeddings:
             lote = faltam[i : i + self.lote]
             novos = self.calculador.calcular([p for _, p in lote])
             calculados = {h: v for (h, _), v in zip(lote, novos, strict=True)}
-            self.estado.guardar_embeddings(
-                modelo, {h: _para_bytes(v) for h, v in calculados.items()}, agora
-            )
+            if not self.somente_leitura:
+                self.estado.guardar_embeddings(
+                    modelo, {h: _para_bytes(v) for h, v in calculados.items()}, agora
+                )
             # o que volta do cache passou por float32; o recém-calculado também passa
             prontos.update({h: _de_bytes(_para_bytes(v)) for h, v in calculados.items()})
         return [prontos[h] for h in chaves]

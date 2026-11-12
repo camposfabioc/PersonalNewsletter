@@ -74,6 +74,9 @@ assuntos:
     emoji: ✈️
     edicoes:
       diaria:
+    # Títulos de molde fixo ("Azul oferece 120% de bônus…"): o agrupamento por similaridade
+    # juntaria promoções diferentes (0,97 entre "Itaú e C6" e "Nubank"). Melhor repetir que esconder.
+    agrupar: false
     # Sem acento e sem diferenciar maiúsculas (ver filtro.py). Fixture com 162 títulos reais
     # rotulados: tests/fixtures/filtro/milhas.json. Decisões do leitor (12/11): fora hotéis,
     # voos nacionais, Radar PPV e ofertas de assinatura/cadastro.

@@ -16,7 +16,7 @@ import sys
 import time
 import urllib.request
 
-PREFIXO = "task: clustering | query: "
+PREFIXO = "task: sentence similarity | query: "
 
 
 def embed(url: str, modelo: str, textos: list[str], keep_alive) -> dict:

@@ -142,6 +142,7 @@ class Assunto(_Modelo):
     edicoes: Annotated[dict[Edicao, Participacao], Field(min_length=1)]
     filtro: Filtro = Filtro()
     fontes: list[Fonte] = []
+    agrupar: bool = True  # juntar a mesma história de Fontes diferentes (passo 2.5)
 
     @field_validator("edicoes", mode="before")
     @classmethod

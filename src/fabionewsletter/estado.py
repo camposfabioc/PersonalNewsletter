@@ -231,6 +231,18 @@ class Estado:
             )
         return encontradas
 
+    def noticias_entregues_desde(self, desde: datetime) -> list[NovidadeEntregue]:
+        """Notícias entregues em Edições registradas depois de `desde` (para o agrupamento
+        não deixar a mesma história voltar por outro link)."""
+        linhas = self._db.execute(
+            """SELECT n.chave, n.assunto, n.tipo, n.titulo, n.url, n.seguido
+               FROM novidades_entregues n JOIN edicoes e ON e.id = n.edicao_id
+               WHERE n.tipo = 'noticia' AND e.registrada_em > ?
+               ORDER BY e.registrada_em""",
+            (_iso(desde),),
+        )
+        return [NovidadeEntregue(**dict(r)) for r in linhas]
+
     # --- Saúde das Fontes ---------------------------------------------------------------
 
     def registrar_coleta(self, fonte: str, agora: datetime, erro: str | None = None) -> None:
@@ -335,7 +347,7 @@ class Estado:
     # --- Cache de embeddings ------------------------------------------------------------
 
     def embeddings_em_cache(
-        self, modelo: str, hashes: Iterable[str], agora: datetime
+        self, modelo: str, hashes: Iterable[str], agora: datetime, *, marcar_uso: bool = True
     ) -> dict[str, bytes]:
         """Vetores já calculados (e marca como usados agora, para a retenção)."""
         hashes = list(hashes)
@@ -351,11 +363,12 @@ class Estado:
                         [modelo, *lote],
                     ).fetchall()
                 )
-                self._db.execute(
-                    f"""UPDATE embeddings SET usado_em = ?
-                        WHERE modelo = ? AND texto_hash IN ({marcas})""",
-                    [_iso(agora), modelo, *lote],
-                )
+                if marcar_uso:
+                    self._db.execute(
+                        f"""UPDATE embeddings SET usado_em = ?
+                            WHERE modelo = ? AND texto_hash IN ({marcas})""",
+                        [_iso(agora), modelo, *lote],
+                    )
         return achados
 
     def guardar_embeddings(self, modelo: str, vetores: dict[str, bytes], agora: datetime) -> None:

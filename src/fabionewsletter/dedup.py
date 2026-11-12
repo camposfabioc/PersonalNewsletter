@@ -8,8 +8,9 @@ similaridade é outra etapa (passo 2.5).
 from __future__ import annotations
 
 from collections.abc import Callable, Iterable
+from dataclasses import replace
 
-from .novidade import Novidade
+from .novidade import Cobertura, Novidade
 
 
 def deduplicar(
@@ -21,10 +22,25 @@ def deduplicar(
     escolhidas: dict[str, Novidade] = {}
     for n in novidades:
         atual = escolhidas.get(n.chave)
-        if atual is None or _riqueza(n) > _riqueza(atual):
+        if atual is None:
             escolhidas[n.chave] = n
+        elif _riqueza(n) > _riqueza(atual):
+            escolhidas[n.chave] = _com_cobertura(n, atual)
+        else:
+            escolhidas[n.chave] = _com_cobertura(atual, n)
     entregues = ja_entregues(escolhidas.keys()) if escolhidas else set()
     return [n for chave, n in escolhidas.items() if chave not in entregues]
+
+
+def _com_cobertura(fica: Novidade, sai: Novidade) -> Novidade:
+    """O mesmo link vindo de outra Fonte (ex.: o HN apontando para o post da Anthropic) conta
+    como cobertura: a importância da notícia sobe."""
+    if not (fica.noticia and sai.noticia) or fica.fonte == sai.fonte:
+        return fica
+    if any(c.fonte == sai.fonte for c in fica.noticia.cobertura):
+        return fica
+    extra = Cobertura(sai.chave, sai.fonte, sai.noticia.veiculo, sai.titulo, sai.url)
+    return replace(fica, noticia=replace(fica.noticia, cobertura=(*fica.noticia.cobertura, extra)))
 
 
 def _riqueza(n: Novidade) -> int:
