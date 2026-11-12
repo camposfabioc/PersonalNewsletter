@@ -17,6 +17,7 @@ import httpx
 from .config import Config, Participacao, Seguido
 from .dedup import deduplicar
 from .estado import Estado, NovidadeEntregue
+from .filtro import filtrar
 from .fontes import espn, rss
 from .formato import Mensagem, formatar_edicao
 from .janela import FUSO, Janela, janela_da_edicao, tipo_da_edicao
@@ -77,7 +78,7 @@ def executar(
         candidatas = _coletar(cfg, tipo, janela, http, coletores, resultado.falhas)
         if not dry_run:
             _registrar_saude(estado, cfg, tipo, coletores, resultado.falhas, agora)
-        novidades = deduplicar(candidatas, estado.ja_entregues)
+        novidades = deduplicar(filtrar(candidatas, cfg), estado.ja_entregues)
         resultado.mensagens = formatar_edicao(novidades, cfg, agora)
         if dry_run:
             return resultado

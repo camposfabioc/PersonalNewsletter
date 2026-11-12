@@ -17,6 +17,7 @@ from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 import feedparser
 import httpx
 
+from .. import filtro
 from ..config import FonteRss, Seguido
 from ..janela import Janela
 from ..novidade import Noticia, Novidade
@@ -60,6 +61,8 @@ def coletar(
     novidades = []
     for e in ler(http, fonte.url):
         if not janela.contem(e.publicado):
+            continue
+        if not filtro.passa(fonte.filtro, "\n".join([e.titulo, " · ".join(e.tags)]), e.resumo):
             continue
         url = url_limpa(e.url)
         novidades.append(

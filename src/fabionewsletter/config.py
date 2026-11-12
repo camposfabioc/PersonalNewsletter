@@ -34,10 +34,11 @@ class _Modelo(BaseModel):
 
 
 class Filtro(_Modelo):
-    """Termos (regex, sem diferenciar maiúsculas) que decidem se um conteúdo vira Novidade.
+    """Termos (regex, sem diferenciar maiúsculas nem acentos) que decidem se um conteúdo vira
+    Novidade.
 
     Um conteúdo passa se casar com algum termo de `incluir` (ou se `incluir` estiver vazio)
-    e não casar com nenhum termo de `excluir`.
+    e não casar com nenhum termo de `excluir`. Detalhes em `filtro.py`.
     """
 
     incluir: list[str] = []

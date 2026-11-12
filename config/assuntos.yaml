@@ -46,6 +46,30 @@ assuntos:
     emoji: ✈️
     edicoes:
       diaria:
+    # Sem acento e sem diferenciar maiúsculas (ver filtro.py). Fixture com 162 títulos reais
+    # rotulados: tests/fixtures/filtro/milhas.json. Decisões do leitor (12/11): fora hotéis,
+    # voos nacionais, Radar PPV e ofertas de assinatura/cadastro.
+    filtro:
+      incluir:
+        - 'bonus.{0,60}transf|transf\w*.{0,80}bonus|(envi|convert)\w*.{0,60}bonus'
+        - 'compra de (pontos|milhas|avios)|comprando pontos|milheiro|\bcpm\b'
+        - '(a partir de|por|ou) [\d.,]+ (mil )?(milhas|pontos|avios)\b'
+        - 'descontos? (no|na|nos|nas|para|de) [^.]{0,30}(resgates?|emissao)'
+        - 'passagens com (pontos|milhas|avios)'
+        - '(fidelidade|livelo|smiles|latam pass|flying blue)\b.{0,40}desconto em passagens'
+        - 'desconto em passagens (no|na|do|da) (azul fidelidade|livelo|smiles|latam pass)'
+      excluir:
+        # hotéis
+        - 'hote(l|is)|hyatt|hilton|\bihg\b|marriott|accor|novotel|hard rock'
+        # voos dentro do Brasil (São Paulo e Rio ficam de fora: são porta de entrada vindo da Europa)
+        - '\bnacionais\b|pelo brasil|nordeste|sul do brasil'
+        - 'para (florianopolis|foz do iguacu|curitiba|aracaju|joao pessoa|salvador|recife|fortaleza|natal|maceio|porto seguro|porto alegre|belo horizonte|brasilia|manaus|belem|goiania|vitoria|cuiaba|campo grande|sao luis|teresina|campinas|navegantes|jericoacoara|fernando de noronha|bonito)\b'
+        # resumos diários, assinaturas, cadastros
+        - 'radar ppv|\bassin(e|ar|atura)\b|cadastre-se|nova conta|grupo de emissoes'
+        # acúmulo em compras, varejo, cartão brasileiro, pagamento em dinheiro
+        - 'por real|compre e pontue|mercado livre|magalu|camicado|shopping smiles|cashback|pointsback|pe[cç]a o cartao|abra (a|sua) conta'
+        # cursos, guias, relatos
+        - 'universidade das milhas|mundo avios|\budm\b|dicas e tutoriais|compartilhando emissoes'
 
   games:
     nome: Games
