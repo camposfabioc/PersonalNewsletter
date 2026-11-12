@@ -1,0 +1,78 @@
+# Assuntos, Seguidos e Fontes do DailyNewsletter.
+# Vocabulário em GLOSSARY.md; regras em spec.md (seções 5 e 6).
+# Validar com: .venv/bin/pytest tests/test_config_real.py
+
+orcamento_minutos:
+  diaria: 5
+  sabado: 15
+
+# Ordem inicial (spec 5.3). As Preferências ajustam com o tempo.
+# Música não está na ordem da spec; fica por último (só entra no sábado).
+prioridade: [esportes, shows, ai, milhas, games, espaco, eindhoven, musica]
+
+# edicoes: em quais Edições o Assunto entra (spec 5.2).
+#   teto: máximo de Novidades · so_seguidos: só Novidades de Seguidos
+#   janela: desde_ultima (padrão) ou semana
+assuntos:
+  esportes:
+    nome: Esportes
+    edicoes:
+      diaria:
+      sabado:
+
+  shows:
+    nome: Shows na Holanda
+    edicoes:
+      diaria:
+      sabado:
+
+  ai:
+    nome: AI
+    edicoes:
+      diaria: {teto: 3}
+      sabado: {janela: semana}  # resumo da semana
+
+  milhas:
+    nome: Milhas
+    edicoes:
+      diaria:
+
+  games:
+    nome: Games
+    edicoes:
+      diaria: {so_seguidos: true}
+      sabado: {janela: semana}  # todos os lançamentos
+
+  espaco:
+    nome: Espaço
+    edicoes:
+      diaria:
+
+  eindhoven:
+    nome: Eindhoven
+    edicoes:
+      sabado: {teto: 5, janela: semana}
+
+  musica:
+    nome: Música
+    edicoes:
+      sabado: {janela: semana}  # lançamentos + anúncios novos dos clubs
+
+seguidos:
+  - id: spurs
+    nome: San Antonio Spurs
+    assunto: esportes
+    fontes:
+      - {tipo: espn, esporte: basketball, liga: nba, time: sa}
+
+  - id: chelsea
+    nome: Chelsea
+    assunto: esportes
+    fontes:
+      - {tipo: espn, esporte: soccer, liga: all, time: "363"}
+
+  - id: sao-paulo
+    nome: São Paulo FC
+    assunto: esportes
+    fontes:
+      - {tipo: espn, esporte: soccer, liga: all, time: "2026"}
