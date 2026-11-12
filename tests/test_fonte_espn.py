@@ -31,6 +31,12 @@ def _janela(agora, ultima=None):
 
 
 def _fixture(request: httpx.Request) -> httpx.Response:
+    if request.url.path.endswith("/summary"):
+        liga = request.url.path.split("/")[-2]
+        caminho = FIXTURES / f"summary_{liga}_{request.url.params['event']}.json"
+        if not caminho.exists():
+            return httpx.Response(404)
+        return httpx.Response(200, content=caminho.read_bytes())
     *_, esporte, liga, _teams, time, _schedule = request.url.path.split("/")
     sufixo = "_fixture" if request.url.params.get("fixture") == "true" else ""
     caminho = FIXTURES / f"{esporte}_{liga}_{time}{sufixo}.json"
