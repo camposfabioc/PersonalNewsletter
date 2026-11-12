@@ -33,9 +33,12 @@ EOF
 git clone github-fabionewsletter:camposfabioc/FabioNewsletter.git ~/FabioNewsletter
 # copiar o .env do PC (scp .env pi:~/FabioNewsletter/.env && chmod 600)
 ~/FabioNewsletter/deploy/atualizar.sh
-( crontab -l; echo '0 8 * * *  $HOME/FabioNewsletter/deploy/rodar.sh' ) | crontab -
+( crontab -l
+  echo '0 8 * * *     $HOME/FabioNewsletter/deploy/rodar.sh'           # Edição
+  echo '40 */3 * * *  $HOME/FabioNewsletter/deploy/rodar.sh collect'   # acervo
+) | crontab -
 ```
 
-Depois de cada push: `~/FabioNewsletter/deploy/atualizar.sh`. Log em
-`~/.local/state/fabionewsletter/edicao.log` (rotação semanal pelo próprio wrapper);
-estado em `~/FabioNewsletter/data/estado.sqlite`.
+Depois de cada push: `~/FabioNewsletter/deploy/atualizar.sh`. Logs em
+`~/.local/state/fabionewsletter/{edition,collect}.log` (rotação semanal pelo próprio wrapper);
+estado e acervo em `~/FabioNewsletter/data/estado.sqlite`.

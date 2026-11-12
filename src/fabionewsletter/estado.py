@@ -1,4 +1,5 @@
-"""Estado persistente no SQLite do Pi: Edições, Novidades entregues e saúde das Fontes.
+"""Estado persistente no SQLite do Pi: Edições, Novidades entregues, saúde das Fontes e o
+acervo de candidatas coletadas.
 
 Migrações versionadas por `PRAGMA user_version`: abrir o banco aplica só as que faltam, então
 pode rodar quantas vezes quiser. Datas são guardadas em ISO 8601 UTC; a API só aceita
@@ -7,13 +8,16 @@ pode rodar quantas vezes quiser. Datas são guardadas em ISO 8601 UTC; a API só
 
 from __future__ import annotations
 
+import json
 import sqlite3
-from collections.abc import Iterable, Iterator
+from collections.abc import Callable, Iterable, Iterator
 from contextlib import contextmanager
 from dataclasses import dataclass
 from datetime import UTC, datetime
 from pathlib import Path
 from typing import Literal
+
+from .novidade import Novidade, de_dict, para_dict
 
 CAMINHO_PADRAO = Path("data/estado.sqlite")
 
@@ -48,6 +52,20 @@ MIGRACOES: list[str] = [
         falhas_seguidas INTEGER NOT NULL DEFAULT 0,
         ultimo_erro     TEXT
     );
+    """,
+    # 2 — acervo de candidatas (passo 2.3c): o que a coleta periódica viu, para a Edição ler
+    """
+    CREATE TABLE candidatas (
+        chave       TEXT NOT NULL,
+        fonte       TEXT NOT NULL,   -- Fonte.chave (a mesma notícia pode vir de duas Fontes)
+        assunto     TEXT NOT NULL,
+        quando      TEXT NOT NULL,   -- publicação
+        visto_em    TEXT NOT NULL,   -- primeira coleta
+        momento     TEXT NOT NULL,   -- o que conta para a janela (ver acervo.momento)
+        novidade    TEXT NOT NULL,   -- JSON (novidade.para_dict)
+        PRIMARY KEY (chave, fonte)
+    );
+    CREATE INDEX candidatas_momento ON candidatas (momento);
     """,
 ]
 
@@ -240,6 +258,68 @@ class Estado:
             "SELECT * FROM saude_fontes WHERE falhas_seguidas >= ? ORDER BY fonte", (minimo,)
         )
         return [_saude(linha) for linha in linhas]
+
+    # --- Acervo de candidatas -----------------------------------------------------------
+
+    def guardar_candidatas(
+        self,
+        novidades: Iterable[Novidade],
+        agora: datetime,
+        momento: Callable[[datetime, datetime], datetime],
+    ) -> int:
+        """Guarda (ou atualiza) as candidatas; devolve quantas eram novas. `visto_em` e
+        `momento` ficam os da primeira coleta; o conteúdo é o da mais recente."""
+        visto = _iso(agora)
+        novas = 0
+        with self._transacao():
+            for n in novidades:
+                cursor = self._db.execute(
+                    """INSERT INTO candidatas
+                         (chave, fonte, assunto, quando, visto_em, momento, novidade)
+                       VALUES (?, ?, ?, ?, ?, ?, ?)
+                       ON CONFLICT (chave, fonte) DO UPDATE SET
+                         assunto = excluded.assunto,
+                         quando = excluded.quando,
+                         novidade = excluded.novidade
+                       RETURNING visto_em""",
+                    (
+                        n.chave,
+                        n.fonte,
+                        n.assunto,
+                        _iso(n.quando),
+                        visto,
+                        _iso(momento(n.quando, agora)),
+                        json.dumps(para_dict(n), ensure_ascii=False),
+                    ),
+                )
+                novas += cursor.fetchone()[0] == visto
+        return novas
+
+    def candidatas(self, desde: datetime, ate: datetime) -> list[tuple[Novidade, datetime]]:
+        """(Novidade, momento) com `desde < momento <= ate`, em ordem de momento."""
+        linhas = self._db.execute(
+            """SELECT novidade, momento FROM candidatas
+               WHERE momento > ? AND momento <= ? ORDER BY momento, chave, fonte""",
+            (_iso(desde), _iso(ate)),
+        )
+        return [(de_dict(json.loads(r[0])), _data(r[1])) for r in linhas]
+
+    def momentos(self, chaves_fontes: Iterable[tuple[str, str]]) -> dict[tuple[str, str], datetime]:
+        """`momento` já gravado para cada (chave, fonte) conhecida."""
+        saida = {}
+        for chave, fonte in chaves_fontes:
+            r = self._db.execute(
+                "SELECT momento FROM candidatas WHERE chave = ? AND fonte = ?", (chave, fonte)
+            ).fetchone()
+            if r:
+                saida[(chave, fonte)] = _data(r[0])
+        return saida
+
+    def apagar_candidatas(self, antes: datetime) -> int:
+        with self._transacao():
+            return self._db.execute(
+                "DELETE FROM candidatas WHERE momento <= ?", (_iso(antes),)
+            ).rowcount
 
 
 # --- conversões ---------------------------------------------------------------------------

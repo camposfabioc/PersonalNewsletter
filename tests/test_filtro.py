@@ -1,4 +1,5 @@
 import json
+from dataclasses import replace
 from datetime import UTC, datetime
 from pathlib import Path
 
@@ -213,7 +214,7 @@ def test_edicao_descarta_o_que_o_filtro_do_assunto_rejeita(tmp_path):
             http,
             datetime(2026, 11, 12, 8, 0, tzinfo=FUSO),
             dry_run=True,
-            coletores={"rss": lambda f, s, j, h: candidatas},
+            coletores={"rss": lambda f, s, j, h: [replace(n, fonte=f.chave) for n in candidatas]},
         )
     [msg] = r.mensagens
     assert [n.titulo for n in msg.novidades] == [candidatas[0].titulo]

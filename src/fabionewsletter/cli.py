@@ -1,4 +1,5 @@
-"""Linha de comando: `fabionewsletter edition [--dry-run] [--agora ISO] [--forcar]`."""
+"""Linha de comando: `fabionewsletter edition [--dry-run] [--agora ISO] [--forcar]` e
+`fabionewsletter collect` (coleta periódica para o acervo, rodada pelo cron)."""
 
 from __future__ import annotations
 
@@ -49,7 +50,30 @@ def _parser() -> argparse.ArgumentParser:
     e.add_argument("--agora", type=_data, help="ISO 8601 (padrão: agora em Amsterdam)")
     e.add_argument("--forcar", action="store_true", help="envia mesmo se já houve Edição hoje")
     e.set_defaults(comando=_edition)
+
+    c = sub.add_parser("collect", help="coleta as Fontes acumuláveis para o acervo")
+    c.add_argument("--agora", type=_data, help="ISO 8601 (padrão: agora em Amsterdam)")
+    c.set_defaults(comando=_collect)
     return p
+
+
+def _collect(args: argparse.Namespace) -> int:
+    try:
+        cfg = carregar(args.config)
+    except ErroDeConfiguracao as e:
+        print(e, file=sys.stderr)
+        return 2
+    agora = args.agora or datetime.now(FUSO)
+    with Estado(args.banco) as estado, cliente_http() as http:
+        r = edicao.coletar(cfg, estado, http, agora)
+    for fonte, erro in r.falhas.items():
+        print(f"⚠️ Fonte {fonte} falhou: {erro}", file=sys.stderr)
+    print(
+        f"Coleta: {len(r.novidades)} candidata(s), {r.novas} nova(s) no acervo, "
+        f"{r.apagadas} apagada(s) pela retenção, {len(r.falhas)} Fonte(s) com falha.",
+        file=sys.stderr,
+    )
+    return 0
 
 
 def _edition(args: argparse.Namespace) -> int:

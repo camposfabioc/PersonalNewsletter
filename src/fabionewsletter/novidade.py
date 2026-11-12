@@ -2,9 +2,9 @@
 
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import asdict, dataclass
 from datetime import datetime
-from typing import Literal
+from typing import Any, Literal
 
 TipoNovidade = Literal["jogo", "jogo_hoje", "noticia"]
 
@@ -60,3 +60,29 @@ class Novidade:
     seguido: str | None = None
     jogo: Jogo | None = None
     noticia: Noticia | None = None
+
+
+# --- JSON (acervo) ------------------------------------------------------------------------
+
+
+def para_dict(n: Novidade) -> dict[str, Any]:
+    """Novidade → dict só com tipos de JSON (datas em ISO 8601)."""
+    d = asdict(n)
+    d["quando"] = n.quando.isoformat()
+    if n.jogo:
+        d["jogo"]["inicio"] = n.jogo.inicio.isoformat()
+    return d
+
+
+def de_dict(d: dict[str, Any]) -> Novidade:
+    d = dict(d)
+    d["quando"] = datetime.fromisoformat(d["quando"])
+    if d.get("jogo"):
+        j = dict(d["jogo"])
+        j["inicio"] = datetime.fromisoformat(j["inicio"])
+        if j.get("penaltis") is not None:
+            j["penaltis"] = tuple(j["penaltis"])
+        d["jogo"] = Jogo(**j)
+    if d.get("noticia"):
+        d["noticia"] = Noticia(**{**d["noticia"], "tags": tuple(d["noticia"]["tags"])})
+    return Novidade(**d)

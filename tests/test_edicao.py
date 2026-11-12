@@ -1,15 +1,16 @@
 import logging
+from dataclasses import replace
 from datetime import UTC, datetime, timedelta
 
 import httpx
 import pytest
 
-from fabionewsletter import cli, edicao
+from fabionewsletter import acervo, cli, edicao
 from fabionewsletter.config import Config
 from fabionewsletter.estado import Estado
 from fabionewsletter.formato import EDICAO_VAZIA
 from fabionewsletter.janela import FUSO
-from fabionewsletter.novidade import Jogo, Novidade
+from fabionewsletter.novidade import Jogo, Noticia, Novidade
 
 QUI = datetime(2026, 11, 12, 8, 0, tzinfo=FUSO)
 
@@ -316,89 +317,215 @@ def test_agora_sem_fuso_e_amsterdam():
     assert cli._data("2026-11-12T08:00") == datetime(2026, 11, 12, 7, 0, tzinfo=UTC)
 
 
-# --- Fontes dos próprios Assuntos e janela por participação --------------------------------
+# --- acervo: Fontes acumuláveis e janela por participação ---------------------------------
 
 CFG_NOTICIAS = Config.model_validate(
     {
         "orcamento_minutos": {"diaria": 5, "sabado": 15},
-        "prioridade": ["ai"],
+        "prioridade": ["ai", "games"],
         "assuntos": {
             "ai": {
                 "nome": "AI",
                 "edicoes": {"diaria": {"teto": 3}, "sabado": {"janela": "semana"}},
                 "fontes": [{"tipo": "rss", "url": "https://arstechnica.com/ai/feed/"}],
-            }
+            },
+            "games": {
+                "nome": "Games",
+                "edicoes": {"diaria": {"so_seguidos": True}, "sabado": {"janela": "semana"}},
+                "fontes": [{"tipo": "rss", "url": "https://www.eurogamer.net/feed"}],
+            },
         },
-        "seguidos": [],
+        "seguidos": [
+            {
+                "id": "um-jogo",
+                "nome": "Um Jogo",
+                "assunto": "games",
+                "fontes": [{"tipo": "rss", "url": "https://um-jogo.com/feed"}],
+            }
+        ],
     }
 )
+TER = QUI - timedelta(days=2)
+SAB = QUI + timedelta(days=2)
 
 
-def _coletor_espiao():
-    vistos = []
+def _noticia(titulo, quando):
+    return Novidade(
+        chave=f"noticia:{titulo}",
+        tipo="noticia",
+        assunto="?",
+        fonte="?",
+        quando=quando,
+        titulo=titulo,
+        noticia=Noticia(veiculo="x", idioma="en"),
+    )
+
+
+def _feeds(**por_url):
+    """Coletor RSS falso: cada URL devolve suas notícias com Fonte, Assunto e Seguido certos."""
+    chamados = []
 
     def coletar(fonte, seguido, janela, http):
-        vistos.append((fonte, seguido, janela))
-        return []
+        chamados.append((fonte, seguido, janela))
+        return [
+            replace(
+                n,
+                fonte=fonte.chave,
+                assunto=seguido.assunto_da(fonte) if seguido else fonte.assunto,
+                seguido=seguido.id if seguido else None,
+                chave=f"{n.chave}@{fonte.url}",
+            )
+            for n in por_url.get(fonte.url, [])
+            if janela.contem(n.quando)
+        ]
 
-    return {"rss": coletar}, vistos
+    return {"rss": coletar}, chamados
 
 
-def test_fonte_do_assunto_e_coletada_com_o_assunto_preenchido(estado):
-    coletores, vistos = _coletor_espiao()
+def _titulos(r):
+    return sorted(n.titulo for m in r.mensagens for n in m.novidades)
+
+
+def _edicao(estado, agora, coletores, **kw):
     with httpx.Client() as http:
-        r = edicao.executar(CFG_NOTICIAS, estado, http, QUI, dry_run=True, coletores=coletores)
-
-    [(fonte, seguido, janela)] = vistos
-    assert fonte.assunto == "ai" and seguido is None
-    assert fonte.chave == "rss:https://arstechnica.com/ai/feed/"  # a saúde continua batendo
-    assert janela == r.janela  # Diária: desde a última Edição
+        return edicao.executar(CFG_NOTICIAS, estado, http, agora, coletores=coletores, **kw)
 
 
-def test_janela_semana_no_sabado_olha_sete_dias(estado):
-    coletores, vistos = _coletor_espiao()
-    sabado = QUI + timedelta(days=2)
+def _coleta(estado, agora, coletores):
     with httpx.Client() as http:
-        r = edicao.executar(CFG_NOTICIAS, estado, http, sabado, dry_run=True, coletores=coletores)
-
-    [(_, _, janela)] = vistos
-    assert janela.inicio == r.janela.inicio_semana
-    assert janela.inicio == datetime(2026, 11, 7, 7, 0, tzinfo=UTC)  # sáb 07/11 08:00 Amsterdam
-    assert janela.fim == r.janela.fim
+        return edicao.coletar(CFG_NOTICIAS, estado, http, agora, coletores=coletores)
 
 
-def test_so_seguidos_deixa_de_fora_as_fontes_do_proprio_assunto(estado):
-    cfg = Config.model_validate(
-        {
-            "orcamento_minutos": {"diaria": 5, "sabado": 15},
-            "prioridade": ["games"],
-            "assuntos": {
-                "games": {
-                    "nome": "Games",
-                    "edicoes": {"diaria": {"so_seguidos": True}, "sabado": {"janela": "semana"}},
-                    "fontes": [{"tipo": "rss", "url": "https://www.eurogamer.net/feed"}],
-                }
-            },
-            "seguidos": [
-                {
-                    "id": "um-jogo",
-                    "nome": "Um Jogo",
-                    "assunto": "games",
-                    "fontes": [{"tipo": "rss", "url": "https://um-jogo.com/feed"}],
-                }
-            ],
+def test_toda_fonte_acumulavel_e_coletada_com_assunto_e_janela_ampla(estado):
+    coletores, chamados = _feeds()
+    _edicao(estado, QUI, coletores, dry_run=True)
+
+    urls = [f.url for f, _, _ in chamados]
+    # Games é só_seguidos na quinta, mas a Fonte dele vai para o acervo mesmo assim (sábado).
+    assert urls == [
+        "https://um-jogo.com/feed",
+        "https://arstechnica.com/ai/feed/",
+        "https://www.eurogamer.net/feed",
+    ]
+    ars, seguido, janela = chamados[1]
+    assert ars.assunto == "ai" and seguido is None
+    assert ars.chave == "rss:https://arstechnica.com/ai/feed/"  # a saúde continua batendo
+    assert janela.fim == QUI and janela.fim - janela.inicio == acervo.RETENCAO
+
+
+def test_noticia_vista_na_terca_entra_no_sabado_mesmo_fora_do_feed(estado):
+    noticia = _noticia("GTA 6 bate recorde", TER - timedelta(hours=1))
+    coletores, _ = _feeds(**{"https://www.eurogamer.net/feed": [noticia]})
+    assert _coleta(estado, TER, coletores).novas == 1
+
+    vazio, _ = _feeds()  # no sábado o item já saiu do feed
+    assert _titulos(_edicao(estado, SAB, vazio, dry_run=True)) == ["GTA 6 bate recorde"]
+
+
+def test_diaria_so_le_a_janela_dela_e_so_seguidos_vale_na_leitura(estado):
+    antiga = _noticia("AI de terça", TER - timedelta(hours=1))
+    recente = _noticia("AI de quarta à noite", QUI - timedelta(hours=10))
+    do_seguido = _noticia("Um Jogo ganha data", QUI - timedelta(hours=10))
+    do_assunto = _noticia("Notícia geral de games", QUI - timedelta(hours=10))
+    coletores, _ = _feeds(
+        **{
+            "https://arstechnica.com/ai/feed/": [antiga, recente],
+            "https://um-jogo.com/feed": [do_seguido],
+            "https://www.eurogamer.net/feed": [do_assunto],
         }
     )
-    coletores, vistos = _coletor_espiao()
-    with httpx.Client() as http:
-        edicao.executar(cfg, estado, http, QUI, dry_run=True, coletores=coletores)
-        assert [f.url for f, _, _ in vistos] == ["https://um-jogo.com/feed"]  # quinta
+    _coleta(estado, TER, coletores)
+    _coleta(estado, QUI - timedelta(hours=9), coletores)
 
-        vistos.clear()
-        edicao.executar(
-            cfg, estado, http, QUI + timedelta(days=2), dry_run=True, coletores=coletores
-        )
-        assert [f.url for f, _, _ in vistos] == [
-            "https://um-jogo.com/feed",
-            "https://www.eurogamer.net/feed",
-        ]  # sábado
+    quinta = _edicao(estado, QUI, coletores, dry_run=True)
+    assert _titulos(quinta) == ["AI de quarta à noite", "Um Jogo ganha data"]
+
+    sabado = _edicao(estado, SAB, coletores, dry_run=True)
+    assert "Notícia geral de games" in _titulos(sabado)
+    assert "AI de terça" in _titulos(sabado)  # AI no sábado: semana inteira
+
+
+def test_dry_run_le_o_acervo_mas_nao_grava(estado):
+    noticia = _noticia("Vista agora", QUI - timedelta(hours=2))
+    coletores, _ = _feeds(**{"https://arstechnica.com/ai/feed/": [noticia]})
+
+    r = _edicao(estado, QUI, coletores, dry_run=True)
+
+    assert _titulos(r) == ["Vista agora"]
+    assert estado.candidatas(QUI - timedelta(days=30), QUI) == []
+    assert estado.saude("rss:https://arstechnica.com/ai/feed/") is None
+
+
+def test_edicao_de_verdade_grava_o_acervo_e_a_saude(estado):
+    noticia = _noticia("Vista agora", QUI - timedelta(hours=2))
+    coletores, _ = _feeds(**{"https://arstechnica.com/ai/feed/": [noticia]})
+
+    _edicao(estado, QUI, coletores, mensageiro=FalsoTelegram())
+
+    [(n, momento)] = estado.candidatas(QUI - timedelta(days=30), QUI)
+    assert n.titulo == "Vista agora" and momento == QUI
+    assert estado.saude("rss:https://arstechnica.com/ai/feed/").falhas_seguidas == 0
+
+
+def test_fonte_que_saiu_do_yaml_nao_volta_do_acervo(estado):
+    noticia = _noticia("De um feed removido", QUI - timedelta(hours=2))
+    estado.guardar_candidatas(
+        [replace(noticia, fonte="rss:https://removido.com/feed", assunto="ai")],
+        QUI - timedelta(hours=1),
+        acervo.momento,
+    )
+    coletores, _ = _feeds()
+    assert _titulos(_edicao(estado, QUI, coletores, dry_run=True)) == []
+
+
+def test_falha_na_coleta_periodica_entra_na_saude(estado):
+    def quebrado(fonte, seguido, janela, http):
+        raise RuntimeError("502")
+
+    r = _coleta(estado, TER, {"rss": quebrado})
+
+    assert set(r.falhas) == {
+        "rss:https://um-jogo.com/feed",
+        "rss:https://arstechnica.com/ai/feed/",
+        "rss:https://www.eurogamer.net/feed",
+    }
+    assert estado.saude("rss:https://www.eurogamer.net/feed").falhas_seguidas == 1
+
+
+def test_coleta_periodica_apaga_o_que_passou_da_retencao(estado):
+    velha = _noticia("Velha", TER - timedelta(days=20))
+    estado.guardar_candidatas(
+        [replace(velha, fonte="rss:https://arstechnica.com/ai/feed/", assunto="ai")],
+        TER - timedelta(days=20),
+        acervo.momento,
+    )
+    coletores, _ = _feeds()
+    assert _coleta(estado, TER, coletores).apagadas == 1
+
+
+def test_cli_collect_grava_o_acervo(tmp_path, monkeypatch, capsys):
+    noticia = _noticia("Vista pela coleta", QUI - timedelta(hours=2))
+    coletores, _ = _feeds(**{"https://arstechnica.com/ai/feed/": [noticia]})
+    monkeypatch.setattr(edicao, "COLETORES", coletores)
+    config = tmp_path / "assuntos.yaml"
+    config.write_text(
+        "orcamento_minutos: {diaria: 5, sabado: 15}\n"
+        "prioridade: [ai]\n"
+        "assuntos:\n"
+        "  ai:\n"
+        "    nome: AI\n"
+        "    edicoes: {diaria: null}\n"
+        '    fontes: [{tipo: rss, url: "https://arstechnica.com/ai/feed/"}]\n'
+        "seguidos: []\n"
+    )
+    banco = tmp_path / "e.sqlite"
+
+    codigo = cli.main(
+        ["--config", str(config), "--banco", str(banco), "collect", "--agora", "2026-11-12T08:00"]
+    )
+
+    assert codigo == 0
+    assert "1 nova(s) no acervo" in capsys.readouterr().err
+    with Estado(banco) as e:
+        [(n, _)] = e.candidatas(QUI - timedelta(days=1), QUI)
+        assert n.titulo == "Vista pela coleta"

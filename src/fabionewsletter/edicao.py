@@ -2,6 +2,10 @@
 
 Falha de uma Fonte não derruba a Edição (fica na saúde das Fontes). Falha geral vira uma linha
 de aviso no Telegram e uma Edição com status "falhou", que não move a janela.
+
+Fontes acumuláveis (RSS) passam pelo acervo (ver `acervo.py`): `coletar()` roda a cada poucas
+horas e também no começo da Edição; a Edição lê do acervo o que cai na janela de cada Assunto.
+Fontes diretas (ESPN) são consultadas na hora com a janela da Edição.
 """
 
 from __future__ import annotations
@@ -14,6 +18,7 @@ from typing import Any, Protocol
 
 import httpx
 
+from . import acervo
 from .config import Config, Participacao, Seguido
 from .dedup import deduplicar
 from .estado import Estado, NovidadeEntregue
@@ -30,6 +35,8 @@ Coletor = Callable[[Any, Seguido | None, Janela, httpx.Client], list[Novidade]]
 
 # Tipos de Fonte já implementados; os outros do YAML são pulados até ganharem coletor.
 COLETORES: dict[str, Coletor] = {"espn": espn.coletar, "rss": rss.coletar}
+# Os que publicam conteúdo com data e passam pelo acervo; o resto é consultado na hora.
+ACUMULAVEIS: frozenset[str] = frozenset({"rss"})
 
 
 class Mensageiro(Protocol):
@@ -50,6 +57,44 @@ class ErroDaEdicao(Exception):
     """A Edição não pôde ser gerada ou enviada por inteiro."""
 
 
+@dataclass
+class ResultadoColeta:
+    novidades: list[Novidade] = field(default_factory=list)  # o que as Fontes devolveram agora
+    novas: int = 0  # quantas não estavam no acervo
+    apagadas: int = 0  # candidatas velhas removidas pela retenção
+    falhas: dict[str, str] = field(default_factory=dict)
+
+
+def coletar(
+    cfg: Config,
+    estado: Estado,
+    http: httpx.Client,
+    agora: datetime,
+    *,
+    gravar: bool = True,
+    coletores: dict[str, Coletor] | None = None,
+    acumulaveis: frozenset[str] = ACUMULAVEIS,
+) -> ResultadoColeta:
+    """Coleta todas as Fontes acumuláveis (de qualquer Assunto e Edição) para o acervo.
+    Com `gravar=False` (dry-run) só devolve o que veio, sem tocar no banco."""
+    coletores = COLETORES if coletores is None else coletores
+    r = ResultadoColeta()
+    ampla = Janela(inicio=agora - acervo.RETENCAO, fim=agora, inicio_semana=agora - acervo.RETENCAO)
+    fontes = list(_fontes_acumulaveis(cfg, coletores, acumulaveis))
+    for seguido, fonte in fontes:
+        try:
+            r.novidades += coletores[fonte.tipo](fonte, seguido, ampla, http)
+        except Exception as e:
+            r.falhas[fonte.chave] = f"{type(e).__name__}: {e}"
+            log.warning("Fonte %s falhou: %s", fonte.chave, e)
+    if gravar:
+        r.novas = estado.guardar_candidatas(r.novidades, agora, acervo.momento)
+        r.apagadas = estado.apagar_candidatas(agora - acervo.RETENCAO)
+        for chave in dict.fromkeys(f.chave for _, f in fontes):
+            estado.registrar_coleta(chave, agora, erro=r.falhas.get(chave))
+    return r
+
+
 def executar(
     cfg: Config,
     estado: Estado,
@@ -60,8 +105,10 @@ def executar(
     dry_run: bool = False,
     forcar: bool = False,
     coletores: dict[str, Coletor] | None = None,
+    acumulaveis: frozenset[str] = ACUMULAVEIS,
 ) -> Resultado:
     coletores = COLETORES if coletores is None else coletores
+    diretos = {t: c for t, c in coletores.items() if t not in acumulaveis}
     tipo = tipo_da_edicao(agora)
     ultima = estado.ultima_entregue()
     janela = janela_da_edicao(agora, ultima.janela_fim if ultima else None)
@@ -75,9 +122,20 @@ def executar(
 
     enviadas: list[Novidade] = []
     try:
-        candidatas = _coletar(cfg, tipo, janela, http, coletores, resultado.falhas)
+        candidatas = _coletar(cfg, tipo, janela, http, diretos, resultado.falhas)
         if not dry_run:
-            _registrar_saude(estado, cfg, tipo, coletores, resultado.falhas, agora)
+            _registrar_saude(estado, cfg, tipo, diretos, resultado.falhas, agora)
+        coleta = coletar(
+            cfg,
+            estado,
+            http,
+            agora,
+            gravar=not dry_run,
+            coletores=coletores,
+            acumulaveis=acumulaveis,
+        )
+        resultado.falhas.update(coleta.falhas)
+        candidatas += _do_acervo(cfg, estado, tipo, janela, agora, coleta, coletores, acumulaveis)
         novidades = deduplicar(filtrar(candidatas, cfg), estado.ja_entregues)
         resultado.mensagens = formatar_edicao(novidades, cfg, agora)
         if dry_run:
@@ -138,6 +196,54 @@ def _fontes_ativas(
         for fonte in assunto.fontes:
             if fonte.tipo in coletores:
                 yield None, fonte.model_copy(update={"assunto": assunto_id}), participacao
+
+
+def _fontes_acumulaveis(
+    cfg: Config, coletores: dict[str, Coletor], acumulaveis: frozenset[str]
+) -> Iterable[tuple[Seguido | None, Any]]:
+    """Todas as Fontes acumuláveis do YAML, de qualquer Assunto e Edição."""
+    for seguido in cfg.seguidos:
+        for fonte in seguido.fontes:
+            if fonte.tipo in acumulaveis and fonte.tipo in coletores:
+                yield seguido, fonte
+    for assunto_id, assunto in cfg.assuntos.items():
+        for fonte in assunto.fontes:
+            if fonte.tipo in acumulaveis and fonte.tipo in coletores:
+                yield None, fonte.model_copy(update={"assunto": assunto_id})
+
+
+def _do_acervo(
+    cfg: Config,
+    estado: Estado,
+    tipo: str,
+    janela: Janela,
+    agora: datetime,
+    coleta: ResultadoColeta,
+    coletores: dict[str, Coletor],
+    acumulaveis: frozenset[str],
+) -> list[Novidade]:
+    """Candidatas do acervo que caem na janela do seu Assunto nesta Edição.
+    A coleta de agora entra por cima, em memória: no dry-run ela não foi gravada; fora dele,
+    o que já está no acervo tem prioridade e nada muda."""
+    desde = min(janela.inicio, janela.inicio_semana)
+    lidas = {(n.chave, n.fonte): (n, m) for n, m in estado.candidatas(desde, janela.fim)}
+    gravados = estado.momentos((n.chave, n.fonte) for n in coleta.novidades)
+    for n in coleta.novidades:
+        m = gravados.get((n.chave, n.fonte)) or acervo.momento(n.quando, agora)
+        lidas.setdefault((n.chave, n.fonte), (n, m))
+
+    ativas = {f.chave for _, f in _fontes_acumulaveis(cfg, coletores, acumulaveis)}
+    saida = []
+    for n, momento in lidas.values():
+        assunto = cfg.assuntos.get(n.assunto)
+        participacao = assunto.edicoes.get(tipo) if assunto else None
+        if n.fonte not in ativas or participacao is None:
+            continue
+        if participacao.so_seguidos and n.seguido is None:
+            continue
+        if _janela_da(participacao, janela).contem(momento):
+            saida.append(n)
+    return saida
 
 
 def _janela_da(participacao: Participacao, janela: Janela) -> Janela:
