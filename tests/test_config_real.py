@@ -12,7 +12,7 @@ def test_config_do_repositorio_e_valida():
     assert [s.nome for s in cfg.seguidos_do("esportes")] == [
         "San Antonio Spurs", "Chelsea", "São Paulo FC", "PSV",
     ]  # fmt: skip
-    assert cfg.assuntos["ai"].edicoes["diaria"].teto == 3
+    assert cfg.assuntos["ai"].edicoes["diaria"].teto == 5
     assert all(s.fontes for s in cfg.seguidos_do("esportes"))
 
 
