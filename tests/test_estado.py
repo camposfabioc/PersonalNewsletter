@@ -1,0 +1,138 @@
+import sqlite3
+from datetime import UTC, datetime, timedelta
+from zoneinfo import ZoneInfo
+
+import pytest
+
+from fabionewsletter.estado import MIGRACOES, Estado, NovidadeEntregue
+
+AMS = ZoneInfo("Europe/Amsterdam")
+SEG = datetime(2026, 11, 9, 8, 0, tzinfo=AMS)
+TER = SEG + timedelta(days=1)
+QUA = TER + timedelta(days=1)
+
+
+def _nov(chave, assunto="esportes"):
+    return NovidadeEntregue(chave=chave, assunto=assunto, tipo="jogo", titulo=f"t {chave}")
+
+
+@pytest.fixture
+def estado(tmp_path):
+    with Estado(tmp_path / "estado.sqlite") as e:
+        yield e
+
+
+# --- migração -----------------------------------------------------------------------------
+
+
+def test_banco_novo_recebe_o_esquema(tmp_path):
+    caminho = tmp_path / "sub" / "estado.sqlite"  # cria a pasta
+    with Estado(caminho) as e:
+        assert e.versao == len(MIGRACOES)
+
+    tabelas = {
+        r[0]
+        for r in sqlite3.connect(caminho).execute(
+            "SELECT name FROM sqlite_master WHERE type='table'"
+        )
+    }
+    assert {"edicoes", "novidades_entregues", "saude_fontes"} <= tabelas
+
+
+def test_migrar_duas_vezes_nao_muda_nada_e_preserva_dados(tmp_path):
+    caminho = tmp_path / "estado.sqlite"
+    with Estado(caminho) as e:
+        e.registrar_entrega("diaria", SEG, TER, [_nov("a")], agora=TER)
+        e.migrar()  # 2ª vez na mesma conexão
+
+    with Estado(caminho) as e:  # 3ª vez, ao reabrir
+        assert e.versao == len(MIGRACOES)
+        assert e.ja_entregues(["a"]) == {"a"}
+
+
+def test_usa_wal(estado, tmp_path):
+    modo = sqlite3.connect(tmp_path / "estado.sqlite").execute("PRAGMA journal_mode").fetchone()
+    assert modo[0] == "wal"
+
+
+# --- Edições ------------------------------------------------------------------------------
+
+
+def test_sem_edicoes(estado):
+    assert estado.ultima_entregue() is None
+    assert estado.ultima_edicao() is None
+
+
+def test_registra_e_consulta_entrega(estado):
+    id1 = estado.registrar_entrega("diaria", SEG, TER, [_nov("a"), _nov("b")], agora=TER)
+    id2 = estado.registrar_entrega("diaria", TER, QUA, [_nov("c")], agora=QUA)
+
+    ultima = estado.ultima_entregue()
+    assert ultima.id == id2 != id1
+    assert ultima.janela_inicio == TER and ultima.janela_fim == QUA  # comparável entre fusos
+    assert ultima.janela_fim.tzinfo is not None
+    assert estado.ja_entregues(["a", "c", "x", "a"]) == {"a", "c"}
+
+
+def test_falha_nao_move_a_janela(estado):
+    estado.registrar_entrega("diaria", SEG, TER, [], agora=TER)
+    estado.registrar_falha("diaria", TER, QUA, "ESPN fora do ar", agora=QUA)
+
+    assert estado.ultima_entregue().janela_fim == TER
+    falha = estado.ultima_edicao()
+    assert falha.status == "falhou" and falha.erro == "ESPN fora do ar"
+
+
+def test_novidade_repetida_fica_com_a_primeira_edicao(estado):
+    id1 = estado.registrar_entrega("diaria", SEG, TER, [_nov("a")], agora=TER)
+    estado.registrar_entrega("diaria", TER, QUA, [_nov("a"), _nov("b")], agora=QUA)
+
+    linha = estado._db.execute(
+        "SELECT edicao_id FROM novidades_entregues WHERE chave = 'a'"
+    ).fetchone()
+    assert linha[0] == id1
+    assert estado.ja_entregues(["a", "b"]) == {"a", "b"}
+
+
+def test_erro_no_meio_desfaz_a_edicao_inteira(estado):
+    with pytest.raises(AttributeError):
+        estado.registrar_entrega("diaria", SEG, TER, [_nov("a"), object()], agora=TER)
+
+    assert estado.ultima_edicao() is None
+    assert estado.ja_entregues(["a"]) == set()
+
+
+def test_ja_entregues_com_muitas_chaves(estado):
+    chaves = [f"k{i}" for i in range(1200)]
+    estado.registrar_entrega("diaria", SEG, TER, [_nov(c) for c in chaves[::2]], agora=TER)
+    assert estado.ja_entregues(chaves) == set(chaves[::2])
+
+
+def test_datetime_sem_fuso_e_recusado(estado):
+    with pytest.raises(ValueError, match="sem fuso"):
+        estado.registrar_entrega("diaria", datetime(2026, 11, 9), TER, [], agora=TER)
+
+
+# --- saúde das Fontes ---------------------------------------------------------------------
+
+
+def test_saude_conta_falhas_seguidas_e_sucesso_zera(estado):
+    t = datetime(2026, 11, 9, 7, 0, tzinfo=UTC)
+    estado.registrar_coleta("espn:soccer/all/363", t, erro="timeout")
+    assert estado.fontes_falhando() == []  # 1 falha não aparece
+
+    estado.registrar_coleta("espn:soccer/all/363", t + timedelta(days=1), erro="502")
+    [falhando] = estado.fontes_falhando()
+    assert falhando.fonte == "espn:soccer/all/363"
+    assert falhando.falhas_seguidas == 2 and falhando.ultimo_erro == "502"
+    assert falhando.ultimo_sucesso is None
+
+    estado.registrar_coleta("espn:soccer/all/363", t + timedelta(days=2))
+    saude = estado.saude("espn:soccer/all/363")
+    assert saude.falhas_seguidas == 0 and saude.ultimo_erro is None
+    assert saude.ultimo_sucesso == t + timedelta(days=2)
+    assert estado.fontes_falhando() == []
+
+
+def test_fonte_desconhecida(estado):
+    assert estado.saude("rss:https://x") is None
