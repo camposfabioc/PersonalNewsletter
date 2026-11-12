@@ -1,0 +1,50 @@
+"""Novidade: um fato novo sobre um Seguido ou Assunto, já normalizado a partir de uma Fonte."""
+
+from __future__ import annotations
+
+from dataclasses import dataclass
+from datetime import datetime
+from typing import Literal
+
+TipoNovidade = Literal["jogo", "jogo_hoje"]
+
+
+@dataclass(frozen=True)
+class Jogo:
+    evento_id: str  # id da ESPN (para o recap em `summary?event=`)
+    liga: str  # slug da ESPN: "nba", "eng.1", "bra.1", "uefa.champions"…
+    competicao: str  # nome legível: "NBA", "English Premier League"…
+    inicio: datetime  # UTC
+    horario_definido: bool  # False quando a ESPN ainda não confirmou o horário
+    mandante: str
+    visitante: str
+    mandante_id: str
+    visitante_id: str
+    encerrado: bool
+    placar_mandante: int | None = None
+    placar_visitante: int | None = None
+    penaltis: tuple[int, int] | None = None  # (mandante, visitante)
+    status: str = ""  # descrição da ESPN: "Full Time", "Final Score - After Penalties"…
+    nota: str | None = None  # ex.: "NBA Cup - Group Play", "Liverpool win 6-5 on penalties"
+    local: str | None = None
+    frase: str | None = None  # frase de resumo (passo 1.6)
+
+    @property
+    def placar(self) -> str:
+        texto = f"{self.mandante} {self.placar_mandante} × {self.placar_visitante} {self.visitante}"
+        if self.penaltis:
+            texto += f" (pên. {self.penaltis[0]}–{self.penaltis[1]})"
+        return texto
+
+
+@dataclass(frozen=True)
+class Novidade:
+    chave: str  # deduplicação: a mesma chave nunca é entregue duas vezes
+    tipo: TipoNovidade
+    assunto: str
+    fonte: str  # Fonte.chave
+    quando: datetime
+    titulo: str  # resumo em texto puro (registro, embeddings); a formatação usa os dados
+    url: str | None = None
+    seguido: str | None = None
+    jogo: Jogo | None = None
