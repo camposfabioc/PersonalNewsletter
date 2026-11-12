@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Escrito à mão: os casos que os feeds reais de hoje não exercitam. -->
+<rss version="2.0">
+<channel>
+<title>Casos</title>
+<link>https://exemplo.com.br/</link>
+<item>
+  <title>Smiles &amp; Livelo: b&#244;nus de 100% na transfer&#234;ncia</title>
+  <link>https://www.exemplo.com.br/bonus-smiles/?utm_source=rss&amp;utm_medium=feed&amp;id=7#comentarios</link>
+  <pubDate>Wed, 11 Nov 2026 22:30:00 -0300</pubDate>
+  <category>Promoções</category>
+  <category>  </category>
+  <description><![CDATA[<p>Até <b>domingo</b>,&nbsp;transferências com bônus.</p><p>O post <a href="https://exemplo.com.br/bonus-smiles/">Smiles &amp; Livelo</a> apareceu primeiro em <a href="https://exemplo.com.br">Exemplo</a>.</p>]]></description>
+</item>
+<item>
+  <title>Sem data nenhuma</title>
+  <link>https://exemplo.com.br/sem-data/</link>
+</item>
+<item>
+  <title>Sem link</title>
+  <pubDate>Thu, 12 Nov 2026 06:00:00 +0000</pubDate>
+</item>
+<item>
+  <title>   </title>
+  <link>https://exemplo.com.br/sem-titulo/</link>
+  <pubDate>Thu, 12 Nov 2026 06:00:00 +0000</pubDate>
+</item>
+<item>
+  <title>The post-pandemic office is back</title>
+  <link>https://exemplo.com.br/escritorio/</link>
+  <pubDate>Thu, 12 Nov 2026 07:59:59 +0100</pubDate>
+  <description>The post-pandemic office is back, and so are the queues.</description>
+</item>
+</channel>
+</rss>

@@ -314,3 +314,54 @@ def test_texto_puro_para_o_terminal():
 
 def test_agora_sem_fuso_e_amsterdam():
     assert cli._data("2026-11-12T08:00") == datetime(2026, 11, 12, 7, 0, tzinfo=UTC)
+
+
+# --- Fontes dos próprios Assuntos e janela por participação --------------------------------
+
+CFG_NOTICIAS = Config.model_validate(
+    {
+        "orcamento_minutos": {"diaria": 5, "sabado": 15},
+        "prioridade": ["ai"],
+        "assuntos": {
+            "ai": {
+                "nome": "AI",
+                "edicoes": {"diaria": {"teto": 3}, "sabado": {"janela": "semana"}},
+                "fontes": [{"tipo": "rss", "url": "https://arstechnica.com/ai/feed/"}],
+            }
+        },
+        "seguidos": [],
+    }
+)
+
+
+def _coletor_espiao():
+    vistos = []
+
+    def coletar(fonte, seguido, janela, http):
+        vistos.append((fonte, seguido, janela))
+        return []
+
+    return {"rss": coletar}, vistos
+
+
+def test_fonte_do_assunto_e_coletada_com_o_assunto_preenchido(estado):
+    coletores, vistos = _coletor_espiao()
+    with httpx.Client() as http:
+        r = edicao.executar(CFG_NOTICIAS, estado, http, QUI, dry_run=True, coletores=coletores)
+
+    [(fonte, seguido, janela)] = vistos
+    assert fonte.assunto == "ai" and seguido is None
+    assert fonte.chave == "rss:https://arstechnica.com/ai/feed/"  # a saúde continua batendo
+    assert janela == r.janela  # Diária: desde a última Edição
+
+
+def test_janela_semana_no_sabado_olha_sete_dias(estado):
+    coletores, vistos = _coletor_espiao()
+    sabado = QUI + timedelta(days=2)
+    with httpx.Client() as http:
+        r = edicao.executar(CFG_NOTICIAS, estado, http, sabado, dry_run=True, coletores=coletores)
+
+    [(_, _, janela)] = vistos
+    assert janela.inicio == r.janela.inicio_semana
+    assert janela.inicio == datetime(2026, 11, 7, 7, 0, tzinfo=UTC)  # sáb 07/11 08:00 Amsterdam
+    assert janela.fim == r.janela.fim

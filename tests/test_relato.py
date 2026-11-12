@@ -7,7 +7,7 @@ import httpx
 import pytest
 
 from fabionewsletter.config import FonteEspn, Seguido
-from fabionewsletter.fontes import ErroDeFonte, espn, relato
+from fabionewsletter.fontes import espn, relato, rss
 from fabionewsletter.janela import FUSO, janela_da_edicao
 from fabionewsletter.novidade import Jogo
 
@@ -34,13 +34,11 @@ CLASSICO = Jogo(
 
 @pytest.fixture(scope="module")
 def entradas():
-    return relato.entradas(feedparser.parse(GAZETA.read_bytes()).entries)
+    return rss.entradas(feedparser.parse(GAZETA.read_bytes()).entries)
 
 
 def _entrada(titulo, depois=timedelta(hours=2), jogo=CLASSICO):
-    return relato.Entrada(
-        titulo=titulo, resumo="", url="https://x/y", publicado=jogo.inicio + depois
-    )
+    return rss.Entrada(titulo=titulo, resumo="", url="https://x/y", publicado=jogo.inicio + depois)
 
 
 # --- escolha do relato --------------------------------------------------------------------
@@ -103,12 +101,6 @@ def test_nome_que_e_prefixo_de_outro_nao_casa():
     assert relato.encontrar_relato([_entrada("São Paulo vence o Santos-AP")], jogo) is None
 
 
-def test_feed_ilegivel_vira_erro_de_fonte():
-    http = httpx.Client(transport=httpx.MockTransport(lambda r: httpx.Response(200, text="<<<")))
-    with pytest.raises(ErroDeFonte, match="RSS ilegível"):
-        relato.buscar_entradas(http, URL_GAZETA)
-
-
 # --- integração com a Fonte ESPN ----------------------------------------------------------
 
 SAO_PAULO = FonteEspn(
@@ -159,4 +151,4 @@ def test_ao_vivo_feed_da_gazeta_responde():
     from fabionewsletter.fontes import cliente_http
 
     with cliente_http() as http:
-        assert relato.buscar_entradas(http, URL_GAZETA)
+        assert rss.buscar_entradas(http, URL_GAZETA)

@@ -18,7 +18,7 @@ import httpx
 from ..config import FonteEspn, Seguido
 from ..janela import FUSO, Janela, dias_antes
 from ..novidade import Jogo, Novidade
-from . import ErroDeFonte, buscar_json, relato
+from . import ErroDeFonte, buscar_json, relato, rss
 
 log = logging.getLogger(__name__)
 
@@ -60,10 +60,10 @@ def coletar(
 
 
 def _com_relatos(saida: list[Novidade], fonte: FonteEspn, http: httpx.Client) -> list[Novidade]:
-    candidatas: list[relato.Entrada] = []
+    candidatas: list[rss.Entrada] = []
     for url in fonte.relato_rss:
         try:
-            candidatas += relato.buscar_entradas(http, url)
+            candidatas += rss.buscar_entradas(http, url)
         except ErroDeFonte as e:
             log.warning("relato: %s", e)
     resultado = []

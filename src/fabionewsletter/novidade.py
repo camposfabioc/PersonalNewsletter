@@ -6,7 +6,7 @@ from dataclasses import dataclass
 from datetime import datetime
 from typing import Literal
 
-TipoNovidade = Literal["jogo", "jogo_hoje"]
+TipoNovidade = Literal["jogo", "jogo_hoje", "noticia"]
 
 
 @dataclass(frozen=True)
@@ -41,6 +41,14 @@ class Jogo:
 
 
 @dataclass(frozen=True)
+class Noticia:
+    veiculo: str  # nome da Fonte ("Ars Technica") ou o host do feed
+    idioma: str  # "pt", "en", "nl": holandês é traduzido na formatação (spec 5.5)
+    resumo: str = ""  # texto puro, cortado; para o Filtro e os embeddings
+    tags: tuple[str, ...] = ()  # categorias do feed (o Filtro também olha aqui)
+
+
+@dataclass(frozen=True)
 class Novidade:
     chave: str  # deduplicação: a mesma chave nunca é entregue duas vezes
     tipo: TipoNovidade
@@ -51,3 +59,4 @@ class Novidade:
     url: str | None = None
     seguido: str | None = None
     jogo: Jogo | None = None
+    noticia: Noticia | None = None

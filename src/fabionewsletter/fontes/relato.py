@@ -6,18 +6,13 @@ times, descartando galerias, vídeos, base, escalação etc. Sem relato, nada mu
 
 from __future__ import annotations
 
-import html
 import re
 import unicodedata
 from collections.abc import Iterable
-from dataclasses import dataclass
-from datetime import UTC, datetime, timedelta
-
-import feedparser
-import httpx
+from datetime import timedelta
 
 from ..novidade import Jogo
-from . import ErroDeFonte, buscar
+from .rss import Entrada
 
 # O relato sai quando o jogo acaba (~1h50 depois do início) e até umas horas depois.
 DEPOIS_DO_INICIO = (timedelta(minutes=80), timedelta(hours=6))
@@ -37,39 +32,6 @@ APELIDOS = {
     "vasco da gama": ["vasco"],
     "red bull bragantino": ["bragantino"],
 }
-
-
-@dataclass(frozen=True)
-class Entrada:
-    titulo: str
-    resumo: str
-    url: str
-    publicado: datetime
-
-
-def buscar_entradas(http: httpx.Client, url: str, **kwargs) -> list[Entrada]:
-    resposta = buscar(http, url, **kwargs)
-    feed = feedparser.parse(resposta.content)
-    if feed.bozo and not feed.entries:
-        raise ErroDeFonte(f"{url}: RSS ilegível ({feed.bozo_exception})")
-    return entradas(feed.entries)
-
-
-def entradas(itens: Iterable[dict]) -> list[Entrada]:
-    saida = []
-    for item in itens:
-        data = item.get("published_parsed") or item.get("updated_parsed")
-        if not data or not item.get("title") or not item.get("link"):
-            continue
-        saida.append(
-            Entrada(
-                titulo=html.unescape(item["title"]).strip(),
-                resumo=_texto(item.get("summary", "")),
-                url=item["link"],
-                publicado=datetime(*data[:6], tzinfo=UTC),
-            )
-        )
-    return saida
 
 
 def encontrar_relato(candidatas: Iterable[Entrada], jogo: Jogo) -> Entrada | None:
@@ -104,9 +66,3 @@ def _cita(titulo: str, nomes: set[str]) -> bool:
 def _normal(texto: str) -> str:
     sem_acento = unicodedata.normalize("NFKD", texto).encode("ascii", "ignore").decode()
     return re.sub(r"\s+", " ", sem_acento).strip().lower()
-
-
-def _texto(html_bruto: str) -> str:
-    texto = html.unescape(re.sub(r"<[^>]+>", " ", html_bruto))
-    texto = re.split(r"\bO post\b", texto)[0]  # rodapé padrão do WordPress
-    return re.sub(r"\s+", " ", texto).strip()

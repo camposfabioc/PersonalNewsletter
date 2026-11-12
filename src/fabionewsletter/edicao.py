@@ -8,26 +8,27 @@ from __future__ import annotations
 
 import logging
 from collections.abc import Callable, Iterable
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from datetime import datetime
 from typing import Any, Protocol
 
 import httpx
 
-from .config import Config, Seguido
+from .config import Config, Participacao, Seguido
 from .dedup import deduplicar
 from .estado import Estado, NovidadeEntregue
-from .fontes import espn
+from .fontes import espn, rss
 from .formato import Mensagem, formatar_edicao
 from .janela import FUSO, Janela, janela_da_edicao, tipo_da_edicao
 from .novidade import Novidade
 
 log = logging.getLogger(__name__)
 
-Coletor = Callable[[Any, Seguido, Janela, httpx.Client], list[Novidade]]
+# (Fonte, Seguido ou None se a Fonte é do Assunto, janela, http) -> Novidades candidatas
+Coletor = Callable[[Any, Seguido | None, Janela, httpx.Client], list[Novidade]]
 
 # Tipos de Fonte já implementados; os outros do YAML são pulados até ganharem coletor.
-COLETORES: dict[str, Coletor] = {"espn": espn.coletar}
+COLETORES: dict[str, Coletor] = {"espn": espn.coletar, "rss": rss.coletar}
 
 
 class Mensageiro(Protocol):
@@ -106,28 +107,45 @@ def _coletar(
     coletores: dict[str, Coletor],
     falhas: dict[str, str],
 ) -> list[Novidade]:
-    """Na ordem dos Seguidos no YAML (é a ordem de desempate da dedup)."""
+    """Na ordem do YAML (é a ordem de desempate da dedup)."""
     novidades: list[Novidade] = []
-    for seguido, fonte in _fontes_ativas(cfg, tipo, coletores):
+    for seguido, fonte, participacao in _fontes_ativas(cfg, tipo, coletores):
         try:
-            novidades += coletores[fonte.tipo](fonte, seguido, janela, http)
+            janela_dela = _janela_da(participacao, janela)
+            novidades += coletores[fonte.tipo](fonte, seguido, janela_dela, http)
         except Exception as e:
             falhas[fonte.chave] = f"{type(e).__name__}: {e}"
             log.warning("Fonte %s falhou: %s", fonte.chave, e)
     return novidades
 
 
-def _fontes_ativas(cfg: Config, tipo: str, coletores: dict[str, Coletor]) -> Iterable[tuple]:
+def _fontes_ativas(
+    cfg: Config, tipo: str, coletores: dict[str, Coletor]
+) -> Iterable[tuple[Seguido | None, Any, Participacao]]:
+    """Fontes com coletor cujo Assunto entra na Edição `tipo`: primeiro as dos Seguidos, depois
+    as dos próprios Assuntos (essas saem com o `assunto` preenchido, para o coletor saber)."""
     for seguido in cfg.seguidos:
         for fonte in seguido.fontes:
-            assunto = cfg.assuntos[seguido.assunto_da(fonte)]
-            if fonte.tipo in coletores and tipo in assunto.edicoes:
-                yield seguido, fonte
+            participacao = cfg.assuntos[seguido.assunto_da(fonte)].edicoes.get(tipo)
+            if fonte.tipo in coletores and participacao is not None:
+                yield seguido, fonte, participacao
+    for assunto_id, assunto in cfg.assuntos.items():
+        participacao = assunto.edicoes.get(tipo)
+        for fonte in assunto.fontes:
+            if fonte.tipo in coletores and participacao is not None:
+                yield None, fonte.model_copy(update={"assunto": assunto_id}), participacao
+
+
+def _janela_da(participacao: Participacao, janela: Janela) -> Janela:
+    """`janela: semana` (ex.: resumo de AI no sábado) olha os últimos 7 dias."""
+    if participacao.janela == "semana":
+        return replace(janela, inicio=janela.inicio_semana)
+    return janela
 
 
 def _registrar_saude(estado, cfg, tipo, coletores, falhas, agora) -> None:
     vistas = set()
-    for _, fonte in _fontes_ativas(cfg, tipo, coletores):
+    for _, fonte, _ in _fontes_ativas(cfg, tipo, coletores):
         if fonte.chave not in vistas:
             vistas.add(fonte.chave)
             estado.registrar_coleta(fonte.chave, agora, erro=falhas.get(fonte.chave))

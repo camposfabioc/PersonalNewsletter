@@ -1,0 +1,769 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:sy="http://purl.org/rss/1.0/modules/syndication/" xmlns:slash="http://purl.org/rss/1.0/modules/slash/" xmlns:media="http://search.yahoo.com/mrss/" >
+    <channel>
+        <title>AI - Ars Technica</title>
+        <atom:link href="https://arstechnica.com/ai/feed/" rel="self" type="application/rss+xml" />
+        <link>https://arstechnica.com</link>
+        <description>Serving the Technologist since 1998. News, reviews, and analysis.</description>
+        <lastBuildDate>Thu, 12 Nov 2026 14:55:50 +0000</lastBuildDate>
+        <language>en-US</language>
+        <sy:updatePeriod>
+            hourly        </sy:updatePeriod>
+        <sy:updateFrequency>
+            1        </sy:updateFrequency>
+        
+<image>
+	<url>https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-60x60.png</url>
+	<title>AI - Ars Technica</title>
+	<link>https://arstechnica.com</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+            <item>
+                <title>Google pushes privacy angle as Gemini-powered smartglasses debut starting at $395</title>
+                <link>https://arstechnica.com/google/2026/11/google-pushes-privacy-angle-as-gemini-powered-smartglasses-debut-starting-at-395/</link>
+                                    <comments>https://arstechnica.com/google/2026/11/google-pushes-privacy-angle-as-gemini-powered-smartglasses-debut-starting-at-395/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Ryan Whitwam]]>
+                </dc:creator>
+                <pubDate>Thu, 12 Nov 2026 14:50:17 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Google]]></category>
+		<category><![CDATA[android xr]]></category>
+		<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[gemini]]></category>
+		<category><![CDATA[google]]></category>
+		<category><![CDATA[Smartglasses]]></category>
+		<category><![CDATA[wearables]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/google/2026/11/google-pushes-privacy-angle-as-gemini-powered-smartglasses-debut-starting-at-395/</guid>
+
+                                    <description>
+                        <![CDATA[The first Gemini smartglasses are a collab between Google, Samsung, Gentle Monster, and Warby Parker.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Smartglasses have always faced an uphill road to acceptance. Not only is propping a computer up on your nose an uncomfortable proposition, but the <a href="https://arstechnica.com/gadgets/2026/10/ray-ban-meta-smart-glasses-found-recording-audio-without-wearers-consent/">privacy aspect</a> has been vexing people since the <a href="https://arstechnica.com/gadgets/2016/01/google-turns-the-lights-out-on-glass-social-media-channels/">Google Glass days</a>. Now, Google is ready to take another swing at "<a href="https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order">intelligent eyewear</a>" for the Gemini era after <a href="https://arstechnica.com/google/2025/05/glass-redux-google-aims-to-avoid-past-mistakes-as-it-brings-gemini-to-your-face/">previewing its plans</a> a couple of times. The first glasses are up for preorder today from Gentle Monster and Warby Parker, but they're no impulse buy.</p>
+<p>These devices are a collaboration between Google, Samsung, and the aforementioned eyewear designers. Gentle Monster and Warby Parker have each designed a few different frames, with options for transparent and tinted lenses. Samsung is providing the computing hardware that fits inside them, and Google has the software covered.</p>
+<p>Warby Parker has designed three frames for Google eyewear, called Alden, Reid, and Wren (see above). They are available with both standard optical and sun lenses in Pine, Saddle, and Jet Black colors at $395 and higher. Warby Parker is only selling devices in the US. Gentle Monster has gone a bit further with six styles, but Google hasn't told us any names for those yet. They come in dark red, pink, gray, and yellow colors and are available with clear, tinted, blue, or brown lenses. The Gentle Monster styles start a little higher at $449, and they will be available in the US and South Korea.</p><p><a href="https://arstechnica.com/google/2026/11/google-pushes-privacy-angle-as-gemini-powered-smartglasses-debut-starting-at-395/">Read full article</a></p>
+<p><a href="https://arstechnica.com/google/2026/11/google-pushes-privacy-angle-as-gemini-powered-smartglasses-debut-starting-at-395/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>45</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/WP_ALDEN-Carousel_Lifestyle-copy-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/WP_ALDEN-Carousel_Lifestyle-copy-500x500.jpg" width="500" height="500" />
+<media:credit>Google, Warby Parker</media:credit><media:text>Google's intelligent eyewear follows a familiar formula. </media:text></media:content>
+            </item>
+                    <item>
+                <title>Taiwan’s chipmaking giant TSMC to invest $1B in Anthropic, OpenAI</title>
+                <link>https://arstechnica.com/ai/2026/11/taiwans-chipmaking-giant-tsmc-to-invest-1b-in-anthropic-openai/</link>
+                                    <comments>https://arstechnica.com/ai/2026/11/taiwans-chipmaking-giant-tsmc-to-invest-1b-in-anthropic-openai/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Jeremy Hsu]]>
+                </dc:creator>
+                <pubDate>Wed, 11 Nov 2026 18:16:40 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[AI bubble]]></category>
+		<category><![CDATA[Anthropic]]></category>
+		<category><![CDATA[Chipmakers]]></category>
+		<category><![CDATA[chipmaking]]></category>
+		<category><![CDATA[openai]]></category>
+		<category><![CDATA[semiconductor manufacturing]]></category>
+		<category><![CDATA[Taiwan]]></category>
+		<category><![CDATA[Taiwan Semiconductor Manufacturing Company]]></category>
+		<category><![CDATA[TSMC]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/ai/2026/11/taiwans-chipmaking-giant-tsmc-to-invest-1b-in-anthropic-openai/</guid>
+
+                                    <description>
+                        <![CDATA[Latest example of the AI boom’s circular financing comes as AI trade wobbles.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Top chip manufacturer TSMC is ready to invest $1 billion in Anthropic and OpenAI. That would give the Taiwanese chipmaker direct stakes in leading AI developers, even as its own contract chipmaking business has profited enormously from the AI data center buildout.</p>
+<p>The chipmaker’s board approved plans to invest up to $500 million in OpenAI preferred stock reserved for large investors and another $500 million to purchase Anthropic common shares at the latter’s expected IPO price, <a href="http://reuters.com/world/china/tsmc-invest-up-1-billion-anthropic-openai-2026-11-10/">according to Reuters</a>. Such an investment may give markets “a shot of confidence as the artificial-intelligence trade shows signs of strain,” <a href="https://www.wsj.com/tech/ai/tsmc-approves-up-to-1-billion-investment-plan-in-anthropic-openai-3e4b4997">The Wall Street Journal</a> reported.</p>
+<p>But analysts also warned that such circular financing among investors, suppliers, and customers has made it difficult to evaluate real market demand for AI-related hardware and services, according to the Journal.</p><p><a href="https://arstechnica.com/ai/2026/11/taiwans-chipmaking-giant-tsmc-to-invest-1b-in-anthropic-openai/">Read full article</a></p>
+<p><a href="https://arstechnica.com/ai/2026/11/taiwans-chipmaking-giant-tsmc-to-invest-1b-in-anthropic-openai/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>70</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/TSMC-Fab-18-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/TSMC-Fab-18-500x500.jpg" width="500" height="500" />
+<media:credit>Taiwan Semiconductor Manufacturing Co., Ltd</media:credit><media:text>TSMC's Fab 18 is a leading-edge chipmaking facility in Tainan, Taiwan.</media:text></media:content>
+            </item>
+                    <item>
+                <title>Big Walk used AI to fix a bug. Now the indie gaming world is having a reckoning.</title>
+                <link>https://arstechnica.com/gaming/2026/11/big-walk-used-ai-to-fix-a-bug-now-the-indie-gaming-world-is-having-a-reckoning/</link>
+                                    <comments>https://arstechnica.com/gaming/2026/11/big-walk-used-ai-to-fix-a-bug-now-the-indie-gaming-world-is-having-a-reckoning/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Kyle Orland]]>
+                </dc:creator>
+                <pubDate>Wed, 11 Nov 2026 17:37:32 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Features]]></category>
+		<category><![CDATA[Gaming]]></category>
+		<category><![CDATA[big walk]]></category>
+		<category><![CDATA[game development]]></category>
+		<category><![CDATA[house house]]></category>
+		<category><![CDATA[Indie gaming]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/gaming/2026/11/big-walk-used-ai-to-fix-a-bug-now-the-indie-gaming-world-is-having-a-reckoning/</guid>
+
+                                    <description>
+                        <![CDATA[Any amount of AI coding is too much for many Independent Games Festival judges.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>The last few years have seen significant debate over <a href="https://arstechnica.com/gaming/2024/01/game-developer-survey-50-work-at-a-studio-already-using-generative-ai-tools/">the widespread use</a> of <a href="https://arstechnica.com/gaming/2026/10/report-epic-games-goes-all-in-on-ai-for-disney-collaboration/">AI-powered tools</a> in <a href="https://arstechnica.com/gaming/2026/05/sony-says-efficient-ai-tools-will-lead-to-even-more-games-flooding-the-market/">game development</a> and the <a href="https://arstechnica.com/gaming/2024/01/valve-most-games-made-with-ai-tools-are-now-welcome-on-steam/">responsible disclosure</a> of that usage to players. That debate has exploded into a full-blown controversy in the indie game development space this week, as <em>Big Walk</em> developer House House has publicly and belatedly disclosed minimal AI use in its popular co-operative puzzle exploration game.</p>
+<p>This particular controversy has been brewing behind the scenes for months, as judges and jury members for <a href="https://igf.com/about-igf/">the prestigious Independent Games Festival Awards</a> discussed the issue in private discussion groups. But the debate started to break into public view on Monday when 19 members of the 50-plus-member jury <a href="https://bsky.app/profile/austinwalker.bsky.social/post/3mzvyqaxnzc2w">released a signed statement</a> outlining a stance "declining to vote for any game that uses generative AI in any capacity."</p>
+<p>Noting "a significant increase in the number of submitted games developer with generative AI tools," the group of jurors called out AI's ecological, economic, psychological, and labor harms in rejecting tools whose use, they said, is still "not a foregone conclusion in our industry."</p><p><a href="https://arstechnica.com/gaming/2026/11/big-walk-used-ai-to-fix-a-bug-now-the-indie-gaming-world-is-having-a-reckoning/">Read full article</a></p>
+<p><a href="https://arstechnica.com/gaming/2026/11/big-walk-used-ai-to-fix-a-bug-now-the-indie-gaming-world-is-having-a-reckoning/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>326</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/bigwalkdebate-1152x648.png" type="image/png" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/bigwalkdebate-500x500.png" width="500" height="500" />
+<media:credit>House House (screenshot)</media:credit><media:text>Artist's conception of a debate about how much AI coding is "too much" in &lt;em&gt;Big Walk&lt;/em&gt;</media:text></media:content>
+            </item>
+                    <item>
+                <title>Google DeepMind just mathematically verified key parts of Signal</title>
+                <link>https://arstechnica.com/ai/2026/11/signals-encryption-just-passed-an-ai-powered-mathematical-checkup/</link>
+                                    <comments>https://arstechnica.com/ai/2026/11/signals-encryption-just-passed-an-ai-powered-mathematical-checkup/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Lily Hay Newman, wired.com]]>
+                </dc:creator>
+                <pubDate>Wed, 11 Nov 2026 14:08:57 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Security]]></category>
+		<category><![CDATA[deepmind]]></category>
+		<category><![CDATA[encryption]]></category>
+		<category><![CDATA[signal]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/ai/2026/11/signals-encryption-just-passed-an-ai-powered-mathematical-checkup/</guid>
+
+                                    <description>
+                        <![CDATA[The four-week project hints that AI could make formal verification far more practical.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Google DeepMind researchers used <a href="https://www.wired.com/story/ai-agents-are-about-to-flood-the-workforce-no-ones-ready-for-it/">agentic AI</a> to mathematically prove, or “formally verify,” a number of the <a href="https://www.wired.com/story/signal-encryption-protocol-hacker-lexicon/">Signal protocol’s</a> key cryptographic guarantees—a landmark development for the widely used cryptography and AI itself.</p>
+<p>Conducted as a sort of proof-of-concept project in just four weeks, the work is significant in two ways. It serves as further independent validation of the cryptography that protects massive quantities of the world's communications on platforms like the <a href="https://www.wired.com/story/signal-tips-private-messaging-encryption/">Signal app</a>, Google Messages, and WhatsApp. And it demonstrates Google DeepMind's formal verification capabilities using a new AI framework called AlphaProof Code.</p>
+<p>More broadly, AI-aided formal verification is having a moment, but it is <a href="https://www.wired.com/story/software-verification-is-the-hot-new-answer-to-the-ai-safety-crisis/">unclear how practical it will be</a> for widespread use and how effective it can be at securing large amounts of code. Proponents of formal verification have long referred to it as a sort of holy grail in software security, because it uses math to check and validate that software is functioning as intended—in other words, that it doesn't have critical vulnerabilities.</p><p><a href="https://arstechnica.com/ai/2026/11/signals-encryption-just-passed-an-ai-powered-mathematical-checkup/">Read full article</a></p>
+<p><a href="https://arstechnica.com/ai/2026/11/signals-encryption-just-passed-an-ai-powered-mathematical-checkup/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>35</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/signal_icon-1024x648.jpg" type="image/jpeg" medium="image" width="1024" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/signal_icon-500x500.jpg" width="500" height="500" />
+<media:credit>picture alliance/Getty</media:credit></media:content>
+            </item>
+                    <item>
+                <title>Ring cameras go mobile as Amazon debuts AI-powered security drone and robot</title>
+                <link>https://arstechnica.com/ai/2026/11/ring-cameras-go-mobile-as-amazon-debuts-ai-powered-security-drone-and-robot/</link>
+                                    <comments>https://arstechnica.com/ai/2026/11/ring-cameras-go-mobile-as-amazon-debuts-ai-powered-security-drone-and-robot/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Jeremy Hsu]]>
+                </dc:creator>
+                <pubDate>Tue, 10 Nov 2026 22:35:01 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Tech]]></category>
+		<category><![CDATA[AI drones]]></category>
+		<category><![CDATA[Amazon]]></category>
+		<category><![CDATA[amazon drones]]></category>
+		<category><![CDATA[drones]]></category>
+		<category><![CDATA[physical AI]]></category>
+		<category><![CDATA[ring]]></category>
+		<category><![CDATA[ring doorbell camera]]></category>
+		<category><![CDATA[Robotics]]></category>
+		<category><![CDATA[robots]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/ai/2026/11/ring-cameras-go-mobile-as-amazon-debuts-ai-powered-security-drone-and-robot/</guid>
+
+                                    <description>
+                        <![CDATA[Amazon's roaming Ring Robotics devices will debut in late 2026 and early 2027.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Amazon is betting that many Ring customers will also want an AI-powered security drone and robot patrolling their homes or offices. But the company’s upcoming Ring Robotic products are also certain to intensify privacy concerns previously raised around a prior Amazon attempt to popularize a flying security camera.</p>
+<p>The Ring Rover Cam and Ring Drone Cam are expected to reach customers starting at the end of 2026 and in early 2027, respectively, according to an <a href="https://www.aboutamazon.com/news/devices/ring-drone-cam-rover-cam-security-robot">Amazon announcement</a> posted on November 10. Amazon describes the devices as relying on an AI Pilot system that uses each device’s cameras along with “specialized vision models, on-device sensors and cloud processing” to plan patrol routes while autonomously navigating around obstacles such as furniture.</p>
+<p>Both devices also use that AI Pilot system to digitally map the floor plan of the customer’s home or business. This setup process occurs after the customer carries the Ring drone through their indoor spaces or allows the Ring Rover to do some autonomous exploration.</p><p><a href="https://arstechnica.com/ai/2026/11/ring-cameras-go-mobile-as-amazon-debuts-ai-powered-security-drone-and-robot/">Read full article</a></p>
+<p><a href="https://arstechnica.com/ai/2026/11/ring-cameras-go-mobile-as-amazon-debuts-ai-powered-security-drone-and-robot/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>118</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/Ring-Drone-1152x648.jpeg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/Ring-Drone-500x500.jpeg" width="500" height="500" />
+<media:credit>Amazon</media:credit><media:text>Amazon Ring Drone Cam has eight minutes of flying time and comes with a charging station.</media:text></media:content>
+            </item>
+                    <item>
+                <title>Grok Build coding agent leaks oodles of confidential info, some belonging to SpaceXSI</title>
+                <link>https://arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi/</link>
+                                    <comments>https://arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Dan Goodin]]>
+                </dc:creator>
+                <pubDate>Tue, 10 Nov 2026 21:12:59 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Biz & IT]]></category>
+		<category><![CDATA[Security]]></category>
+		<category><![CDATA[grok build]]></category>
+		<category><![CDATA[privacy]]></category>
+		<category><![CDATA[vibe coding]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi/</guid>
+
+                                    <description>
+                        <![CDATA[Researcher finds 35,000 Grok Build apps wide open to anyone who looked for them.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Grok Build, the vibe-coding agent from SpaceXSI, is leaking data—some of it proprietary business information and other sensitive secrets—from thousands of its users, including the very same Elon Musk-owned company that offers the platform, new research shows.</p>
+<p>The information is revealed through links allowing Grok Build users to share their apps with others. Grok takes steps to randomize the URLs so only people who know the exact URL can access the data stored there. A design decision by developers of the platform, however, completely torpedoes that objective and makes it possible for anyone to enumerate thousands of live Grok Build projects. Except in rare cases, clicking those links opens the app and reveals all data associated with it.</p>
+<h2>You had one job</h2>
+<p>Research from security firm Claroc shows that the exposed data includes things like internal business plans, ad proposals, medical exam results, galley checklists from a celebrity cruise line, and employee names and ID numbers. Ironically, some of the sensitive data comes from two-dozen apps built by SpaceXSI (the name of the now-merged SpaceX and xAI) itself. A small sampling of the documents revealed in the SpaceXSI apps—Claroc found 24 of them—include an onboarding plan, marked confidential, for a new member of SpaceXSI’s enterprise sales team, a sales territory map of 594 accounts, internal system addresses for sales team tools, and advertising proposals.</p><p><a href="https://arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi/">Read full article</a></p>
+<p><a href="https://arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>71</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/grok-plugin-marketplace-1152x648.webp" type="image/webp" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/grok-plugin-marketplace-500x500.webp" width="500" height="500" />
+<media:credit>SpaceXSI</media:credit></media:content>
+            </item>
+                    <item>
+                <title>What happens to mathematics when AI becomes an oracle?</title>
+                <link>https://arstechnica.com/science/2026/11/what-happens-to-mathematics-when-ai-becames-an-oracle/</link>
+                                    <comments>https://arstechnica.com/science/2026/11/what-happens-to-mathematics-when-ai-becames-an-oracle/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Jennifer Ouellette]]>
+                </dc:creator>
+                <pubDate>Tue, 10 Nov 2026 20:30:01 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Culture]]></category>
+		<category><![CDATA[Science]]></category>
+		<category><![CDATA[applied mathematics]]></category>
+		<category><![CDATA[articifial intelligence]]></category>
+		<category><![CDATA[big math]]></category>
+		<category><![CDATA[books]]></category>
+		<category><![CDATA[LLMs]]></category>
+		<category><![CDATA[mathematics]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/science/2026/11/what-happens-to-mathematics-when-ai-becames-an-oracle/</guid>
+
+                                    <description>
+                        <![CDATA[Mathematician Steven Strogatz discusses his new book, <em>Big Math: The Hidden Codes That Run Our World</em>.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Our modern world runs on math, from social media algorithms, package delivery, and weather prediction to medical imaging and machine learning. The rise of computers helped fuel its dominance, enabling us to work with increasingly large numbers that would otherwise be beyond the capacity of our finite human brains. But with the rise of large language models, AI chatbots, and, soon, quantum computing, so-called "big math" is beginning to outstrip its creators entirely. What <a href="https://www.technologyreview.com/2026/09/08/1143747/what-openais-latest-controversy-tells-us-about-the-future-of-math/">that means</a>, and how we might adapt, is the focus of a new book, <a href="https://www.amazon.com/Big-Math-Hidden-Codes-World/dp/0316581585"><em>Big Math: The Hidden Codes That Run Our World</em></a>, by applied mathematicians Steven Strogatz and Alex Townsend.</p>
+<p>Strogatz is perhaps best known in his field for his co-authorship of a <a href="https://static.squarespace.com/static/5436e695e4b07f1e91b30155/t/54452561e4b08d9eb2170909/1413817697054/collective-dynamics-of-small-world-networks.pdf">seminal 1998 paper</a> with Duncan Watts on the collective dynamics of <a href="https://en.wikipedia.org/wiki/Small-world_network">small-world networks.</a> He has also studied chaos theory as applied to physics, the geometry of supercoiled DNA, and the biological collective oscillators, such as swarms of synchronously flashing fireflies and crickets that chirp in unison. In 2005, Strogatz extended <a href="https://www.researchgate.net/publication/7499623_Crowd_synchrony_on_the_Millennium_Bridge">his study</a> of synchronicity to the crowds that caused the wobbling of London's <a href="https://arstechnica.com/science/2018/10/new-study-sheds-more-light-on-what-caused-millennium-bridge-to-wobble/">Millennium Bridge</a>.</p>
+<p>An award-winning communicator, Strogatz wrote three series of columns on mathematics for The New York Times in 2010, 2012, and 2025 and hosted a podcast for Quanta magazine from 2020–2021. He has written four popular books: <em>Sync</em> (2003), <em>The Calculus of Friendship</em> (2009), <em>The Joy of X</em> (2012), and the New York Times bestseller <em>Infinite Powers</em> (2019).</p><p><a href="https://arstechnica.com/science/2026/11/what-happens-to-mathematics-when-ai-becames-an-oracle/">Read full article</a></p>
+<p><a href="https://arstechnica.com/science/2026/11/what-happens-to-mathematics-when-ai-becames-an-oracle/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>85</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/06/Mathematics-formula-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/06/Mathematics-formula-500x500.jpg" width="500" height="500" />
+<media:credit>Kenishirotie via iStock / Getty Images</media:credit></media:content>
+            </item>
+                    <item>
+                <title>DeepMind reveals Gemini Robotics 2.5 and open safety benchmark &quot;ASIMOV-jailbreak&quot;</title>
+                <link>https://arstechnica.com/google/2026/11/deepmind-reveals-gemini-robotics-2-5-and-open-safety-benchmark-asimov-jailbreak/</link>
+                                    <comments>https://arstechnica.com/google/2026/11/deepmind-reveals-gemini-robotics-2-5-and-open-safety-benchmark-asimov-jailbreak/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Ryan Whitwam]]>
+                </dc:creator>
+                <pubDate>Tue, 10 Nov 2026 15:00:39 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Google]]></category>
+		<category><![CDATA[gemini]]></category>
+		<category><![CDATA[gemini robotics]]></category>
+		<category><![CDATA[google]]></category>
+		<category><![CDATA[physical AI]]></category>
+		<category><![CDATA[robots]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/google/2026/11/deepmind-reveals-gemini-robotics-2-5-and-open-safety-benchmark-asimov-jailbreak/</guid>
+
+                                    <description>
+                        <![CDATA[The new model is up to twice as successful at some tasks. ]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Google DeepMind has <a href="https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/">revealed a new generation</a> of the AI-powered Gemini Robotics platform. In the 2.5 release, Google says its robotic AI is getting tantalizingly close to completing real-world tasks as well as humans do. In fact, some Gemini robots were able to get actual work done in Mercedes-Benz factories, and the team is preparing for a day when robots operate alongside humans with an open source safety benchmark.</p>
+<p>DeepMind's <a href="https://arstechnica.com/google/2025/09/google-deepmind-unveils-its-first-thinking-robotics-ai/">physical AI</a> platform has several computational layers between user input and robotic action. There's the vision-language model piece, which is Gemini Embodied Reasoning. Essentially, it takes your instructions and uses live video to plan how the robot can accomplish the task. The other main component is the vision-language-action (VLA) that actually generates robot actions, like moving an actuator—that's Gemini Robotics, which has been bumped to version 2.5.</p>
+<p>DeepMind says that Gemini Robotics 2.5 is much better at tasks that require a high degree of dexterity. The model was evaluated across more than 200 activities, including serving food with tongs and using a pipette, as you would see in a laboratory. Google also showed that Apptronik’s Apollo 2 humanoid robot with Gemini Robotics 2.5 can now tie a bow with its five-fingered hands, a notable feat, because deformable objects (like ribbon) are notoriously difficult for robots to manipulate.</p><p><a href="https://arstechnica.com/google/2026/11/deepmind-reveals-gemini-robotics-2-5-and-open-safety-benchmark-asimov-jailbreak/">Read full article</a></p>
+<p><a href="https://arstechnica.com/google/2026/11/deepmind-reveals-gemini-robotics-2-5-and-open-safety-benchmark-asimov-jailbreak/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>47</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/Credit_-Apptronik_-Mercedes-Benz-Apollo-2-using-Gemini-Robotics-2.5-to-autonomously-perform-automotive-kitting-at-a-Mercedes-Benz-factory-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/Credit_-Apptronik_-Mercedes-Benz-Apollo-2-using-Gemini-Robotics-2.5-to-autonomously-perform-automotive-kitting-at-a-Mercedes-Benz-factory-500x500-1794257853.jpg" width="500" height="500" />
+<media:credit>Google</media:credit><media:text>Two Gemini-powered robots hard at work in a Mercedes-Benz factory. </media:text></media:content>
+            </item>
+                    <item>
+                <title>Ukraine’s fiber-optic drones get squeezed by AI data center demand</title>
+                <link>https://arstechnica.com/gadgets/2026/11/ukraines-fiber-optic-drones-get-squeezed-by-ai-data-center-demand/</link>
+                                    <comments>https://arstechnica.com/gadgets/2026/11/ukraines-fiber-optic-drones-get-squeezed-by-ai-data-center-demand/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Jeremy Hsu]]>
+                </dc:creator>
+                <pubDate>Tue, 10 Nov 2026 12:15:32 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Tech]]></category>
+		<category><![CDATA[drones]]></category>
+		<category><![CDATA[fiber optic cable]]></category>
+		<category><![CDATA[fiber optics]]></category>
+		<category><![CDATA[military drones]]></category>
+		<category><![CDATA[optical fiber]]></category>
+		<category><![CDATA[Russia invasion of Ukraine]]></category>
+		<category><![CDATA[Russia war on Ukraine]]></category>
+		<category><![CDATA[Russian invasion of Ukraine]]></category>
+		<category><![CDATA[Russian war on Ukraine]]></category>
+		<category><![CDATA[Ukraine]]></category>
+		<category><![CDATA[Ukraine war]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/gadgets/2026/11/ukraines-fiber-optic-drones-get-squeezed-by-ai-data-center-demand/</guid>
+
+                                    <description>
+                        <![CDATA[Ukraine competes with Russia and data centers for China’s optical fiber supply.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Impervious to battlefield jamming, drones physically connected to human operators by miles of fiber-optic cables have become such a common weapon of war in Ukraine that trees and fields are strewn with tangled cables thinner than fishing lines. But importing such fiber-optic material from China has become more costly as drone warfare’s needs compete with global demand from AI data centers for the same limited supply—and so Ukrainian drone makers have been adapting.</p>
+<p>Since the full-scale Russian invasion of Ukraine began in February 2022, the Ukrainians have been forced out of necessity to continually develop battlefield innovations involving first-person view (FPV) quadcopter drones and other heavier types of drones. But it was the Russian military that first <a href="https://www.atlanticcouncil.org/blogs/ukrainealert/fiber-optics-drones-have-emerged-as-critical-kit-for-both-russia-and-ukraine/">deployed unjammable fiber-optic drones</a> to repel Ukrainian forces’ <a href="https://en.wikipedia.org/wiki/Kursk_campaign">cross-border incursion</a> into the Kursk Oblast in 2024. The Ukrainians quickly followed suit in developing their own fiber-optic drones, given the drones’ capability to shrug off electronic warfare jamming that could neutralize radio-controlled drones.</p>
+<p>Russia and Ukraine have relied on Chinese suppliers for some off-the-shelf drones and a wide array of drone components, including bulk orders of fiber wound around very large spools or sometimes small finished spools ready for installation on drones. The finished spools can hold enough fiber-optic cable for drones to regularly operate at ranges of dozens of miles, and sometimes up to 62 miles (100 kilometers) in extreme cases, as reported by the <a href="https://theins.ru/news/298951">independent Russian publication The Insider</a>.</p><p><a href="https://arstechnica.com/gadgets/2026/11/ukraines-fiber-optic-drones-get-squeezed-by-ai-data-center-demand/">Read full article</a></p>
+<p><a href="https://arstechnica.com/gadgets/2026/11/ukraines-fiber-optic-drones-get-squeezed-by-ai-data-center-demand/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>40</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/Fiber-optic-drone-cable-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/Fiber-optic-drone-cable-500x500.jpg" width="500" height="500" />
+<media:credit>Scott Peterson/Getty Images</media:credit><media:text>A Ukrainian soldier holds a tangle of fiber optic cable from the Russian FPV (First-Person View) drone that struck her vehicle on July 19, 2026 in Kramatorsk, Ukraine.</media:text></media:content>
+            </item>
+                    <item>
+                <title>Claude Code is accidentally exposing secrets all over GitHub</title>
+                <link>https://arstechnica.com/ai/2026/11/claude-code-settings-files-expose-thousands-of-secrets-on-github/</link>
+                                    <comments>https://arstechnica.com/ai/2026/11/claude-code-settings-files-expose-thousands-of-secrets-on-github/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Kyle Orland]]>
+                </dc:creator>
+                <pubDate>Mon, 09 Nov 2026 17:24:26 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Security]]></category>
+		<category><![CDATA[AI agents]]></category>
+		<category><![CDATA[Anthropic]]></category>
+		<category><![CDATA[Claude Code]]></category>
+		<category><![CDATA[GitHub]]></category>
+		<category><![CDATA[setting]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/ai/2026/11/claude-code-settings-files-expose-thousands-of-secrets-on-github/</guid>
+
+                                    <description>
+                        <![CDATA["Do not ask again" prompt leads to passwords, API keys, and more being shared.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Claude Code is leaking sensitive information on public GitHub instances thanks to a partial oversight in the way its settings files are handled. That's the finding of AI security researchers at Apiiro, who <a href="https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again">discovered thousands of secrets</a>, including database passwords, API tokens, and root logins, amid Claude Code settings files embedded in GitHub repositories.</p>
+<p>The leak stems from the way Claude Code handles user approval for automated shell commands. When a user chooses the "Yes, and don't ask again" option to approve running a command, that choice gets stored as part of a rule in the local ".claude/settings.local.json" file on the user's computer. That rule is sometimes coded as a pattern, but the command itself is often written to that settings file as is, including any sensitive information that may be embedded within it.</p>
+<p>This isn't really a significant security issue if the settings file stays on the user's local machine (assuming that machine doesn't become compromised itself, of course). And Anthropic <a href="https://code.claude.com/docs/en/settings">notes in its Claude Code documentation</a> that this particular settings file gets added to <a href="https://docs.github.com/en/get-started/git-basics/ignoring-files">the developer's global .gitignore list</a>, which usually prevents it from being shared publicly.</p><p><a href="https://arstechnica.com/ai/2026/11/claude-code-settings-files-expose-thousands-of-secrets-on-github/">Read full article</a></p>
+<p><a href="https://arstechnica.com/ai/2026/11/claude-code-settings-files-expose-thousands-of-secrets-on-github/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>185</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/claude-github-leaks-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/claude-github-leaks-500x500.jpg" width="500" height="500" />
+<media:credit>Aurich Lawson</media:credit><media:text>What you got hiding in those settings files?</media:text></media:content>
+            </item>
+                    <item>
+                <title>Nvidia CEO&#039;s affair becomes a national security problem</title>
+                <link>https://arstechnica.com/tech-policy/2026/11/ceo-jensen-huang-admits-affair-as-nvidia-probes-possible-chinese-espionage/</link>
+                                    <comments>https://arstechnica.com/tech-policy/2026/11/ceo-jensen-huang-admits-affair-as-nvidia-probes-possible-chinese-espionage/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Demetri Sevastopulo, Financial Times]]>
+                </dc:creator>
+                <pubDate>Mon, 09 Nov 2026 15:23:20 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Policy]]></category>
+		<category><![CDATA[china]]></category>
+		<category><![CDATA[Chinese espionage]]></category>
+		<category><![CDATA[espionage]]></category>
+		<category><![CDATA[Jensen Huang]]></category>
+		<category><![CDATA[NVIDIA]]></category>
+		<category><![CDATA[syndication]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/tech-policy/2026/11/ceo-jensen-huang-admits-affair-as-nvidia-probes-possible-chinese-espionage/</guid>
+
+                                    <description>
+                        <![CDATA[Nvidia is probing whether Chinese intelligence targeted its CEO through an affair.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Nvidia’s chief executive Jensen Huang has admitted having an affair two days after the FT reported his alleged romantic relationship with a woman the US intelligence community believes was working as a spy for China.</p>
+<p>Huang revealed the affair in an internal message to employees on Sunday that was obtained by the FT.</p>
+<p>“I owe my family and all of you an apology,” Huang said in the message. “I was unfaithful to my wife. My actions hurt her and our children. There is no excuse for what I did. I am deeply sorry.”</p><p><a href="https://arstechnica.com/tech-policy/2026/11/ceo-jensen-huang-admits-affair-as-nvidia-probes-possible-chinese-espionage/">Read full article</a></p>
+<p><a href="https://arstechnica.com/tech-policy/2026/11/ceo-jensen-huang-admits-affair-as-nvidia-probes-possible-chinese-espionage/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>273</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/03/huang-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/03/huang-500x500.jpg" width="500" height="500" />
+<media:credit>SAM YEH/AFP via Getty Images</media:credit></media:content>
+            </item>
+                    <item>
+                <title>“Does Meta think we can’t read?” Meta abandons sketchy commercial terms update.</title>
+                <link>https://arstechnica.com/tech-policy/2026/11/does-meta-think-we-cant-read-meta-abandons-sketchy-commercial-terms-update/</link>
+                                    <comments>https://arstechnica.com/tech-policy/2026/11/does-meta-think-we-cant-read-meta-abandons-sketchy-commercial-terms-update/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Ashley Belanger]]>
+                </dc:creator>
+                <pubDate>Fri, 06 Nov 2026 17:43:02 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Policy]]></category>
+		<category><![CDATA[ai crawling]]></category>
+		<category><![CDATA[ai scraping]]></category>
+		<category><![CDATA[AI training]]></category>
+		<category><![CDATA[Facebook]]></category>
+		<category><![CDATA[Mark Zuckerberg]]></category>
+		<category><![CDATA[meta]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/tech-policy/2026/11/does-meta-think-we-cant-read-meta-abandons-sketchy-commercial-terms-update/</guid>
+
+                                    <description>
+                        <![CDATA[Meta won't force Facebook page owners to allow AI training on linked content.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>After <a href="https://arstechnica.com/tech-policy/2026/10/meta-may-use-sweeping-new-commercial-tos-to-avoid-millions-in-ai-licensing-fees/">weeks of backlash</a>—and <a href="https://arstechnica.com/tech-policy/2026/10/meta-drops-the-word-train-from-its-commercial-tos-after-ai-backlash/">a failed attempt to quell it</a>—Meta has indefinitely delayed plans to update its commercial terms and require Meta Business account users to allow extensive AI training on external websites linked on Facebook.</p>
+<p>"We're pausing the ‌changes ⁠as we continue to engage with stakeholders and ​take ​our ⁠time to get this right. ​In the ​meantime, ⁠our existing terms remain in ⁠effect," a Meta spokesperson <a href="https://www.reuters.com/business/meta-pauses-planned-terms-updates-keeps-existing-rules-place-2026-11-06/">told Reuters.</a></p>
+<p>Soon after Meta notified business account holders of the upcoming changes, legal experts warned Nieman Lab that the vague language could allow the company to ignore scraping preferences specified in robots.txt files and exhaustively crawl vast amounts of off-Facebook content for AI training. Since virtually every news publisher has a Facebook page, Nieman Lab sounded the alarm that Meta could potentially avoid millions in licensing fees if the TOS update happened as planned.</p><p><a href="https://arstechnica.com/tech-policy/2026/11/does-meta-think-we-cant-read-meta-abandons-sketchy-commercial-terms-update/">Read full article</a></p>
+<p><a href="https://arstechnica.com/tech-policy/2026/11/does-meta-think-we-cant-read-meta-abandons-sketchy-commercial-terms-update/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>50</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-1363244761-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-1363244761-500x500.jpg" width="500" height="500" />
+<media:credit>demaerre | iStock / Getty Images Plus</media:credit></media:content>
+            </item>
+                    <item>
+                <title>Could potential AI clones of GTA VI force a quicker official port?</title>
+                <link>https://arstechnica.com/gaming/2026/11/could-potential-ai-clones-of-gta-vi-force-a-quicker-official-port/</link>
+                                    <comments>https://arstechnica.com/gaming/2026/11/could-potential-ai-clones-of-gta-vi-force-a-quicker-official-port/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Kyle Orland]]>
+                </dc:creator>
+                <pubDate>Fri, 06 Nov 2026 16:19:12 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Gaming]]></category>
+		<category><![CDATA[decompilation]]></category>
+		<category><![CDATA[grand theft auto]]></category>
+		<category><![CDATA[GTA VI]]></category>
+		<category><![CDATA[rockstar]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/gaming/2026/11/could-potential-ai-clones-of-gta-vi-force-a-quicker-official-port/</guid>
+
+                                    <description>
+                        <![CDATA[A former Rockstar tech director thinks the developer is facing new time pressures.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Yesterday, when reporting on emerging efforts to <a href="https://arstechnica.com/gaming/2026/11/gamers-go-to-ridiculous-lengths-to-improve-gta-vi-with-nvidias-dlss-5/">pipe the console version of <em>GTA VI</em> through a PC's </a><a href="https://arstechnica.com/gaming/2026/11/gamers-go-to-ridiculous-lengths-to-improve-gta-vi-with-nvidias-dlss-5/">DLSS-powered Nvidia GPU</a>, we mentioned in passing that PC players could instead just wait for <a href="https://arstechnica.com/ai/2026/11/claudes-new-rules-against-game-cloning-wont-stop-the-ai-copying-boom/">the AI-assisted decompilation port</a> that will no doubt be coming in short order. Now, a former Rockstar tech director says he thinks that exact threat could cause the developer to work faster on the official PC version of its soon-to-release crime/lifestyle simulator.</p>
+<p>Obbe Vermeij <a href="https://www.linkedin.com/in/obbe-vermeij-4926b51/">hasn't worked at Rockstar since 2009</a>, but in <a href="https://www.rockpapershotgun.com/its-a-brave-new-world-gta-6s-pc-port-will-release-sooner-than-you-think-to-avoid-losing-money-to-ai-rip-offs-says-former-rockstar-tech-director">a new interview with Rock Paper Shotgun</a>, he recalled how artists for the PC version of the original top-down <em>Grand Theft Auto</em> were incensed when the console version squashed the game's 256-color textures down to 16 colors for the PS1 release.</p>
+<p>"So it always has been that sort of awkward relationship between PC and the console," Vermeij said. "So in those days, it was like PC first and then console second, even though that didn't really make much sense for the sales, because the PlayStation versions sold way better."</p><p><a href="https://arstechnica.com/gaming/2026/11/could-potential-ai-clones-of-gta-vi-force-a-quicker-official-port/">Read full article</a></p>
+<p><a href="https://arstechnica.com/gaming/2026/11/could-potential-ai-clones-of-gta-vi-force-a-quicker-official-port/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>96</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/gta6-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/gta6-500x500-1793980851.jpg" width="500" height="500" />
+<media:credit>Rockstar</media:credit><media:text>Artist's conception of AI agents preparing to decompile the &lt;em&gt;GTA VI&lt;/em&gt; code.</media:text></media:content>
+            </item>
+                    <item>
+                <title>Google: Schools can keep search while skipping Gemini, but AI search is non-negotiable</title>
+                <link>https://arstechnica.com/ai/2026/11/google-schools-can-keep-search-while-skipping-gemini-but-ai-search-is-non-negotiable/</link>
+                                    <comments>https://arstechnica.com/ai/2026/11/google-schools-can-keep-search-while-skipping-gemini-but-ai-search-is-non-negotiable/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Ryan Whitwam]]>
+                </dc:creator>
+                <pubDate>Thu, 05 Nov 2026 21:40:36 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Google]]></category>
+		<category><![CDATA[ai search]]></category>
+		<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[google]]></category>
+		<category><![CDATA[search]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/ai/2026/11/google-schools-can-keep-search-while-skipping-gemini-but-ai-search-is-non-negotiable/</guid>
+
+                                    <description>
+                        <![CDATA[Google is technically offering schools more choice but not the choices anyone wants. ]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Google faced the ire of educators and parents earlier this week when it announced a <a href="https://arstechnica.com/ai/2026/11/google-will-let-schools-skip-ai-tools-but-they-have-to-give-up-search-too/">new AI policy for K–12 schools</a>. Google said that it developed its new approach to give schools more control, but early reporting also suggested Google would block search access for schools that didn't want to use AI. Google didn't see the backlash coming, but now that it's here, the search giant is clarifying what exactly its new policy means and what's changing.</p>
+<p>The gist of the new policy, according to Google's blog post, is that schools using Google apps will have to opt into its AI products going forward. Since the company considers search part of its AI portfolio (Gemini, Gemini Notebook, Gemini in Classroom, and Search), schools have to specifically turn that on for logged-in student accounts.</p>
+<p>When Google revealed its new policy, the company's VP for education spoke exclusively to <a href="https://www.nytimes.com/2026/11/03/us/google-search-schools-restrict-ai.html">The New York Times</a>, which interpreted the situation as Google will "turn off search" if schools reject AI. This has a nefarious vibe, but it's probably not the most accurate way to describe how Google's educational AI system will operate. Google's approach may not be entirely altruistic, but it technically offers schools more choice and control than they have now. Instead of <em>Google</em> turning off search, it will let <em>schools</em> make that decision based on their internal AI policies.</p><p><a href="https://arstechnica.com/ai/2026/11/google-schools-can-keep-search-while-skipping-gemini-but-ai-search-is-non-negotiable/">Read full article</a></p>
+<p><a href="https://arstechnica.com/ai/2026/11/google-schools-can-keep-search-while-skipping-gemini-but-ai-search-is-non-negotiable/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>65</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2025/05/Google-sign-IO-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2025/05/Google-sign-IO-500x500-1748638352.jpg" width="500" height="500" />
+<media:credit>Ryan Whitwam</media:credit></media:content>
+            </item>
+                    <item>
+                <title>Lawsuit: Man introduced his wife to ChatGPT. She used it to plan his murder.</title>
+                <link>https://arstechnica.com/tech-policy/2026/11/lawsuit-man-introduced-his-wife-to-chatgpt-she-used-it-to-plan-his-murder/</link>
+                                    <comments>https://arstechnica.com/tech-policy/2026/11/lawsuit-man-introduced-his-wife-to-chatgpt-she-used-it-to-plan-his-murder/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Ashley Belanger]]>
+                </dc:creator>
+                <pubDate>Thu, 05 Nov 2026 21:39:40 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Policy]]></category>
+		<category><![CDATA[AI safety]]></category>
+		<category><![CDATA[attempted murder]]></category>
+		<category><![CDATA[chatbot]]></category>
+		<category><![CDATA[ChatGPT]]></category>
+		<category><![CDATA[murder]]></category>
+		<category><![CDATA[openai]]></category>
+		<category><![CDATA[poisoning]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/tech-policy/2026/11/lawsuit-man-introduced-his-wife-to-chatgpt-she-used-it-to-plan-his-murder/</guid>
+
+                                    <description>
+                        <![CDATA[Bitter energy drinks turned out to be ChatGPT-steered poisoning, lawsuit says.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>ChatGPT allegedly helped a North Carolina woman, Cheryl Gates, craft a “personalized plan” to poison her husband, James, after fueling her delusions that he planned to divorce her and leave her with nothing.</p>
+<p>A grand jury indicted Cheryl Gates on charges of attempted first-degree murder and food contamination in October. About a week prior, the accusations that ChatGPT was a co-conspirator in the attempted murder came in a <a href="https://cdn.arstechnica.net/wp-content/uploads/2026/11/Gates-v-OpenAI-Complaint-11-5-26.pdf">lawsuit</a> filed in San Francisco County Superior Court that was made public this week. In it, James Gates alleged that OpenAI and Sam Altman failed to employ technical safeguards to shut down Cheryl’s chats even after her queries became “obviously suspicious” and sought advice on how to execute and conceal a homicide.</p>
+<p>At first, Cheryl told ChatGPT that she was researching poisoning out of fear that her husband might possibly try to kill her—framing her queries as “self-protection.” Coming to the rescue, ChatGPT did not terminate the conversation. Instead, it helped her “with specific instructions for the preparation, dosage, and administration of Oleander, including whether anti-nausea medicine would accelerate or inhibit death, whether it would show on an autopsy report, and whether it could be injected into a vein or muscle instead of being ingested in tea and have the same lethal effect,” the lawsuit said.</p><p><a href="https://arstechnica.com/tech-policy/2026/11/lawsuit-man-introduced-his-wife-to-chatgpt-she-used-it-to-plan-his-murder/">Read full article</a></p>
+<p><a href="https://arstechnica.com/tech-policy/2026/11/lawsuit-man-introduced-his-wife-to-chatgpt-she-used-it-to-plan-his-murder/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>132</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2240656304-1024x648.jpg" type="image/jpeg" medium="image" width="1024" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2240656304-500x500.jpg" width="500" height="500" />
+<media:credit>Aaron M. Sprecher / Contributor | Getty Images Sport</media:credit></media:content>
+            </item>
+                    <item>
+                <title>Agility Robotics&#039; Nasdaq debut invites scrutiny of humanoid robot market</title>
+                <link>https://arstechnica.com/ai/2026/11/agility-robotics-nasdaq-debut-invites-scrutiny-of-humanoid-robot-market/</link>
+                                    <comments>https://arstechnica.com/ai/2026/11/agility-robotics-nasdaq-debut-invites-scrutiny-of-humanoid-robot-market/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Jeremy Hsu]]>
+                </dc:creator>
+                <pubDate>Thu, 05 Nov 2026 12:00:41 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Tech]]></category>
+		<category><![CDATA[Agility Robotics]]></category>
+		<category><![CDATA[humanoid robots]]></category>
+		<category><![CDATA[Industrial robots]]></category>
+		<category><![CDATA[Robotics]]></category>
+		<category><![CDATA[robots]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/ai/2026/11/agility-robotics-nasdaq-debut-invites-scrutiny-of-humanoid-robot-market/</guid>
+
+                                    <description>
+                        <![CDATA[US leader in deploying humanoid robots goes public on the Nasdaq stock exchange.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Humanoid robots remain unproven at scale and have not yet achieved widespread commercialization, compared with industrial robots that have decades of proven track records in warehouses and factories. That frank acknowledgment is among the risks outlined in a securities filing by Agility Robotics—the first dedicated developer of humanoid robots to become a publicly traded company in the United States.</p>
+<p>The robotics company, headquartered in Salem, Oregon, previously became the first to achieve full-time commercial deployment of humanoid robots at a customer warehouse in 2024. Now, Agility’s public listing on the Nasdaq stock exchange as of November 5 has come with financial disclosures detailing how the company plans to build a business around renting out or selling humanoid robots to perform manual labor.</p>
+<p>“When we are doing robots as a service, it is much lower risk for customers to use it because they are getting a return on investment on day one,” <a href="https://www.linkedin.com/in/jonathanwhurst/">Jonathan Hurst</a>, co-founder and chief robot officer at Agility Robotics, told Ars. "Because they're paying a rate that is comparable to the human labor rate, and that makes the economics pretty straightforward.”</p><p><a href="https://arstechnica.com/ai/2026/11/agility-robotics-nasdaq-debut-invites-scrutiny-of-humanoid-robot-market/">Read full article</a></p>
+<p><a href="https://arstechnica.com/ai/2026/11/agility-robotics-nasdaq-debut-invites-scrutiny-of-humanoid-robot-market/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>68</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/Agility-Digit-5-humanoid-robots-at-work-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/Agility-Digit-5-humanoid-robots-at-work-500x500.jpg" width="500" height="500" />
+<media:credit>Agility Robotics</media:credit><media:text>Agility Robotics' Digit 5 humanoid robot shown at work.</media:text></media:content>
+            </item>
+                    <item>
+                <title>Big Tech claims voters’ AI backlash is “anti-Trump” not “anti-tech”</title>
+                <link>https://arstechnica.com/tech-policy/2026/11/big-tech-claims-voters-ai-backlash-is-anti-trump-not-anti-tech/</link>
+                                    <comments>https://arstechnica.com/tech-policy/2026/11/big-tech-claims-voters-ai-backlash-is-anti-trump-not-anti-tech/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Ashley Belanger]]>
+                </dc:creator>
+                <pubDate>Wed, 04 Nov 2026 20:55:50 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Policy]]></category>
+		<category><![CDATA[ai data center]]></category>
+		<category><![CDATA[ai election]]></category>
+		<category><![CDATA[ai race]]></category>
+		<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[china]]></category>
+		<category><![CDATA[data center moratoriums]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[Elon Musk]]></category>
+		<category><![CDATA[midterm elections]]></category>
+		<category><![CDATA[SpaceXAI]]></category>
+		<category><![CDATA[texas]]></category>
+		<category><![CDATA[trump administration]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/tech-policy/2026/11/big-tech-claims-voters-ai-backlash-is-anti-trump-not-anti-tech/</guid>
+
+                                    <description>
+                        <![CDATA[Tech industry in denial as US overwhelmingly votes to restrict AI, data centers.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Donald Trump’s big, rapid American AI buildout now faces a major slowdown as voters in yesterday’s elections overwhelmingly supported candidates and measures that favored increasing restrictions on AI and data centers nationwide.</p>
+<p>One resource from a polling firm, called Redbud Consulting, tracked <a href="https://datacentersontheballot.com/">data center initiatives on the ballot</a> and reported that out of 44 measures across 10 states seeking to restrict data centers, 38 passed so far. Those measures included dozens of moratoriums and bans. Analysts suggested those won’t impact data centers already under construction or approved through 2027, instead largely impacting future projects planned for 2028. Only <a href="https://datacentersontheballot.com/?race=nd-harwood">one measure passed</a> allowing a data center to proceed. But even that small win represented pushback on the AI industry—requiring data center developers in a North Dakota city to pay for independent reviews and hold public hearings when expanding or proposing projects.</p>
+<p>In addition to increasing regulations on data centers, voters also backed anti-AI candidates, electing officials vowing crackdowns in key states building out the most data center capacity in the US.</p><p><a href="https://arstechnica.com/tech-policy/2026/11/big-tech-claims-voters-ai-backlash-is-anti-trump-not-anti-tech/">Read full article</a></p>
+<p><a href="https://arstechnica.com/tech-policy/2026/11/big-tech-claims-voters-ai-backlash-is-anti-trump-not-anti-tech/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>367</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2302983449-1024x648.jpg" type="image/jpeg" medium="image" width="1024" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2302983449-500x500.jpg" width="500" height="500" />
+<media:credit>Joel Angel Juarez / Stringer | Getty Images News</media:credit><media:text>People react during an election night watch party for Texas Democratic gubernatorial candidate, Gina Hinojosa.</media:text></media:content>
+            </item>
+                    <item>
+                <title>Ukraine’s drone strikes spur hasty Russian plans for underground data centers</title>
+                <link>https://arstechnica.com/ai/2026/11/russia-looks-to-hide-data-centers-underground-as-ukrainian-drones-strike-back/</link>
+                                    <comments>https://arstechnica.com/ai/2026/11/russia-looks-to-hide-data-centers-underground-as-ukrainian-drones-strike-back/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Jeremy Hsu]]>
+                </dc:creator>
+                <pubDate>Tue, 03 Nov 2026 20:39:55 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[ai data centers]]></category>
+		<category><![CDATA[data centers]]></category>
+		<category><![CDATA[Drone strikes]]></category>
+		<category><![CDATA[russia]]></category>
+		<category><![CDATA[Russia invasion of Ukraine]]></category>
+		<category><![CDATA[Russia war on Ukraine]]></category>
+		<category><![CDATA[Russian invasion of Ukraine]]></category>
+		<category><![CDATA[Russian war on Ukraine]]></category>
+		<category><![CDATA[Ukraine]]></category>
+		<category><![CDATA[Ukraine war]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/ai/2026/11/russia-looks-to-hide-data-centers-underground-as-ukrainian-drones-strike-back/</guid>
+
+                                    <description>
+                        <![CDATA[Russia tries to fix exposed digital infrastructure as data center war backfires.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Russian tech companies are scrambling to harden and hide their data centers underground after Ukrainian drone strikes damaged facilities housing AI supercomputers and disrupted cloud services for millions of Russian users. Meanwhile, the Kremlin is requiring data center owners to reserve computing capacity for emergency state needs and has even authorized possible use of foreign data centers.</p>
+<p>These consequences of Russia's war against Ukraine come as the Russian military has <a href="https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-november-2-2026/">bombarded Ukrainian cities with drones and missiles</a> nearly night and day in recent months, along with <a href="https://arstechnica.com/gadgets/2026/10/russian-drones-strike-ukraines-data-centers-by-exploiting-air-defense-gaps/">specifically targeting Ukrainian data centers</a> since late September. But Ukraine has retaliated with its own drone strikes on military and infrastructure targets across Russia, degrading or knocking out data centers <a href="https://arstechnica.com/gadgets/2026/10/ukraines-drones-knock-out-ai-data-center-belonging-to-russias-google/">operated by Russian tech giant Yandex</a>, the state-owned bank Sberbank, social media site VKontakte, and the Russian Ministry of Finance.</p>
+<p>Now, state-owned telecommunications company Rostelcom has raised the possibility of moving some Russian data centers underground in talks with the nickel and palladium mining company Norilsk, according to <a href="https://www.vedomosti.ru/technology/articles/2026/11/02/1241876-rostelekom-zaimetsya-stroitelstvom">Russian newspaper Vedomosti</a>. The industry publication <a href="https://www.datacenterdynamics.com/en/news/rostelecom-in-talks-with-norilsk-nickel-for-underground-data-centers-amid-drone-attacks/">Data Center Dynamics</a> also pointed to a recent proposal by a Russian regional governor to build data centers <a href="https://www.datacenterdynamics.com/en/news/russian-official-proposes-data-centers-in-disused-coal-mines-to-protect-from-drone-strikes/">within open-pit coal mines</a> while planting green public parks above as camouflage.</p><p><a href="https://arstechnica.com/ai/2026/11/russia-looks-to-hide-data-centers-underground-as-ukrainian-drones-strike-back/">Read full article</a></p>
+<p><a href="https://arstechnica.com/ai/2026/11/russia-looks-to-hide-data-centers-underground-as-ukrainian-drones-strike-back/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>119</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/Russia-Borodinsky-coal-mine-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/Russia-Borodinsky-coal-mine-500x500.jpg" width="500" height="500" />
+<media:credit>Alexander Manzyuk/Anadolu Agency via Getty Images</media:credit><media:text>The Borodinsky coal mine operated by SUEK next to the village of Borodino in the Rybinsk district of the Krasnoyarsk region of Russia on April 19, 2022. Because of Ukrainian drone strikes, Russian leaders and companies have explored putting data centers in former open-pit coal mines.</media:text></media:content>
+            </item>
+                    <item>
+                <title>Google will let schools skip AI tools, but they have to give up search, too</title>
+                <link>https://arstechnica.com/ai/2026/11/google-will-let-schools-skip-ai-tools-but-they-have-to-give-up-search-too/</link>
+                                    <comments>https://arstechnica.com/ai/2026/11/google-will-let-schools-skip-ai-tools-but-they-have-to-give-up-search-too/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Ryan Whitwam]]>
+                </dc:creator>
+                <pubDate>Tue, 03 Nov 2026 17:54:43 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Google]]></category>
+		<category><![CDATA[AI education]]></category>
+		<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[education]]></category>
+		<category><![CDATA[google]]></category>
+		<category><![CDATA[search]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/ai/2026/11/google-will-let-schools-skip-ai-tools-but-they-have-to-give-up-search-too/</guid>
+
+                                    <description>
+                        <![CDATA[Google will offer schools AI tools that purportedly don't give away the answers. ]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>While Google is trying to <a href="https://arstechnica.com/gadgets/2026/09/googlebook-laptops-launch-october-4-starting-at-899-preorders-for-five-models-live-today/">move beyond Chromebooks</a>, the ubiquity of these devices has made the company's education products huge in schools. Now, <a href="https://blog.google/products-and-platforms/products/education/ai-learning-era-updates-2026/">Google says</a> it will let educators choose whether to allow its AI tools in the classroom. However, blocking AI tools also means giving up search, leaving schools with a difficult decision.</p>
+<p>Google's new overarching approach to AI in K-12 classrooms sounds good on the surface. After consulting educators, researchers, and lawmakers, Google has decided that schools using its education products will be opted out of AI tools by default. It will be up to administrators to manually enable them when these changes roll out in the coming months.</p>
+<p>When you look at what Google considers to be an AI tool, the nature of the Faustian bargain becomes clear. The affected products are Gemini, Gemini Notebook, Gemini in Classroom, and <em>Google Search</em>. There's no picking and choosing—you either allow all the AI or none of it.</p><p><a href="https://arstechnica.com/ai/2026/11/google-will-let-schools-skip-ai-tools-but-they-have-to-give-up-search-too/">Read full article</a></p>
+<p><a href="https://arstechnica.com/ai/2026/11/google-will-let-schools-skip-ai-tools-but-they-have-to-give-up-search-too/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>132</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2025/05/google-logo-big-g-grooves-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2025/05/google-logo-big-g-grooves-500x500.jpg" width="500" height="500" />
+<media:credit>Aurich Lawson</media:credit></media:content>
+            </item>
+                    <item>
+                <title>Coming in 2027: Apple’s $1,000 home robot for FaceTime and switching on lights</title>
+                <link>https://arstechnica.com/apple/2026/11/apples-roaming-home-robot-may-do-facetime-switch-lights-on-and-yell-at-your-cat/</link>
+                                    <comments>https://arstechnica.com/apple/2026/11/apples-roaming-home-robot-may-do-facetime-switch-lights-on-and-yell-at-your-cat/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Jeremy Hsu]]>
+                </dc:creator>
+                <pubDate>Mon, 02 Nov 2026 18:32:21 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Apple]]></category>
+		<category><![CDATA[apple]]></category>
+		<category><![CDATA[John Ternus]]></category>
+		<category><![CDATA[physical AI]]></category>
+		<category><![CDATA[Robotics]]></category>
+		<category><![CDATA[robots]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/apple/2026/11/apples-roaming-home-robot-may-do-facetime-switch-lights-on-and-yell-at-your-cat/</guid>
+
+                                    <description>
+                        <![CDATA[Apple robot backed by CEO John Ternus may have hefty price tag and limited uses.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Apple’s new CEO, John Ternus, is apparently pushing the tech company’s development of household robots—and the first to debut may be a home robot designed to autonomously roam around while supporting FaceTime calls and switching lights on whenever a person enters the room.</p>
+<p>People who worked on Apple’s robotic projects <a href="https://www.theinformation.com/articles/inside-apples-slog-create-first-robot">told The Information</a> that the AI-driven home robot, code-named J595, could be named HomeView Ultra in line with Apple’s new <a href="https://arstechnica.com/apple/2026/10/apple-homeview-smart-home-hub-opens-for-preorders-at-299/?comments-page=1#comments">HomeView stationary smart display</a>. The company is reportedly aiming to launch the robotic product with a possible price tag of $1,000 or more by 2027, although development delays may push that back to 2028.</p>
+<p>The earliest prototypes of the home robot first came out in 2018 and received approval from former <a href="https://arstechnica.com/gadgets/2026/04/six-things-ill-remember-when-i-think-about-tim-cooks-version-of-apple/">Apple CEO Tim Cook</a> to continue the project. The Information describes Apple’s engineers as trying to give the robot more capabilities beyond being a “fancy way to make FaceTime calls” in order to justify a high price tag, even as the team has spent years refining the software and incorporating more AI technologies.</p><p><a href="https://arstechnica.com/apple/2026/11/apples-roaming-home-robot-may-do-facetime-switch-lights-on-and-yell-at-your-cat/">Read full article</a></p>
+<p><a href="https://arstechnica.com/apple/2026/11/apples-roaming-home-robot-may-do-facetime-switch-lights-on-and-yell-at-your-cat/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>169</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/Apple-CEO-John-Ternus-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/Apple-CEO-John-Ternus-500x500.jpg" width="500" height="500" />
+<media:credit>Kyle Grillot/Bloomberg via Getty Images</media:credit><media:text>John Ternus, chief executive officer of Apple Inc., speaks during an event in Los Angeles, California, US, on Wednesday, Oct. 28, 2026.</media:text></media:content>
+            </item>
+            </channel>
+</rss>
