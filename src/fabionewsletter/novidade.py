@@ -69,7 +69,7 @@ class Noticia:
 
 @dataclass(frozen=True)
 class Lancamento:
-    """Lançamento musical (Deezer, passo 2.7; selos pelo MusicBrainz, 2.7b)."""
+    """Lançamento musical (Deezer, passos 2.7 e 2.7c; MusicBrainz, 2.7b)."""
 
     album_id: str  # id do álbum na Deezer ou do release no MusicBrainz
     titulo: str
@@ -79,15 +79,19 @@ class Lancamento:
     selo: str | None = None
 
 
+def normalizar(texto: str) -> str:
+    """Sem acento nem maiúsculas; qualquer outro caractere vira "-" (o MusicBrainz grafa "TB‐203"
+    com hífen Unicode, a Deezer com "-")."""
+    sem_acento = "".join(
+        c for c in unicodedata.normalize("NFKD", texto) if not unicodedata.combining(c)
+    )
+    return re.sub(r"[^a-z0-9]+", "-", sem_acento.lower()).strip("-")
+
+
 def chave_de_lancamento(titulo: str, dia: date) -> str:
     """Título normalizado + data, sem o artista: o mesmo lançamento visto em vários Seguidos (e na
-    Deezer e no MusicBrainz) tem a mesma chave. Sem acento nem maiúsculas; qualquer outro
-    caractere vira separador (o MusicBrainz grafa "TB‐203" com hífen Unicode)."""
-    sem_acento = "".join(
-        c for c in unicodedata.normalize("NFKD", titulo) if not unicodedata.combining(c)
-    )
-    normal = re.sub(r"[^a-z0-9]+", "-", sem_acento.lower()).strip("-")
-    return f"lancamento:{normal}:{dia.isoformat()}"
+    Deezer e no MusicBrainz) tem a mesma chave."""
+    return f"lancamento:{normalizar(titulo)}:{dia.isoformat()}"
 
 
 @dataclass(frozen=True)

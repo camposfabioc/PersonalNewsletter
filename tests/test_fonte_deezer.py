@@ -200,5 +200,6 @@ def test_ao_vivo_todo_artista_do_yaml_existe_e_tem_lancamentos(seguido, artista_
     from fabionewsletter.fontes import cliente_http
 
     with cliente_http() as http:
-        albuns = deezer._albuns(http, artista_id, deezer.buscar_json)
+        consultar = deezer._consultor(http, deezer.buscar_json, deezer.Ritmo(0.1))
+        albuns = deezer._paginas(consultar, f"{deezer.BASE}/artist/{artista_id}/albums", None)
     assert albuns, f"{seguido}: artista {artista_id} sem nenhum lançamento na Deezer"

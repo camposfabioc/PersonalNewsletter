@@ -1,0 +1,709 @@
+{
+ "data": [
+  {
+   "id": 1002277881,
+   "title": "CircoLoco",
+   "link": "https://www.deezer.com/album/1002277881",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 63773,
+    "name": "Seth Troxler"
+   }
+  },
+  {
+   "id": 1002309061,
+   "title": "He Ain't Here",
+   "link": "https://www.deezer.com/album/1002309061",
+   "record_type": "album",
+   "type": "album",
+   "artist": {
+    "id": 5080,
+    "name": "Verschillende artiesten"
+   }
+  },
+  {
+   "id": 1023108051,
+   "title": "One & Only",
+   "link": "https://www.deezer.com/album/1023108051",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 288921721,
+    "name": "Rio Tashan"
+   }
+  },
+  {
+   "id": 1023372301,
+   "title": "Never Enough",
+   "link": "https://www.deezer.com/album/1023372301",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 101433172,
+    "name": "Salomé Le Chat"
+   }
+  },
+  {
+   "id": 1025839242,
+   "title": "Discombobulated",
+   "link": "https://www.deezer.com/album/1025839242",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 271027452,
+    "name": "TB-203"
+   }
+  },
+  {
+   "id": 1036138552,
+   "title": "My Heart's On Fire",
+   "link": "https://www.deezer.com/album/1036138552",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 5574211,
+    "name": "Bautista"
+   }
+  },
+  {
+   "id": 1036951212,
+   "title": "Never Enough (Azaad Remix)",
+   "link": "https://www.deezer.com/album/1036951212",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 101433172,
+    "name": "Salomé Le Chat"
+   }
+  },
+  {
+   "id": 1042176112,
+   "title": "Cheri Cheri Lady",
+   "link": "https://www.deezer.com/album/1042176112",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 262579701,
+    "name": "Gawdat"
+   }
+  },
+  {
+   "id": 1048690282,
+   "title": "My Desire",
+   "link": "https://www.deezer.com/album/1048690282",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 163936747,
+    "name": "Sacchi (VE)"
+   }
+  },
+  {
+   "id": 1056860242,
+   "title": "You & Me",
+   "link": "https://www.deezer.com/album/1056860242",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 271027452,
+    "name": "TB-203"
+   }
+  },
+  {
+   "id": 1057434572,
+   "title": "Coco Loco",
+   "link": "https://www.deezer.com/album/1057434572",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 5574211,
+    "name": "Bautista"
+   }
+  },
+  {
+   "id": 1064261011,
+   "title": "Miracles",
+   "link": "https://www.deezer.com/album/1064261011",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 11440964,
+    "name": "Ben Sterling"
+   }
+  },
+  {
+   "id": 1070731162,
+   "title": "Close To Home",
+   "link": "https://www.deezer.com/album/1070731162",
+   "record_type": "album",
+   "type": "album",
+   "artist": {
+    "id": 1349345,
+    "name": "Greg Paulus"
+   }
+  },
+  {
+   "id": 1072914322,
+   "title": "musclecars & Maher Daniel Remixes",
+   "link": "https://www.deezer.com/album/1072914322",
+   "record_type": "ep",
+   "type": "album",
+   "artist": {
+    "id": 1349345,
+    "name": "Greg Paulus"
+   }
+  },
+  {
+   "id": 1072918302,
+   "title": "TB-203",
+   "link": "https://www.deezer.com/album/1072918302",
+   "record_type": "album",
+   "type": "album",
+   "artist": {
+    "id": 271027452,
+    "name": "TB-203"
+   }
+  },
+  {
+   "id": 1119492292,
+   "title": "Perfect Stranger",
+   "link": "https://www.deezer.com/album/1119492292",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 1194624,
+    "name": "Kenny Summit"
+   }
+  },
+  {
+   "id": 1127900541,
+   "title": "What The",
+   "link": "https://www.deezer.com/album/1127900541",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 507812,
+    "name": "Gaiser"
+   }
+  },
+  {
+   "id": 461081355,
+   "title": "Pills",
+   "link": "https://www.deezer.com/album/461081355",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 63773,
+    "name": "Seth Troxler"
+   }
+  },
+  {
+   "id": 461990425,
+   "title": "Let's Go",
+   "link": "https://www.deezer.com/album/461990425",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 416024,
+    "name": "Jackmaster"
+   }
+  },
+  {
+   "id": 465761155,
+   "title": "Let's Go",
+   "link": "https://www.deezer.com/album/465761155",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 416024,
+    "name": "Jackmaster"
+   }
+  },
+  {
+   "id": 468471395,
+   "title": "Forever Ugly",
+   "link": "https://www.deezer.com/album/468471395",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 4267458,
+    "name": "Ghoulish"
+   }
+  },
+  {
+   "id": 474163545,
+   "title": "SLACKER001",
+   "link": "https://www.deezer.com/album/474163545",
+   "record_type": "ep",
+   "type": "album",
+   "artist": {
+    "id": 5080,
+    "name": "Verschillende artiesten"
+   }
+  },
+  {
+   "id": 480326035,
+   "title": "Speaker People",
+   "link": "https://www.deezer.com/album/480326035",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 1194624,
+    "name": "Kenny Summit"
+   }
+  },
+  {
+   "id": 486594635,
+   "title": "The Operator EP",
+   "link": "https://www.deezer.com/album/486594635",
+   "record_type": "ep",
+   "type": "album",
+   "artist": {
+    "id": 66122092,
+    "name": "D33"
+   }
+  },
+  {
+   "id": 498976651,
+   "title": "Party Going On",
+   "link": "https://www.deezer.com/album/498976651",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 416024,
+    "name": "Jackmaster"
+   }
+  },
+  {
+   "id": 503808351,
+   "title": "Freaky Like That",
+   "link": "https://www.deezer.com/album/503808351",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 416024,
+    "name": "Jackmaster"
+   }
+  },
+  {
+   "id": 509493401,
+   "title": "Party Going On EP",
+   "link": "https://www.deezer.com/album/509493401",
+   "record_type": "ep",
+   "type": "album",
+   "artist": {
+    "id": 416024,
+    "name": "Jackmaster"
+   }
+  },
+  {
+   "id": 575353591,
+   "title": "Titan 1C",
+   "link": "https://www.deezer.com/album/575353591",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 154347,
+    "name": "Dan McKie"
+   }
+  },
+  {
+   "id": 599523172,
+   "title": "La Mano de Dios",
+   "link": "https://www.deezer.com/album/599523172",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 557509,
+    "name": "André Salmon"
+   }
+  },
+  {
+   "id": 606362342,
+   "title": "Movin'",
+   "link": "https://www.deezer.com/album/606362342",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 271027452,
+    "name": "TB-203"
+   }
+  },
+  {
+   "id": 629373281,
+   "title": "Articulation",
+   "link": "https://www.deezer.com/album/629373281",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 13268687,
+    "name": "Lisbona Sisters"
+   }
+  },
+  {
+   "id": 632488571,
+   "title": "Secrets",
+   "link": "https://www.deezer.com/album/632488571",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 14272363,
+    "name": "Très Mortimer"
+   }
+  },
+  {
+   "id": 642800471,
+   "title": "Bring It Back",
+   "link": "https://www.deezer.com/album/642800471",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 4712317,
+    "name": "Ewan McVicar"
+   }
+  },
+  {
+   "id": 649007471,
+   "title": "No More",
+   "link": "https://www.deezer.com/album/649007471",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 14272363,
+    "name": "Très Mortimer"
+   }
+  },
+  {
+   "id": 651022531,
+   "title": "M1 City",
+   "link": "https://www.deezer.com/album/651022531",
+   "record_type": "album",
+   "type": "album",
+   "artist": {
+    "id": 14272363,
+    "name": "Très Mortimer"
+   }
+  },
+  {
+   "id": 662916891,
+   "title": "1234 Bisous",
+   "link": "https://www.deezer.com/album/662916891",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 64981552,
+    "name": "Matisa"
+   }
+  },
+  {
+   "id": 673051711,
+   "title": "In My Head",
+   "link": "https://www.deezer.com/album/673051711",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 64981552,
+    "name": "Matisa"
+   }
+  },
+  {
+   "id": 675700951,
+   "title": "In My Head",
+   "link": "https://www.deezer.com/album/675700951",
+   "record_type": "album",
+   "type": "album",
+   "artist": {
+    "id": 64981552,
+    "name": "Matisa"
+   }
+  },
+  {
+   "id": 705612021,
+   "title": "Just Like Magic",
+   "link": "https://www.deezer.com/album/705612021",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 4741865,
+    "name": "Cali Lanauze"
+   }
+  },
+  {
+   "id": 707994011,
+   "title": "Priest / Groove (Acid Crashed)",
+   "link": "https://www.deezer.com/album/707994011",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 395960,
+    "name": "Mike Simonetti"
+   }
+  },
+  {
+   "id": 722619321,
+   "title": "You Don't Want It",
+   "link": "https://www.deezer.com/album/722619321",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 6741907,
+    "name": "Dukwa"
+   }
+  },
+  {
+   "id": 722619351,
+   "title": "All You Need",
+   "link": "https://www.deezer.com/album/722619351",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 6741907,
+    "name": "Dukwa"
+   }
+  },
+  {
+   "id": 736820791,
+   "title": "Zeitgeist",
+   "link": "https://www.deezer.com/album/736820791",
+   "record_type": "album",
+   "type": "album",
+   "artist": {
+    "id": 6741907,
+    "name": "Dukwa"
+   }
+  },
+  {
+   "id": 763371881,
+   "title": "Running & Returning",
+   "link": "https://www.deezer.com/album/763371881",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 5275480,
+    "name": "Addy Weitzman"
+   }
+  },
+  {
+   "id": 764588761,
+   "title": "Light Months Will Fly Over Us",
+   "link": "https://www.deezer.com/album/764588761",
+   "record_type": "album",
+   "type": "album",
+   "artist": {
+    "id": 5275480,
+    "name": "Addy Weitzman"
+   }
+  },
+  {
+   "id": 766860851,
+   "title": "Beyond The Speed Of Life",
+   "link": "https://www.deezer.com/album/766860851",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 5275480,
+    "name": "Addy Weitzman"
+   }
+  },
+  {
+   "id": 784625711,
+   "title": "Articulation (Analu Remix)",
+   "link": "https://www.deezer.com/album/784625711",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 13268687,
+    "name": "Lisbona Sisters"
+   }
+  },
+  {
+   "id": 804153861,
+   "title": "Mentira",
+   "link": "https://www.deezer.com/album/804153861",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 276995,
+    "name": "Ageless"
+   }
+  },
+  {
+   "id": 814202851,
+   "title": "Just Like Magic (Roman Flügel Remix)",
+   "link": "https://www.deezer.com/album/814202851",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 4741865,
+    "name": "Cali Lanauze"
+   }
+  },
+  {
+   "id": 816083411,
+   "title": "Just Like Magic EP",
+   "link": "https://www.deezer.com/album/816083411",
+   "record_type": "ep",
+   "type": "album",
+   "artist": {
+    "id": 4741865,
+    "name": "Cali Lanauze"
+   }
+  },
+  {
+   "id": 816628681,
+   "title": "Just Like Magic (Luciano Remix)",
+   "link": "https://www.deezer.com/album/816628681",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 4741865,
+    "name": "Cali Lanauze"
+   }
+  },
+  {
+   "id": 841130392,
+   "title": "Bond",
+   "link": "https://www.deezer.com/album/841130392",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 1349345,
+    "name": "Greg Paulus"
+   }
+  },
+  {
+   "id": 851693152,
+   "title": "World Keeps Changing",
+   "link": "https://www.deezer.com/album/851693152",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 1349345,
+    "name": "Greg Paulus"
+   }
+  },
+  {
+   "id": 927924761,
+   "title": "No Man's Land (The Time & Space Machine Remixes)",
+   "link": "https://www.deezer.com/album/927924761",
+   "record_type": "ep",
+   "type": "album",
+   "artist": {
+    "id": 5275480,
+    "name": "Addy Weitzman"
+   }
+  },
+  {
+   "id": 928154591,
+   "title": "Funky Bassline",
+   "link": "https://www.deezer.com/album/928154591",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 13292,
+    "name": "Marc Houle"
+   }
+  },
+  {
+   "id": 928680471,
+   "title": "Binman (Zed Bias Remixes)",
+   "link": "https://www.deezer.com/album/928680471",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 148095702,
+    "name": "Lady Jane Beach"
+   }
+  },
+  {
+   "id": 930674651,
+   "title": "Binman",
+   "link": "https://www.deezer.com/album/930674651",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 148095702,
+    "name": "Lady Jane Beach"
+   }
+  },
+  {
+   "id": 931439671,
+   "title": "Funky Bassline (Beltran Remix)",
+   "link": "https://www.deezer.com/album/931439671",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 13292,
+    "name": "Marc Houle"
+   }
+  },
+  {
+   "id": 939751961,
+   "title": "Beyond The Speed Of Life (The Field Remixes)",
+   "link": "https://www.deezer.com/album/939751961",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 5275480,
+    "name": "Addy Weitzman"
+   }
+  },
+  {
+   "id": 943179721,
+   "title": "Light Months Will Fly Over Us (Deluxe Version)",
+   "link": "https://www.deezer.com/album/943179721",
+   "record_type": "album",
+   "type": "album",
+   "artist": {
+    "id": 5275480,
+    "name": "Addy Weitzman"
+   }
+  },
+  {
+   "id": 943948421,
+   "title": "Binman",
+   "link": "https://www.deezer.com/album/943948421",
+   "record_type": "ep",
+   "type": "album",
+   "artist": {
+    "id": 148095702,
+    "name": "Lady Jane Beach"
+   }
+  },
+  {
+   "id": 951861511,
+   "title": "Beyond The Speed Of Life (Footprintz Version)",
+   "link": "https://www.deezer.com/album/951861511",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 5275480,
+    "name": "Addy Weitzman"
+   }
+  },
+  {
+   "id": 957188381,
+   "title": "Stranger To Your Kind (ddwy Remix)",
+   "link": "https://www.deezer.com/album/957188381",
+   "record_type": "single",
+   "type": "album",
+   "artist": {
+    "id": 5275480,
+    "name": "Addy Weitzman"
+   }
+  },
+  {
+   "id": 969325311,
+   "title": "Norari Kurari",
+   "link": "https://www.deezer.com/album/969325311",
+   "record_type": "ep",
+   "type": "album",
+   "artist": {
+    "id": 5454885,
+    "name": "Cable Toy"
+   }
+  }
+ ],
+ "total": 64
+}

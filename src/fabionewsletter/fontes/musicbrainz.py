@@ -8,16 +8,16 @@
 - Cada edição (digital, vinil, promo) é um `release`; o release-group junta todas. A data é a
   `first-release-date` do grupo: o vinil que sai meses depois não volta como novidade. Data só
   com ano ou ano-mês fica de fora.
-- Chave igual à da Deezer (título + data): o lançamento de um artista Seguido num selo Seguido
-  chega uma vez, com o link da Deezer (os artistas vêm antes dos selos no YAML).
+- Chave igual à da Deezer (título + data): o mesmo lançamento chega uma vez, com o link da Deezer
+  (os artistas vêm antes dos selos no YAML e, no selo, a Fonte da Deezer vem antes desta).
 
-Cobertura: Innervisions e Diynamic estão em dia; a Slacker 85 tem poucos lançamentos
-cadastrados (8 em 12/11, contra 64 na Deezer).
+Complemento da Fonte de selos da Deezer (`deezer.coletar_selo`, passo 2.7c): o MusicBrainz atrasa
+(em 12/11 faltavam os 3 últimos da Diynamic e 56 dos 64 da Slacker 85), mas cobre o teto de 300
+da busca da Deezer e os lançamentos só em vinil.
 """
 
 from __future__ import annotations
 
-import time
 from collections.abc import Callable
 from datetime import date, datetime
 from datetime import time as hora
@@ -28,32 +28,12 @@ import httpx
 from ..config import FonteMusicBrainz, Seguido
 from ..janela import FUSO, Janela
 from ..novidade import Lancamento, Novidade, chave_de_lancamento
-from . import ErroDeFonte, buscar_json
+from . import ErroDeFonte, Ritmo, buscar_json
 
 BASE = "https://musicbrainz.org/ws/2"
 POR_PAGINA = 100
 MAX_PAGINAS = 10
 STATUS_IGNORADOS = frozenset({"Bootleg", "Pseudo-Release"})
-
-
-class Ritmo:
-    """Garante um intervalo mínimo entre requisições."""
-
-    def __init__(
-        self,
-        intervalo: float = 1.0,
-        relogio: Callable[[], float] = time.monotonic,
-        dormir: Callable[[float], None] = time.sleep,
-    ) -> None:
-        self.intervalo, self.relogio, self.dormir = intervalo, relogio, dormir
-        self._ultima: float | None = None
-
-    def esperar(self) -> None:
-        if self._ultima is not None:
-            falta = self._ultima + self.intervalo - self.relogio()
-            if falta > 0:
-                self.dormir(falta)
-        self._ultima = self.relogio()
 
 
 RITMO = Ritmo()

@@ -11,6 +11,26 @@ import httpx
 USER_AGENT = "FabioNewsletter/0.1 (+uso pessoal)"
 
 
+class Ritmo:
+    """Garante um intervalo mínimo entre requisições (limites de uso das APIs)."""
+
+    def __init__(
+        self,
+        intervalo: float = 1.0,
+        relogio: Callable[[], float] = time.monotonic,
+        dormir: Callable[[float], None] = time.sleep,
+    ) -> None:
+        self.intervalo, self.relogio, self.dormir = intervalo, relogio, dormir
+        self._ultima: float | None = None
+
+    def esperar(self) -> None:
+        if self._ultima is not None:
+            falta = self._ultima + self.intervalo - self.relogio()
+            if falta > 0:
+                self.dormir(falta)
+        self._ultima = self.relogio()
+
+
 class ErroDeFonte(Exception):
     """Uma Fonte não respondeu ou respondeu algo inutilizável. Não derruba a Edição."""
 

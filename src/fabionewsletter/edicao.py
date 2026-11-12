@@ -41,6 +41,7 @@ COLETORES: dict[str, Coletor] = {
     "espn": espn.coletar,
     "rss": rss.coletar,
     "deezer": deezer.coletar,
+    "deezer_selo": deezer.coletar_selo,
     "musicbrainz": musicbrainz.coletar,
 }
 # Os que publicam conteúdo com data e passam pelo acervo; o resto é consultado na hora.
