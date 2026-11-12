@@ -17,6 +17,7 @@ from .novidade import Novidade
 from .telegram import escapar
 
 EDICAO_VAZIA = "Nada novo hoje ✌️"
+TIPOS_DE_LANCAMENTO = {"single": "single", "ep": "EP", "album": "álbum", "compile": "coletânea"}
 RECUO = "   "
 
 
@@ -84,6 +85,11 @@ def _item(numero: int, n: Novidade, agora: datetime) -> str:
         quando = _horario(n.jogo.inicio, n.jogo.horario_definido, agora)
         confronto = f"{n.jogo.mandante} × {n.jogo.visitante}"
         return f"{numero}. {quando} {_link(confronto, n.url)}"
+    if n.tipo == "lancamento" and n.lancamento:
+        detalhe = TIPOS_DE_LANCAMENTO.get(n.lancamento.tipo, n.lancamento.tipo)
+        if n.lancamento.selo:
+            detalhe += f" · {n.lancamento.selo}"
+        return f"{numero}. {_link(n.titulo, n.url)} <i>({escapar(detalhe)})</i>"
     linha = f"{numero}. {_link(n.titulo, n.url)}"
     if n.noticia and n.noticia.importancia > 1:
         linha += f" <i>({n.noticia.importancia} fontes)</i>"

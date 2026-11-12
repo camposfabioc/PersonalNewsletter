@@ -1,0 +1,255 @@
+{
+ "id": 1115124612,
+ "title": "Looking For You",
+ "upc": "810458020556",
+ "link": "https://www.deezer.com/album/1115124612",
+ "share": "https://www.deezer.com/album/1115124612?utm_source=deezer&utm_content=album-1115124612&utm_term=0_1794507339&utm_medium=web",
+ "cover": "https://api.deezer.com/album/1115124612/image",
+ "cover_small": "https://cdn-images.dzcdn.net/images/cover/30be8c9175720befe257571e49ae0a5b/56x56-000000-80-0-0.jpg",
+ "cover_medium": "https://cdn-images.dzcdn.net/images/cover/30be8c9175720befe257571e49ae0a5b/250x250-000000-80-0-0.jpg",
+ "cover_big": "https://cdn-images.dzcdn.net/images/cover/30be8c9175720befe257571e49ae0a5b/500x500-000000-80-0-0.jpg",
+ "cover_xl": "https://cdn-images.dzcdn.net/images/cover/30be8c9175720befe257571e49ae0a5b/1000x1000-000000-80-0-0.jpg",
+ "md5_image": "30be8c9175720befe257571e49ae0a5b",
+ "genre_id": 106,
+ "genres": {
+  "data": [
+   {
+    "id": 106,
+    "name": "Electro",
+    "picture": "https://api.deezer.com/genre/106/image",
+    "type": "genre"
+   },
+   {
+    "id": 113,
+    "name": "Dance",
+    "picture": "https://api.deezer.com/genre/113/image",
+    "type": "genre"
+   }
+  ]
+ },
+ "label": "Innervisions",
+ "nb_tracks": 4,
+ "duration": 993,
+ "fans": 65,
+ "release_date": "2026-10-23",
+ "record_type": "ep",
+ "available": true,
+ "tracklist": "https://api.deezer.com/album/1115124612/tracks",
+ "explicit_lyrics": false,
+ "explicit_content_lyrics": 0,
+ "explicit_content_cover": 2,
+ "contributors": [
+  {
+   "id": 4314576,
+   "name": "Jimi Jules",
+   "link": "https://www.deezer.com/artist/4314576",
+   "share": "https://www.deezer.com/artist/4314576?utm_source=deezer&utm_content=artist-4314576&utm_term=0_1794507339&utm_medium=web",
+   "picture": "https://api.deezer.com/artist/4314576/image",
+   "picture_small": "https://cdn-images.dzcdn.net/images/artist/92d282558d7dd99f90945765e904ac41/56x56-000000-80-0-0.jpg",
+   "picture_medium": "https://cdn-images.dzcdn.net/images/artist/92d282558d7dd99f90945765e904ac41/250x250-000000-80-0-0.jpg",
+   "picture_big": "https://cdn-images.dzcdn.net/images/artist/92d282558d7dd99f90945765e904ac41/500x500-000000-80-0-0.jpg",
+   "picture_xl": "https://cdn-images.dzcdn.net/images/artist/92d282558d7dd99f90945765e904ac41/1000x1000-000000-80-0-0.jpg",
+   "radio": true,
+   "tracklist": "https://api.deezer.com/artist/4314576/top?limit=50",
+   "type": "artist",
+   "role": "Main"
+  },
+  {
+   "id": 346494171,
+   "name": "Tri/xon",
+   "link": "https://www.deezer.com/artist/346494171",
+   "share": "https://www.deezer.com/artist/346494171?utm_source=deezer&utm_content=artist-346494171&utm_term=0_1794507339&utm_medium=web",
+   "picture": "https://api.deezer.com/artist/346494171/image",
+   "picture_small": "https://cdn-images.dzcdn.net/images/artist/30be8c9175720befe257571e49ae0a5b/56x56-000000-80-0-0.jpg",
+   "picture_medium": "https://cdn-images.dzcdn.net/images/artist/30be8c9175720befe257571e49ae0a5b/250x250-000000-80-0-0.jpg",
+   "picture_big": "https://cdn-images.dzcdn.net/images/artist/30be8c9175720befe257571e49ae0a5b/500x500-000000-80-0-0.jpg",
+   "picture_xl": "https://cdn-images.dzcdn.net/images/artist/30be8c9175720befe257571e49ae0a5b/1000x1000-000000-80-0-0.jpg",
+   "radio": true,
+   "tracklist": "https://api.deezer.com/artist/346494171/top?limit=50",
+   "type": "artist",
+   "role": "Main"
+  },
+  {
+   "id": 515476,
+   "name": "Dixon",
+   "link": "https://www.deezer.com/artist/515476",
+   "share": "https://www.deezer.com/artist/515476?utm_source=deezer&utm_content=artist-515476&utm_term=0_1794507339&utm_medium=web",
+   "picture": "https://api.deezer.com/artist/515476/image",
+   "picture_small": "https://cdn-images.dzcdn.net/images/artist/83d93195623af6438f087a988d9b8571/56x56-000000-80-0-0.jpg",
+   "picture_medium": "https://cdn-images.dzcdn.net/images/artist/83d93195623af6438f087a988d9b8571/250x250-000000-80-0-0.jpg",
+   "picture_big": "https://cdn-images.dzcdn.net/images/artist/83d93195623af6438f087a988d9b8571/500x500-000000-80-0-0.jpg",
+   "picture_xl": "https://cdn-images.dzcdn.net/images/artist/83d93195623af6438f087a988d9b8571/1000x1000-000000-80-0-0.jpg",
+   "radio": true,
+   "tracklist": "https://api.deezer.com/artist/515476/top?limit=50",
+   "type": "artist",
+   "role": "Main"
+  },
+  {
+   "id": 1610486,
+   "name": "Trikk",
+   "link": "https://www.deezer.com/artist/1610486",
+   "share": "https://www.deezer.com/artist/1610486?utm_source=deezer&utm_content=artist-1610486&utm_term=0_1794507339&utm_medium=web",
+   "picture": "https://api.deezer.com/artist/1610486/image",
+   "picture_small": "https://cdn-images.dzcdn.net/images/artist/be15292053c4648e4fca886ac86f1afa/56x56-000000-80-0-0.jpg",
+   "picture_medium": "https://cdn-images.dzcdn.net/images/artist/be15292053c4648e4fca886ac86f1afa/250x250-000000-80-0-0.jpg",
+   "picture_big": "https://cdn-images.dzcdn.net/images/artist/be15292053c4648e4fca886ac86f1afa/500x500-000000-80-0-0.jpg",
+   "picture_xl": "https://cdn-images.dzcdn.net/images/artist/be15292053c4648e4fca886ac86f1afa/1000x1000-000000-80-0-0.jpg",
+   "radio": true,
+   "tracklist": "https://api.deezer.com/artist/1610486/top?limit=50",
+   "type": "artist",
+   "role": "Main"
+  }
+ ],
+ "artist": {
+  "id": 4314576,
+  "name": "Jimi Jules",
+  "picture": "https://api.deezer.com/artist/4314576/image",
+  "picture_small": "https://cdn-images.dzcdn.net/images/artist/92d282558d7dd99f90945765e904ac41/56x56-000000-80-0-0.jpg",
+  "picture_medium": "https://cdn-images.dzcdn.net/images/artist/92d282558d7dd99f90945765e904ac41/250x250-000000-80-0-0.jpg",
+  "picture_big": "https://cdn-images.dzcdn.net/images/artist/92d282558d7dd99f90945765e904ac41/500x500-000000-80-0-0.jpg",
+  "picture_xl": "https://cdn-images.dzcdn.net/images/artist/92d282558d7dd99f90945765e904ac41/1000x1000-000000-80-0-0.jpg",
+  "tracklist": "https://api.deezer.com/artist/4314576/top?limit=50",
+  "type": "artist"
+ },
+ "type": "album",
+ "tracks": {
+  "data": [
+   {
+    "id": 4331627832,
+    "readable": true,
+    "title": "Looking For You",
+    "title_short": "Looking For You",
+    "title_version": "",
+    "link": "https://www.deezer.com/track/4331627832",
+    "duration": 235,
+    "rank": 454270,
+    "explicit_lyrics": false,
+    "explicit_content_lyrics": 0,
+    "explicit_content_cover": 2,
+    "preview": "https://cdnt-preview.dzcdn.net/api/1/1/9/8/c/0/98cdfea2951a4a6968a7c20989433812.mp3?hdnea=exp=1794508239~acl=/api/1/1/9/8/c/0/98cdfea2951a4a6968a7c20989433812.mp3*~data=user_id=0,application_id=42~hmac=e70e7279d80b3472c359248a7670b18849ecd36e6d95e2d6c32ef97d14940d26",
+    "md5_image": "30be8c9175720befe257571e49ae0a5b",
+    "artist": {
+     "id": 4314576,
+     "name": "Jimi Jules",
+     "tracklist": "https://api.deezer.com/artist/4314576/top?limit=50",
+     "type": "artist"
+    },
+    "album": {
+     "id": 1115124612,
+     "title": "Looking For You",
+     "cover": "https://api.deezer.com/album/1115124612/image",
+     "cover_small": "https://cdn-images.dzcdn.net/images/cover/30be8c9175720befe257571e49ae0a5b/56x56-000000-80-0-0.jpg",
+     "cover_medium": "https://cdn-images.dzcdn.net/images/cover/30be8c9175720befe257571e49ae0a5b/250x250-000000-80-0-0.jpg",
+     "cover_big": "https://cdn-images.dzcdn.net/images/cover/30be8c9175720befe257571e49ae0a5b/500x500-000000-80-0-0.jpg",
+     "cover_xl": "https://cdn-images.dzcdn.net/images/cover/30be8c9175720befe257571e49ae0a5b/1000x1000-000000-80-0-0.jpg",
+     "md5_image": "30be8c9175720befe257571e49ae0a5b",
+     "tracklist": "https://api.deezer.com/album/1115124612/tracks",
+     "type": "album"
+    },
+    "type": "track"
+   },
+   {
+    "id": 4331627842,
+    "readable": true,
+    "title": "Whisper To Me",
+    "title_short": "Whisper To Me",
+    "title_version": "",
+    "link": "https://www.deezer.com/track/4331627842",
+    "duration": 226,
+    "rank": 260611,
+    "explicit_lyrics": false,
+    "explicit_content_lyrics": 0,
+    "explicit_content_cover": 2,
+    "preview": "https://cdnt-preview.dzcdn.net/api/1/1/d/2/e/0/d2e7275a373ff0e66dda8856cfe81d7c.mp3?hdnea=exp=1794508239~acl=/api/1/1/d/2/e/0/d2e7275a373ff0e66dda8856cfe81d7c.mp3*~data=user_id=0,application_id=42~hmac=088ec9f407d7e1eb8d024a547abbef48a82f46e074570212286b8d2567dd37cf",
+    "md5_image": "30be8c9175720befe257571e49ae0a5b",
+    "artist": {
+     "id": 4314576,
+     "name": "Jimi Jules",
+     "tracklist": "https://api.deezer.com/artist/4314576/top?limit=50",
+     "type": "artist"
+    },
+    "album": {
+     "id": 1115124612,
+     "title": "Looking For You",
+     "cover": "https://api.deezer.com/album/1115124612/image",
+     "cover_small": "https://cdn-images.dzcdn.net/images/cover/30be8c9175720befe257571e49ae0a5b/56x56-000000-80-0-0.jpg",
+     "cover_medium": "https://cdn-images.dzcdn.net/images/cover/30be8c9175720befe257571e49ae0a5b/250x250-000000-80-0-0.jpg",
+     "cover_big": "https://cdn-images.dzcdn.net/images/cover/30be8c9175720befe257571e49ae0a5b/500x500-000000-80-0-0.jpg",
+     "cover_xl": "https://cdn-images.dzcdn.net/images/cover/30be8c9175720befe257571e49ae0a5b/1000x1000-000000-80-0-0.jpg",
+     "md5_image": "30be8c9175720befe257571e49ae0a5b",
+     "tracklist": "https://api.deezer.com/album/1115124612/tracks",
+     "type": "album"
+    },
+    "type": "track"
+   },
+   {
+    "id": 4331627852,
+    "readable": true,
+    "title": "Trippy Yeah",
+    "title_short": "Trippy Yeah",
+    "title_version": "",
+    "link": "https://www.deezer.com/track/4331627852",
+    "duration": 238,
+    "rank": 247739,
+    "explicit_lyrics": false,
+    "explicit_content_lyrics": 0,
+    "explicit_content_cover": 2,
+    "preview": "https://cdnt-preview.dzcdn.net/api/1/1/5/7/d/0/57d5bba8ce924baa80c750812a5652d9.mp3?hdnea=exp=1794508239~acl=/api/1/1/5/7/d/0/57d5bba8ce924baa80c750812a5652d9.mp3*~data=user_id=0,application_id=42~hmac=87eaecd72a46df701d0e07144f3fd0915d22086f526bbb85eaaf9947187988e8",
+    "md5_image": "30be8c9175720befe257571e49ae0a5b",
+    "artist": {
+     "id": 4314576,
+     "name": "Jimi Jules",
+     "tracklist": "https://api.deezer.com/artist/4314576/top?limit=50",
+     "type": "artist"
+    },
+    "album": {
+     "id": 1115124612,
+     "title": "Looking For You",
+     "cover": "https://api.deezer.com/album/1115124612/image",
+     "cover_small": "https://cdn-images.dzcdn.net/images/cover/30be8c9175720befe257571e49ae0a5b/56x56-000000-80-0-0.jpg",
+     "cover_medium": "https://cdn-images.dzcdn.net/images/cover/30be8c9175720befe257571e49ae0a5b/250x250-000000-80-0-0.jpg",
+     "cover_big": "https://cdn-images.dzcdn.net/images/cover/30be8c9175720befe257571e49ae0a5b/500x500-000000-80-0-0.jpg",
+     "cover_xl": "https://cdn-images.dzcdn.net/images/cover/30be8c9175720befe257571e49ae0a5b/1000x1000-000000-80-0-0.jpg",
+     "md5_image": "30be8c9175720befe257571e49ae0a5b",
+     "tracklist": "https://api.deezer.com/album/1115124612/tracks",
+     "type": "album"
+    },
+    "type": "track"
+   },
+   {
+    "id": 4331627862,
+    "readable": true,
+    "title": "Human Rights",
+    "title_short": "Human Rights",
+    "title_version": "",
+    "link": "https://www.deezer.com/track/4331627862",
+    "duration": 294,
+    "rank": 229225,
+    "explicit_lyrics": false,
+    "explicit_content_lyrics": 0,
+    "explicit_content_cover": 2,
+    "preview": "https://cdnt-preview.dzcdn.net/api/1/1/b/0/0/0/b00997f72bbb091670e894471e4259ab.mp3?hdnea=exp=1794508239~acl=/api/1/1/b/0/0/0/b00997f72bbb091670e894471e4259ab.mp3*~data=user_id=0,application_id=42~hmac=0a526339d6e711409d1bf4a0318ba8bc566fe6849f2a16ebee32cb0821d2419a",
+    "md5_image": "30be8c9175720befe257571e49ae0a5b",
+    "artist": {
+     "id": 4314576,
+     "name": "Jimi Jules",
+     "tracklist": "https://api.deezer.com/artist/4314576/top?limit=50",
+     "type": "artist"
+    },
+    "album": {
+     "id": 1115124612,
+     "title": "Looking For You",
+     "cover": "https://api.deezer.com/album/1115124612/image",
+     "cover_small": "https://cdn-images.dzcdn.net/images/cover/30be8c9175720befe257571e49ae0a5b/56x56-000000-80-0-0.jpg",
+     "cover_medium": "https://cdn-images.dzcdn.net/images/cover/30be8c9175720befe257571e49ae0a5b/250x250-000000-80-0-0.jpg",
+     "cover_big": "https://cdn-images.dzcdn.net/images/cover/30be8c9175720befe257571e49ae0a5b/500x500-000000-80-0-0.jpg",
+     "cover_xl": "https://cdn-images.dzcdn.net/images/cover/30be8c9175720befe257571e49ae0a5b/1000x1000-000000-80-0-0.jpg",
+     "md5_image": "30be8c9175720befe257571e49ae0a5b",
+     "tracklist": "https://api.deezer.com/album/1115124612/tracks",
+     "type": "album"
+    },
+    "type": "track"
+   }
+  ]
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "id": 1108852392,
+ "title": "DANGER DANGER",
+ "upc": "885288480832",
+ "link": "https://www.deezer.com/album/1108852392",
+ "share": "https://www.deezer.com/album/1108852392?utm_source=deezer&utm_content=album-1108852392&utm_term=0_1794507339&utm_medium=web",
+ "cover": "https://api.deezer.com/album/1108852392/image",
+ "cover_small": "https://cdn-images.dzcdn.net/images/cover/0e432570ec3593c4a74cc10e85a79a57/56x56-000000-80-0-0.jpg",
+ "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0e432570ec3593c4a74cc10e85a79a57/250x250-000000-80-0-0.jpg",
+ "cover_big": "https://cdn-images.dzcdn.net/images/cover/0e432570ec3593c4a74cc10e85a79a57/500x500-000000-80-0-0.jpg",
+ "cover_xl": "https://cdn-images.dzcdn.net/images/cover/0e432570ec3593c4a74cc10e85a79a57/1000x1000-000000-80-0-0.jpg",
+ "md5_image": "0e432570ec3593c4a74cc10e85a79a57",
+ "genre_id": 113,
+ "genres": {
+  "data": [
+   {
+    "id": 113,
+    "name": "Dance",
+    "picture": "https://api.deezer.com/genre/113/image",
+    "type": "genre"
+   }
+  ]
+ },
+ "label": "Three Six Zero Recordings/Columbia Records",
+ "nb_tracks": 1,
+ "duration": 180,
+ "fans": 108,
+ "release_date": "2026-10-02",
+ "record_type": "single",
+ "available": true,
+ "tracklist": "https://api.deezer.com/album/1108852392/tracks",
+ "explicit_lyrics": false,
+ "explicit_content_lyrics": 0,
+ "explicit_content_cover": 2,
+ "contributors": [
+  {
+   "id": 4740325,
+   "name": "Dom Dolla",
+   "link": "https://www.deezer.com/artist/4740325",
+   "share": "https://www.deezer.com/artist/4740325?utm_source=deezer&utm_content=artist-4740325&utm_term=0_1794507339&utm_medium=web",
+   "picture": "https://api.deezer.com/artist/4740325/image",
+   "picture_small": "https://cdn-images.dzcdn.net/images/artist/64e51b9c69e898c15cf61e200e277a17/56x56-000000-80-0-0.jpg",
+   "picture_medium": "https://cdn-images.dzcdn.net/images/artist/64e51b9c69e898c15cf61e200e277a17/250x250-000000-80-0-0.jpg",
+   "picture_big": "https://cdn-images.dzcdn.net/images/artist/64e51b9c69e898c15cf61e200e277a17/500x500-000000-80-0-0.jpg",
+   "picture_xl": "https://cdn-images.dzcdn.net/images/artist/64e51b9c69e898c15cf61e200e277a17/1000x1000-000000-80-0-0.jpg",
+   "radio": true,
+   "tracklist": "https://api.deezer.com/artist/4740325/top?limit=50",
+   "type": "artist",
+   "role": "Main"
+  },
+  {
+   "id": 179975,
+   "name": "Solomun",
+   "link": "https://www.deezer.com/artist/179975",
+   "share": "https://www.deezer.com/artist/179975?utm_source=deezer&utm_content=artist-179975&utm_term=0_1794507339&utm_medium=web",
+   "picture": "https://api.deezer.com/artist/179975/image",
+   "picture_small": "https://cdn-images.dzcdn.net/images/artist/c3cb9c9d69a5c87f968e10ae17d3566c/56x56-000000-80-0-0.jpg",
+   "picture_medium": "https://cdn-images.dzcdn.net/images/artist/c3cb9c9d69a5c87f968e10ae17d3566c/250x250-000000-80-0-0.jpg",
+   "picture_big": "https://cdn-images.dzcdn.net/images/artist/c3cb9c9d69a5c87f968e10ae17d3566c/500x500-000000-80-0-0.jpg",
+   "picture_xl": "https://cdn-images.dzcdn.net/images/artist/c3cb9c9d69a5c87f968e10ae17d3566c/1000x1000-000000-80-0-0.jpg",
+   "radio": true,
+   "tracklist": "https://api.deezer.com/artist/179975/top?limit=50",
+   "type": "artist",
+   "role": "Main"
+  },
+  {
+   "id": 432022,
+   "name": "Skepta",
+   "link": "https://www.deezer.com/artist/432022",
+   "share": "https://www.deezer.com/artist/432022?utm_source=deezer&utm_content=artist-432022&utm_term=0_1794507339&utm_medium=web",
+   "picture": "https://api.deezer.com/artist/432022/image",
+   "picture_small": "https://cdn-images.dzcdn.net/images/artist/270070c6ac943c910418695f9b2bf3ff/56x56-000000-80-0-0.jpg",
+   "picture_medium": "https://cdn-images.dzcdn.net/images/artist/270070c6ac943c910418695f9b2bf3ff/250x250-000000-80-0-0.jpg",
+   "picture_big": "https://cdn-images.dzcdn.net/images/artist/270070c6ac943c910418695f9b2bf3ff/500x500-000000-80-0-0.jpg",
+   "picture_xl": "https://cdn-images.dzcdn.net/images/artist/270070c6ac943c910418695f9b2bf3ff/1000x1000-000000-80-0-0.jpg",
+   "radio": true,
+   "tracklist": "https://api.deezer.com/artist/432022/top?limit=50",
+   "type": "artist",
+   "role": "Main"
+  }
+ ],
+ "artist": {
+  "id": 4740325,
+  "name": "Dom Dolla",
+  "picture": "https://api.deezer.com/artist/4740325/image",
+  "picture_small": "https://cdn-images.dzcdn.net/images/artist/64e51b9c69e898c15cf61e200e277a17/56x56-000000-80-0-0.jpg",
+  "picture_medium": "https://cdn-images.dzcdn.net/images/artist/64e51b9c69e898c15cf61e200e277a17/250x250-000000-80-0-0.jpg",
+  "picture_big": "https://cdn-images.dzcdn.net/images/artist/64e51b9c69e898c15cf61e200e277a17/500x500-000000-80-0-0.jpg",
+  "picture_xl": "https://cdn-images.dzcdn.net/images/artist/64e51b9c69e898c15cf61e200e277a17/1000x1000-000000-80-0-0.jpg",
+  "tracklist": "https://api.deezer.com/artist/4740325/top?limit=50",
+  "type": "artist"
+ },
+ "type": "album",
+ "tracks": {
+  "data": [
+   {
+    "id": 4316123912,
+    "readable": true,
+    "title": "DANGER DANGER",
+    "title_short": "DANGER DANGER",
+    "title_version": "",
+    "link": "https://www.deezer.com/track/4316123912",
+    "duration": 180,
+    "rank": 648741,
+    "explicit_lyrics": false,
+    "explicit_content_lyrics": 0,
+    "explicit_content_cover": 2,
+    "preview": "https://cdnt-preview.dzcdn.net/api/1/1/6/9/0/0/690829c5db014f133b3360313265dd72.mp3?hdnea=exp=1794508239~acl=/api/1/1/6/9/0/0/690829c5db014f133b3360313265dd72.mp3*~data=user_id=0,application_id=42~hmac=369b94aadc2c0fde78129d070de994a5faab0e29042a6372f333c498d11c8912",
+    "md5_image": "0e432570ec3593c4a74cc10e85a79a57",
+    "artist": {
+     "id": 4740325,
+     "name": "Dom Dolla",
+     "tracklist": "https://api.deezer.com/artist/4740325/top?limit=50",
+     "type": "artist"
+    },
+    "album": {
+     "id": 1108852392,
+     "title": "DANGER DANGER",
+     "cover": "https://api.deezer.com/album/1108852392/image",
+     "cover_small": "https://cdn-images.dzcdn.net/images/cover/0e432570ec3593c4a74cc10e85a79a57/56x56-000000-80-0-0.jpg",
+     "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0e432570ec3593c4a74cc10e85a79a57/250x250-000000-80-0-0.jpg",
+     "cover_big": "https://cdn-images.dzcdn.net/images/cover/0e432570ec3593c4a74cc10e85a79a57/500x500-000000-80-0-0.jpg",
+     "cover_xl": "https://cdn-images.dzcdn.net/images/cover/0e432570ec3593c4a74cc10e85a79a57/1000x1000-000000-80-0-0.jpg",
+     "md5_image": "0e432570ec3593c4a74cc10e85a79a57",
+     "tracklist": "https://api.deezer.com/album/1108852392/tracks",
+     "type": "album"
+    },
+    "type": "track"
+   }
+  ]
+ }
+}

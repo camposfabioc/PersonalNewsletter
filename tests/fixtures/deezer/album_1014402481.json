@@ -1,0 +1,191 @@
+{
+ "id": 1014402481,
+ "title": "Whisper To Me",
+ "upc": "810458020402",
+ "link": "https://www.deezer.com/album/1014402481",
+ "share": "https://www.deezer.com/album/1014402481?utm_source=deezer&utm_content=album-1014402481&utm_term=0_1794507339&utm_medium=web",
+ "cover": "https://api.deezer.com/album/1014402481/image",
+ "cover_small": "https://cdn-images.dzcdn.net/images/cover/a9d0a3574f95880254ff418bcf7deeac/56x56-000000-80-0-0.jpg",
+ "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a9d0a3574f95880254ff418bcf7deeac/250x250-000000-80-0-0.jpg",
+ "cover_big": "https://cdn-images.dzcdn.net/images/cover/a9d0a3574f95880254ff418bcf7deeac/500x500-000000-80-0-0.jpg",
+ "cover_xl": "https://cdn-images.dzcdn.net/images/cover/a9d0a3574f95880254ff418bcf7deeac/1000x1000-000000-80-0-0.jpg",
+ "md5_image": "a9d0a3574f95880254ff418bcf7deeac",
+ "genre_id": 106,
+ "genres": {
+  "data": [
+   {
+    "id": 106,
+    "name": "Electro",
+    "picture": "https://api.deezer.com/genre/106/image",
+    "type": "genre"
+   },
+   {
+    "id": 113,
+    "name": "Dance",
+    "picture": "https://api.deezer.com/genre/113/image",
+    "type": "genre"
+   }
+  ]
+ },
+ "label": "Innervisions",
+ "nb_tracks": 3,
+ "duration": 758,
+ "fans": 67,
+ "release_date": "2026-07-24",
+ "record_type": "single",
+ "available": true,
+ "tracklist": "https://api.deezer.com/album/1014402481/tracks",
+ "explicit_lyrics": false,
+ "explicit_content_lyrics": 0,
+ "explicit_content_cover": 2,
+ "contributors": [
+  {
+   "id": 4314576,
+   "name": "Jimi Jules",
+   "link": "https://www.deezer.com/artist/4314576",
+   "share": "https://www.deezer.com/artist/4314576?utm_source=deezer&utm_content=artist-4314576&utm_term=0_1794507339&utm_medium=web",
+   "picture": "https://api.deezer.com/artist/4314576/image",
+   "picture_small": "https://cdn-images.dzcdn.net/images/artist/92d282558d7dd99f90945765e904ac41/56x56-000000-80-0-0.jpg",
+   "picture_medium": "https://cdn-images.dzcdn.net/images/artist/92d282558d7dd99f90945765e904ac41/250x250-000000-80-0-0.jpg",
+   "picture_big": "https://cdn-images.dzcdn.net/images/artist/92d282558d7dd99f90945765e904ac41/500x500-000000-80-0-0.jpg",
+   "picture_xl": "https://cdn-images.dzcdn.net/images/artist/92d282558d7dd99f90945765e904ac41/1000x1000-000000-80-0-0.jpg",
+   "radio": true,
+   "tracklist": "https://api.deezer.com/artist/4314576/top?limit=50",
+   "type": "artist",
+   "role": "Main"
+  },
+  {
+   "id": 185862217,
+   "name": "Modern Tales",
+   "link": "https://www.deezer.com/artist/185862217",
+   "share": "https://www.deezer.com/artist/185862217?utm_source=deezer&utm_content=artist-185862217&utm_term=0_1794507339&utm_medium=web",
+   "picture": "https://api.deezer.com/artist/185862217/image",
+   "picture_small": "https://cdn-images.dzcdn.net/images/artist/ef8d35e0d75b5c611a82a873a184431b/56x56-000000-80-0-0.jpg",
+   "picture_medium": "https://cdn-images.dzcdn.net/images/artist/ef8d35e0d75b5c611a82a873a184431b/250x250-000000-80-0-0.jpg",
+   "picture_big": "https://cdn-images.dzcdn.net/images/artist/ef8d35e0d75b5c611a82a873a184431b/500x500-000000-80-0-0.jpg",
+   "picture_xl": "https://cdn-images.dzcdn.net/images/artist/ef8d35e0d75b5c611a82a873a184431b/1000x1000-000000-80-0-0.jpg",
+   "radio": true,
+   "tracklist": "https://api.deezer.com/artist/185862217/top?limit=50",
+   "type": "artist",
+   "role": "Main"
+  }
+ ],
+ "artist": {
+  "id": 4314576,
+  "name": "Jimi Jules",
+  "picture": "https://api.deezer.com/artist/4314576/image",
+  "picture_small": "https://cdn-images.dzcdn.net/images/artist/92d282558d7dd99f90945765e904ac41/56x56-000000-80-0-0.jpg",
+  "picture_medium": "https://cdn-images.dzcdn.net/images/artist/92d282558d7dd99f90945765e904ac41/250x250-000000-80-0-0.jpg",
+  "picture_big": "https://cdn-images.dzcdn.net/images/artist/92d282558d7dd99f90945765e904ac41/500x500-000000-80-0-0.jpg",
+  "picture_xl": "https://cdn-images.dzcdn.net/images/artist/92d282558d7dd99f90945765e904ac41/1000x1000-000000-80-0-0.jpg",
+  "tracklist": "https://api.deezer.com/artist/4314576/top?limit=50",
+  "type": "artist"
+ },
+ "type": "album",
+ "tracks": {
+  "data": [
+   {
+    "id": 4114179801,
+    "readable": true,
+    "title": "Whisper To Me",
+    "title_short": "Whisper To Me",
+    "title_version": "",
+    "link": "https://www.deezer.com/track/4114179801",
+    "duration": 226,
+    "rank": 500888,
+    "explicit_lyrics": false,
+    "explicit_content_lyrics": 0,
+    "explicit_content_cover": 2,
+    "preview": "https://cdnt-preview.dzcdn.net/api/1/1/d/2/e/0/d2e7275a373ff0e66dda8856cfe81d7c.mp3?hdnea=exp=1794508239~acl=/api/1/1/d/2/e/0/d2e7275a373ff0e66dda8856cfe81d7c.mp3*~data=user_id=0,application_id=42~hmac=088ec9f407d7e1eb8d024a547abbef48a82f46e074570212286b8d2567dd37cf",
+    "md5_image": "a9d0a3574f95880254ff418bcf7deeac",
+    "artist": {
+     "id": 4314576,
+     "name": "Jimi Jules",
+     "tracklist": "https://api.deezer.com/artist/4314576/top?limit=50",
+     "type": "artist"
+    },
+    "album": {
+     "id": 1014402481,
+     "title": "Whisper To Me",
+     "cover": "https://api.deezer.com/album/1014402481/image",
+     "cover_small": "https://cdn-images.dzcdn.net/images/cover/a9d0a3574f95880254ff418bcf7deeac/56x56-000000-80-0-0.jpg",
+     "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a9d0a3574f95880254ff418bcf7deeac/250x250-000000-80-0-0.jpg",
+     "cover_big": "https://cdn-images.dzcdn.net/images/cover/a9d0a3574f95880254ff418bcf7deeac/500x500-000000-80-0-0.jpg",
+     "cover_xl": "https://cdn-images.dzcdn.net/images/cover/a9d0a3574f95880254ff418bcf7deeac/1000x1000-000000-80-0-0.jpg",
+     "md5_image": "a9d0a3574f95880254ff418bcf7deeac",
+     "tracklist": "https://api.deezer.com/album/1014402481/tracks",
+     "type": "album"
+    },
+    "type": "track"
+   },
+   {
+    "id": 4114179811,
+    "readable": true,
+    "title": "Trippy Yeah",
+    "title_short": "Trippy Yeah",
+    "title_version": "",
+    "link": "https://www.deezer.com/track/4114179811",
+    "duration": 238,
+    "rank": 120079,
+    "explicit_lyrics": false,
+    "explicit_content_lyrics": 0,
+    "explicit_content_cover": 2,
+    "preview": "https://cdnt-preview.dzcdn.net/api/1/1/1/1/1/0/111283b697f7708490048255c26a0497.mp3?hdnea=exp=1794508239~acl=/api/1/1/1/1/1/0/111283b697f7708490048255c26a0497.mp3*~data=user_id=0,application_id=42~hmac=bf01f24f0c111bb05a3ef629cd55984a8bde82fd70903a17a7268f1feae6fc23",
+    "md5_image": "a9d0a3574f95880254ff418bcf7deeac",
+    "artist": {
+     "id": 4314576,
+     "name": "Jimi Jules",
+     "tracklist": "https://api.deezer.com/artist/4314576/top?limit=50",
+     "type": "artist"
+    },
+    "album": {
+     "id": 1014402481,
+     "title": "Whisper To Me",
+     "cover": "https://api.deezer.com/album/1014402481/image",
+     "cover_small": "https://cdn-images.dzcdn.net/images/cover/a9d0a3574f95880254ff418bcf7deeac/56x56-000000-80-0-0.jpg",
+     "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a9d0a3574f95880254ff418bcf7deeac/250x250-000000-80-0-0.jpg",
+     "cover_big": "https://cdn-images.dzcdn.net/images/cover/a9d0a3574f95880254ff418bcf7deeac/500x500-000000-80-0-0.jpg",
+     "cover_xl": "https://cdn-images.dzcdn.net/images/cover/a9d0a3574f95880254ff418bcf7deeac/1000x1000-000000-80-0-0.jpg",
+     "md5_image": "a9d0a3574f95880254ff418bcf7deeac",
+     "tracklist": "https://api.deezer.com/album/1014402481/tracks",
+     "type": "album"
+    },
+    "type": "track"
+   },
+   {
+    "id": 4114179821,
+    "readable": true,
+    "title": "Human Rights",
+    "title_short": "Human Rights",
+    "title_version": "",
+    "link": "https://www.deezer.com/track/4114179821",
+    "duration": 294,
+    "rank": 179102,
+    "explicit_lyrics": false,
+    "explicit_content_lyrics": 0,
+    "explicit_content_cover": 2,
+    "preview": "https://cdnt-preview.dzcdn.net/api/1/1/6/5/a/0/65ae61dadd5b577d2731157226bb64c3.mp3?hdnea=exp=1794508239~acl=/api/1/1/6/5/a/0/65ae61dadd5b577d2731157226bb64c3.mp3*~data=user_id=0,application_id=42~hmac=3fb022641a104b1ce7ec31ba572791f86721b6d32c31397465b9f20b97deb37a",
+    "md5_image": "a9d0a3574f95880254ff418bcf7deeac",
+    "artist": {
+     "id": 4314576,
+     "name": "Jimi Jules",
+     "tracklist": "https://api.deezer.com/artist/4314576/top?limit=50",
+     "type": "artist"
+    },
+    "album": {
+     "id": 1014402481,
+     "title": "Whisper To Me",
+     "cover": "https://api.deezer.com/album/1014402481/image",
+     "cover_small": "https://cdn-images.dzcdn.net/images/cover/a9d0a3574f95880254ff418bcf7deeac/56x56-000000-80-0-0.jpg",
+     "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a9d0a3574f95880254ff418bcf7deeac/250x250-000000-80-0-0.jpg",
+     "cover_big": "https://cdn-images.dzcdn.net/images/cover/a9d0a3574f95880254ff418bcf7deeac/500x500-000000-80-0-0.jpg",
+     "cover_xl": "https://cdn-images.dzcdn.net/images/cover/a9d0a3574f95880254ff418bcf7deeac/1000x1000-000000-80-0-0.jpg",
+     "md5_image": "a9d0a3574f95880254ff418bcf7deeac",
+     "tracklist": "https://api.deezer.com/album/1014402481/tracks",
+     "type": "album"
+    },
+    "type": "track"
+   }
+  ]
+ }
+}

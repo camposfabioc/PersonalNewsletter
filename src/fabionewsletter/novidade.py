@@ -3,10 +3,10 @@
 from __future__ import annotations
 
 from dataclasses import asdict, dataclass
-from datetime import datetime
+from datetime import date, datetime
 from typing import Any, Literal
 
-TipoNovidade = Literal["jogo", "jogo_hoje", "noticia"]
+TipoNovidade = Literal["jogo", "jogo_hoje", "noticia", "lancamento"]
 
 
 @dataclass(frozen=True)
@@ -66,6 +66,18 @@ class Noticia:
 
 
 @dataclass(frozen=True)
+class Lancamento:
+    """Lançamento musical (Deezer, passo 2.7)."""
+
+    album_id: str
+    titulo: str
+    tipo: str  # record_type da Deezer: single, ep, album, compile
+    artistas: tuple[str, ...]  # créditos principais
+    data: date
+    selo: str | None = None
+
+
+@dataclass(frozen=True)
 class Novidade:
     chave: str  # deduplicação: a mesma chave nunca é entregue duas vezes
     tipo: TipoNovidade
@@ -77,6 +89,7 @@ class Novidade:
     seguido: str | None = None
     jogo: Jogo | None = None
     noticia: Noticia | None = None
+    lancamento: Lancamento | None = None
 
 
 # --- JSON (acervo) ------------------------------------------------------------------------
@@ -88,6 +101,8 @@ def para_dict(n: Novidade) -> dict[str, Any]:
     d["quando"] = n.quando.isoformat()
     if n.jogo:
         d["jogo"]["inicio"] = n.jogo.inicio.isoformat()
+    if n.lancamento:
+        d["lancamento"]["data"] = n.lancamento.data.isoformat()
     return d
 
 
@@ -108,5 +123,10 @@ def de_dict(d: dict[str, Any]) -> Novidade:
                 "tags": tuple(n["tags"]),
                 "cobertura": tuple(Cobertura(**c) for c in n.get("cobertura", ())),
             }
+        )
+    if d.get("lancamento"):
+        lan = d["lancamento"]
+        d["lancamento"] = Lancamento(
+            **{**lan, "artistas": tuple(lan["artistas"]), "data": date.fromisoformat(lan["data"])}
         )
     return Novidade(**d)

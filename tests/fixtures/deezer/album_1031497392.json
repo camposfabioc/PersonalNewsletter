@@ -1,0 +1,117 @@
+{
+ "id": 1031497392,
+ "title": "Raider on the Storm",
+ "upc": "885288049633",
+ "link": "https://www.deezer.com/album/1031497392",
+ "share": "https://www.deezer.com/album/1031497392?utm_source=deezer&utm_content=album-1031497392&utm_term=0_1794507339&utm_medium=web",
+ "cover": "https://api.deezer.com/album/1031497392/image",
+ "cover_small": "https://cdn-images.dzcdn.net/images/cover/323a9e7d8cfcbade9d02fad52cb58f47/56x56-000000-80-0-0.jpg",
+ "cover_medium": "https://cdn-images.dzcdn.net/images/cover/323a9e7d8cfcbade9d02fad52cb58f47/250x250-000000-80-0-0.jpg",
+ "cover_big": "https://cdn-images.dzcdn.net/images/cover/323a9e7d8cfcbade9d02fad52cb58f47/500x500-000000-80-0-0.jpg",
+ "cover_xl": "https://cdn-images.dzcdn.net/images/cover/323a9e7d8cfcbade9d02fad52cb58f47/1000x1000-000000-80-0-0.jpg",
+ "md5_image": "323a9e7d8cfcbade9d02fad52cb58f47",
+ "genre_id": 106,
+ "genres": {
+  "data": [
+   {
+    "id": 106,
+    "name": "Electro",
+    "picture": "https://api.deezer.com/genre/106/image",
+    "type": "genre"
+   }
+  ]
+ },
+ "label": "Diynamic Music",
+ "nb_tracks": 1,
+ "duration": 193,
+ "fans": 54,
+ "release_date": "2026-08-07",
+ "record_type": "single",
+ "available": true,
+ "tracklist": "https://api.deezer.com/album/1031497392/tracks",
+ "explicit_lyrics": false,
+ "explicit_content_lyrics": 0,
+ "explicit_content_cover": 2,
+ "contributors": [
+  {
+   "id": 179975,
+   "name": "Solomun",
+   "link": "https://www.deezer.com/artist/179975",
+   "share": "https://www.deezer.com/artist/179975?utm_source=deezer&utm_content=artist-179975&utm_term=0_1794507339&utm_medium=web",
+   "picture": "https://api.deezer.com/artist/179975/image",
+   "picture_small": "https://cdn-images.dzcdn.net/images/artist/c3cb9c9d69a5c87f968e10ae17d3566c/56x56-000000-80-0-0.jpg",
+   "picture_medium": "https://cdn-images.dzcdn.net/images/artist/c3cb9c9d69a5c87f968e10ae17d3566c/250x250-000000-80-0-0.jpg",
+   "picture_big": "https://cdn-images.dzcdn.net/images/artist/c3cb9c9d69a5c87f968e10ae17d3566c/500x500-000000-80-0-0.jpg",
+   "picture_xl": "https://cdn-images.dzcdn.net/images/artist/c3cb9c9d69a5c87f968e10ae17d3566c/1000x1000-000000-80-0-0.jpg",
+   "radio": true,
+   "tracklist": "https://api.deezer.com/artist/179975/top?limit=50",
+   "type": "artist",
+   "role": "Main"
+  },
+  {
+   "id": 302573071,
+   "name": "Inez",
+   "link": "https://www.deezer.com/artist/302573071",
+   "share": "https://www.deezer.com/artist/302573071?utm_source=deezer&utm_content=artist-302573071&utm_term=0_1794507339&utm_medium=web",
+   "picture": "https://api.deezer.com/artist/302573071/image",
+   "picture_small": "https://cdn-images.dzcdn.net/images/artist/323a9e7d8cfcbade9d02fad52cb58f47/56x56-000000-80-0-0.jpg",
+   "picture_medium": "https://cdn-images.dzcdn.net/images/artist/323a9e7d8cfcbade9d02fad52cb58f47/250x250-000000-80-0-0.jpg",
+   "picture_big": "https://cdn-images.dzcdn.net/images/artist/323a9e7d8cfcbade9d02fad52cb58f47/500x500-000000-80-0-0.jpg",
+   "picture_xl": "https://cdn-images.dzcdn.net/images/artist/323a9e7d8cfcbade9d02fad52cb58f47/1000x1000-000000-80-0-0.jpg",
+   "radio": true,
+   "tracklist": "https://api.deezer.com/artist/302573071/top?limit=50",
+   "type": "artist",
+   "role": "Main"
+  }
+ ],
+ "artist": {
+  "id": 179975,
+  "name": "Solomun",
+  "picture": "https://api.deezer.com/artist/179975/image",
+  "picture_small": "https://cdn-images.dzcdn.net/images/artist/c3cb9c9d69a5c87f968e10ae17d3566c/56x56-000000-80-0-0.jpg",
+  "picture_medium": "https://cdn-images.dzcdn.net/images/artist/c3cb9c9d69a5c87f968e10ae17d3566c/250x250-000000-80-0-0.jpg",
+  "picture_big": "https://cdn-images.dzcdn.net/images/artist/c3cb9c9d69a5c87f968e10ae17d3566c/500x500-000000-80-0-0.jpg",
+  "picture_xl": "https://cdn-images.dzcdn.net/images/artist/c3cb9c9d69a5c87f968e10ae17d3566c/1000x1000-000000-80-0-0.jpg",
+  "tracklist": "https://api.deezer.com/artist/179975/top?limit=50",
+  "type": "artist"
+ },
+ "type": "album",
+ "tracks": {
+  "data": [
+   {
+    "id": 4160044862,
+    "readable": true,
+    "title": "Raider on the Storm",
+    "title_short": "Raider on the Storm",
+    "title_version": "",
+    "link": "https://www.deezer.com/track/4160044862",
+    "duration": 193,
+    "rank": 529205,
+    "explicit_lyrics": false,
+    "explicit_content_lyrics": 0,
+    "explicit_content_cover": 2,
+    "preview": "https://cdnt-preview.dzcdn.net/api/1/1/e/0/7/0/e07d5accfbe9c4b2e500745fb02f6078.mp3?hdnea=exp=1794508239~acl=/api/1/1/e/0/7/0/e07d5accfbe9c4b2e500745fb02f6078.mp3*~data=user_id=0,application_id=42~hmac=b7bba6a67ee267cbf0b8146df825a72aa84494eed378b336dd09a635da2d548d",
+    "md5_image": "323a9e7d8cfcbade9d02fad52cb58f47",
+    "artist": {
+     "id": 179975,
+     "name": "Solomun",
+     "tracklist": "https://api.deezer.com/artist/179975/top?limit=50",
+     "type": "artist"
+    },
+    "album": {
+     "id": 1031497392,
+     "title": "Raider on the Storm",
+     "cover": "https://api.deezer.com/album/1031497392/image",
+     "cover_small": "https://cdn-images.dzcdn.net/images/cover/323a9e7d8cfcbade9d02fad52cb58f47/56x56-000000-80-0-0.jpg",
+     "cover_medium": "https://cdn-images.dzcdn.net/images/cover/323a9e7d8cfcbade9d02fad52cb58f47/250x250-000000-80-0-0.jpg",
+     "cover_big": "https://cdn-images.dzcdn.net/images/cover/323a9e7d8cfcbade9d02fad52cb58f47/500x500-000000-80-0-0.jpg",
+     "cover_xl": "https://cdn-images.dzcdn.net/images/cover/323a9e7d8cfcbade9d02fad52cb58f47/1000x1000-000000-80-0-0.jpg",
+     "md5_image": "323a9e7d8cfcbade9d02fad52cb58f47",
+     "tracklist": "https://api.deezer.com/album/1031497392/tracks",
+     "type": "album"
+    },
+    "type": "track"
+   }
+  ]
+ }
+}
