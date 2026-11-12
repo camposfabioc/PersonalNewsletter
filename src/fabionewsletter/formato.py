@@ -84,7 +84,10 @@ def _item(numero: int, n: Novidade, agora: datetime) -> str:
         quando = _horario(n.jogo.inicio, n.jogo.horario_definido, agora)
         confronto = f"{n.jogo.mandante} × {n.jogo.visitante}"
         return f"{numero}. {quando} {_link(confronto, n.url)}"
-    return f"{numero}. {_link(n.titulo, n.url)}"
+    linha = f"{numero}. {_link(n.titulo, n.url)}"
+    if n.noticia and n.noticia.importancia > 1:
+        linha += f" <i>({n.noticia.importancia} fontes)</i>"
+    return linha
 
 
 def _horario(inicio: datetime, definido: bool, agora: datetime) -> str:

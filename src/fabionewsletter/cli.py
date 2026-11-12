@@ -125,10 +125,17 @@ def _edition(args: argparse.Namespace) -> int:
     if args.dry_run:
         for m in r.mensagens:
             print(f"\n{'─' * 60}\n{_texto_puro(m.texto)}")
-        print(f"{'─' * 60}\n(dry-run: nada enviado, nada gravado)")
+        print(
+            f"{'─' * 60}\n~{r.segundos / 60:.1f} min de leitura, {len(r.omitidas)} omitida(s)"
+            "\n(dry-run: nada enviado, nada gravado)"
+        )
     else:
         n = sum(len(m.novidades) for m in r.mensagens)
-        print(f"Enviada: {len(r.mensagens)} mensagem(ns), {n} Novidade(s).", file=sys.stderr)
+        print(
+            f"Enviada: {len(r.mensagens)} mensagem(ns), {n} Novidade(s), "
+            f"~{r.segundos / 60:.1f} min, {len(r.omitidas)} omitida(s).",
+            file=sys.stderr,
+        )
     return 0
 
 

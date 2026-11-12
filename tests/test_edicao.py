@@ -463,7 +463,8 @@ def test_edicao_de_verdade_grava_o_acervo_e_a_saude(estado):
     _edicao(estado, QUI, coletores, mensageiro=FalsoTelegram())
 
     [(n, momento)] = estado.candidatas(QUI - timedelta(days=30), QUI)
-    assert n.titulo == "Vista agora" and momento == QUI
+    assert n.titulo == "Vista agora"
+    assert momento == noticia.quando  # primeira coleta do feed: vale a data de publicação
     assert estado.saude("rss:https://arstechnica.com/ai/feed/").falhas_seguidas == 0
 
 

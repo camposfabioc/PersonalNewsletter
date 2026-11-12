@@ -8,8 +8,11 @@ acervo; a ESPN, que já guarda o histórico na API, continua sendo consultada na
 **Momento** é o instante que conta para a janela. Normalmente é a data de publicação; mas um
 item que só aparece no feed depois (feed gerado por scraping, publicação retroativa) conta a
 partir de quando foi visto, desde que o atraso seja de no máximo `ATRASO_TOLERADO`. Mais velho
-que isso é histórico do feed (ex.: um feed recém-adicionado) e fica com a data de publicação,
-que já caiu fora das janelas.
+que isso é histórico do feed e fica com a data de publicação, que já caiu fora das janelas.
+
+Na **primeira coleta de uma Fonte** (feed recém-adicionado, ou o primeiro `collect` no Pi) vale
+sempre a data de publicação: senão os 2 dias de histórico do feed entrariam todos de uma vez
+na Edição seguinte.
 """
 
 from __future__ import annotations
@@ -20,7 +23,7 @@ ATRASO_TOLERADO = timedelta(days=2)
 RETENCAO = timedelta(days=15)  # semana do sábado + teto de 3 dias da janela + folga
 
 
-def momento(quando: datetime, visto_em: datetime) -> datetime:
-    if timedelta(0) < visto_em - quando <= ATRASO_TOLERADO:
+def momento(quando: datetime, visto_em: datetime, *, fonte_nova: bool = False) -> datetime:
+    if not fonte_nova and timedelta(0) < visto_em - quando <= ATRASO_TOLERADO:
         return visto_em
     return quando

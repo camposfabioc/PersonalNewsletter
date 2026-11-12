@@ -29,6 +29,7 @@ from .fontes import espn, rss
 from .formato import Mensagem, formatar_edicao
 from .janela import FUSO, Janela, janela_da_edicao, tipo_da_edicao
 from .novidade import Novidade
+from .orcamento import aviso_de_omitidas, cortar
 
 log = logging.getLogger(__name__)
 
@@ -53,6 +54,8 @@ class Resultado:
     falhas: dict[str, str] = field(default_factory=dict)  # Fonte.chave → erro
     enviada: bool = False
     pulada: str | None = None  # motivo, se nada foi feito
+    omitidas: list[Novidade] = field(default_factory=list)  # cortadas pelo Orçamento ou teto
+    segundos: float = 0.0  # tempo de leitura estimado
 
 
 class ErroDaEdicao(Exception):
@@ -141,14 +144,19 @@ def executar(
         candidatas += _do_acervo(cfg, estado, tipo, janela, agora, coleta, coletores, acumulaveis)
         novidades = deduplicar(filtrar(candidatas, cfg), estado.ja_entregues)
         novidades = _agrupar(cfg, estado, novidades, agora, embeddings, resultado.falhas)
-        resultado.mensagens = formatar_edicao(novidades, cfg, agora)
+        corte = cortar(novidades, cfg, tipo)
+        resultado.omitidas, resultado.segundos = corte.omitidas, corte.segundos
+        rodape = [aviso_de_omitidas(len(corte.omitidas))] if corte.omitidas else []
+        resultado.mensagens = formatar_edicao(corte.escolhidas, cfg, agora, rodape=rodape)
         if dry_run:
             return resultado
 
         for i, mensagem in enumerate(resultado.mensagens):
             mensageiro.enviar(mensagem.texto, silenciosa=i > 0)  # só a 1ª notifica
             enviadas.extend(mensagem.novidades)
-        estado.registrar_entrega(tipo, janela.inicio, janela.fim, _entregues(enviadas), agora)
+        estado.registrar_entrega(
+            tipo, janela.inicio, janela.fim, _entregues(enviadas), agora, corte.omitidas
+        )
         resultado.enviada = True
         return resultado
     except Exception as e:
@@ -232,8 +240,11 @@ def _do_acervo(
     desde = min(janela.inicio, janela.inicio_semana)
     lidas = {(n.chave, n.fonte): (n, m) for n, m in estado.candidatas(desde, janela.fim)}
     gravados = estado.momentos((n.chave, n.fonte) for n in coleta.novidades)
+    conhecidas = estado.fontes_no_acervo(n.fonte for n in coleta.novidades)
     for n in coleta.novidades:
-        m = gravados.get((n.chave, n.fonte)) or acervo.momento(n.quando, agora)
+        m = gravados.get((n.chave, n.fonte)) or acervo.momento(
+            n.quando, agora, fonte_nova=n.fonte not in conhecidas
+        )
         lidas.setdefault((n.chave, n.fonte), (n, m))
 
     ativas = {f.chave for _, f in _fontes_acumulaveis(cfg, coletores, acumulaveis)}

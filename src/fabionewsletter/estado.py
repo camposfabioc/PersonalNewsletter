@@ -78,6 +78,15 @@ MIGRACOES: list[str] = [
     );
     CREATE INDEX embeddings_usado ON embeddings (usado_em);
     """,
+    # 4 — Novidades omitidas pelo Orçamento, para o botão "ver o resto" (passos 2.6 e 3.5)
+    """
+    CREATE TABLE omitidas (
+        edicao_id INTEGER NOT NULL REFERENCES edicoes (id),
+        posicao   INTEGER NOT NULL,   -- ordem de prioridade
+        novidade  TEXT NOT NULL,      -- JSON (novidade.para_dict)
+        PRIMARY KEY (edicao_id, posicao)
+    );
+    """,
 ]
 
 
@@ -163,13 +172,27 @@ class Estado:
         janela_fim: datetime,
         novidades: Iterable[NovidadeEntregue],
         agora: datetime,
+        omitidas: Iterable[Novidade] = (),
     ) -> int:
-        """Grava a Edição entregue e as Novidades dela numa transação só.
+        """Grava a Edição entregue, as Novidades dela e as omitidas numa transação só.
         Uma Novidade já entregue antes continua associada à primeira Edição."""
         with self._transacao():
             edicao_id = self._inserir_edicao(tipo, janela_inicio, janela_fim, agora, "entregue")
             self._inserir_novidades(edicao_id, novidades)
+            self._db.executemany(
+                "INSERT INTO omitidas (edicao_id, posicao, novidade) VALUES (?, ?, ?)",
+                [
+                    (edicao_id, i, json.dumps(para_dict(n), ensure_ascii=False))
+                    for i, n in enumerate(omitidas)
+                ],
+            )
         return edicao_id
+
+    def omitidas_da(self, edicao_id: int) -> list[Novidade]:
+        linhas = self._db.execute(
+            "SELECT novidade FROM omitidas WHERE edicao_id = ? ORDER BY posicao", (edicao_id,)
+        )
+        return [de_dict(json.loads(r[0])) for r in linhas]
 
     def registrar_falha(
         self,
@@ -288,13 +311,16 @@ class Estado:
         self,
         novidades: Iterable[Novidade],
         agora: datetime,
-        momento: Callable[[datetime, datetime], datetime],
+        momento: Callable[..., datetime],
     ) -> int:
         """Guarda (ou atualiza) as candidatas; devolve quantas eram novas. `visto_em` e
-        `momento` ficam os da primeira coleta; o conteúdo é o da mais recente."""
+        `momento` ficam os da primeira coleta; o conteúdo é o da mais recente.
+        `momento(quando, visto_em, fonte_nova=...)`: fonte_nova = Fonte sem nada no acervo."""
         visto = _iso(agora)
         novas = 0
+        novidades = list(novidades)
         with self._transacao():
+            conhecidas = self._fontes_no_acervo({n.fonte for n in novidades})
             for n in novidades:
                 cursor = self._db.execute(
                     """INSERT INTO candidatas
@@ -311,12 +337,22 @@ class Estado:
                         n.assunto,
                         _iso(n.quando),
                         visto,
-                        _iso(momento(n.quando, agora)),
+                        _iso(momento(n.quando, agora, fonte_nova=n.fonte not in conhecidas)),
                         json.dumps(para_dict(n), ensure_ascii=False),
                     ),
                 )
                 novas += cursor.fetchone()[0] == visto
         return novas
+
+    def fontes_no_acervo(self, fontes: Iterable[str]) -> set[str]:
+        return self._fontes_no_acervo(set(fontes))
+
+    def _fontes_no_acervo(self, fontes: set[str]) -> set[str]:
+        return {
+            f
+            for f in fontes
+            if self._db.execute("SELECT 1 FROM candidatas WHERE fonte = ? LIMIT 1", (f,)).fetchone()
+        }
 
     def candidatas(self, desde: datetime, ate: datetime) -> list[tuple[Novidade, datetime]]:
         """(Novidade, momento) com `desde < momento <= ate`, em ordem de momento."""

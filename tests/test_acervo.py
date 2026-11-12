@@ -51,7 +51,27 @@ def test_momento(publicado_ha, esperado):
 # --- gravação -----------------------------------------------------------------------------
 
 
+def _conhecer_a_fonte(estado, fonte="rss:a"):
+    """Uma coleta antiga da Fonte: as próximas já não são a primeira."""
+    antiga = _noticia(chave="noticia:antiga", fonte=fonte, quando=AGORA - timedelta(days=10))
+    estado.guardar_candidatas([antiga], AGORA - timedelta(days=10), acervo.momento)
+
+
+def test_primeira_coleta_de_uma_fonte_usa_a_data_de_publicacao(estado):
+    n = _noticia(quando=AGORA - timedelta(hours=30))  # dentro do atraso tolerado
+    estado.guardar_candidatas([n], AGORA, acervo.momento)
+    [(_, momento)] = estado.candidatas(AGORA - timedelta(days=2), AGORA)
+    assert momento == n.quando  # feed novo: o histórico não entra todo de uma vez
+
+    outra = _noticia(chave="noticia:y", quando=AGORA - timedelta(hours=30))
+    estado.guardar_candidatas([outra], AGORA + timedelta(hours=3), acervo.momento)
+    assert estado.momentos([("noticia:y", "rss:a")]) == {
+        ("noticia:y", "rss:a"): AGORA + timedelta(hours=3)  # fonte conhecida: conta de quando viu
+    }
+
+
 def test_mesma_candidata_coletada_duas_vezes_fica_uma_com_o_momento_da_primeira(estado):
+    _conhecer_a_fonte(estado)
     n = _noticia()
     assert estado.guardar_candidatas([n], AGORA, acervo.momento) == 1
 
@@ -67,9 +87,11 @@ def test_mesma_chave_de_duas_fontes_fica_nas_duas(estado):
     a, b = _noticia(fonte="rss:a"), _noticia(fonte="rss:b")
     assert estado.guardar_candidatas([a, b], AGORA, acervo.momento) == 2
     assert len(estado.candidatas(AGORA - timedelta(days=1), AGORA)) == 2
+    assert estado.fontes_no_acervo(["rss:a", "rss:b", "rss:c"]) == {"rss:a", "rss:b"}
 
 
 def test_leitura_usa_o_intervalo_semiaberto_do_momento(estado):
+    _conhecer_a_fonte(estado)
     estado.guardar_candidatas([_noticia()], AGORA, acervo.momento)
     assert estado.candidatas(AGORA, AGORA + timedelta(hours=1)) == []  # (desde, ...]
     assert len(estado.candidatas(AGORA - timedelta(seconds=1), AGORA)) == 1  # [..., ate]
@@ -86,6 +108,7 @@ def test_retencao_apaga_so_o_que_ficou_para_tras(estado):
 
 
 def test_momentos_ja_gravados(estado):
+    _conhecer_a_fonte(estado)
     estado.guardar_candidatas([_noticia()], AGORA, acervo.momento)
     assert estado.momentos([("noticia:x", "rss:a"), ("noticia:y", "rss:a")]) == {
         ("noticia:x", "rss:a"): AGORA
