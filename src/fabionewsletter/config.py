@@ -136,6 +136,7 @@ class Participacao(_Modelo):
 
 class Assunto(_Modelo):
     nome: str
+    emoji: str | None = None  # no cabeçalho da seção
     edicoes: Annotated[dict[Edicao, Participacao], Field(min_length=1)]
     filtro: Filtro = Filtro()
     fontes: list[Fonte] = []

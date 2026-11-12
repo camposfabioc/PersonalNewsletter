@@ -16,60 +16,71 @@ prioridade:
 assuntos:
   esportes:
     nome: Esportes
+    emoji: ⚽🏀
     edicoes:
       diaria:
       sabado:  # + rodada da Premier League do fim de semana (passo 2.11)
 
   shows:
     nome: Shows
+    emoji: 🎧
     edicoes:
       diaria:
       sabado:
 
   ai:
     nome: AI
+    emoji: 🤖
     edicoes:
       diaria: {teto: 3}
       sabado: {janela: semana}  # resumo da semana
 
   projetos-ai:
     nome: Projetos de AI
+    emoji: 🛠️
     edicoes:
       sabado: {teto: 5, janela: semana}  # repos/ferramentas mais falados da semana
 
   milhas:
     nome: Milhas
+    emoji: ✈️
     edicoes:
       diaria:
 
   games:
     nome: Games
+    emoji: 🎮
     edicoes:
       diaria: {so_seguidos: true}
       sabado: {janela: semana}  # todos os lançamentos
 
   espaco:
     nome: Espaço
+    emoji: 🚀
     edicoes:
       diaria:
 
   eindhoven:
     nome: Eindhoven
+    emoji: 🏙️
     edicoes:
       sabado: {teto: 5, janela: semana}
 
   taubate:
     nome: Taubaté
+    emoji: 🏡
     edicoes:
       sabado: {teto: 5, janela: semana}
 
   cripto:
     nome: Cripto
+    emoji: 🪙
     edicoes:
       sabado: {teto: 5, janela: semana}
 
   musica:
     nome: Música
+    emoji: 🎵
     edicoes:
       sabado: {janela: semana}  # lançamentos + anúncios novos dos clubs
 
