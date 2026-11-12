@@ -1,4 +1,4 @@
-# Pesquisa de fontes de dados para o DailyNewsletter (Pi 5 -> Telegram)
+# Pesquisa de fontes de dados para o FabioNewsletter (Pi 5 -> Telegram)
 
 Data da pesquisa: 2026-11-11. Legenda: **[testado]** = chamei o endpoint hoje e funcionou; **[doc]** = confirmado em documentação oficial; **[não verificado]** = só fontes de terceiros ou não consegui confirmar.
 

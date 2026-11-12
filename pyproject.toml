@@ -3,7 +3,7 @@ requires = ["setuptools>=64"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "dailynewsletter"
+name = "fabionewsletter"
 version = "0.0.1"
 description = "Edição diária no Telegram com as Novidades dos Assuntos e Seguidos do leitor, no lugar do feed das redes sociais."
 requires-python = ">=3.13"

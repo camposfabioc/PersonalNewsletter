@@ -1,4 +1,4 @@
-# Assuntos, Seguidos e Fontes do DailyNewsletter.
+# Assuntos, Seguidos e Fontes do FabioNewsletter.
 # Vocabulário em GLOSSARY.md; regras em spec.md (seções 5 e 6).
 # Validar com: .venv/bin/pytest tests/test_config_real.py
 

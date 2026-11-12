@@ -1,6 +1,6 @@
 from pathlib import Path
 
-from dailynewsletter.config import carregar
+from fabionewsletter.config import carregar
 
 CONFIG = Path(__file__).parent.parent / "config" / "assuntos.yaml"
 

@@ -1,4 +1,4 @@
-# DailyNewsletter
+# FabioNewsletter
 
 Toda manhã, uma **Edição** curta no Telegram com as Novidades dos Assuntos que o leitor
 acompanha (Esportes, Shows, AI, Milhas, Games, Espaço, Eindhoven), no lugar do feed do Instagram.
