@@ -1,0 +1,160 @@
+"""Orquestrador da Edição (spec 7): janela → coletar → dedup → formatar → enviar → registrar.
+
+Falha de uma Fonte não derruba a Edição (fica na saúde das Fontes). Falha geral vira uma linha
+de aviso no Telegram e uma Edição com status "falhou", que não move a janela.
+"""
+
+from __future__ import annotations
+
+import logging
+from collections.abc import Callable, Iterable
+from dataclasses import dataclass, field
+from datetime import datetime
+from typing import Any, Protocol
+
+import httpx
+
+from .config import Config, Seguido
+from .dedup import deduplicar
+from .estado import Estado, NovidadeEntregue
+from .fontes import espn
+from .formato import Mensagem, formatar_edicao
+from .janela import FUSO, Janela, janela_da_edicao, tipo_da_edicao
+from .novidade import Novidade
+
+log = logging.getLogger(__name__)
+
+Coletor = Callable[[Any, Seguido, Janela, httpx.Client], list[Novidade]]
+
+# Tipos de Fonte já implementados; os outros do YAML são pulados até ganharem coletor.
+COLETORES: dict[str, Coletor] = {"espn": espn.coletar}
+
+
+class Mensageiro(Protocol):
+    def enviar(self, texto: str, *, silenciosa: bool = False) -> list[int]: ...
+
+
+@dataclass
+class Resultado:
+    tipo: str
+    janela: Janela
+    mensagens: list[Mensagem] = field(default_factory=list)
+    falhas: dict[str, str] = field(default_factory=dict)  # Fonte.chave → erro
+    enviada: bool = False
+    pulada: str | None = None  # motivo, se nada foi feito
+
+
+class ErroDaEdicao(Exception):
+    """A Edição não pôde ser gerada ou enviada por inteiro."""
+
+
+def executar(
+    cfg: Config,
+    estado: Estado,
+    http: httpx.Client,
+    agora: datetime,
+    *,
+    mensageiro: Mensageiro | None = None,
+    dry_run: bool = False,
+    forcar: bool = False,
+    coletores: dict[str, Coletor] | None = None,
+) -> Resultado:
+    coletores = COLETORES if coletores is None else coletores
+    tipo = tipo_da_edicao(agora)
+    ultima = estado.ultima_entregue()
+    janela = janela_da_edicao(agora, ultima.janela_fim if ultima else None)
+    resultado = Resultado(tipo=tipo, janela=janela)
+
+    if ultima and not forcar and _mesmo_dia(ultima.registrada_em, agora):
+        resultado.pulada = "já houve uma Edição entregue hoje (use --forcar para enviar outra)"
+        return resultado
+    if not dry_run and mensageiro is None:
+        raise ValueError("sem mensageiro só é possível rodar em dry-run")
+
+    enviadas: list[Novidade] = []
+    try:
+        candidatas = _coletar(cfg, tipo, janela, http, coletores, resultado.falhas)
+        if not dry_run:
+            _registrar_saude(estado, cfg, tipo, coletores, resultado.falhas, agora)
+        novidades = deduplicar(candidatas, estado.ja_entregues)
+        resultado.mensagens = formatar_edicao(novidades, cfg, agora)
+        if dry_run:
+            return resultado
+
+        for i, mensagem in enumerate(resultado.mensagens):
+            mensageiro.enviar(mensagem.texto, silenciosa=i > 0)  # só a 1ª notifica
+            enviadas.extend(mensagem.novidades)
+        estado.registrar_entrega(tipo, janela.inicio, janela.fim, _entregues(enviadas), agora)
+        resultado.enviada = True
+        return resultado
+    except Exception as e:
+        erro = f"{type(e).__name__}: {e}"
+        log.exception("Edição falhou")
+        if not dry_run:
+            estado.registrar_falha(
+                tipo, janela.inicio, janela.fim, erro, agora, _entregues(enviadas)
+            )
+            _avisar(mensageiro, erro)
+        raise ErroDaEdicao(erro) from e
+
+
+def _coletar(
+    cfg: Config,
+    tipo: str,
+    janela: Janela,
+    http: httpx.Client,
+    coletores: dict[str, Coletor],
+    falhas: dict[str, str],
+) -> list[Novidade]:
+    """Na ordem dos Seguidos no YAML (é a ordem de desempate da dedup)."""
+    novidades: list[Novidade] = []
+    for seguido, fonte in _fontes_ativas(cfg, tipo, coletores):
+        try:
+            novidades += coletores[fonte.tipo](fonte, seguido, janela, http)
+        except Exception as e:
+            falhas[fonte.chave] = f"{type(e).__name__}: {e}"
+            log.warning("Fonte %s falhou: %s", fonte.chave, e)
+    return novidades
+
+
+def _fontes_ativas(cfg: Config, tipo: str, coletores: dict[str, Coletor]) -> Iterable[tuple]:
+    for seguido in cfg.seguidos:
+        for fonte in seguido.fontes:
+            assunto = cfg.assuntos[seguido.assunto_da(fonte)]
+            if fonte.tipo in coletores and tipo in assunto.edicoes:
+                yield seguido, fonte
+
+
+def _registrar_saude(estado, cfg, tipo, coletores, falhas, agora) -> None:
+    vistas = set()
+    for _, fonte in _fontes_ativas(cfg, tipo, coletores):
+        if fonte.chave not in vistas:
+            vistas.add(fonte.chave)
+            estado.registrar_coleta(fonte.chave, agora, erro=falhas.get(fonte.chave))
+
+
+def _entregues(novidades: Iterable[Novidade]) -> list[NovidadeEntregue]:
+    return [
+        NovidadeEntregue(
+            chave=n.chave,
+            assunto=n.assunto,
+            tipo=n.tipo,
+            titulo=n.titulo,
+            url=n.url,
+            seguido=n.seguido,
+        )
+        for n in novidades
+    ]
+
+
+def _avisar(mensageiro: Mensageiro | None, erro: str) -> None:
+    if mensageiro is None:
+        return
+    try:
+        mensageiro.enviar(f"⚠️ A Edição de hoje falhou: {erro[:300]}")
+    except Exception:
+        log.exception("nem o aviso de erro pôde ser enviado")
+
+
+def _mesmo_dia(a: datetime, b: datetime) -> bool:
+    return a.astimezone(FUSO).date() == b.astimezone(FUSO).date()

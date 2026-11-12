@@ -139,16 +139,7 @@ class Estado:
         Uma Novidade já entregue antes continua associada à primeira Edição."""
         with self._transacao():
             edicao_id = self._inserir_edicao(tipo, janela_inicio, janela_fim, agora, "entregue")
-            self._db.executemany(
-                """INSERT INTO novidades_entregues
-                   (chave, edicao_id, assunto, tipo, seguido, titulo, url)
-                   VALUES (?, ?, ?, ?, ?, ?, ?)
-                   ON CONFLICT (chave) DO NOTHING""",
-                [
-                    (n.chave, edicao_id, n.assunto, n.tipo, n.seguido, n.titulo, n.url)
-                    for n in novidades
-                ],
-            )
+            self._inserir_novidades(edicao_id, novidades)
         return edicao_id
 
     def registrar_falha(
@@ -158,10 +149,26 @@ class Estado:
         janela_fim: datetime,
         erro: str,
         agora: datetime,
+        novidades: Iterable[NovidadeEntregue] = (),
     ) -> int:
-        """Grava uma Edição que falhou. Ela não move a janela da próxima."""
+        """Grava uma Edição que falhou. Ela não move a janela da próxima, mas as `novidades`
+        que chegaram a ser enviadas antes da falha contam como entregues (não se repetem)."""
         with self._transacao():
-            return self._inserir_edicao(tipo, janela_inicio, janela_fim, agora, "falhou", erro)
+            edicao_id = self._inserir_edicao(tipo, janela_inicio, janela_fim, agora, "falhou", erro)
+            self._inserir_novidades(edicao_id, novidades)
+        return edicao_id
+
+    def _inserir_novidades(self, edicao_id: int, novidades: Iterable[NovidadeEntregue]) -> None:
+        self._db.executemany(
+            """INSERT INTO novidades_entregues
+               (chave, edicao_id, assunto, tipo, seguido, titulo, url)
+               VALUES (?, ?, ?, ?, ?, ?, ?)
+               ON CONFLICT (chave) DO NOTHING""",
+            [
+                (n.chave, edicao_id, n.assunto, n.tipo, n.seguido, n.titulo, n.url)
+                for n in novidades
+            ],
+        )
 
     def _inserir_edicao(self, tipo, inicio, fim, agora, status, erro=None) -> int:
         cursor = self._db.execute(
