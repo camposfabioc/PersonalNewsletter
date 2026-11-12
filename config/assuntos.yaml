@@ -126,7 +126,7 @@ seguidos:
   - {id: avangart-tabldot, nome: Avangart Tabldot, assunto: musica}
   - {id: carlita, nome: Carlita, assunto: musica}
   - {id: ivory, nome: Ivory, assunto: musica}  # há mais de um "Ivory": escolher o certo no 2.7
-  - {id: lujya-karma, nome: Lujya Karma, assunto: musica}
+  - {id: julya-karma, nome: Julya Karma, assunto: musica}
   - {id: jamie-jones, nome: Jamie Jones, assunto: musica}
 
   # --- Selos (lançamentos em Música, eventos em Shows) -------------------------------------
