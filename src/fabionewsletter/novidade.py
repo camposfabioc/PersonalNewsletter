@@ -27,7 +27,10 @@ class Jogo:
     status: str = ""  # descrição da ESPN: "Full Time", "Final Score - After Penalties"…
     nota: str | None = None  # ex.: "NBA Cup - Group Play", "Liverpool win 6-5 on penalties"
     local: str | None = None
-    frase: str | None = None  # frase de resumo (passo 1.6)
+    mandante_curto: str | None = None  # "Spurs", "Bulls"
+    visitante_curto: str | None = None
+    frase: str | None = None  # headline do recap da ESPN (inglês), quando existe
+    destaques: str | None = None  # gols por time (futebol) ou cestinhas (NBA)
 
     @property
     def placar(self) -> str:

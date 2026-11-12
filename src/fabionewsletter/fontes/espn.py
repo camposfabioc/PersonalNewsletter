@@ -1,5 +1,5 @@
-"""Fonte ESPN (API JSON não oficial): resultados desde a última Edição (com frase de resumo) e
-jogos das próximas 24 h.
+"""Fonte ESPN (API JSON não oficial): resultados desde a última Edição, com recap e gols ou
+cestinhas, e jogos das próximas 24 h.
 
 Por time, `.../{esporte}/{liga}/teams/{time}/schedule`. No futebol essa URL só traz jogos
 encerrados; os futuros vêm com `?fixture=true`. Na NBA uma chamada traz os dois.
@@ -51,44 +51,75 @@ def coletar(
         for evento in resposta["events"]:
             eventos[str(evento.get("id"))] = evento
     return [
-        _com_frase(n, fonte, http, buscar) if n.tipo == "jogo" else n
+        _com_resumo(n, fonte, http, buscar) if n.tipo == "jogo" else n
         for n in novidades(eventos.values(), fonte, seguido, janela)
     ]
 
 
-# --- frase do jogo (passo 1.6) ------------------------------------------------------------
+# --- frase e destaques do jogo (passo 1.6) ------------------------------------------------
 
 
 def url_resumo(fonte: FonteEspn, jogo: Jogo) -> str:
     return f"{BASE}/{fonte.esporte}/{jogo.liga}/summary"
 
 
-def _com_frase(
+def _com_resumo(
     novidade: Novidade, fonte: FonteEspn, http: httpx.Client, buscar: Callable[..., Any]
 ) -> Novidade:
     """Sem resumo (erro ou formato estranho) a Novidade segue só com o placar."""
     jogo = novidade.jogo
     try:
         resumo = buscar(http, url_resumo(fonte, jogo), {"event": jogo.evento_id})
-        texto = frase(resumo, ordem=(jogo.mandante, jogo.visitante))
+        texto = frase(resumo)
+        extra = destaques(resumo, jogo)
     except (ErroDeFonte, KeyError, TypeError, ValueError, AttributeError) as e:
-        log.warning("ESPN: sem frase para o evento %s (%s)", jogo.evento_id, e)
+        log.warning("ESPN: sem resumo para o evento %s (%s)", jogo.evento_id, e)
         return novidade
-    return replace(novidade, jogo=replace(jogo, frase=texto)) if texto else novidade
+    return replace(novidade, jogo=replace(jogo, frase=texto, destaques=extra))
 
 
-def frase(resumo: dict[str, Any], ordem: tuple[str, ...] = ()) -> str | None:
-    """Headline do recap da ESPN; sem recap, os gols ("PSV Eindhoven: Mijnans 1', 15'; …"), com os
-    times na `ordem` dada (mandante primeiro); sem gols, None."""
+def frase(resumo: dict[str, Any]) -> str | None:
+    """Headline do recap da ESPN (em inglês), se houver."""
     artigo = resumo.get("article") or {}
     for campo in ("headline", "description"):
         texto = (artigo.get(campo) or "").strip().lstrip("—–- ").strip()
         if texto:
             return texto
-    return _frase_dos_gols(resumo.get("keyEvents") or [], ordem)
+    return None
 
 
-def _frase_dos_gols(eventos: list[dict[str, Any]], ordem: tuple[str, ...]) -> str | None:
+def destaques(resumo: dict[str, Any], jogo: Jogo) -> str | None:
+    """Futebol: os gols por time. NBA: o cestinha de cada time. Mandante primeiro."""
+    ordem = (jogo.mandante, jogo.visitante)
+    if resumo.get("leaders") and not resumo.get("keyEvents"):
+        curtos = {jogo.mandante: jogo.mandante_curto, jogo.visitante: jogo.visitante_curto}
+        return _cestinhas(resumo["leaders"], ordem, curtos)
+    return _gols(resumo.get("keyEvents") or [], ordem)
+
+
+def _cestinhas(
+    leaders: list[dict[str, Any]], ordem: tuple[str, ...], curtos: dict[str, str | None]
+) -> str | None:
+    por_time: dict[str, str] = {}
+    for time in leaders:
+        nome = (time.get("team") or {}).get("displayName")
+        pontos = next((c for c in time.get("leaders") or [] if c.get("name") == "points"), None)
+        if not nome or not pontos or not pontos.get("leaders"):
+            continue
+        lider = pontos["leaders"][0]
+        jogador = (lider.get("athlete") or {}).get("displayName")
+        if jogador:
+            por_time[nome] = f"{jogador} {lider.get('displayValue')} ({curtos.get(nome) or nome})"
+    if not por_time:
+        return None
+    return "Cestinhas: " + " · ".join(por_time[t] for t in _na_ordem(por_time, ordem))
+
+
+def _na_ordem(times: Iterable[str], ordem: tuple[str, ...]) -> list[str]:
+    return sorted(times, key=lambda t: ordem.index(t) if t in ordem else len(ordem))
+
+
+def _gols(eventos: list[dict[str, Any]], ordem: tuple[str, ...]) -> str | None:
     por_time: dict[str, dict[str, list[str]]] = {}  # time → autor → minutos, na ordem
     for evento in eventos:
         tipo = (evento.get("type") or {}).get("type") or ""
@@ -111,10 +142,9 @@ def _frase_dos_gols(eventos: list[dict[str, Any]], ordem: tuple[str, ...]) -> st
         por_time.setdefault(time, {}).setdefault(autor, []).append(minuto)
     if not por_time:
         return None
-    times = sorted(por_time, key=lambda t: ordem.index(t) if t in ordem else len(ordem))
     return " · ".join(
         f"{time}: " + "; ".join(f"{autor} {', '.join(m)}" for autor, m in por_time[time].items())
-        for time in times
+        for time in _na_ordem(por_time, ordem)
     )
 
 
@@ -186,6 +216,8 @@ def _jogo(evento: dict[str, Any], fonte: FonteEspn) -> tuple[Jogo, str | None]:
         horario_definido=bool(evento.get("timeValid", True)),
         mandante=casa["team"]["displayName"],
         visitante=fora["team"]["displayName"],
+        mandante_curto=casa["team"].get("shortDisplayName"),
+        visitante_curto=fora["team"].get("shortDisplayName"),
         mandante_id=str(casa["team"]["id"]),
         visitante_id=str(fora["team"]["id"]),
         encerrado=encerrado,
