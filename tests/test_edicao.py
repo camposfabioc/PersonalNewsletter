@@ -365,3 +365,40 @@ def test_janela_semana_no_sabado_olha_sete_dias(estado):
     assert janela.inicio == r.janela.inicio_semana
     assert janela.inicio == datetime(2026, 11, 7, 7, 0, tzinfo=UTC)  # sáb 07/11 08:00 Amsterdam
     assert janela.fim == r.janela.fim
+
+
+def test_so_seguidos_deixa_de_fora_as_fontes_do_proprio_assunto(estado):
+    cfg = Config.model_validate(
+        {
+            "orcamento_minutos": {"diaria": 5, "sabado": 15},
+            "prioridade": ["games"],
+            "assuntos": {
+                "games": {
+                    "nome": "Games",
+                    "edicoes": {"diaria": {"so_seguidos": True}, "sabado": {"janela": "semana"}},
+                    "fontes": [{"tipo": "rss", "url": "https://www.eurogamer.net/feed"}],
+                }
+            },
+            "seguidos": [
+                {
+                    "id": "um-jogo",
+                    "nome": "Um Jogo",
+                    "assunto": "games",
+                    "fontes": [{"tipo": "rss", "url": "https://um-jogo.com/feed"}],
+                }
+            ],
+        }
+    )
+    coletores, vistos = _coletor_espiao()
+    with httpx.Client() as http:
+        edicao.executar(cfg, estado, http, QUI, dry_run=True, coletores=coletores)
+        assert [f.url for f, _, _ in vistos] == ["https://um-jogo.com/feed"]  # quinta
+
+        vistos.clear()
+        edicao.executar(
+            cfg, estado, http, QUI + timedelta(days=2), dry_run=True, coletores=coletores
+        )
+        assert [f.url for f, _, _ in vistos] == [
+            "https://um-jogo.com/feed",
+            "https://www.eurogamer.net/feed",
+        ]  # sábado

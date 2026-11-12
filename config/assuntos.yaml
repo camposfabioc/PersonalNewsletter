@@ -75,8 +75,8 @@ assuntos:
     nome: Games
     emoji: 🎮
     edicoes:
-      diaria: {so_seguidos: true}
-      sabado: {janela: semana}  # todos os lançamentos
+      diaria: {so_seguidos: true}  # só lançamentos de jogos Seguidos (4.1)
+      sabado: {teto: 5, janela: semana}  # top 5 notícias da semana (+ lançamentos, 4.1)
 
   espaco:
     nome: Espaço

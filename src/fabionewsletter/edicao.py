@@ -124,7 +124,8 @@ def _fontes_ativas(
     cfg: Config, tipo: str, coletores: dict[str, Coletor]
 ) -> Iterable[tuple[Seguido | None, Any, Participacao]]:
     """Fontes com coletor cujo Assunto entra na Edição `tipo`: primeiro as dos Seguidos, depois
-    as dos próprios Assuntos (essas saem com o `assunto` preenchido, para o coletor saber)."""
+    as dos próprios Assuntos (essas saem com o `assunto` preenchido, para o coletor saber).
+    Com `so_seguidos`, as Fontes do próprio Assunto ficam de fora nessa Edição."""
     for seguido in cfg.seguidos:
         for fonte in seguido.fontes:
             participacao = cfg.assuntos[seguido.assunto_da(fonte)].edicoes.get(tipo)
@@ -132,8 +133,10 @@ def _fontes_ativas(
                 yield seguido, fonte, participacao
     for assunto_id, assunto in cfg.assuntos.items():
         participacao = assunto.edicoes.get(tipo)
+        if participacao is None or participacao.so_seguidos:
+            continue
         for fonte in assunto.fontes:
-            if fonte.tipo in coletores and participacao is not None:
+            if fonte.tipo in coletores:
                 yield None, fonte.model_copy(update={"assunto": assunto_id}), participacao
 
 
