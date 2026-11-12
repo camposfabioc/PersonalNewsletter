@@ -131,3 +131,23 @@ def test_chave_repetida_no_yaml(tmp_path):
 def test_arquivo_inexistente(tmp_path):
     with pytest.raises(ErroDeConfiguracao, match="não consegui ler"):
         carregar(tmp_path / "nao-existe.yaml")
+
+
+def test_paises_do_seguido(tmp_path):
+    texto = VALIDO.replace("    instagram: djx\n", "    instagram: djx\n    paises: [NL, BR]\n")
+    cfg = carregar(_escrever(tmp_path, texto))
+    chelsea, dj = cfg.seguidos
+
+    assert chelsea.paises == ["NL"]  # padrão
+    assert chelsea.acompanha_pais("nl") and not chelsea.acompanha_pais("BE")
+    assert dj.acompanha_pais("BR") and not dj.acompanha_pais("DE")
+
+
+def test_paises_todos(tmp_path):
+    texto = VALIDO.replace("    instagram: djx\n", "    instagram: djx\n    paises: ['*']\n")
+    assert carregar(_escrever(tmp_path, texto)).seguidos[1].acompanha_pais("PT")
+
+
+def test_pais_invalido(tmp_path):
+    msg = _erro(tmp_path, VALIDO.replace("    instagram: djx\n", "    paises: [Holanda]\n"))
+    assert "seguidos[1] (DJ X).paises[0]" in msg

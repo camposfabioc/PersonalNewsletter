@@ -146,12 +146,19 @@ class Assunto(_Modelo):
         return valor
 
 
+Pais = Annotated[str, Field(pattern=r"^([A-Z]{2}|\*)$")]  # ISO 3166-1 alfa-2, ou "*" = todos
+
+
 class Seguido(_Modelo):
     id: Slug
     nome: str
     assunto: Slug
     instagram: str | None = None  # @ de origem na triagem, sem o "@"
+    paises: Annotated[list[Pais], Field(min_length=1)] = ["NL"]  # onde os shows/eventos valem
     fontes: list[Fonte] = []
+
+    def acompanha_pais(self, pais: str) -> bool:
+        return "*" in self.paises or pais.upper() in self.paises
 
     def assunto_da(self, fonte: _FonteBase) -> str:
         return fonte.assunto or self.assunto
