@@ -111,6 +111,48 @@ assuntos:
     edicoes:
       diaria: {so_seguidos: true}  # só lançamentos de jogos Seguidos (4.1)
       sabado: {teto: 5, janela: semana}  # top 5 notícias da semana (+ lançamentos, 4.1)
+    # Decisões do leitor (12/11): notícias de qualquer plataforma; entram anúncios e trailers
+    # (inclui datas e adiamentos), reviews, vendas e marcos, ofertas e PS Plus, hardware; saem
+    # negócios e estúdios, regulação, AI e polêmicas, atualizações e DLC, prêmios, rumores,
+    # guias, opinião e curiosidades. Fixture: tests/fixtures/filtro/games.json.
+    # Em Games a inclusão olha só o título (`^[^\n]*`): o resumo dessas notícias cita
+    # "launch", "record" e "sales" por qualquer motivo.
+    filtro:
+      incluir:
+        # anúncios, trailers, datas
+        - '^[^\n]*\b(launch(es|ed)?|coming to|arrives|arriving|releases?|released|out now|is out|now available|available now|release date|release timing|delayed|moved up|announced|confirmed|trailer|teaser|footage|screenshots|pre-?order(s|ed)?|pre-?load|demo|early access|set for|last stage of production|nearing completion|price)\b'
+        # reviews
+        - '^[^\n]*\breviews?\b'
+        # vendas e marcos
+        - '^[^\n]*\b(sold|sales|sells|selling|million|charts?|biggest launch|record|revenue|forecast|highest-earning|top of twitch)\b'
+        # ofertas
+        - '^[^\n]*\b(deals?|sale|% off|ps plus|free trial|black friday)\b'
+        # hardware
+        - '^[^\n]*\b(hardware|consoles?|ps5 pro|playstation 6|ps6|controller|speakers|headset|steam deck|switch 2 price)\b'
+      excluir:
+        # AI e polêmicas
+        - '\b(gen-?ai|generative ai|ai)\b|ai slop|nvidia|hall of shame'
+        # negócios e estúdios
+        - '\b(layoffs?|lays off|laid off|union|studio closure|stepping down|acquir\w*|buy(ing)? (unity|arkane)|cancell?ed|independent|bought itself out|payouts|petition|rights|approvals|boss|split from|studio group|new studio)\b'
+        # regulação e censura
+        - '\b(digital fairness act|loot boxes|censor\w*|refused release)\b'
+        # atualizações e DLC (DLC em promoção fica; "[Update]" é nota da redação)
+        - '(?s)^(?!.*\b(coming to|launches|release date)\b).*\b((?<!\[)update[ds]?|patch|hotfix|season \d|content packs|mystery gift|distribution)\b'
+        - '(?s)^(?!.*\b(sales?|% off)\b).*\b(dlc|expansion|collaboration)\b'
+        # prêmios
+        - '\b(game of the year|awards?)\b'
+        # rumores e vazamentos (números de vendas "reportedly" ficam)
+        - '(?s)^(?!.*\b(highest-earning|sold|sales)\b).*\b(reportedly|rumou?rs?|datamine|leak(s|ed)?|apparently|surfaces online|could)\b'
+        # guias
+        - '^guide:|walkthrough|locations\b'
+        # opinião, enquetes e curiosidades
+        - '^(poll|feature|talking point|opinion|random|reminder):|what we.ve been playing|\bponder|\bhopes\b|\bwish\b|\bvote\b|\bfans\b|traffic spikes|festival|concert|\b(merch|takeover)\b'
+    fontes:
+      - {tipo: rss, nome: Gematsu, url: "https://www.gematsu.com/feed"}
+      - {tipo: rss, nome: Eurogamer, url: "https://www.eurogamer.net/feed"}
+      - {tipo: rss, nome: VGC, url: "https://www.videogameschronicle.com/feed/"}
+      - {tipo: rss, nome: Push Square, url: "https://www.pushsquare.com/feeds/latest"}
+      - {tipo: rss, nome: Nintendo Life, url: "https://www.nintendolife.com/feeds/latest"}
 
   espaco:
     nome: Espaço

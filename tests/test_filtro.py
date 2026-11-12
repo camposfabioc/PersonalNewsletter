@@ -38,7 +38,8 @@ def _decide(assunto_id, item):
 
 
 @pytest.mark.parametrize(
-    ("assunto_id", "fixture"), [("milhas", "milhas"), ("ai", "ai"), ("espaco", "espaco")]
+    ("assunto_id", "fixture"),
+    [("milhas", "milhas"), ("ai", "ai"), ("espaco", "espaco"), ("games", "games")],
 )
 def test_filtro_acerta_todos_os_itens_rotulados(assunto_id, fixture):
     erros = []
@@ -56,12 +57,15 @@ def test_fixtures_cobrem_as_decisoes_do_leitor():
     assert {"hotel", "voo nacional", "Radar PPV", "assinatura/cadastro"} <= motivos("milhas")
     assert {"negócios", "caso de cliente", "sociedade/regulação"} <= motivos("ai")
     assert {"Marte/asteroides/telescópios/céu", "lançamento comercial/militar"} <= motivos("espaco")
-    assert [len(_rotulados(n)) for n in ("milhas", "ai", "espaco")] == [162, 147, 67]
+    assert {"AI e polêmicas", "negócios e estúdios", "rumores e vazamentos", "guias"} <= motivos(
+        "games"
+    )
+    assert [len(_rotulados(n)) for n in ("milhas", "ai", "espaco", "games")] == [162, 147, 67, 180]
 
 
 def test_toda_fonte_rotulada_existe_no_yaml():
     # Se a URL de um feed mudar no YAML, o Filtro da Fonte deixaria de ser testado em silêncio.
-    for assunto_id, fixture in (("ai", "ai"), ("espaco", "espaco")):
+    for assunto_id, fixture in (("ai", "ai"), ("espaco", "espaco"), ("games", "games")):
         urls = {f.url for f in CFG.assuntos[assunto_id].fontes}
         assert {i["fonte"] for i in _rotulados(fixture)} <= urls
 
