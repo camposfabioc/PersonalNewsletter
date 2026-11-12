@@ -73,7 +73,7 @@ assuntos:
     nome: Milhas
     emoji: ✈️
     edicoes:
-      diaria:
+      diaria: {teto: 5}  # decisão do leitor (12/11): ~9/dia era demais
     # Títulos de molde fixo ("Azul oferece 120% de bônus…"): o agrupamento por similaridade
     # juntaria promoções diferentes (0,97 entre "Itaú e C6" e "Nubank"). Melhor repetir que esconder.
     agrupar: false
