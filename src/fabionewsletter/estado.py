@@ -67,6 +67,17 @@ MIGRACOES: list[str] = [
     );
     CREATE INDEX candidatas_momento ON candidatas (momento);
     """,
+    # 3 — cache de embeddings (passo 2.4)
+    """
+    CREATE TABLE embeddings (
+        modelo     TEXT NOT NULL,
+        texto_hash TEXT NOT NULL,   -- sha256 do prompt (prefixo de tarefa + texto)
+        vetor      BLOB NOT NULL,   -- float32
+        usado_em   TEXT NOT NULL,
+        PRIMARY KEY (modelo, texto_hash)
+    );
+    CREATE INDEX embeddings_usado ON embeddings (usado_em);
+    """,
 ]
 
 
@@ -319,6 +330,47 @@ class Estado:
         with self._transacao():
             return self._db.execute(
                 "DELETE FROM candidatas WHERE momento <= ?", (_iso(antes),)
+            ).rowcount
+
+    # --- Cache de embeddings ------------------------------------------------------------
+
+    def embeddings_em_cache(
+        self, modelo: str, hashes: Iterable[str], agora: datetime
+    ) -> dict[str, bytes]:
+        """Vetores já calculados (e marca como usados agora, para a retenção)."""
+        hashes = list(hashes)
+        achados: dict[str, bytes] = {}
+        with self._transacao():
+            for i in range(0, len(hashes), 500):
+                lote = hashes[i : i + 500]
+                marcas = ",".join("?" * len(lote))
+                achados.update(
+                    self._db.execute(
+                        f"""SELECT texto_hash, vetor FROM embeddings
+                            WHERE modelo = ? AND texto_hash IN ({marcas})""",
+                        [modelo, *lote],
+                    ).fetchall()
+                )
+                self._db.execute(
+                    f"""UPDATE embeddings SET usado_em = ?
+                        WHERE modelo = ? AND texto_hash IN ({marcas})""",
+                    [_iso(agora), modelo, *lote],
+                )
+        return achados
+
+    def guardar_embeddings(self, modelo: str, vetores: dict[str, bytes], agora: datetime) -> None:
+        with self._transacao():
+            self._db.executemany(
+                """INSERT INTO embeddings (modelo, texto_hash, vetor, usado_em)
+                   VALUES (?, ?, ?, ?)
+                   ON CONFLICT (modelo, texto_hash) DO UPDATE SET usado_em = excluded.usado_em""",
+                [(modelo, h, v, _iso(agora)) for h, v in vetores.items()],
+            )
+
+    def apagar_embeddings(self, antes: datetime) -> int:
+        with self._transacao():
+            return self._db.execute(
+                "DELETE FROM embeddings WHERE usado_em <= ?", (_iso(antes),)
             ).rowcount
 
 

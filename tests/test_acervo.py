@@ -128,17 +128,19 @@ def test_novidade_vai_e_volta_do_json():
 # --- migração de um banco que já existe (o do Pi está na versão 1) -------------------------
 
 
-def test_banco_na_versao_1_ganha_o_acervo_sem_perder_nada(tmp_path):
+def test_banco_na_versao_1_ganha_as_tabelas_novas_sem_perder_nada(tmp_path):
     caminho = tmp_path / "pi.sqlite"
-    with Estado(caminho) as e:
-        e.registrar_coleta("espn:x", AGORA)
     db = sqlite3.connect(caminho)
-    db.execute("DROP TABLE candidatas")
+    db.executescript(MIGRACOES[0])  # o banco do Pi hoje: só a primeira migração
+    db.execute(
+        "INSERT INTO saude_fontes (fonte, ultima_execucao) VALUES ('espn:x', ?)",
+        (AGORA.isoformat(),),
+    )
     db.execute("PRAGMA user_version = 1")
     db.commit()
     db.close()
 
     with Estado(caminho) as e:
-        assert e.versao == len(MIGRACOES) == 2
+        assert e.versao == len(MIGRACOES)
         assert e.saude("espn:x") is not None
         assert e.guardar_candidatas([_noticia()], AGORA, acervo.momento) == 1
