@@ -1,3 +1,4 @@
+import logging
 from datetime import UTC, datetime, timedelta
 
 import httpx
@@ -296,6 +297,14 @@ def test_cli_sem_credenciais_do_telegram_falha_claro(tmp_path, monkeypatch, caps
     )
     assert codigo == 2
     assert "TELEGRAM_BOT_TOKEN" in capsys.readouterr().err
+
+
+def test_cli_nao_loga_urls_do_httpx(tmp_path, monkeypatch, caplog):
+    # A URL do Telegram contém o token; nem com -v ela pode ir para o log.
+    monkeypatch.setattr(edicao, "COLETORES", {})
+    cli.main(["--banco", str(tmp_path / "e.sqlite"), "-v", "edition", "--dry-run"])
+    assert logging.getLogger("httpx").getEffectiveLevel() >= logging.WARNING
+    assert logging.getLogger("httpcore").getEffectiveLevel() >= logging.WARNING
 
 
 def test_texto_puro_para_o_terminal():

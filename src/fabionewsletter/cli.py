@@ -29,6 +29,9 @@ def main(argv: list[str] | None = None) -> int:
         format="%(asctime)s %(levelname)s %(name)s: %(message)s",
         stream=sys.stderr,
     )
+    # O httpx loga cada URL em INFO, e a URL do Telegram leva o token do bot.
+    for ruidoso in ("httpx", "httpcore"):
+        logging.getLogger(ruidoso).setLevel(logging.WARNING)
     load_dotenv(args.env)
     return args.comando(args)
 
