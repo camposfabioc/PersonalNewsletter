@@ -16,6 +16,7 @@ chave de `itens_enviados`):
     d:<id>             Desfazer, no aviso do silêncio
     u:<id>             Desfazer, na lista do `/silencios` (a lista se redesenha)
     v                  ↩ (ou Cancelar) volta aos números
+    r                  "Ver o resto (+N)": as omitidas da Edição, compactas (passo 3.5)
 """
 
 from __future__ import annotations
@@ -27,6 +28,7 @@ from datetime import UTC, datetime
 from .bot import Evento, Texto, Toque, Tratador
 from .config import Config
 from .estado import Estado, ItemEnviado, Reacao, TipoDeSilencio
+from .formato import formatar_resto
 from .telegram import Botao, ErroTelegram, Teclado, Telegram, escapar
 
 log = logging.getLogger(__name__)
@@ -39,14 +41,20 @@ SO_BOTOES = "Por enquanto só entendo os botões e o /silencios."
 SEM_SILENCIOS = "Nada silenciado."
 
 
-def teclado_numerado(total: int, reacoes: Mapping[int, Reacao] | None = None) -> Teclado:
-    """`[1] [2] [3]…` em linhas de 5; o item com Feedback mostra o emoji ("3👍")."""
+def teclado_numerado(
+    total: int, reacoes: Mapping[int, Reacao] | None = None, resto: int = 0
+) -> Teclado:
+    """`[1] [2] [3]…` em linhas de 5; o item com Feedback mostra o emoji ("3👍"). Com `resto`
+    (omitidas ainda não vistas), uma linha final `[Ver o resto (+N)]`."""
     reacoes = reacoes or {}
     botoes = [
         Botao(f"{i}{EMOJI[reacoes[i]]}" if i in reacoes else str(i), f"n:{i}")
         for i in range(1, total + 1)
     ]
-    return [botoes[i : i + POR_LINHA] for i in range(0, len(botoes), POR_LINHA)]
+    linhas = [botoes[i : i + POR_LINHA] for i in range(0, len(botoes), POR_LINHA)]
+    if resto:
+        linhas.append([Botao(f"Ver o resto (+{resto})", "r")])
+    return linhas
 
 
 def teclado_submenu(numero: int) -> Teclado:
@@ -114,6 +122,8 @@ class Botoes:
                 self._desfazer(e, int(partes[1]), lista=False)
             elif e.mensagem_id is not None and partes[0] == "u" and len(partes) == 2:
                 self._desfazer(e, int(partes[1]), lista=True)
+            elif e.mensagem_id is not None and partes == ["r"]:
+                self._ver_o_resto(e)
             elif e.mensagem_id is not None and partes == ["v"]:
                 self._telegram.responder_toque(e.id)
                 self._mostrar_numeros(e.mensagem_id)
@@ -207,11 +217,29 @@ class Botoes:
         teclado = [botoes[i : i + POR_LINHA] for i in range(0, len(botoes), POR_LINHA)]
         return "<b>Silenciado</b> (toque no número para desfazer)\n" + "\n".join(linhas), teclado
 
+    def _ver_o_resto(self, e: Toque) -> None:
+        resto = self._estado.resto_da_mensagem(e.mensagem_id)
+        if resto is None:
+            self._telegram.responder_toque(e.id, SEM_BOTOES)
+        elif resto.enviado:
+            self._telegram.responder_toque(e.id, "Já enviei o resto")
+            self._mostrar_numeros(e.mensagem_id)
+        else:
+            self._telegram.responder_toque(e.id, f"Enviando {resto.total}…")
+            edicao = self._estado.edicao(resto.edicao_id)
+            omitidas = self._estado.omitidas_da(resto.edicao_id)
+            texto = formatar_resto(omitidas, self._cfg, edicao.registrada_em)
+            self._telegram.enviar(texto, silenciosa=True)
+            self._estado.marcar_resto_enviado(resto.edicao_id, self._agora())
+            self._mostrar_numeros(e.mensagem_id)
+
     def _mostrar_numeros(self, mensagem_id: int) -> None:
         total = self._estado.total_de_itens(mensagem_id)
         if total:
             reacoes = self._estado.reacoes_da_mensagem(mensagem_id)
-            self._trocar(mensagem_id, teclado_numerado(total, reacoes))
+            resto = self._estado.resto_da_mensagem(mensagem_id)
+            pendente = resto.total if resto and not resto.enviado else 0
+            self._trocar(mensagem_id, teclado_numerado(total, reacoes, pendente))
 
     def _trocar(self, mensagem_id: int, teclado: Teclado) -> None:
         try:

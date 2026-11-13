@@ -6,7 +6,7 @@ import pytest
 
 from fabionewsletter import edicao
 from fabionewsletter.config import Config
-from fabionewsletter.estado import Estado
+from fabionewsletter.estado import Estado, Resto
 from fabionewsletter.formato import formatar_edicao
 from fabionewsletter.janela import FUSO
 from fabionewsletter.novidade import Cobertura, Jogo, Noticia, Novidade
@@ -148,9 +148,11 @@ def test_noticia_coberta_por_varios_veiculos_mostra_quantos():
 class FalsoTelegram:
     def __init__(self):
         self.enviadas = []
+        self.teclados = []
 
     def enviar(self, texto, *, silenciosa=False, teclado=None):
         self.enviadas.append(texto)
+        self.teclados.append(teclado)
         return [1]
 
 
@@ -192,3 +194,8 @@ def test_edicao_avisa_omitidas_guarda_para_ver_o_resto_e_nao_as_marca_entregues(
         assert [n.titulo for n in estado.omitidas_da(edicao_id)] == ["AI 5", "AI 6"]
         assert estado.ja_entregues([n.chave for n in r.omitidas]) == set()
         assert len(estado.ja_entregues([f"noticia:AI {i}" for i in range(5)])) == 5
+
+        # O botão "ver o resto" vai na última mensagem e aponta para esta Edição.
+        assert [b.texto for b in tg.teclados[0][-1]] == ["Ver o resto (+2)"]
+        assert [b.dados for b in tg.teclados[0][-1]] == ["r"]
+        assert estado.resto_da_mensagem(1) == Resto(edicao_id, 2, False)

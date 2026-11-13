@@ -24,7 +24,7 @@ from .botoes import teclado_numerado
 from .config import Config, Participacao, Seguido
 from .dedup import deduplicar
 from .embeddings import Embeddings, ErroDeEmbedding
-from .estado import Estado, NovidadeEntregue
+from .estado import Estado, entregues_de
 from .filtro import filtrar
 from .fontes import (
     deezer,
@@ -191,17 +191,28 @@ def executar(
         if dry_run:
             return resultado
 
+        ultima = len(resultado.mensagens) - 1
+        com_itens: list[int] = []
         for i, mensagem in enumerate(resultado.mensagens):
-            # Só a 1ª notifica. O teclado vai na última parte da mensagem (a que o leitor toca).
+            # Só a 1ª notifica. O teclado vai na última parte da mensagem (a que o leitor toca);
+            # o "ver o resto" fica na última mensagem, junto do aviso de omitidas.
+            resto = len(corte.omitidas) if i == ultima else 0
             ids = mensageiro.enviar(
                 mensagem.texto,
                 silenciosa=i > 0,
-                teclado=teclado_numerado(len(mensagem.novidades)) or None,
+                teclado=teclado_numerado(len(mensagem.novidades), resto=resto) or None,
             )
             enviadas.extend(mensagem.novidades)
             estado.guardar_itens(ids[-1], mensagem.novidades, agora)
+            com_itens += ids[-1:] if mensagem.novidades else []
         estado.registrar_entrega(
-            tipo, janela.inicio, janela.fim, _entregues(enviadas), agora, corte.omitidas
+            tipo,
+            janela.inicio,
+            janela.fim,
+            entregues_de(enviadas),
+            agora,
+            corte.omitidas,
+            mensagens=com_itens,
         )
         resultado.enviada = True
         return resultado
@@ -210,7 +221,7 @@ def executar(
         log.exception("Edição falhou")
         if not dry_run:
             estado.registrar_falha(
-                tipo, janela.inicio, janela.fim, erro, agora, _entregues(enviadas)
+                tipo, janela.inicio, janela.fim, erro, agora, entregues_de(enviadas)
             )
             _avisar(mensageiro, erro)
         raise ErroDaEdicao(erro) from e
@@ -413,16 +424,6 @@ def _registrar_saude(estado, cfg, tipo, coletores, falhas, agora) -> None:
         if fonte.chave not in vistas:
             vistas.add(fonte.chave)
             estado.registrar_coleta(fonte.chave, agora, erro=falhas.get(fonte.chave))
-
-
-def _entregues(novidades: Iterable[Novidade]) -> list[NovidadeEntregue]:
-    """Inclui as outras Fontes de um grupo: a mesma história por outro link também não volta."""
-    saida = []
-    for n in novidades:
-        saida.append(NovidadeEntregue(n.chave, n.assunto, n.tipo, n.titulo, n.url, n.seguido))
-        for c in n.noticia.cobertura if n.noticia else ():
-            saida.append(NovidadeEntregue(c.chave, n.assunto, n.tipo, c.titulo, c.url, n.seguido))
-    return saida
 
 
 def _avisar(mensageiro: Mensageiro | None, erro: str) -> None:

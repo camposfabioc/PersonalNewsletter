@@ -4,7 +4,7 @@ from zoneinfo import ZoneInfo
 
 import pytest
 
-from fabionewsletter.estado import MIGRACOES, Estado, NovidadeEntregue
+from fabionewsletter.estado import MIGRACOES, Estado, NovidadeEntregue, Resto
 
 AMS = ZoneInfo("Europe/Amsterdam")
 SEG = datetime(2026, 11, 9, 8, 0, tzinfo=AMS)
@@ -170,3 +170,45 @@ def test_itens_numerados_a_partir_de_1_e_feedback_vale_o_ultimo(estado):
 def test_feedback_de_item_inexistente_e_recusado(estado):
     with pytest.raises(sqlite3.IntegrityError):
         estado.registrar_feedback(99, 1, "bom", SEG)
+
+
+# --- ver o resto --------------------------------------------------------------------------
+
+
+def test_resto_ligado_a_ultima_mensagem_da_edicao_e_marcado_entregue(estado):
+    from fabionewsletter.novidade import Cobertura, Noticia, Novidade
+
+    def nov(chave, **kw):
+        return Novidade(
+            chave=chave, tipo="noticia", assunto="ai", fonte="rss:x", quando=SEG, titulo=chave, **kw
+        )
+
+    estado.guardar_itens(10, [nov("a")], SEG)
+    estado.guardar_itens(11, [nov("b")], SEG)
+    com_cobertura = nov(
+        "o1",
+        noticia=Noticia(
+            veiculo="A",
+            idioma="en",
+            cobertura=(Cobertura(chave="o1b", fonte="rss:y", veiculo="B", titulo="o1b"),),
+        ),
+    )
+    edicao_id = estado.registrar_entrega(
+        "diaria", SEG, TER, [], TER, omitidas=[com_cobertura, nov("o2")], mensagens=[10, 11]
+    )
+
+    assert estado.resto_da_mensagem(10) is None  # não é a última
+    assert estado.resto_da_mensagem(99) is None  # nem existe
+    assert estado.resto_da_mensagem(11) == Resto(edicao_id, 2, False)
+    assert estado.ja_entregues(["o1", "o1b", "o2"]) == set()
+
+    assert estado.marcar_resto_enviado(edicao_id, QUA) is True
+    assert estado.resto_da_mensagem(11) == Resto(edicao_id, 2, True)
+    assert estado.ja_entregues(["o1", "o1b", "o2"]) == {"o1", "o1b", "o2"}  # e a cobertura
+    assert estado.marcar_resto_enviado(edicao_id, QUA) is False  # só uma vez
+
+
+def test_edicao_sem_omitidas_nao_tem_resto(estado):
+    estado.guardar_itens(10, [], SEG)
+    estado.registrar_entrega("diaria", SEG, TER, [], TER, mensagens=[10])
+    assert estado.resto_da_mensagem(10) is None

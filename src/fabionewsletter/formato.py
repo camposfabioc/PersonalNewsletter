@@ -63,6 +63,23 @@ def formatar_edicao(
     return mensagens
 
 
+def formatar_resto(omitidas: Sequence[Novidade], cfg: Config, quando: datetime) -> str:
+    """O "ver o resto" (spec 5.4): as omitidas de uma Edição, compactas: uma linha por título
+    (com link), agrupadas por Assunto na ordem da Edição, sem numeração nem botões."""
+    por_assunto: dict[str, list[Novidade]] = {}
+    for n in omitidas:
+        por_assunto.setdefault(n.assunto, []).append(n)
+    dia = quando.astimezone(FUSO)
+    partes = [f"<b>O resto da Edição de {DIAS[dia.weekday()]} {dia:%d/%m}</b> ({len(omitidas)})"]
+    for assunto_id, itens in por_assunto.items():
+        assunto = cfg.assuntos.get(assunto_id)
+        nome = assunto.nome if assunto else assunto_id
+        titulo = f"{assunto.emoji} {nome}" if assunto and assunto.emoji else nome
+        linhas = [f"<i>{escapar(titulo)}</i>"] + [f"• {_link(n.titulo, n.url)}" for n in itens]
+        partes.append("\n".join(linhas))
+    return "\n\n".join(partes)
+
+
 def _mensagem(assunto_id: str, itens: list[Novidade], cfg: Config, agora: datetime) -> Mensagem:
     assunto = cfg.assuntos[assunto_id]
     titulo = f"{assunto.emoji} {assunto.nome}" if assunto.emoji else assunto.nome

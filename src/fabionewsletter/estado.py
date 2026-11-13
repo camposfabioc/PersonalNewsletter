@@ -145,6 +145,11 @@ MIGRACOES: list[str] = [
         desfeito_em TEXT            -- NULL = ativo
     );
     """,
+    # 10 — "ver o resto" (passo 3.5): a Edição de cada mensagem e quando o resto foi enviado
+    """
+    ALTER TABLE itens_enviados ADD COLUMN edicao_id INTEGER REFERENCES edicoes (id);
+    ALTER TABLE edicoes ADD COLUMN resto_enviado_em TEXT;
+    """,
 ]
 
 
@@ -180,6 +185,15 @@ class ItemEnviado:
     fonte: str
     titulo: str
     veiculo: str | None = None
+
+
+@dataclass(frozen=True)
+class Resto:
+    """As omitidas de uma Edição, vistas da mensagem que leva o botão "ver o resto"."""
+
+    edicao_id: int
+    total: int
+    enviado: bool
 
 
 @dataclass(frozen=True)
@@ -270,12 +284,18 @@ class Estado:
         novidades: Iterable[NovidadeEntregue],
         agora: datetime,
         omitidas: Iterable[Novidade] = (),
+        mensagens: Iterable[int] = (),
     ) -> int:
         """Grava a Edição entregue, as Novidades dela e as omitidas numa transação só.
-        Uma Novidade já entregue antes continua associada à primeira Edição."""
+        Uma Novidade já entregue antes continua associada à primeira Edição. `mensagens`: os
+        message_id enviados, para ligar os itens numerados a esta Edição."""
         with self._transacao():
             edicao_id = self._inserir_edicao(tipo, janela_inicio, janela_fim, agora, "entregue")
             self._inserir_novidades(edicao_id, novidades)
+            self._db.executemany(
+                "UPDATE itens_enviados SET edicao_id = ? WHERE mensagem_id = ?",
+                [(edicao_id, m) for m in mensagens],
+            )
             self._db.executemany(
                 "INSERT INTO omitidas (edicao_id, posicao, novidade) VALUES (?, ?, ?)",
                 [
@@ -284,6 +304,37 @@ class Estado:
                 ],
             )
         return edicao_id
+
+    def edicao(self, edicao_id: int) -> Edicao | None:
+        linha = self._db.execute("SELECT * FROM edicoes WHERE id = ?", (edicao_id,)).fetchone()
+        return _edicao(linha) if linha else None
+
+    def resto_da_mensagem(self, mensagem_id: int) -> Resto | None:
+        """O resto da Edição, se `mensagem_id` é a última dela (a que leva o botão) e a Edição
+        teve omitidas; None caso contrário (inclusive mensagens de antes do botão)."""
+        linha = self._db.execute(
+            """SELECT i.edicao_id, e.resto_enviado_em,
+                      (SELECT MAX(mensagem_id) FROM itens_enviados WHERE edicao_id = i.edicao_id),
+                      (SELECT COUNT(*) FROM omitidas WHERE edicao_id = i.edicao_id)
+               FROM itens_enviados i JOIN edicoes e ON e.id = i.edicao_id
+               WHERE i.mensagem_id = ? LIMIT 1""",
+            (mensagem_id,),
+        ).fetchone()
+        if not linha or linha[2] != mensagem_id or not linha[3]:
+            return None
+        return Resto(edicao_id=linha[0], total=linha[3], enviado=linha[1] is not None)
+
+    def marcar_resto_enviado(self, edicao_id: int, agora: datetime) -> bool:
+        """O leitor viu as omitidas: passam a contar como entregues (não voltam, nem na semana
+        de AI do sábado). False se já estava marcado."""
+        with self._transacao():
+            marcou = self._db.execute(
+                "UPDATE edicoes SET resto_enviado_em = ? WHERE id = ? AND resto_enviado_em IS NULL",
+                (_iso(agora), edicao_id),
+            ).rowcount
+            if marcou:
+                self._inserir_novidades(edicao_id, entregues_de(self.omitidas_da(edicao_id)))
+        return bool(marcou)
 
     def omitidas_da(self, edicao_id: int) -> list[Novidade]:
         linhas = self._db.execute(
@@ -694,6 +745,16 @@ class Estado:
             return self._db.execute(
                 "DELETE FROM embeddings WHERE usado_em <= ?", (_iso(antes),)
             ).rowcount
+
+
+def entregues_de(novidades: Iterable[Novidade]) -> list[NovidadeEntregue]:
+    """Inclui as outras Fontes de um grupo: a mesma história por outro link também não volta."""
+    saida = []
+    for n in novidades:
+        saida.append(NovidadeEntregue(n.chave, n.assunto, n.tipo, n.titulo, n.url, n.seguido))
+        for c in n.noticia.cobertura if n.noticia else ():
+            saida.append(NovidadeEntregue(c.chave, n.assunto, n.tipo, c.titulo, c.url, n.seguido))
+    return saida
 
 
 # --- conversões ---------------------------------------------------------------------------

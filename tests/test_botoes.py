@@ -352,3 +352,86 @@ def test_desfazer_pela_lista_redesenha_a_lista(botoes, tg, estado):
 def test_silencios_sem_nenhum(botoes, tg):
     botoes(Texto(texto="/silencios@MeuBot", mensagem_id=5))
     assert tg.enviadas == [SEM_SILENCIOS]
+
+
+# --- ver o resto (passo 3.5) --------------------------------------------------------------
+
+
+def _omitida(chave, titulo, assunto="milhas", url=None):
+    n = _novidade(chave, titulo, veiculo="Passageiro")
+    return Novidade(**{**n.__dict__, "assunto": assunto, "url": url})
+
+
+@pytest.fixture
+def com_resto(estado):
+    """A Edição que levou a MENSAGEM tem 2 omitidas (Milhas e Esportes)."""
+    omitidas = [
+        _omitida("o1", "Bônus <35%> da Livelo", url="https://x.com/1"),
+        _omitida("o2", "Outra promoção"),
+        _omitida("o3", "Gol do Spurs", assunto="esportes"),
+    ]
+    janela = datetime(2026, 11, 12, 8, 0, tzinfo=UTC)
+    return estado.registrar_entrega(
+        "diaria", janela, AGORA, [], AGORA, omitidas=omitidas, mensagens=[MENSAGEM]
+    )
+
+
+def test_teclado_numerado_com_resto_ganha_uma_linha_no_fim():
+    teclado = teclado_numerado(2, resto=7)
+    assert _textos(teclado) == [["1", "2"], ["Ver o resto (+7)"]]
+    assert _dados(teclado)[-1] == ["r"]
+    assert teclado_numerado(2, resto=0) == teclado_numerado(2)
+
+
+def test_ver_o_resto_envia_compacto_marca_entregue_e_tira_o_botao(botoes, tg, estado, com_resto):
+    botoes(_toque("r"))
+
+    [(texto, teclado)] = tg.avisos
+    assert teclado is None
+    assert texto.startswith("<b>O resto da Edição de sex 13/11</b> (3)")
+    assert '• <a href="https://x.com/1">Bônus &lt;35%&gt; da Livelo</a>' in texto
+    assert "• Outra promoção" in texto and "• Gol do Spurs" in texto
+    assert tg.respostas == [("cq1", "Enviando 3…")]
+    assert tg.teclados == [(MENSAGEM, teclado_numerado(3))]  # sem a linha do resto
+    assert estado.ja_entregues(["o1", "o2", "o3"]) == {"o1", "o2", "o3"}
+
+
+def test_ver_o_resto_de_novo_nao_reenvia(botoes, tg, com_resto):
+    botoes(_toque("r"))
+    botoes(_toque("r"))
+
+    assert len(tg.avisos) == 1
+    assert tg.respostas[-1][1] == "Já enviei o resto"
+
+
+def test_botao_do_resto_sobrevive_ao_feedback_ate_ser_usado(botoes, tg, com_resto):
+    botoes(_toque("f:1:u"))
+    assert _textos(tg.teclados[-1][1]) == [["1👍", "2", "3"], ["Ver o resto (+3)"]]
+
+    botoes(_toque("r"))
+    botoes(_toque("f:2:d"))
+    assert _textos(tg.teclados[-1][1]) == [["1👍", "2👎", "3"]]
+
+
+def test_resto_so_na_ultima_mensagem_da_edicao(botoes, tg, estado, com_resto):
+    estado.guardar_itens(MENSAGEM - 1, [_novidade("z", "Spurs 1 × 0")], AGORA)
+    estado._db.execute(
+        "UPDATE itens_enviados SET edicao_id = ? WHERE mensagem_id = ?", (com_resto, MENSAGEM - 1)
+    )
+
+    botoes(_toque("r", mensagem_id=MENSAGEM - 1))
+    botoes(_toque("f:1:u", mensagem_id=MENSAGEM - 1))
+
+    assert tg.avisos == []
+    assert tg.respostas[0][1] == SEM_BOTOES
+    assert _textos(tg.teclados[-1][1]) == [["1👍"]]
+
+
+def test_edicao_sem_omitidas_nao_tem_botao_de_resto(botoes, tg, estado):
+    estado.registrar_entrega("diaria", AGORA, AGORA, [], AGORA, mensagens=[MENSAGEM])
+
+    botoes(_toque("f:1:u"))
+    botoes(_toque("r"))
+
+    assert _textos(tg.teclados[-1][1]) == [["1👍", "2", "3"]]
+    assert tg.respostas[-1][1] == SEM_BOTOES

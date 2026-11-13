@@ -8,7 +8,7 @@ from pathlib import Path
 
 import pytest
 
-from fabionewsletter.config import carregar
+from fabionewsletter.config import Config, carregar
 from fabionewsletter.formato import EDICAO_VAZIA, formatar_edicao
 from fabionewsletter.janela import FUSO
 from fabionewsletter.novidade import Jogo, Novidade
@@ -182,3 +182,45 @@ def test_horario_dos_jogos_de_hoje(inicio, esperado):
     n = _nov(_jogo("A", "B", inicio), "jogo_hoje")
     [msg] = formatar_edicao([n], CFG, AGORA)
     assert f"1. {esperado}A × B" in msg.texto
+
+
+# --- ver o resto --------------------------------------------------------------------------
+
+
+def test_resto_compacto_agrupa_por_assunto_na_ordem_e_escapa():
+    from datetime import datetime
+
+    from fabionewsletter.formato import formatar_resto
+
+    def n(chave, titulo, assunto, url=None):
+        return Novidade(
+            chave=chave, tipo="noticia", assunto=assunto, fonte="rss:x",
+            quando=datetime(2026, 11, 13, tzinfo=FUSO), titulo=titulo, url=url,
+        )  # fmt: skip
+
+    cfg = Config.model_validate(
+        {
+            "orcamento_minutos": {"diaria": 5, "sabado": 15},
+            "prioridade": ["ai", "milhas"],
+            "assuntos": {
+                "ai": {"nome": "AI", "emoji": "🤖", "edicoes": {"diaria": None}},
+                "milhas": {"nome": "Milhas", "edicoes": {"diaria": None}},
+            },
+        }
+    )
+    omitidas = [
+        n("1", "Um <b>", "ai", "https://x.com/?a=1&b=2"),
+        n("2", "Dois", "milhas"),
+        n("3", "Três", "ai"),
+    ]
+
+    texto = formatar_resto(omitidas, cfg, datetime(2026, 11, 13, 8, 0, tzinfo=FUSO))
+
+    assert texto == (
+        "<b>O resto da Edição de sex 13/11</b> (3)\n\n"
+        "<i>🤖 AI</i>\n"
+        '• <a href="https://x.com/?a=1&amp;b=2">Um &lt;b&gt;</a>\n'
+        "• Três\n\n"
+        "<i>Milhas</i>\n"
+        "• Dois"
+    )
