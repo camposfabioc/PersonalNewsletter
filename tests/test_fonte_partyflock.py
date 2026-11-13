@@ -82,7 +82,8 @@ def test_festival_e_edicao_de_verao():
 
 
 def _pagina(*eventos):
-    return "<html><title>X - alle evenementen</title>" + "".join(eventos) + "</html>"
+    cabeca = '<html><title>X - alle evenementen</title><a href="/organization/4591:X">'
+    return cabeca + "".join(eventos) + "</html>"
 
 
 def _evento(url, inicio, fim, pais="NL", status="EventScheduled"):
@@ -126,8 +127,9 @@ def test_pais_gb_vira_uk_como_no_ra():
 
 def test_organizacao_sem_eventos_e_pagina_estranha():
     assert _coletar(GEHEIME, **{"4591": _pagina()}) == []
-    with pytest.raises(ErroDeFonte, match="página inesperada"):
-        _coletar(GEHEIME, **{"4591": "{}"})
+    desafio = "<html><title>Just a moment...</title><body>Verifying you are human</body></html>"
+    with pytest.raises(ErroDeFonte, match="desafio do Cloudflare"):
+        _coletar(GEHEIME, **{"4591": desafio})
 
 
 def test_formato_igual_ao_dos_festivais_do_ra():

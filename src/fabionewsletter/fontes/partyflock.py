@@ -9,6 +9,8 @@ cidade e país). 1 consulta por segundo.
 - O link é a página da festa (`/party/<id>`) ou, quando ela ainda não existe, a da série
   (`/event/<nome>`): a chave usa o id da festa, ou a série + o dia.
 - Eventos cancelados ficam de fora. País em ISO ("GB" vira "UK", como no RA).
+- Página sem o link da organização (desafio do Cloudflare) é erro, não "nenhum evento": em 13/11
+  a primeira coleta no Pi voltou vazia sem erro.
 """
 
 from __future__ import annotations
@@ -50,8 +52,12 @@ def coletar(
         raise ValueError(f"{fonte.chave}: Fonte Partyflock precisa de um Seguido")
     (ritmo or RITMO).esperar()
     pagina = baixar(http, f"{SITE}/organization/{fonte.organizacao_id}")
-    if "<title>" not in pagina:
-        raise ErroDeFonte(f"{fonte.chave}: página inesperada do Partyflock")
+    # A página de desafio do Cloudflare ("Just a moment...") vem com HTTP 200 e sem eventos:
+    # sem o link da própria organização, é erro da Fonte, não "nenhum evento".
+    if f"/organization/{fonte.organizacao_id}" not in pagina:
+        raise ErroDeFonte(
+            f"{fonte.chave}: página inesperada do Partyflock (desafio do Cloudflare?)"
+        )
     hoje = janela.fim.date()
     novidades = []
     for bloco in _EVENTO.findall(pagina):
