@@ -227,7 +227,14 @@ assuntos:
     nome: Cripto
     emoji: 🪙
     edicoes:
-      sabado: {teto: 5, janela: semana}
+      sabado: {teto: 5, janela: semana}  # top 5 da semana: agrupamento + importância
+    # Passo 4.5 (13/11): sem Filtro; a mesma história em vários veículos sobe. ~85 itens/dia.
+    # Fora: Decrypt (mistura AI e política), Bitcoin Magazine (só BTC), Livecoins (repete o PdB).
+    fontes:
+      - {tipo: rss, nome: CoinDesk, url: "https://www.coindesk.com/arc/outboundfeeds/rss/"}
+      - {tipo: rss, nome: Cointelegraph, url: "https://cointelegraph.com/rss"}
+      - {tipo: rss, nome: The Block, url: "https://www.theblock.co/rss.xml"}
+      - {tipo: rss, nome: Portal do Bitcoin, idioma: pt, url: "https://portaldobitcoin.uol.com.br/feed/"}
 
   musica:
     nome: Música
