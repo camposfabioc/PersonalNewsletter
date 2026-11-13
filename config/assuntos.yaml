@@ -27,6 +27,12 @@ assuntos:
     edicoes:
       diaria:
       sabado:
+    # Notícias de shows (Podiuminfo, ~3/dia, em holandês) só quando o título cita um artista,
+    # selo ou festival Seguido (nome ou `apelidos`); os clubs ficam de fora (passo 2.9).
+    filtro:
+      cita_seguidos: true
+    fontes:
+      - {tipo: rss, nome: Podiuminfo, idioma: nl, url: "https://www.festivalinfo.nl/rss/PodiuminfoNewsRSS.xml"}
 
   ai:
     nome: AI
@@ -266,12 +272,12 @@ seguidos:
   - {id: trikk, nome: Trikk, assunto: musica, paises: *europa, fontes: [{tipo: deezer, artista_id: 1610486}, {tipo: ra_artista, artista_id: "35914", assunto: shows}]}
   - {id: echonomist, nome: Echonomist, assunto: musica, paises: *europa, fontes: [{tipo: deezer, artista_id: 278210}, {tipo: ra_artista, artista_id: "6671", assunto: shows}]}
   - {id: palms-trax, nome: Palms Trax, assunto: musica, paises: *europa, fontes: [{tipo: deezer, artista_id: 7494214}, {tipo: ra_artista, artista_id: "37323", assunto: shows}]}
-  - {id: manoletough, nome: Manoletough, assunto: musica, paises: *europa, fontes: [{tipo: deezer, artista_id: 813109}, {tipo: ra_artista, artista_id: "2565", assunto: shows}]}  # Deezer: "Mano Le Tough" na Deezer
+  - {id: manoletough, nome: Manoletough, assunto: musica, apelidos: ["Mano Le Tough"], paises: *europa, fontes: [{tipo: deezer, artista_id: 813109}, {tipo: ra_artista, artista_id: "2565", assunto: shows}]}  # Deezer: "Mano Le Tough" na Deezer
   - {id: joe-claussell, nome: Joe Claussell, assunto: musica, paises: *europa, fontes: [{tipo: deezer, artista_id: 14376}, {tipo: deezer, artista_id: 2810171}, {tipo: deezer, artista_id: 1216547}, {tipo: ra_artista, artista_id: "2007", assunto: shows}]}  # Deezer: três perfis na Deezer
-  - {id: motor-city-drum-ensemble, nome: Motor City Drum Ensemble, assunto: musica, paises: *europa, fontes: [{tipo: deezer, artista_id: 263457}, {tipo: ra_artista, artista_id: "5418", assunto: shows}]}  # Danilo Plessow
+  - {id: motor-city-drum-ensemble, nome: Motor City Drum Ensemble, assunto: musica, apelidos: [MCDE], paises: *europa, fontes: [{tipo: deezer, artista_id: 263457}, {tipo: ra_artista, artista_id: "5418", assunto: shows}]}  # Danilo Plessow
   - {id: seth-troxler, nome: Seth Troxler, assunto: musica, paises: *europa, fontes: [{tipo: deezer, artista_id: 63773}, {tipo: ra_artista, artista_id: "1013", assunto: shows}]}
   - {id: hardt-antoine, nome: Hardt Antoine, assunto: musica, paises: *europa, fontes: [{tipo: deezer, artista_id: 89432592}, {tipo: ra_artista, artista_id: "80887", assunto: shows}]}
-  - {id: trixon, nome: Trixon, assunto: musica, paises: *europa, fontes: [{tipo: deezer, artista_id: 346494171}, {tipo: ra_artista, artista_id: "179968", assunto: shows}]}  # Deezer: "Tri/xon": lançou "Looking For You" com Dixon, Jimi Jules e Trikk (Innervisions)
+  - {id: trixon, nome: Trixon, assunto: musica, apelidos: ["Tri/xon"], paises: *europa, fontes: [{tipo: deezer, artista_id: 346494171}, {tipo: ra_artista, artista_id: "179968", assunto: shows}]}  # Deezer: "Tri/xon": lançou "Looking For You" com Dixon, Jimi Jules e Trikk (Innervisions)
   - {id: avangart-tabldot, nome: Avangart Tabldot, assunto: musica, paises: *europa, fontes: [{tipo: deezer, artista_id: 121355312}, {tipo: ra_artista, artista_id: "106127", assunto: shows}]}
   - {id: carlita, nome: Carlita, assunto: musica, paises: *europa, fontes: [{tipo: deezer, artista_id: 5435357}, {tipo: ra_artista, artista_id: "75839", assunto: shows}]}  # Deezer: confirmado em 13/11 ("fabric presents Carlita", "Telepathy")
   - {id: ivory, nome: Ivory, assunto: musica, paises: *europa, fontes: [{tipo: deezer, artista_id: 12630767}, {tipo: ra_artista, artista_id: "23928", assunto: shows}]}  # Deezer: "Ivory (IT)": remix de "Love Is The Dance" do Âme (Innervisions)
@@ -292,6 +298,7 @@ seguidos:
   - id: diynamic
     nome: Diynamic
     assunto: musica
+    apelidos: [Diynamic Music]
     paises: [NL, BR]
     fontes:
       - {tipo: deezer_selo, selo: Diynamic}  # "Diynamic Music" na Deezer
@@ -309,7 +316,7 @@ seguidos:
   - {id: awakenings, nome: Awakenings, assunto: shows, fontes: [{tipo: ra_promotor, promotor_id: "39167"}]}
   - {id: dgtl, nome: DGTL, assunto: shows, fontes: [{tipo: ra_promotor, promotor_id: "38800"}]}
   - {id: loveland, nome: Loveland, assunto: shows, fontes: [{tipo: ra_promotor, promotor_id: "24761"}, {tipo: ra_promotor, promotor_id: "46616"}]}
-  - {id: ade, nome: Amsterdam Dance Event, assunto: shows, fontes: [{tipo: ra_promotor, promotor_id: "39106"}]}
+  - {id: ade, nome: Amsterdam Dance Event, assunto: shows, apelidos: [ADE], fontes: [{tipo: ra_promotor, promotor_id: "39106"}]}
   - {id: voodoo-village, nome: Voodoo Village, assunto: shows, paises: [NL, BE], fontes: [{tipo: ra_promotor, promotor_id: "58566"}]}
   - {id: music-on, nome: Music On, assunto: shows, fontes: [{tipo: ra_promotor, promotor_id: "78848"}]}
   - {id: audio-obscura, nome: Audio Obscura, assunto: shows, fontes: [{tipo: ra_promotor, promotor_id: "38742"}]}

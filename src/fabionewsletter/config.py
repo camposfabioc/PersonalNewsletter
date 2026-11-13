@@ -44,6 +44,10 @@ class Filtro(_Modelo):
     incluir: list[str] = []
     excluir: list[str] = []
     tags: list[str] = []  # categorias exatas do feed; se houver, o conteúdo precisa de uma delas
+    # Só no Filtro do Assunto: o título precisa citar um Seguido cujos eventos vão para este
+    # Assunto (nome ou apelido); a Novidade fica ligada a ele. Ex.: notícias do Podiuminfo em
+    # Shows só de artistas, selos e festivais Seguidos (passo 2.9).
+    cita_seguidos: bool = False
 
     @field_validator("incluir", "excluir")
     @classmethod
@@ -218,6 +222,7 @@ class Seguido(_Modelo):
     nome: str
     assunto: Slug
     instagram: str | None = None  # @ de origem na triagem, sem o "@"
+    apelidos: list[str] = []  # outras grafias do nome em notícias ("Mano Le Tough", "ADE")
     paises: Annotated[list[Pais], Field(min_length=1)] = ["NL"]  # onde os shows/eventos valem
     fontes: list[Fonte] = []
 
@@ -263,6 +268,11 @@ class Config(_Modelo):
                     problemas.append(
                         f"assuntos.{a_id}.fontes[{i}]: `assunto` só vale em Fontes de Seguidos"
                     )
+                filtro = getattr(fonte, "filtro", None)
+                if filtro is not None and filtro.cita_seguidos:
+                    problemas.append(
+                        f"assuntos.{a_id}.fontes[{i}]: `cita_seguidos` só vale no Filtro do Assunto"
+                    )
 
         ids: set[str] = set()
         for s in self.seguidos:
@@ -283,6 +293,15 @@ class Config(_Modelo):
 
     def seguidos_do(self, assunto_id: str) -> list[Seguido]:
         return [s for s in self.seguidos if s.assunto == assunto_id]
+
+    def seguidos_com_eventos_em(self, assunto_id: str) -> list[Seguido]:
+        """Seguidos do Assunto e os que mandam alguma Fonte para ele (o DJ de Música cujos
+        shows vão para Shows)."""
+        return [
+            s
+            for s in self.seguidos
+            if s.assunto == assunto_id or any(f.assunto == assunto_id for f in s.fontes)
+        ]
 
 
 # --- Carregamento -------------------------------------------------------------------------

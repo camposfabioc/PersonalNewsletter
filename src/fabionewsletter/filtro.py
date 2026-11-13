@@ -13,6 +13,11 @@ perdem os acentos antes), então `bonus` casa com "bônus" e `transferencia` com
 O Filtro do Assunto vale para o que vem das Fontes do próprio Assunto. Novidade de um Seguido
 não passa por ele: o leitor já escolheu acompanhar aquele Seguido. O Filtro de uma Fonte
 (`FonteRss.filtro`) vale sempre.
+
+`cita_seguidos` (só no Filtro do Assunto) exige que o **título** cite, como palavra inteira, o
+nome ou um apelido de um Seguido com eventos no Assunto; o nome mais longo ganha ("Amsterdam
+Dance Event" antes de "ADE"). A Novidade sai ligada a esse Seguido. Só o título: o resumo de um
+anúncio cita casas e outros artistas de passagem.
 """
 
 from __future__ import annotations
@@ -20,6 +25,7 @@ from __future__ import annotations
 import re
 import unicodedata
 from collections.abc import Iterable, Sequence
+from dataclasses import replace
 from functools import lru_cache
 
 from .config import Config, Filtro
@@ -60,11 +66,39 @@ def partes(n: Novidade) -> tuple[str, str, tuple[str, ...]]:
 
 def filtrar(novidades: Iterable[Novidade], cfg: Config) -> list[Novidade]:
     """Aplica o Filtro do Assunto às Novidades que não são de Seguidos."""
-    return [
-        n
-        for n in novidades
-        if n.seguido is not None or passa(cfg.assuntos[n.assunto].filtro, *partes(n))
+    saida = []
+    for n in novidades:
+        if n.seguido is not None:
+            saida.append(n)
+            continue
+        filtro = cfg.assuntos[n.assunto].filtro
+        if not passa(filtro, *partes(n)):
+            continue
+        if filtro.cita_seguidos:
+            citado = seguido_citado(n.titulo, cfg, n.assunto)
+            if citado is None:
+                continue
+            n = replace(n, seguido=citado)
+        saida.append(n)
+    return saida
+
+
+def seguido_citado(titulo: str, cfg: Config, assunto_id: str) -> str | None:
+    """Id do Seguido com eventos no Assunto cujo nome (ou apelido) aparece no título."""
+    texto = sem_acento(titulo)
+    for nome, seguido_id in _nomes(cfg, assunto_id):
+        if re.search(rf"(?<!\w){re.escape(nome)}(?!\w)", texto, re.IGNORECASE):
+            return seguido_id
+    return None
+
+
+def _nomes(cfg: Config, assunto_id: str) -> list[tuple[str, str]]:
+    nomes = [
+        (sem_acento(nome), s.id)
+        for s in cfg.seguidos_com_eventos_em(assunto_id)
+        for nome in (s.nome, *s.apelidos)
     ]
+    return sorted(nomes, key=lambda par: -len(par[0]))
 
 
 def sem_acento(texto: str) -> str:
