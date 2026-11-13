@@ -42,6 +42,7 @@ from .janela import FUSO, Janela, janela_da_edicao, tipo_da_edicao
 from .novidade import Novidade
 from .orcamento import aviso_de_omitidas, cortar
 from .preferencias import Preferencias
+from .status import avisos_de_fontes
 from .telegram import Teclado
 from .traducao import ErroDeTraducao, Tradutor, traduzir_holandes
 
@@ -187,6 +188,7 @@ def executar(
         resultado.omitidas, resultado.segundos = corte.omitidas, corte.segundos
         escolhidas = _traduzir(corte.escolhidas, tradutor, estado, agora, dry_run, resultado.falhas)
         rodape = [aviso_de_omitidas(len(corte.omitidas))] if corte.omitidas else []
+        rodape += avisos_de_fontes(estado, cfg, agora)
         resultado.mensagens = formatar_edicao(escolhidas, cfg, agora, rodape=rodape)
         if dry_run:
             return resultado

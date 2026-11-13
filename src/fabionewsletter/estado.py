@@ -447,6 +447,9 @@ class Estado:
         linha = self._db.execute("SELECT * FROM saude_fontes WHERE fonte = ?", (fonte,)).fetchone()
         return _saude(linha) if linha else None
 
+    def saudes(self) -> list[SaudeFonte]:
+        return [_saude(r) for r in self._db.execute("SELECT * FROM saude_fontes")]
+
     def fontes_falhando(self, minimo: int = 2) -> list[SaudeFonte]:
         linhas = self._db.execute(
             "SELECT * FROM saude_fontes WHERE falhas_seguidas >= ? ORDER BY fonte", (minimo,)

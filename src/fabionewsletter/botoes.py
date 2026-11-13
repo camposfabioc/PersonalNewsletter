@@ -29,6 +29,7 @@ from .bot import Evento, Texto, Toque, Tratador
 from .config import Config
 from .estado import Estado, ItemEnviado, Reacao, TipoDeSilencio
 from .formato import formatar_resto
+from .status import montar_status
 from .telegram import Botao, ErroTelegram, Teclado, Telegram, escapar
 
 log = logging.getLogger(__name__)
@@ -37,7 +38,7 @@ POR_LINHA = 5
 EMOJI: dict[Reacao, str] = {"bom": "👍", "ruim": "👎", "silenciar": "🔇"}
 LETRA: dict[str, Reacao] = {"u": "bom", "d": "ruim", "m": "silenciar"}
 SEM_BOTOES = "Esta mensagem é de antes dos botões."
-SO_BOTOES = "Por enquanto só entendo os botões e o /silencios."
+SO_BOTOES = "Por enquanto só entendo os botões, /status e /silencios."
 SEM_SILENCIOS = "Nada silenciado."
 
 
@@ -85,7 +86,7 @@ def _nome_do_assunto(cfg: Config, assunto: str) -> str:
 
 
 class Botoes:
-    """Tratador dos toques e do comando `/silencios`; o texto livre é da fatia 5."""
+    """Tratador dos toques e dos comandos `/silencios` e `/status`; o texto livre é da fatia 5."""
 
     def __init__(
         self,
@@ -102,8 +103,12 @@ class Botoes:
     def __call__(self, e: Evento) -> None:
         if not isinstance(e, Texto):
             self._toque(e)
-        elif e.texto.split("@")[0].strip().lower() == "/silencios":
+        elif (comando := e.texto.split("@")[0].strip().lower()) == "/silencios":
             self._listar()
+        elif comando == "/status":
+            self._telegram.enviar(
+                montar_status(self._estado, self._cfg, self._agora()), silenciosa=True
+            )
         else:
             self._telegram.enviar(SO_BOTOES, silenciosa=True)
 
