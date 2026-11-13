@@ -321,10 +321,10 @@ def test_ao_vivo_todo_id_do_ra_existe(seguido, fonte):
         ra.eventos(fonte, http)  # ErroDeFonte se o id não existir
 
 
-def test_yaml_shows_dos_djs_na_europa_central_e_reino_unido():
+def test_yaml_shows_dos_djs_na_europa_ocidental_e_central():
     cfg = carregar(Path(__file__).parent.parent / "config" / "assuntos.yaml")
     djs = [s for s in cfg.seguidos if any(f.tipo == "ra_artista" for f in s.fontes)]
     assert len(djs) == 24
     for s in djs:
-        assert {"NL", "BE", "DE", "AT", "CH", "UK"} <= set(s.paises), s.id
-        assert not {"ES", "FR", "*"} & set(s.paises), s.id
+        assert {"NL", "BE", "DE", "AT", "CH", "UK", "FR", "ES", "PT", "IT"} <= set(s.paises), s.id
+        assert "*" not in s.paises and "US" not in s.paises, s.id

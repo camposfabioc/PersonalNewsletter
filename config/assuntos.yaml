@@ -249,9 +249,10 @@ seguidos:
       - {tipo: espn, esporte: soccer, liga: all, time: "148"}
 
   # --- Artistas ---------------------------------------------------------------------------
-  # Shows dos DJs: Europa central + Reino Unido (decisão do leitor em 13/11; antes só NL).
+  # Shows dos DJs: Europa central, Reino Unido, França, Espanha, Portugal e Itália (decisões do
+  # leitor em 13/11; antes só NL).
   # A lista fica no primeiro (`&europa`) e os outros repetem (`*europa`). Códigos do RA: "UK".
-  - {id: deadmau5, nome: deadmau5, assunto: musica, paises: &europa [NL, BE, LU, DE, AT, CH, LI, CZ, PL, SK, HU, SI, UK], fontes: [{tipo: deezer, artista_id: 142381}, {tipo: ra_artista, artista_id: "1739", assunto: shows}]}
+  - {id: deadmau5, nome: deadmau5, assunto: musica, paises: &europa [NL, BE, LU, DE, AT, CH, LI, CZ, PL, SK, HU, SI, UK, FR, ES, PT, IT], fontes: [{tipo: deezer, artista_id: 142381}, {tipo: ra_artista, artista_id: "1739", assunto: shows}]}
   - {id: flume, nome: Flume, assunto: musica, paises: *europa, fontes: [{tipo: deezer, artista_id: 1164295}, {tipo: ra_artista, artista_id: "37879", assunto: shows}]}
   - {id: solomun, nome: Solomun, assunto: musica, paises: *europa, fontes: [{tipo: deezer, artista_id: 179975}, {tipo: ra_artista, artista_id: "1665", assunto: shows}]}
   - {id: worakls, nome: Worakls, assunto: musica, paises: *europa, fontes: [{tipo: deezer, artista_id: 354661}, {tipo: ra_artista, artista_id: "13248", assunto: shows}]}
