@@ -217,7 +217,8 @@ assuntos:
 # Artistas e selos ficam em Música (lançamentos); os eventos deles vão para Shows
 # pela Fonte do Resident Advisor (passo 2.8; `assunto: shows` na Fonte). Sem RA (não achados em
 # 13/11): Slacker 85 (o RA só tem o selo, sem eventos), House Feeling, Full Circle, Bontgenoten,
-# Geheime Liefde, Boom Festival e Pagood.
+# Geheime Liefde, Boom Festival e Pagood. Os cinco primeiros vêm do Partyflock (passo 2.8b);
+# Boom (Portugal, bienal) e Pagood (só Instagram) ficam sem Fonte.
 seguidos:
   # --- Esportes ---------------------------------------------------------------------------
   - id: spurs
@@ -302,6 +303,7 @@ seguidos:
     fontes:
       - {tipo: deezer_selo, selo: Slacker 85}
       - {tipo: musicbrainz, selo_mbid: f92bf0f7-551f-41b4-9d5e-9a956671c44e}  # só 8 dos 64 da Deezer
+      - {tipo: partyflock, organizacao_id: "20046", assunto: shows}  # festas Slacker (ADE)
 
   # --- Festivais e festas (Shows) ----------------------------------------------------------
   - {id: awakenings, nome: Awakenings, assunto: shows, fontes: [{tipo: ra_promotor, promotor_id: "39167"}]}
@@ -311,10 +313,10 @@ seguidos:
   - {id: voodoo-village, nome: Voodoo Village, assunto: shows, paises: [NL, BE], fontes: [{tipo: ra_promotor, promotor_id: "58566"}]}
   - {id: music-on, nome: Music On, assunto: shows, fontes: [{tipo: ra_promotor, promotor_id: "78848"}]}
   - {id: audio-obscura, nome: Audio Obscura, assunto: shows, fontes: [{tipo: ra_promotor, promotor_id: "38742"}]}
-  - {id: house-feeling, nome: House Feeling, assunto: shows}
-  - {id: full-circle, nome: Full Circle, assunto: shows}
-  - {id: bontgenoten, nome: Bontgenoten, assunto: shows}
-  - {id: geheime-liefde, nome: Geheime Liefde, assunto: shows}
+  - {id: house-feeling, nome: House Feeling, assunto: shows, fontes: [{tipo: partyflock, organizacao_id: "17505"}]}
+  - {id: full-circle, nome: Full Circle, assunto: shows, paises: [NL, BE], fontes: [{tipo: partyflock, organizacao_id: "10413"}]}
+  - {id: bontgenoten, nome: Bontgenoten, assunto: shows, fontes: [{tipo: partyflock, organizacao_id: "10211"}]}
+  - {id: geheime-liefde, nome: Geheime Liefde, assunto: shows, fontes: [{tipo: partyflock, organizacao_id: "4591"}]}
   - {id: hangar, nome: Hangar, assunto: shows, paises: [NL, BE], fontes: [{tipo: ra_promotor, promotor_id: "84381"}]}
   - {id: extrema, nome: Extrema, assunto: shows, paises: [NL, BE], fontes: [{tipo: ra_promotor, promotor_id: "44524"}, {tipo: ra_promotor, promotor_id: "44694"}, {tipo: ra_promotor, promotor_id: "44709"}]}
   - {id: circoloco, nome: Circoloco, assunto: shows, paises: [NL, BR], fontes: [{tipo: ra_promotor, promotor_id: "113"}]}

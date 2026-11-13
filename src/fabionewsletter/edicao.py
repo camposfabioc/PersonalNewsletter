@@ -25,7 +25,7 @@ from .dedup import deduplicar
 from .embeddings import Embeddings, ErroDeEmbedding
 from .estado import Estado, NovidadeEntregue
 from .filtro import filtrar
-from .fontes import deezer, espn, musicbrainz, ra, rss
+from .fontes import deezer, espn, musicbrainz, partyflock, ra, rss
 from .formato import Mensagem, formatar_edicao
 from .janela import FUSO, Janela, janela_da_edicao, tipo_da_edicao
 from .novidade import Novidade
@@ -46,9 +46,12 @@ COLETORES: dict[str, Coletor] = {
     "ra_artista": ra.coletar,
     "ra_promotor": ra.coletar,
     "ra_club": ra.coletar,
+    "partyflock": partyflock.coletar,
 }
 # Os que publicam conteúdo com data e passam pelo acervo; o resto é consultado na hora.
-ACUMULAVEIS: frozenset[str] = frozenset({"rss", "ra_artista", "ra_promotor", "ra_club"})
+ACUMULAVEIS: frozenset[str] = frozenset(
+    {"rss", "ra_artista", "ra_promotor", "ra_club", "partyflock"}
+)
 
 
 class Mensageiro(Protocol):

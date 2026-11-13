@@ -138,6 +138,17 @@ class FonteRaPromotor(_FonteBase):
         return f"ra_promotor:{self.promotor_id}"
 
 
+class FontePartyflock(_FonteBase):
+    """Organização no Partyflock (festivais holandeses fora do RA)."""
+
+    tipo: Literal["partyflock"]
+    organizacao_id: Annotated[str, Field(pattern=r"^\d+$")]
+
+    @property
+    def chave(self) -> str:
+        return f"partyflock:{self.organizacao_id}"
+
+
 class FonteRaClub(_FonteBase):
     tipo: Literal["ra_club"]
     club_id: str
@@ -155,6 +166,7 @@ Fonte = Annotated[
     | FonteMusicBrainz
     | FonteRaArtista
     | FonteRaPromotor
+    | FontePartyflock
     | FonteRaClub,
     Field(discriminator="tipo"),
 ]
