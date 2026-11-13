@@ -53,7 +53,9 @@ def test_so_o_titulo_conta_e_nome_e_palavra_inteira():
         ("ADE maakt eerste namen bekend", "ade"),
         ("Amsterdam Dance Event 2027 maakt data bekend", "ade"),
         ("DEADMAU5 komt naar AFAS Live", "deadmau5"),
-        ("Tri/xon en Trikk in Melkweg", "trixon"),  # o nome mais longo ganha
+        ("Motor City Drum Ensemble en MCDE", "motor-city-drum-ensemble"),
+        ("Tri/xon speelt in Melkweg", None),  # Trikk + Dixon: só lançamentos, sem shows
+        ("Amsterdam Dance Event met Dixon", "ade"),  # o nome mais longo ganha
         ("Thuishaven maakt winterprogramma bekend", None),  # club não entra em Shows
         ("Racoon kondigt extra jubileumconcert aan", None),
     ],
