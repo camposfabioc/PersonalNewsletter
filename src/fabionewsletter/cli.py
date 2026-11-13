@@ -13,7 +13,7 @@ from pathlib import Path
 
 from dotenv import load_dotenv
 
-from . import edicao
+from . import edicao, traducao
 from .config import ErroDeConfiguracao, carregar
 from .embeddings import Embeddings, Ollama
 from .estado import CAMINHO_PADRAO, Estado
@@ -106,6 +106,7 @@ def _edition(args: argparse.Namespace) -> int:
                 embeddings=Embeddings(
                     Ollama.do_ambiente(http), estado, somente_leitura=args.dry_run
                 ),
+                tradutor=traducao.Ollama.do_ambiente(http),
             )
         except edicao.ErroDaEdicao as e:
             print(f"Edição falhou: {e}", file=sys.stderr)

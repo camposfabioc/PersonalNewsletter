@@ -69,6 +69,7 @@ class Noticia:
     resumo: str = ""  # texto puro, cortado; para o Filtro e os embeddings
     tags: tuple[str, ...] = ()  # categorias do feed (o Filtro também olha aqui)
     cobertura: tuple[Cobertura, ...] = ()  # outras Fontes com a mesma história
+    titulo_traduzido: str | None = None  # holandês → inglês, só para exibir (passo 4.3)
 
     @property
     def importancia(self) -> int:

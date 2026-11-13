@@ -40,6 +40,7 @@ from .formato import Mensagem, formatar_edicao
 from .janela import FUSO, Janela, janela_da_edicao, tipo_da_edicao
 from .novidade import Novidade
 from .orcamento import aviso_de_omitidas, cortar
+from .traducao import ErroDeTraducao, Tradutor, traduzir_holandes
 
 log = logging.getLogger(__name__)
 
@@ -137,6 +138,7 @@ def executar(
     coletores: dict[str, Coletor] | None = None,
     acumulaveis: frozenset[str] = ACUMULAVEIS,
     embeddings: Embeddings | None = None,  # sem ele, não há agrupamento de notícias
+    tradutor: Tradutor | None = None,  # sem ele, títulos em holandês ficam em holandês
 ) -> Resultado:
     coletores = COLETORES if coletores is None else coletores
     diretos = {t: c for t, c in coletores.items() if t not in acumulaveis}
@@ -171,8 +173,9 @@ def executar(
         novidades = _agrupar(cfg, estado, novidades, agora, embeddings, resultado.falhas)
         corte = cortar(novidades, cfg, tipo)
         resultado.omitidas, resultado.segundos = corte.omitidas, corte.segundos
+        escolhidas = _traduzir(corte.escolhidas, tradutor, estado, agora, dry_run, resultado.falhas)
         rodape = [aviso_de_omitidas(len(corte.omitidas))] if corte.omitidas else []
-        resultado.mensagens = formatar_edicao(corte.escolhidas, cfg, agora, rodape=rodape)
+        resultado.mensagens = formatar_edicao(escolhidas, cfg, agora, rodape=rodape)
         if dry_run:
             return resultado
 
@@ -321,6 +324,25 @@ def _agrupar(
         sem_agrupamento=sem,
         entregues=entregues,
     )
+
+
+def _traduzir(
+    novidades: list[Novidade],
+    tradutor: Tradutor | None,
+    estado: Estado,
+    agora: datetime,
+    dry_run: bool,
+    falhas: dict[str, str],
+) -> list[Novidade]:
+    """Títulos em holandês em inglês. Se o Ollama falhar, a Edição sai com o original."""
+    if tradutor is None:
+        return novidades
+    try:
+        return traduzir_holandes(novidades, tradutor, estado, agora, somente_leitura=dry_run)
+    except ErroDeTraducao as e:
+        falhas["traducao"] = str(e)
+        log.warning("sem tradução: %s", e)
+        return novidades
 
 
 def _ordem_das_fontes(cfg: Config) -> dict[str, int]:

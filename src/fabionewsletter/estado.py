@@ -91,6 +91,16 @@ MIGRACOES: list[str] = [
     """
     ALTER TABLE candidatas ADD COLUMN expira TEXT;
     """,
+    # 6 — cache de traduções de títulos (passo 4.3)
+    """
+    CREATE TABLE traducoes (
+        modelo    TEXT NOT NULL,
+        original  TEXT NOT NULL,
+        traducao  TEXT NOT NULL,
+        criada_em TEXT NOT NULL,
+        PRIMARY KEY (modelo, original)
+    );
+    """,
 ]
 
 
@@ -421,6 +431,26 @@ class Estado:
                         [_iso(agora), modelo, *lote],
                     )
         return achados
+
+    def traducoes_em_cache(self, modelo: str, originais: Iterable[str]) -> dict[str, str]:
+        achadas: dict[str, str] = {}
+        for original in originais:
+            linha = self._db.execute(
+                "SELECT traducao FROM traducoes WHERE modelo = ? AND original = ?",
+                (modelo, original),
+            ).fetchone()
+            if linha:
+                achadas[original] = linha[0]
+        return achadas
+
+    def guardar_traducoes(self, modelo: str, traducoes: dict[str, str], agora: datetime) -> None:
+        with self._transacao():
+            self._db.executemany(
+                """INSERT INTO traducoes (modelo, original, traducao, criada_em)
+                   VALUES (?, ?, ?, ?)
+                   ON CONFLICT (modelo, original) DO UPDATE SET traducao = excluded.traducao""",
+                [(modelo, o, t, _iso(agora)) for o, t in traducoes.items()],
+            )
 
     def guardar_embeddings(self, modelo: str, vetores: dict[str, bytes], agora: datetime) -> None:
         with self._transacao():

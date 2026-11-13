@@ -128,7 +128,8 @@ def _item(numero: int, n: Novidade, agora: datetime, cfg: Config) -> str:
         if n.lancamento.selo:
             detalhe += f" · {n.lancamento.selo}"
         return f"{numero}. {_link(n.titulo, n.url)} <i>({escapar(detalhe)})</i>"
-    linha = f"{numero}. {_link(n.titulo, n.url)}"
+    titulo = (n.noticia.titulo_traduzido if n.noticia else None) or n.titulo
+    linha = f"{numero}. {_link(titulo, n.url)}"
     if n.noticia and n.noticia.importancia > 1:
         linha += f" <i>({n.noticia.importancia} fontes)</i>"
     return linha
