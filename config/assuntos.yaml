@@ -200,13 +200,28 @@ assuntos:
     nome: Eindhoven
     emoji: 🏙️
     edicoes:
-      sabado: {teto: 5, janela: semana}
+      sabado: {teto: 5, janela: semana}  # top 5 da semana: agrupamento + importância
+    # Passo 4.2. O ED cobre a região toda (Best, Helmond…): fica o que cita Eindhoven no título
+    # ou no resumo. Futebol do PSV já está em Esportes.
+    filtro:
+      incluir: ['eindhoven']
+      excluir: ['\bpsv\b|eredivisie|champions league|europa league|eerste divisie']
+    fontes:
+      - {tipo: rss, nome: ED, idioma: nl, url: "https://www.ed.nl/eindhoven/rss.xml"}  # ~50/dia
+      - {tipo: rss, nome: Gemeente Eindhoven, idioma: nl, url: "https://www.eindhoven.nl/nieuws/rss"}
+      - {tipo: rss, nome: DutchNews, url: "https://www.dutchnews.nl/?s=eindhoven&feed=rss2"}  # busca do WordPress
 
   taubate:
     nome: Taubaté
     emoji: 🏡
     edicoes:
-      sabado: {teto: 5, janela: semana}
+      sabado: {teto: 5, janela: semana}  # top 5 da semana: agrupamento + importância
+    # Passo 4.2. Prefeitura bloqueia robôs (403); Portal R3 com a tag parada desde 2023.
+    filtro:
+      incluir: ['taubate']
+    fontes:
+      - {tipo: rss, nome: g1 Vale do Paraíba, idioma: pt, url: "https://g1.globo.com/rss/g1/sp/vale-do-paraiba-regiao/"}  # ~100/semana, ~15 de Taubaté
+      - {tipo: rss, nome: Vale360, idioma: pt, url: "https://www.vale360news.com.br/tag/taubate/feed/"}
 
   cripto:
     nome: Cripto
