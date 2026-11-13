@@ -13,6 +13,12 @@ que isso é histórico do feed e fica com a data de publicação, que já caiu f
 Na **primeira coleta de uma Fonte** (feed recém-adicionado, ou o primeiro `collect` no Pi) vale
 sempre a data de publicação: senão os 2 dias de histórico do feed entrariam todos de uma vez
 na Edição seguinte.
+
+**Shows** (Resident Advisor, passo 2.8) contam sempre a partir de quando foram vistos, sem
+limite de atraso: o artista Seguido entra no line-up de um festival anunciado meses antes, e o
+`datePosted` do evento não muda. A primeira coleta da Fonte continua usando o `datePosted`. Para
+o "já visto" valer até o show, a candidata fica no acervo até o evento passar (`Novidade.expira`),
+mesmo depois da `RETENCAO`.
 """
 
 from __future__ import annotations
@@ -23,7 +29,12 @@ ATRASO_TOLERADO = timedelta(days=2)
 RETENCAO = timedelta(days=15)  # semana do sábado + teto de 3 dias da janela + folga
 
 
-def momento(quando: datetime, visto_em: datetime, *, fonte_nova: bool = False) -> datetime:
-    if not fonte_nova and timedelta(0) < visto_em - quando <= ATRASO_TOLERADO:
+def momento(
+    quando: datetime, visto_em: datetime, *, fonte_nova: bool = False, tipo: str = "noticia"
+) -> datetime:
+    if fonte_nova:
+        return quando
+    atraso = visto_em - quando
+    if timedelta(0) < atraso and (tipo == "show" or atraso <= ATRASO_TOLERADO):
         return visto_em
     return quando

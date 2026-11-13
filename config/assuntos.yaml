@@ -215,7 +215,9 @@ assuntos:
 # Seguidos. `instagram` é o @ de origem na triagem (0.5).
 # `paises`: onde shows/eventos valem (padrão [NL]; "*" = qualquer lugar).
 # Artistas e selos ficam em Música (lançamentos); os eventos deles vão para Shows
-# pela Fonte do Resident Advisor (passo 2.8). IDs de Deezer/RA entram nos passos 2.7 e 2.8.
+# pela Fonte do Resident Advisor (passo 2.8; `assunto: shows` na Fonte). Sem RA (não achados em
+# 13/11): Slacker 85 (o RA só tem o selo, sem eventos), House Feeling, Full Circle, Bontgenoten,
+# Geheime Liefde, Boom Festival e Pagood.
 seguidos:
   # --- Esportes ---------------------------------------------------------------------------
   - id: spurs
@@ -247,30 +249,30 @@ seguidos:
       - {tipo: espn, esporte: soccer, liga: all, time: "148"}
 
   # --- Artistas ---------------------------------------------------------------------------
-  - {id: deadmau5, nome: deadmau5, assunto: musica, fontes: [{tipo: deezer, artista_id: 142381}]}
-  - {id: flume, nome: Flume, assunto: musica, fontes: [{tipo: deezer, artista_id: 1164295}]}
-  - {id: solomun, nome: Solomun, assunto: musica, fontes: [{tipo: deezer, artista_id: 179975}]}
-  - {id: worakls, nome: Worakls, assunto: musica, fontes: [{tipo: deezer, artista_id: 354661}]}
-  - {id: fkj, nome: FKJ, assunto: musica, fontes: [{tipo: deezer, artista_id: 4738512}]}
-  - {id: eric-prydz, nome: Eric Prydz, assunto: musica, fontes: [{tipo: deezer, artista_id: 30}]}
-  - {id: dixon, nome: Dixon, assunto: musica, fontes: [{tipo: deezer, artista_id: 515476}]}  # Deezer: o da Innervisions (há 4 perfis "Dixon")
-  - {id: ame, nome: Âme, assunto: musica, fontes: [{tipo: deezer, artista_id: 9085}]}  # também "Âme (DJ)" / "Âme Live"; Deezer: créditos de "Love Is The Dance" (Innervisions)
-  - {id: jimi-jules, nome: Jimi Jules, assunto: musica, fontes: [{tipo: deezer, artista_id: 4314576}]}
-  - {id: dj-tennis, nome: DJ Tennis, assunto: musica, fontes: [{tipo: deezer, artista_id: 5564476}]}
-  - {id: trikk, nome: Trikk, assunto: musica, fontes: [{tipo: deezer, artista_id: 1610486}]}
-  - {id: echonomist, nome: Echonomist, assunto: musica, fontes: [{tipo: deezer, artista_id: 278210}]}
-  - {id: palms-trax, nome: Palms Trax, assunto: musica, fontes: [{tipo: deezer, artista_id: 7494214}]}
-  - {id: manoletough, nome: Manoletough, assunto: musica, fontes: [{tipo: deezer, artista_id: 813109}]}  # Deezer: "Mano Le Tough" na Deezer
-  - {id: joe-claussell, nome: Joe Claussell, assunto: musica, fontes: [{tipo: deezer, artista_id: 14376}, {tipo: deezer, artista_id: 2810171}, {tipo: deezer, artista_id: 1216547}]}  # Deezer: três perfis na Deezer
-  - {id: motor-city-drum-ensemble, nome: Motor City Drum Ensemble, assunto: musica, fontes: [{tipo: deezer, artista_id: 263457}]}  # Danilo Plessow
-  - {id: seth-troxler, nome: Seth Troxler, assunto: musica, fontes: [{tipo: deezer, artista_id: 63773}]}
-  - {id: hardt-antoine, nome: Hardt Antoine, assunto: musica, fontes: [{tipo: deezer, artista_id: 89432592}]}
-  - {id: trixon, nome: Trixon, assunto: musica, fontes: [{tipo: deezer, artista_id: 346494171}]}  # Deezer: "Tri/xon": lançou "Looking For You" com Dixon, Jimi Jules e Trikk (Innervisions)
-  - {id: avangart-tabldot, nome: Avangart Tabldot, assunto: musica, fontes: [{tipo: deezer, artista_id: 121355312}]}
-  - {id: carlita, nome: Carlita, assunto: musica, fontes: [{tipo: deezer, artista_id: 5435357}]}  # Deezer: confirmado em 13/11 ("fabric presents Carlita", "Telepathy")
-  - {id: ivory, nome: Ivory, assunto: musica, fontes: [{tipo: deezer, artista_id: 12630767}]}  # Deezer: "Ivory (IT)": remix de "Love Is The Dance" do Âme (Innervisions)
-  - {id: julya-karma, nome: Julya Karma, assunto: musica, fontes: [{tipo: deezer, artista_id: 204037117}]}
-  - {id: jamie-jones, nome: Jamie Jones, assunto: musica, fontes: [{tipo: deezer, artista_id: 15419}]}
+  - {id: deadmau5, nome: deadmau5, assunto: musica, fontes: [{tipo: deezer, artista_id: 142381}, {tipo: ra_artista, artista_id: "1739", assunto: shows}]}
+  - {id: flume, nome: Flume, assunto: musica, fontes: [{tipo: deezer, artista_id: 1164295}, {tipo: ra_artista, artista_id: "37879", assunto: shows}]}
+  - {id: solomun, nome: Solomun, assunto: musica, fontes: [{tipo: deezer, artista_id: 179975}, {tipo: ra_artista, artista_id: "1665", assunto: shows}]}
+  - {id: worakls, nome: Worakls, assunto: musica, fontes: [{tipo: deezer, artista_id: 354661}, {tipo: ra_artista, artista_id: "13248", assunto: shows}]}
+  - {id: fkj, nome: FKJ, assunto: musica, fontes: [{tipo: deezer, artista_id: 4738512}, {tipo: ra_artista, artista_id: "43390", assunto: shows}]}
+  - {id: eric-prydz, nome: Eric Prydz, assunto: musica, fontes: [{tipo: deezer, artista_id: 30}, {tipo: ra_artista, artista_id: "805", assunto: shows}]}
+  - {id: dixon, nome: Dixon, assunto: musica, fontes: [{tipo: deezer, artista_id: 515476}, {tipo: ra_artista, artista_id: "758", assunto: shows}]}  # Deezer: o da Innervisions (há 4 perfis "Dixon")
+  - {id: ame, nome: Âme, assunto: musica, fontes: [{tipo: deezer, artista_id: 9085}, {tipo: ra_artista, artista_id: "698", assunto: shows}]}  # também "Âme (DJ)" / "Âme Live"; Deezer: créditos de "Love Is The Dance" (Innervisions)
+  - {id: jimi-jules, nome: Jimi Jules, assunto: musica, fontes: [{tipo: deezer, artista_id: 4314576}, {tipo: ra_artista, artista_id: "38599", assunto: shows}]}
+  - {id: dj-tennis, nome: DJ Tennis, assunto: musica, fontes: [{tipo: deezer, artista_id: 5564476}, {tipo: ra_artista, artista_id: "17805", assunto: shows}]}
+  - {id: trikk, nome: Trikk, assunto: musica, fontes: [{tipo: deezer, artista_id: 1610486}, {tipo: ra_artista, artista_id: "35914", assunto: shows}]}
+  - {id: echonomist, nome: Echonomist, assunto: musica, fontes: [{tipo: deezer, artista_id: 278210}, {tipo: ra_artista, artista_id: "6671", assunto: shows}]}
+  - {id: palms-trax, nome: Palms Trax, assunto: musica, fontes: [{tipo: deezer, artista_id: 7494214}, {tipo: ra_artista, artista_id: "37323", assunto: shows}]}
+  - {id: manoletough, nome: Manoletough, assunto: musica, fontes: [{tipo: deezer, artista_id: 813109}, {tipo: ra_artista, artista_id: "2565", assunto: shows}]}  # Deezer: "Mano Le Tough" na Deezer
+  - {id: joe-claussell, nome: Joe Claussell, assunto: musica, fontes: [{tipo: deezer, artista_id: 14376}, {tipo: deezer, artista_id: 2810171}, {tipo: deezer, artista_id: 1216547}, {tipo: ra_artista, artista_id: "2007", assunto: shows}]}  # Deezer: três perfis na Deezer
+  - {id: motor-city-drum-ensemble, nome: Motor City Drum Ensemble, assunto: musica, fontes: [{tipo: deezer, artista_id: 263457}, {tipo: ra_artista, artista_id: "5418", assunto: shows}]}  # Danilo Plessow
+  - {id: seth-troxler, nome: Seth Troxler, assunto: musica, fontes: [{tipo: deezer, artista_id: 63773}, {tipo: ra_artista, artista_id: "1013", assunto: shows}]}
+  - {id: hardt-antoine, nome: Hardt Antoine, assunto: musica, fontes: [{tipo: deezer, artista_id: 89432592}, {tipo: ra_artista, artista_id: "80887", assunto: shows}]}
+  - {id: trixon, nome: Trixon, assunto: musica, fontes: [{tipo: deezer, artista_id: 346494171}, {tipo: ra_artista, artista_id: "179968", assunto: shows}]}  # Deezer: "Tri/xon": lançou "Looking For You" com Dixon, Jimi Jules e Trikk (Innervisions)
+  - {id: avangart-tabldot, nome: Avangart Tabldot, assunto: musica, fontes: [{tipo: deezer, artista_id: 121355312}, {tipo: ra_artista, artista_id: "106127", assunto: shows}]}
+  - {id: carlita, nome: Carlita, assunto: musica, fontes: [{tipo: deezer, artista_id: 5435357}, {tipo: ra_artista, artista_id: "75839", assunto: shows}]}  # Deezer: confirmado em 13/11 ("fabric presents Carlita", "Telepathy")
+  - {id: ivory, nome: Ivory, assunto: musica, fontes: [{tipo: deezer, artista_id: 12630767}, {tipo: ra_artista, artista_id: "23928", assunto: shows}]}  # Deezer: "Ivory (IT)": remix de "Love Is The Dance" do Âme (Innervisions)
+  - {id: julya-karma, nome: Julya Karma, assunto: musica, fontes: [{tipo: deezer, artista_id: 204037117}, {tipo: ra_artista, artista_id: "96714", assunto: shows}]}
+  - {id: jamie-jones, nome: Jamie Jones, assunto: musica, fontes: [{tipo: deezer, artista_id: 15419}, {tipo: ra_artista, artista_id: "853", assunto: shows}]}
 
   # --- Selos (lançamentos em Música, eventos em Shows) -------------------------------------
   # Lançamentos: Deezer (`selo` como aparece lá, passo 2.7c) e MusicBrainz como complemento
@@ -282,6 +284,7 @@ seguidos:
     fontes:
       - {tipo: deezer_selo, selo: Innervisions}
       - {tipo: musicbrainz, selo_mbid: 2185e2e7-55d9-4778-94d7-e303383a10f9}
+      - {tipo: ra_promotor, promotor_id: "36367", assunto: shows}
   - id: diynamic
     nome: Diynamic
     assunto: musica
@@ -289,6 +292,7 @@ seguidos:
     fontes:
       - {tipo: deezer_selo, selo: Diynamic}  # "Diynamic Music" na Deezer
       - {tipo: musicbrainz, selo_mbid: 44c2df2a-1fd6-42a0-a4f4-1b0897509866}
+      - {tipo: ra_promotor, promotor_id: "407", assunto: shows}  # "Diynamic Music" no RA
   - id: slacker-85
     nome: Slacker 85  # selo do Seth Troxler
     assunto: musica
@@ -297,28 +301,28 @@ seguidos:
       - {tipo: musicbrainz, selo_mbid: f92bf0f7-551f-41b4-9d5e-9a956671c44e}  # só 8 dos 64 da Deezer
 
   # --- Festivais e festas (Shows) ----------------------------------------------------------
-  - {id: awakenings, nome: Awakenings, assunto: shows}
-  - {id: dgtl, nome: DGTL, assunto: shows}
-  - {id: loveland, nome: Loveland, assunto: shows}
-  - {id: ade, nome: Amsterdam Dance Event, assunto: shows}
-  - {id: voodoo-village, nome: Voodoo Village, assunto: shows}
-  - {id: music-on, nome: Music On, assunto: shows}
-  - {id: audio-obscura, nome: Audio Obscura, assunto: shows}
+  - {id: awakenings, nome: Awakenings, assunto: shows, fontes: [{tipo: ra_promotor, promotor_id: "39167"}]}
+  - {id: dgtl, nome: DGTL, assunto: shows, fontes: [{tipo: ra_promotor, promotor_id: "38800"}]}
+  - {id: loveland, nome: Loveland, assunto: shows, fontes: [{tipo: ra_promotor, promotor_id: "24761"}, {tipo: ra_promotor, promotor_id: "46616"}]}
+  - {id: ade, nome: Amsterdam Dance Event, assunto: shows, fontes: [{tipo: ra_promotor, promotor_id: "39106"}]}
+  - {id: voodoo-village, nome: Voodoo Village, assunto: shows, paises: [NL, BE], fontes: [{tipo: ra_promotor, promotor_id: "58566"}]}
+  - {id: music-on, nome: Music On, assunto: shows, fontes: [{tipo: ra_promotor, promotor_id: "78848"}]}
+  - {id: audio-obscura, nome: Audio Obscura, assunto: shows, fontes: [{tipo: ra_promotor, promotor_id: "38742"}]}
   - {id: house-feeling, nome: House Feeling, assunto: shows}
   - {id: full-circle, nome: Full Circle, assunto: shows}
   - {id: bontgenoten, nome: Bontgenoten, assunto: shows}
   - {id: geheime-liefde, nome: Geheime Liefde, assunto: shows}
-  - {id: hangar, nome: Hangar, assunto: shows, paises: [NL, BE]}
-  - {id: extrema, nome: Extrema, assunto: shows, paises: [NL, BE]}
-  - {id: circoloco, nome: Circoloco, assunto: shows, paises: [NL, BR]}
-  - {id: time-warp, nome: Time Warp, assunto: shows, paises: ["*"]}
+  - {id: hangar, nome: Hangar, assunto: shows, paises: [NL, BE], fontes: [{tipo: ra_promotor, promotor_id: "84381"}]}
+  - {id: extrema, nome: Extrema, assunto: shows, paises: [NL, BE], fontes: [{tipo: ra_promotor, promotor_id: "44524"}, {tipo: ra_promotor, promotor_id: "44694"}, {tipo: ra_promotor, promotor_id: "44709"}]}
+  - {id: circoloco, nome: Circoloco, assunto: shows, paises: [NL, BR], fontes: [{tipo: ra_promotor, promotor_id: "113"}]}
+  - {id: time-warp, nome: Time Warp, assunto: shows, paises: ["*"], fontes: [{tipo: ra_promotor, promotor_id: "3380"}]}
   - {id: boom, nome: Boom Festival, assunto: shows, paises: ["*"]}
-  - {id: cercle, nome: Cercle, assunto: shows, paises: ["*"]}
+  - {id: cercle, nome: Cercle, assunto: shows, paises: ["*"], fontes: [{tipo: ra_promotor, promotor_id: "80364"}]}
   - {id: pagood-eindhoven, nome: Pagood Eindhoven, assunto: shows}  # sem Fonte fora do Instagram por enquanto
 
   # --- Clubs (Música no sábado: anúncios novos) -------------------------------------------
-  - {id: thuishaven, nome: Thuishaven, assunto: musica}
-  - {id: melkweg, nome: Melkweg, assunto: musica}
-  - {id: the-loft, nome: The Loft Amsterdam, assunto: musica}
-  - {id: pixl, nome: PIXL, assunto: musica}
-  - {id: adam-toren, nome: A'DAM Toren, assunto: musica}
+  - {id: thuishaven, nome: Thuishaven, assunto: musica, fontes: [{tipo: ra_club, club_id: "109027"}]}
+  - {id: melkweg, nome: Melkweg, assunto: musica, fontes: [{tipo: ra_club, club_id: "2693"}]}
+  - {id: the-loft, nome: The Loft Amsterdam, assunto: musica, fontes: [{tipo: ra_club, club_id: "190657"}]}
+  - {id: pixl, nome: PIXL, assunto: musica, fontes: [{tipo: ra_club, club_id: "209314"}]}
+  - {id: adam-toren, nome: A'DAM Toren, assunto: musica, fontes: [{tipo: ra_club, club_id: "125668"}]}

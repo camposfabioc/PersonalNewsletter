@@ -1,0 +1,156 @@
+{
+ "data": {
+  "promoter": {
+   "name": "Awakenings Festival ",
+   "events": [
+    {
+     "id": "2543925",
+     "title": "Awakenings EXO - Colombia",
+     "date": "2026-12-04T00:00:00.000",
+     "startTime": "2026-12-04T18:30:00.000",
+     "endTime": "2026-12-05T05:00:00.000",
+     "datePosted": "2026-09-23T11:04:17.740Z",
+     "dateCreated": "2026-09-23T09:39:05.583Z",
+     "isFestival": false,
+     "contentUrl": "/events/2543925",
+     "venue": {
+      "id": "228360",
+      "name": "Coliseo Medplus",
+      "area": {
+       "name": "Bogotá",
+       "country": {
+        "name": "Colombia",
+        "urlCode": "CO"
+       }
+      }
+     },
+     "area": {
+      "name": "Bogotá",
+      "country": {
+       "name": "Colombia",
+       "urlCode": "CO"
+      }
+     },
+     "artists": [
+      {
+       "id": "30081",
+       "name": "Abstract Division"
+      },
+      {
+       "id": "9400",
+       "name": "Adriana Lopez"
+      },
+      {
+       "id": "100987",
+       "name": "Confidential Recipe"
+      },
+      {
+       "id": "102864",
+       "name": "Diossa"
+      },
+      {
+       "id": "83185",
+       "name": "DJ Gigola"
+      },
+      {
+       "id": "617",
+       "name": "Ellen Allien"
+      },
+      {
+       "id": "28824",
+       "name": "Enrico Sangiuliano"
+      },
+      {
+       "id": "74592",
+       "name": "Frederic."
+      },
+      {
+       "id": "41031",
+       "name": "Indira Paganotto"
+      },
+      {
+       "id": "84447",
+       "name": "KI/KI"
+      },
+      {
+       "id": "1886",
+       "name": "Len Faki"
+      },
+      {
+       "id": "9895",
+       "name": "Planetary Assault Systems"
+      },
+      {
+       "id": "114223",
+       "name": "southstar"
+      },
+      {
+       "id": "100517",
+       "name": "ValaV"
+      }
+     ]
+    },
+    {
+     "id": "2448226",
+     "title": "UPCLOSE 2027",
+     "date": "2027-05-15T00:00:00.000",
+     "startTime": "2027-05-15T12:00:00.000",
+     "endTime": "2027-05-16T23:00:00.000",
+     "datePosted": "2026-05-20T16:49:28.917Z",
+     "dateCreated": "2026-05-20T15:15:52.900Z",
+     "isFestival": false,
+     "contentUrl": "/events/2448226",
+     "venue": {
+      "id": "2081",
+      "name": "Spaarnwoude (Deelplan Houtrak)",
+      "area": {
+       "name": "Amsterdam",
+       "country": {
+        "name": "Netherlands",
+        "urlCode": "NL"
+       }
+      }
+     },
+     "area": {
+      "name": "Amsterdam",
+      "country": {
+       "name": "Netherlands",
+       "urlCode": "NL"
+      }
+     },
+     "artists": []
+    },
+    {
+     "id": "2543921",
+     "title": "Awakenings Festival 2027",
+     "date": "2027-07-09T00:00:00.000",
+     "startTime": "2027-07-09T15:00:00.000",
+     "endTime": "2027-07-11T23:00:00.000",
+     "datePosted": "2026-09-23T09:42:09.297Z",
+     "dateCreated": "2026-09-23T09:31:21.187Z",
+     "isFestival": true,
+     "contentUrl": "/events/2543921",
+     "venue": {
+      "id": "78517",
+      "name": "Beekse Bergen",
+      "area": {
+       "name": "All",
+       "country": {
+        "name": "Netherlands",
+        "urlCode": "NL"
+       }
+      }
+     },
+     "area": {
+      "name": "All",
+      "country": {
+       "name": "Netherlands",
+       "urlCode": "NL"
+      }
+     },
+     "artists": []
+    }
+   ]
+  }
+ }
+}

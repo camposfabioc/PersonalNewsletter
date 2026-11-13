@@ -179,7 +179,8 @@ def test_no_yaml_a_deezer_vem_antes_do_musicbrainz_em_todo_selo():
     selos = [s for s in cfg.seguidos if any(f.tipo == "musicbrainz" for f in s.fontes)]
     assert selos
     for s in selos:
-        assert [f.tipo for f in s.fontes] == ["deezer_selo", "musicbrainz"], s.id
+        tipos = [f.tipo for f in s.fontes if f.tipo in ("deezer_selo", "musicbrainz")]
+        assert tipos == ["deezer_selo", "musicbrainz"], s.id
 
 
 def _selos_do_yaml():

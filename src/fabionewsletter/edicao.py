@@ -25,7 +25,7 @@ from .dedup import deduplicar
 from .embeddings import Embeddings, ErroDeEmbedding
 from .estado import Estado, NovidadeEntregue
 from .filtro import filtrar
-from .fontes import deezer, espn, musicbrainz, rss
+from .fontes import deezer, espn, musicbrainz, ra, rss
 from .formato import Mensagem, formatar_edicao
 from .janela import FUSO, Janela, janela_da_edicao, tipo_da_edicao
 from .novidade import Novidade
@@ -43,9 +43,12 @@ COLETORES: dict[str, Coletor] = {
     "deezer": deezer.coletar,
     "deezer_selo": deezer.coletar_selo,
     "musicbrainz": musicbrainz.coletar,
+    "ra_artista": ra.coletar,
+    "ra_promotor": ra.coletar,
+    "ra_club": ra.coletar,
 }
 # Os que publicam conteúdo com data e passam pelo acervo; o resto é consultado na hora.
-ACUMULAVEIS: frozenset[str] = frozenset({"rss"})
+ACUMULAVEIS: frozenset[str] = frozenset({"rss", "ra_artista", "ra_promotor", "ra_club"})
 
 
 class Mensageiro(Protocol):
@@ -100,7 +103,7 @@ def coletar(
             log.warning("Fonte %s falhou: %s", fonte.chave, e)
     if gravar:
         r.novas = estado.guardar_candidatas(r.novidades, agora, acervo.momento)
-        r.apagadas = estado.apagar_candidatas(agora - acervo.RETENCAO)
+        r.apagadas = estado.apagar_candidatas(agora - acervo.RETENCAO, agora)
         for chave in dict.fromkeys(f.chave for _, f in fontes):
             estado.registrar_coleta(chave, agora, erro=r.falhas.get(chave))
     return r
@@ -249,7 +252,7 @@ def _do_acervo(
     conhecidas = estado.fontes_no_acervo(n.fonte for n in coleta.novidades)
     for n in coleta.novidades:
         m = gravados.get((n.chave, n.fonte)) or acervo.momento(
-            n.quando, agora, fonte_nova=n.fonte not in conhecidas
+            n.quando, agora, fonte_nova=n.fonte not in conhecidas, tipo=n.tipo
         )
         lidas.setdefault((n.chave, n.fonte), (n, m))
 

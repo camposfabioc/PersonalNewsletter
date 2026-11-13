@@ -44,7 +44,10 @@ def _com_cobertura(fica: Novidade, sai: Novidade) -> Novidade:
 
 
 def _riqueza(n: Novidade) -> int:
-    """Quanto conteúdo a Novidade traz além do essencial."""
+    """Quanto conteúdo a Novidade traz além do essencial. Show: o do artista ou do festival
+    Seguido vale mais que o do club (vai para Shows, com ⭐)."""
+    if n.show is not None:
+        return 0 if n.fonte.startswith("ra_club:") else 1
     if n.jogo is None:
         return 0
     return sum(x is not None for x in (n.jogo.frase, n.jogo.destaques))

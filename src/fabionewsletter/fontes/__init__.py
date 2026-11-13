@@ -44,14 +44,20 @@ def buscar(
     url: str,
     params: dict[str, Any] | None = None,
     *,
+    corpo: Any = None,
+    cabecalhos: dict[str, str] | None = None,
     tentativas: int = 3,
     dormir: Callable[[float], None] = time.sleep,
 ) -> httpx.Response:
-    """GET com novas tentativas em 429/5xx/falha de rede (espera 1 s, 2 s…); 4xx falha na hora."""
+    """GET (ou POST com `corpo` em JSON) com novas tentativas em 429/5xx/falha de rede (espera
+    1 s, 2 s…); 4xx falha na hora."""
     erro = ""
     for tentativa in range(1, tentativas + 1):
         try:
-            resposta = http.get(url, params=params)
+            if corpo is None:
+                resposta = http.get(url, params=params, headers=cabecalhos)
+            else:
+                resposta = http.post(url, params=params, json=corpo, headers=cabecalhos)
         except httpx.TransportError as e:
             erro = f"falha de rede ({type(e).__name__})"
         else:
@@ -71,10 +77,14 @@ def buscar_json(
     url: str,
     params: dict[str, Any] | None = None,
     *,
+    corpo: Any = None,
+    cabecalhos: dict[str, str] | None = None,
     tentativas: int = 3,
     dormir: Callable[[float], None] = time.sleep,
 ) -> Any:
-    resposta = buscar(http, url, params, tentativas=tentativas, dormir=dormir)
+    resposta = buscar(
+        http, url, params, corpo=corpo, cabecalhos=cabecalhos, tentativas=tentativas, dormir=dormir
+    )
     try:
         return resposta.json()
     except ValueError:

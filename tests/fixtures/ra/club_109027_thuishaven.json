@@ -1,0 +1,1208 @@
+{
+ "data": {
+  "venue": {
+   "name": "Thuishaven",
+   "events": [
+    {
+     "id": "2532079",
+     "title": "JOY Autumn Festival",
+     "date": "2026-11-14T00:00:00.000",
+     "startTime": "2026-11-14T14:00:00.000",
+     "endTime": "2026-11-14T23:00:00.000",
+     "datePosted": "2026-09-08T14:23:51.277Z",
+     "dateCreated": "2026-09-08T14:23:51.187Z",
+     "isFestival": false,
+     "contentUrl": "/events/2532079",
+     "venue": {
+      "id": "109027",
+      "name": "Thuishaven",
+      "area": {
+       "name": "Amsterdam",
+       "country": {
+        "name": "Netherlands",
+        "urlCode": "NL"
+       }
+      }
+     },
+     "area": {
+      "name": "Amsterdam",
+      "country": {
+       "name": "Netherlands",
+       "urlCode": "NL"
+      }
+     },
+     "artists": [
+      {
+       "id": "20364",
+       "name": "Sidney Charles"
+      },
+      {
+       "id": "14022",
+       "name": "Prunk"
+      },
+      {
+       "id": "102981",
+       "name": "Tommy Phillips"
+      },
+      {
+       "id": "117119",
+       "name": "Hidde van Wee"
+      },
+      {
+       "id": "153443",
+       "name": "Lewis Taylor"
+      },
+      {
+       "id": "171453",
+       "name": "Cici Daze"
+      },
+      {
+       "id": "102507",
+       "name": "RUZE"
+      },
+      {
+       "id": "77557",
+       "name": "Easttown"
+      },
+      {
+       "id": "162850",
+       "name": "Paisley Jensen"
+      }
+     ]
+    },
+    {
+     "id": "2543168",
+     "title": "15 NOV - Thuishaven with Cynthia Spiering / Sam Hofman / 2HOT2PLAY",
+     "date": "2026-11-15T00:00:00.000",
+     "startTime": "2026-11-15T13:00:00.000",
+     "endTime": "2026-11-15T23:00:00.000",
+     "datePosted": "2026-09-22T16:21:00.083Z",
+     "dateCreated": "2026-09-22T14:11:54.787Z",
+     "isFestival": false,
+     "contentUrl": "/events/2543168",
+     "venue": {
+      "id": "109027",
+      "name": "Thuishaven",
+      "area": {
+       "name": "Amsterdam",
+       "country": {
+        "name": "Netherlands",
+        "urlCode": "NL"
+       }
+      }
+     },
+     "area": {
+      "name": "Amsterdam",
+      "country": {
+       "name": "Netherlands",
+       "urlCode": "NL"
+      }
+     },
+     "artists": [
+      {
+       "id": "146188",
+       "name": "2HOT2PLAY"
+      },
+      {
+       "id": "76212",
+       "name": "Cynthia Spiering"
+      },
+      {
+       "id": "134039",
+       "name": "Eva Vrijdag"
+      },
+      {
+       "id": "148533",
+       "name": "Hurts"
+      },
+      {
+       "id": "162003",
+       "name": "THISO"
+      },
+      {
+       "id": "188485",
+       "name": "MOONYEAN"
+      },
+      {
+       "id": "182572",
+       "name": "Sam Hofman"
+      },
+      {
+       "id": "27084",
+       "name": "Clouds"
+      }
+     ]
+    },
+    {
+     "id": "2510454",
+     "title": "22 NOV - Thuishaven with X CLUB. / DART / NewTone / Freddi",
+     "date": "2026-11-22T00:00:00.000",
+     "startTime": "2026-11-22T13:00:00.000",
+     "endTime": "2026-11-22T23:00:00.000",
+     "datePosted": "2026-08-11T14:27:48.093Z",
+     "dateCreated": "2026-08-11T14:26:19.780Z",
+     "isFestival": false,
+     "contentUrl": "/events/2510454",
+     "venue": {
+      "id": "109027",
+      "name": "Thuishaven",
+      "area": {
+       "name": "Amsterdam",
+       "country": {
+        "name": "Netherlands",
+        "urlCode": "NL"
+       }
+      }
+     },
+     "area": {
+      "name": "Amsterdam",
+      "country": {
+       "name": "Netherlands",
+       "urlCode": "NL"
+      }
+     },
+     "artists": [
+      {
+       "id": "92314",
+       "name": "X CLUB."
+      },
+      {
+       "id": "81309",
+       "name": "DART"
+      },
+      {
+       "id": "134978",
+       "name": "NewTone"
+      },
+      {
+       "id": "154448",
+       "name": "Freddi"
+      },
+      {
+       "id": "138418",
+       "name": "Sophia Violet"
+      },
+      {
+       "id": "129183",
+       "name": "Schwesta P"
+      },
+      {
+       "id": "159427",
+       "name": "OLIVIA LENSEN"
+      },
+      {
+       "id": "170185",
+       "name": "S3PPA"
+      },
+      {
+       "id": "118924",
+       "name": "Elotrance"
+      },
+      {
+       "id": "146324",
+       "name": "JÄMO"
+      },
+      {
+       "id": "185547",
+       "name": "Jordan George"
+      },
+      {
+       "id": "186339",
+       "name": "Olive Anguz"
+      },
+      {
+       "id": "116220",
+       "name": "STÜM"
+      }
+     ]
+    },
+    {
+     "id": "2522805",
+     "title": "28 NOV - Thuishaven with Jeff Mills / ROD / BLANKA",
+     "date": "2026-11-28T00:00:00.000",
+     "startTime": "2026-11-28T13:00:00.000",
+     "endTime": "2026-11-28T23:00:00.000",
+     "datePosted": "2026-08-27T16:45:19.993Z",
+     "dateCreated": "2026-08-27T14:13:30.070Z",
+     "isFestival": false,
+     "contentUrl": "/events/2522805",
+     "venue": {
+      "id": "109027",
+      "name": "Thuishaven",
+      "area": {
+       "name": "Amsterdam",
+       "country": {
+        "name": "Netherlands",
+        "urlCode": "NL"
+       }
+      }
+     },
+     "area": {
+      "name": "Amsterdam",
+      "country": {
+       "name": "Netherlands",
+       "urlCode": "NL"
+      }
+     },
+     "artists": [
+      {
+       "id": "188",
+       "name": "Jeff Mills"
+      },
+      {
+       "id": "86815",
+       "name": "BLANKA"
+      },
+      {
+       "id": "173057",
+       "name": "ETERNAL JOE"
+      },
+      {
+       "id": "82409",
+       "name": "Jasmín"
+      },
+      {
+       "id": "22022",
+       "name": "ROD"
+      },
+      {
+       "id": "30081",
+       "name": "Abstract Division"
+      },
+      {
+       "id": "99318",
+       "name": "Huey Mnemonic"
+      },
+      {
+       "id": "103810",
+       "name": "Laure Croft"
+      }
+     ]
+    },
+    {
+     "id": "2534410",
+     "title": "29 NOV- Thuishaven with Jamback 10HRS SOLD OUT",
+     "date": "2026-11-29T00:00:00.000",
+     "startTime": "2026-11-29T13:00:00.000",
+     "endTime": "2026-11-29T23:00:00.000",
+     "datePosted": "2026-09-10T15:56:33.167Z",
+     "dateCreated": "2026-09-10T14:29:25.873Z",
+     "isFestival": false,
+     "contentUrl": "/events/2534410",
+     "venue": {
+      "id": "109027",
+      "name": "Thuishaven",
+      "area": {
+       "name": "Amsterdam",
+       "country": {
+        "name": "Netherlands",
+        "urlCode": "NL"
+       }
+      }
+     },
+     "area": {
+      "name": "Amsterdam",
+      "country": {
+       "name": "Netherlands",
+       "urlCode": "NL"
+      }
+     },
+     "artists": [
+      {
+       "id": "118815",
+       "name": "Jamback"
+      }
+     ]
+    },
+    {
+     "id": "2507138",
+     "title": "05 DEC - Thuishaven with Bart Skils 5HRS",
+     "date": "2026-12-05T00:00:00.000",
+     "startTime": "2026-12-05T13:00:00.000",
+     "endTime": "2026-12-05T23:00:00.000",
+     "datePosted": "2026-08-06T16:18:51.860Z",
+     "dateCreated": "2026-08-06T14:24:45.817Z",
+     "isFestival": false,
+     "contentUrl": "/events/2507138",
+     "venue": {
+      "id": "109027",
+      "name": "Thuishaven",
+      "area": {
+       "name": "Amsterdam",
+       "country": {
+        "name": "Netherlands",
+        "urlCode": "NL"
+       }
+      }
+     },
+     "area": {
+      "name": "Amsterdam",
+      "country": {
+       "name": "Netherlands",
+       "urlCode": "NL"
+      }
+     },
+     "artists": [
+      {
+       "id": "2046",
+       "name": "Bart Skils"
+      },
+      {
+       "id": "2443",
+       "name": "Mihai Popoviciu"
+      },
+      {
+       "id": "5447",
+       "name": "Reiss"
+      },
+      {
+       "id": "56834",
+       "name": "Township Rebellion"
+      },
+      {
+       "id": "145740",
+       "name": "BIANKA"
+      },
+      {
+       "id": "103304",
+       "name": "Delano Legito"
+      },
+      {
+       "id": "16024",
+       "name": "Gerd"
+      },
+      {
+       "id": "102183",
+       "name": "neska"
+      },
+      {
+       "id": "101959",
+       "name": "Zeynep"
+      }
+     ]
+    },
+    {
+     "id": "2551051",
+     "title": "06 DEC - Thuishaven with Mr. Belt & Wezol / Hidde van Wee / Beave",
+     "date": "2026-12-06T00:00:00.000",
+     "startTime": "2026-12-06T13:00:00.000",
+     "endTime": "2026-12-06T23:00:00.000",
+     "datePosted": "2026-10-01T22:55:07.613Z",
+     "dateCreated": "2026-10-01T14:22:57.633Z",
+     "isFestival": false,
+     "contentUrl": "/events/2551051",
+     "venue": {
+      "id": "109027",
+      "name": "Thuishaven",
+      "area": {
+       "name": "Amsterdam",
+       "country": {
+        "name": "Netherlands",
+        "urlCode": "NL"
+       }
+      }
+     },
+     "area": {
+      "name": "Amsterdam",
+      "country": {
+       "name": "Netherlands",
+       "urlCode": "NL"
+      }
+     },
+     "artists": [
+      {
+       "id": "148315",
+       "name": "Mr. Belt & Wezol"
+      },
+      {
+       "id": "191476",
+       "name": "Beave"
+      },
+      {
+       "id": "117119",
+       "name": "Hidde van Wee"
+      },
+      {
+       "id": "186055",
+       "name": "James Poole"
+      },
+      {
+       "id": "169191",
+       "name": "Marijn Jansen"
+      }
+     ]
+    },
+    {
+     "id": "2475874",
+     "title": "Winter of Love festival 2026",
+     "date": "2026-12-12T00:00:00.000",
+     "startTime": "2026-12-12T13:00:00.000",
+     "endTime": "2026-12-12T23:00:00.000",
+     "datePosted": "2026-06-25T06:44:11.330Z",
+     "dateCreated": "2026-06-25T06:44:11.240Z",
+     "isFestival": false,
+     "contentUrl": "/events/2475874",
+     "venue": {
+      "id": "109027",
+      "name": "Thuishaven",
+      "area": {
+       "name": "Amsterdam",
+       "country": {
+        "name": "Netherlands",
+        "urlCode": "NL"
+       }
+      }
+     },
+     "area": {
+      "name": "Amsterdam",
+      "country": {
+       "name": "Netherlands",
+       "urlCode": "NL"
+      }
+     },
+     "artists": [
+      {
+       "id": "18",
+       "name": "Darren Emerson"
+      },
+      {
+       "id": "17451",
+       "name": "Erick E"
+      },
+      {
+       "id": "66206",
+       "name": "ROOG"
+      },
+      {
+       "id": "64866",
+       "name": "Dimitri (1)"
+      },
+      {
+       "id": "127701",
+       "name": "Klubbheads"
+      },
+      {
+       "id": "58884",
+       "name": "Gregor Salto"
+      },
+      {
+       "id": "17457",
+       "name": "Funkerman"
+      },
+      {
+       "id": "54",
+       "name": "Sander Kleinenberg"
+      },
+      {
+       "id": "35398",
+       "name": "Alexander Koning"
+      },
+      {
+       "id": "3486",
+       "name": "Alfredo"
+      },
+      {
+       "id": "146533",
+       "name": "Divine"
+      },
+      {
+       "id": "106122",
+       "name": "Kim Kaos"
+      },
+      {
+       "id": "190207",
+       "name": "Milla More"
+      },
+      {
+       "id": "29701",
+       "name": "Ven"
+      }
+     ]
+    },
+    {
+     "id": "2582809",
+     "title": "Thuishaven with Gaskin / Joss Dean / Dennis Quin",
+     "date": "2026-12-13T00:00:00.000",
+     "startTime": "2026-12-13T13:00:00.000",
+     "endTime": "2026-12-13T23:00:00.000",
+     "datePosted": "2026-11-11T17:26:30.687Z",
+     "dateCreated": "2026-11-11T14:55:40.400Z",
+     "isFestival": false,
+     "contentUrl": "/events/2582809",
+     "venue": {
+      "id": "109027",
+      "name": "Thuishaven",
+      "area": {
+       "name": "Amsterdam",
+       "country": {
+        "name": "Netherlands",
+        "urlCode": "NL"
+       }
+      }
+     },
+     "area": {
+      "name": "Amsterdam",
+      "country": {
+       "name": "Netherlands",
+       "urlCode": "NL"
+      }
+     },
+     "artists": [
+      {
+       "id": "143731",
+       "name": "Gaskin"
+      },
+      {
+       "id": "65929",
+       "name": "Dennis Quin"
+      },
+      {
+       "id": "128586",
+       "name": "Joss Dean"
+      },
+      {
+       "id": "77529",
+       "name": "Laura De Greef"
+      },
+      {
+       "id": "126232",
+       "name": "Stef Davidse"
+      }
+     ]
+    },
+    {
+     "id": "2554621",
+     "title": "19 DEC - Thuishaven with Michel de Hey 10HRS",
+     "date": "2026-12-19T00:00:00.000",
+     "startTime": "2026-12-19T13:00:00.000",
+     "endTime": "2026-12-19T23:00:00.000",
+     "datePosted": "2026-10-06T15:53:46.843Z",
+     "dateCreated": "2026-10-06T14:53:33.113Z",
+     "isFestival": false,
+     "contentUrl": "/events/2554621",
+     "venue": {
+      "id": "109027",
+      "name": "Thuishaven",
+      "area": {
+       "name": "Amsterdam",
+       "country": {
+        "name": "Netherlands",
+        "urlCode": "NL"
+       }
+      }
+     },
+     "area": {
+      "name": "Amsterdam",
+      "country": {
+       "name": "Netherlands",
+       "urlCode": "NL"
+      }
+     },
+     "artists": [
+      {
+       "id": "565",
+       "name": "Michel de Hey"
+      }
+     ]
+    },
+    {
+     "id": "2548696",
+     "title": "20 DEC - Thuishaven with Mall Grab / Milion / Lucky Done Gone",
+     "date": "2026-12-20T00:00:00.000",
+     "startTime": "2026-12-20T13:00:00.000",
+     "endTime": "2026-12-20T23:00:00.000",
+     "datePosted": "2026-09-29T16:45:10.390Z",
+     "dateCreated": "2026-09-29T14:41:31.413Z",
+     "isFestival": false,
+     "contentUrl": "/events/2548696",
+     "venue": {
+      "id": "109027",
+      "name": "Thuishaven",
+      "area": {
+       "name": "Amsterdam",
+       "country": {
+        "name": "Netherlands",
+        "urlCode": "NL"
+       }
+      }
+     },
+     "area": {
+      "name": "Amsterdam",
+      "country": {
+       "name": "Netherlands",
+       "urlCode": "NL"
+      }
+     },
+     "artists": [
+      {
+       "id": "55212",
+       "name": "Mall Grab"
+      },
+      {
+       "id": "104385",
+       "name": "Milion"
+      },
+      {
+       "id": "58266",
+       "name": "Lucky Done Gone"
+      },
+      {
+       "id": "50071",
+       "name": "Tsepo"
+      },
+      {
+       "id": "87403",
+       "name": "La La"
+      },
+      {
+       "id": "159427",
+       "name": "OLIVIA LENSEN"
+      },
+      {
+       "id": "117194",
+       "name": "Rozie"
+      },
+      {
+       "id": "171459",
+       "name": "ESTRELLA"
+      }
+     ]
+    },
+    {
+     "id": "2560195",
+     "title": "27 DEC - Thuishaven with Prunk / Benny Rodrigues / Boss Priester",
+     "date": "2026-12-27T00:00:00.000",
+     "startTime": "2026-12-27T13:00:00.000",
+     "endTime": "2026-12-27T23:00:00.000",
+     "datePosted": "2026-10-13T14:16:35.507Z",
+     "dateCreated": "2026-10-13T14:10:00.333Z",
+     "isFestival": false,
+     "contentUrl": "/events/2560195",
+     "venue": {
+      "id": "109027",
+      "name": "Thuishaven",
+      "area": {
+       "name": "Amsterdam",
+       "country": {
+        "name": "Netherlands",
+        "urlCode": "NL"
+       }
+      }
+     },
+     "area": {
+      "name": "Amsterdam",
+      "country": {
+       "name": "Netherlands",
+       "urlCode": "NL"
+      }
+     },
+     "artists": [
+      {
+       "id": "14022",
+       "name": "Prunk"
+      },
+      {
+       "id": "10446",
+       "name": "Benny Rodrigues"
+      },
+      {
+       "id": "88056",
+       "name": "Boss Priester"
+      },
+      {
+       "id": "90020",
+       "name": "Demi Riquisimo"
+      },
+      {
+       "id": "54907",
+       "name": "Kamma"
+      },
+      {
+       "id": "102386",
+       "name": "dj sweet6teen"
+      },
+      {
+       "id": "151923",
+       "name": "Emvae"
+      },
+      {
+       "id": "157465",
+       "name": "Fabio Santos"
+      },
+      {
+       "id": "172605",
+       "name": "lizz.e"
+      }
+     ]
+    },
+    {
+     "id": "2556918",
+     "title": "01 JAN - De Thuishaven Nieuwjaarsdans with Tjade & Friends",
+     "date": "2027-01-01T00:00:00.000",
+     "startTime": "2027-01-01T14:00:00.000",
+     "endTime": "2027-01-01T23:00:00.000",
+     "datePosted": "2026-10-08T13:27:03.533Z",
+     "dateCreated": "2026-10-08T12:59:40.390Z",
+     "isFestival": false,
+     "contentUrl": "/events/2556918",
+     "venue": {
+      "id": "109027",
+      "name": "Thuishaven",
+      "area": {
+       "name": "Amsterdam",
+       "country": {
+        "name": "Netherlands",
+        "urlCode": "NL"
+       }
+      }
+     },
+     "area": {
+      "name": "Amsterdam",
+      "country": {
+       "name": "Netherlands",
+       "urlCode": "NL"
+      }
+     },
+     "artists": [
+      {
+       "id": "92873",
+       "name": "Tjade"
+      }
+     ]
+    },
+    {
+     "id": "2518252",
+     "title": "De Nieuwjaarsborrel 2027 - Acid, rave, trance, techno & house classics 89/05",
+     "date": "2027-01-09T00:00:00.000",
+     "startTime": "2027-01-09T13:00:00.000",
+     "endTime": "2027-01-09T23:00:00.000",
+     "datePosted": "2026-08-21T11:22:30.637Z",
+     "dateCreated": "2026-08-21T04:51:00.617Z",
+     "isFestival": false,
+     "contentUrl": "/events/2518252",
+     "venue": {
+      "id": "109027",
+      "name": "Thuishaven",
+      "area": {
+       "name": "Amsterdam",
+       "country": {
+        "name": "Netherlands",
+        "urlCode": "NL"
+       }
+      }
+     },
+     "area": {
+      "name": "Amsterdam",
+      "country": {
+       "name": "Netherlands",
+       "urlCode": "NL"
+      }
+     },
+     "artists": [
+      {
+       "id": "17451",
+       "name": "Erick E"
+      },
+      {
+       "id": "419",
+       "name": "Johan Gielen"
+      },
+      {
+       "id": "10923",
+       "name": "Richard Durand"
+      },
+      {
+       "id": "115",
+       "name": "Tom Wax"
+      },
+      {
+       "id": "64866",
+       "name": "Dimitri (1)"
+      },
+      {
+       "id": "89315",
+       "name": "Remy Unger"
+      },
+      {
+       "id": "66206",
+       "name": "ROOG"
+      },
+      {
+       "id": "80480",
+       "name": "Luna (1)"
+      },
+      {
+       "id": "141",
+       "name": "Lucien Foort"
+      },
+      {
+       "id": "145050",
+       "name": "Jay Dee"
+      },
+      {
+       "id": "17457",
+       "name": "Funkerman"
+      },
+      {
+       "id": "35398",
+       "name": "Alexander Koning"
+      },
+      {
+       "id": "163673",
+       "name": "Gizmo"
+      },
+      {
+       "id": "11916",
+       "name": "Eric de Man"
+      },
+      {
+       "id": "85937",
+       "name": "JP (4)"
+      },
+      {
+       "id": "83736",
+       "name": "Rossi"
+      },
+      {
+       "id": "146533",
+       "name": "Divine"
+      },
+      {
+       "id": "106122",
+       "name": "Kim Kaos"
+      },
+      {
+       "id": "2672",
+       "name": "Paul Sparkes"
+      }
+     ]
+    },
+    {
+     "id": "2556934",
+     "title": "16 JAN - Thuishaven with IOSIO SOLD OUT",
+     "date": "2027-01-16T00:00:00.000",
+     "startTime": "2027-01-16T13:00:00.000",
+     "endTime": "2027-01-16T23:00:00.000",
+     "datePosted": "2026-10-08T17:00:02.730Z",
+     "dateCreated": "2026-10-08T13:09:28.787Z",
+     "isFestival": false,
+     "contentUrl": "/events/2556934",
+     "venue": {
+      "id": "109027",
+      "name": "Thuishaven",
+      "area": {
+       "name": "Amsterdam",
+       "country": {
+        "name": "Netherlands",
+        "urlCode": "NL"
+       }
+      }
+     },
+     "area": {
+      "name": "Amsterdam",
+      "country": {
+       "name": "Netherlands",
+       "urlCode": "NL"
+      }
+     },
+     "artists": [
+      {
+       "id": "169568",
+       "name": "IOSIO"
+      }
+     ]
+    },
+    {
+     "id": "2582811",
+     "title": "Thuishaven with Enzo Siragusa 10HRS",
+     "date": "2027-01-30T00:00:00.000",
+     "startTime": "2027-01-30T13:00:00.000",
+     "endTime": "2027-01-30T23:00:00.000",
+     "datePosted": "2026-11-11T17:26:56.840Z",
+     "dateCreated": "2026-11-11T14:59:53.583Z",
+     "isFestival": false,
+     "contentUrl": "/events/2582811",
+     "venue": {
+      "id": "109027",
+      "name": "Thuishaven",
+      "area": {
+       "name": "Amsterdam",
+       "country": {
+        "name": "Netherlands",
+        "urlCode": "NL"
+       }
+      }
+     },
+     "area": {
+      "name": "Amsterdam",
+      "country": {
+       "name": "Netherlands",
+       "urlCode": "NL"
+      }
+     },
+     "artists": [
+      {
+       "id": "2089",
+       "name": "Enzo Siragusa"
+      }
+     ]
+    },
+    {
+     "id": "2563028",
+     "title": "07 FEB - Thuishaven with DART B2B Kyle Starkey 5HRS SOLD OUT",
+     "date": "2027-02-07T00:00:00.000",
+     "startTime": "2027-02-07T13:00:00.000",
+     "endTime": "2027-02-07T23:00:00.000",
+     "datePosted": "2026-10-16T10:25:08.283Z",
+     "dateCreated": "2026-10-16T09:26:32.207Z",
+     "isFestival": false,
+     "contentUrl": "/events/2563028",
+     "venue": {
+      "id": "109027",
+      "name": "Thuishaven",
+      "area": {
+       "name": "Amsterdam",
+       "country": {
+        "name": "Netherlands",
+        "urlCode": "NL"
+       }
+      }
+     },
+     "area": {
+      "name": "Amsterdam",
+      "country": {
+       "name": "Netherlands",
+       "urlCode": "NL"
+      }
+     },
+     "artists": [
+      {
+       "id": "81309",
+       "name": "DART"
+      },
+      {
+       "id": "122230",
+       "name": "Kyle Starkey"
+      }
+     ]
+    },
+    {
+     "id": "2582816",
+     "title": "Thuishaven with LP Rhythm 5HRS",
+     "date": "2027-02-13T00:00:00.000",
+     "startTime": "2027-02-13T13:00:00.000",
+     "endTime": "2027-02-13T23:00:00.000",
+     "datePosted": "2026-11-11T17:27:47.463Z",
+     "dateCreated": "2026-11-11T15:02:09.450Z",
+     "isFestival": false,
+     "contentUrl": "/events/2582816",
+     "venue": {
+      "id": "109027",
+      "name": "Thuishaven",
+      "area": {
+       "name": "Amsterdam",
+       "country": {
+        "name": "Netherlands",
+        "urlCode": "NL"
+       }
+      }
+     },
+     "area": {
+      "name": "Amsterdam",
+      "country": {
+       "name": "Netherlands",
+       "urlCode": "NL"
+      }
+     },
+     "artists": [
+      {
+       "id": "132603",
+       "name": "L.P. Rhythm"
+      }
+     ]
+    },
+    {
+     "id": "2583987",
+     "title": "Thuishaven with Mees Salomé 5HRS",
+     "date": "2027-02-20T00:00:00.000",
+     "startTime": "2027-02-20T13:00:00.000",
+     "endTime": "2027-02-20T23:00:00.000",
+     "datePosted": "2026-11-12T17:17:29.593Z",
+     "dateCreated": "2026-11-12T15:23:06.813Z",
+     "isFestival": false,
+     "contentUrl": "/events/2583987",
+     "venue": {
+      "id": "109027",
+      "name": "Thuishaven",
+      "area": {
+       "name": "Amsterdam",
+       "country": {
+        "name": "Netherlands",
+        "urlCode": "NL"
+       }
+      }
+     },
+     "area": {
+      "name": "Amsterdam",
+      "country": {
+       "name": "Netherlands",
+       "urlCode": "NL"
+      }
+     },
+     "artists": [
+      {
+       "id": "82863",
+       "name": "Mees Salomé"
+      }
+     ]
+    },
+    {
+     "id": "2579872",
+     "title": "Wooferland, The beginning & The Promised land pres. 'Het Wintercircus' classics 89/05",
+     "date": "2027-03-06T00:00:00.000",
+     "startTime": "2027-03-06T13:00:00.000",
+     "endTime": "2027-03-06T23:00:00.000",
+     "datePosted": "2026-11-09T09:44:31.533Z",
+     "dateCreated": "2026-11-08T14:33:58.880Z",
+     "isFestival": false,
+     "contentUrl": "/events/2579872",
+     "venue": {
+      "id": "109027",
+      "name": "Thuishaven",
+      "area": {
+       "name": "Amsterdam",
+       "country": {
+        "name": "Netherlands",
+        "urlCode": "NL"
+       }
+      }
+     },
+     "area": {
+      "name": "Amsterdam",
+      "country": {
+       "name": "Netherlands",
+       "urlCode": "NL"
+      }
+     },
+     "artists": [
+      {
+       "id": "223",
+       "name": "Marco V"
+      },
+      {
+       "id": "40471",
+       "name": "Sterling Moss"
+      },
+      {
+       "id": "7701",
+       "name": "ISIS"
+      },
+      {
+       "id": "64866",
+       "name": "Dimitri (1)"
+      },
+      {
+       "id": "17451",
+       "name": "Erick E"
+      },
+      {
+       "id": "141",
+       "name": "Lucien Foort"
+      },
+      {
+       "id": "35398",
+       "name": "Alexander Koning"
+      },
+      {
+       "id": "85937",
+       "name": "JP (4)"
+      },
+      {
+       "id": "83736",
+       "name": "Rossi"
+      },
+      {
+       "id": "145050",
+       "name": "Jay Dee"
+      },
+      {
+       "id": "72557",
+       "name": "FAUSTO"
+      },
+      {
+       "id": "66206",
+       "name": "ROOG"
+      },
+      {
+       "id": "123736",
+       "name": "Jean (3)"
+      },
+      {
+       "id": "146533",
+       "name": "Divine"
+      },
+      {
+       "id": "190207",
+       "name": "Milla More"
+      },
+      {
+       "id": "55570",
+       "name": "An Gelo"
+      }
+     ]
+    },
+    {
+     "id": "2518250",
+     "title": "SOLD OUT - We are iT festival 2027 - The golden age of house 89/00",
+     "date": "2027-04-10T00:00:00.000",
+     "startTime": "2027-04-10T13:00:00.000",
+     "endTime": "2027-04-10T23:00:00.000",
+     "datePosted": "2026-08-21T11:22:33.573Z",
+     "dateCreated": "2026-08-21T04:45:30.357Z",
+     "isFestival": false,
+     "contentUrl": "/events/2518250",
+     "venue": {
+      "id": "109027",
+      "name": "Thuishaven",
+      "area": {
+       "name": "Amsterdam",
+       "country": {
+        "name": "Netherlands",
+        "urlCode": "NL"
+       }
+      }
+     },
+     "area": {
+      "name": "Amsterdam",
+      "country": {
+       "name": "Netherlands",
+       "urlCode": "NL"
+      }
+     },
+     "artists": [
+      {
+       "id": "147655",
+       "name": "Marcello (2)"
+      },
+      {
+       "id": "37483",
+       "name": "Dimitri Kneppers"
+      },
+      {
+       "id": "7701",
+       "name": "ISIS"
+      },
+      {
+       "id": "17451",
+       "name": "Erick E"
+      },
+      {
+       "id": "35398",
+       "name": "Alexander Koning"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

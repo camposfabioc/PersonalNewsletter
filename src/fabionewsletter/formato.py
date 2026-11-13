@@ -18,6 +18,13 @@ from .telegram import escapar
 
 EDICAO_VAZIA = "Nada novo hoje ✌️"
 TIPOS_DE_LANCAMENTO = {"single": "single", "ep": "EP", "album": "álbum", "compile": "coletânea"}
+DIAS = ("seg", "ter", "qua", "qui", "sex", "sáb", "dom")
+# Códigos do RA (quase ISO); fora daqui vale o nome em inglês que vem do RA.
+PAISES = {
+    "AR": "Argentina", "BE": "Bélgica", "BR": "Brasil", "CH": "Suíça", "CO": "Colômbia",
+    "DE": "Alemanha", "ES": "Espanha", "FR": "França", "IT": "Itália", "MX": "México",
+    "PT": "Portugal", "TK": "Turquia", "UK": "Reino Unido", "US": "EUA",
+}  # fmt: skip
 RECUO = "   "
 
 
@@ -62,7 +69,12 @@ def _mensagem(assunto_id: str, itens: list[Novidade], cfg: Config, agora: dateti
 
     resultados = sorted((n for n in itens if n.tipo == "jogo"), key=lambda n: n.quando)
     agenda = sorted((n for n in itens if n.tipo == "jogo_hoje"), key=lambda n: n.quando)
-    outras = [n for n in itens if n.tipo not in ("jogo", "jogo_hoje")]
+    outras = [n for n in itens if n.tipo not in ("jogo", "jogo_hoje") and n.show is None]
+    # Shows por data, com os que têm Seguido no line-up do club primeiro.
+    outras += sorted(
+        (n for n in itens if n.show is not None),
+        key=lambda n: (not _seguidos_no_lineup(n, cfg), n.show.data),
+    )
 
     blocos = [(None, resultados), ("Hoje", agenda), (None, outras)]
     for subtitulo, grupo in blocos:
@@ -71,12 +83,14 @@ def _mensagem(assunto_id: str, itens: list[Novidade], cfg: Config, agora: dateti
         linhas = [f"<i>{subtitulo}</i>"] if subtitulo else []
         for n in grupo:
             ordem.append(n)
-            linhas.append(_item(len(ordem), n, agora))
+            linhas.append(_item(len(ordem), n, agora, cfg))
         partes.append("\n".join(linhas))
     return Mensagem(assunto=assunto_id, texto="\n\n".join(partes), novidades=tuple(ordem))
 
 
-def _item(numero: int, n: Novidade, agora: datetime) -> str:
+def _item(numero: int, n: Novidade, agora: datetime, cfg: Config) -> str:
+    if n.tipo == "show" and n.show:
+        return f"{numero}. {_show(n, agora, cfg)}"
     if n.tipo == "jogo" and n.jogo:
         linhas = [f"{numero}. {_link(n.jogo.placar, n.url, negrito=True)}"]
         linhas += [RECUO + escapar(x) for x in (n.jogo.frase, n.jogo.destaques) if x]
@@ -94,6 +108,37 @@ def _item(numero: int, n: Novidade, agora: datetime) -> str:
     if n.noticia and n.noticia.importancia > 1:
         linha += f" <i>({n.noticia.importancia} fontes)</i>"
     return linha
+
+
+def _show(n: Novidade, agora: datetime, cfg: Config) -> str:
+    """Artista: "⭐ Dixon — título (local, cidade, país · dia)"; festival/festa: "⭐ título (…)";
+    club (Música): "Club: título (dia · com ⭐ Seguidos do line-up)". País só fora da NL."""
+    s = n.show
+    dia = f"{DIAS[s.data.weekday()]} {s.data:%d/%m}"
+    if s.data.year != agora.astimezone(FUSO).year:
+        dia += f"/{s.data.year}"
+    seguido = next((x for x in cfg.seguidos if x.id == n.seguido), None)
+    nome = seguido.nome if seguido else ""
+    if n.fonte.startswith("ra_club:"):
+        detalhe = dia
+        if destaques := _seguidos_no_lineup(n, cfg):
+            detalhe += " · com " + ", ".join(f"⭐ {d}" for d in destaques)
+        return f"{_link(f'{nome}: {s.titulo}', n.url)} <i>({escapar(detalhe)})</i>"
+    lugar = [s.local]
+    if s.cidade and s.cidade != "All":
+        lugar.append(s.cidade)
+    if s.pais and s.pais != "NL":
+        lugar.append(PAISES.get(s.pais) or s.pais_nome or s.pais)
+    texto = f"⭐ {nome} — {s.titulo}" if n.fonte.startswith("ra_artista:") else f"⭐ {s.titulo}"
+    return f"{_link(texto, n.url)} <i>({escapar(', '.join(lugar))} · {dia})</i>"
+
+
+def _seguidos_no_lineup(n: Novidade, cfg: Config) -> list[str]:
+    """Artistas Seguidos (pelo id no RA) no line-up de um evento de club."""
+    if not n.show or not n.fonte.startswith("ra_club:"):
+        return []
+    ids = {f.artista_id: s.nome for s in cfg.seguidos for f in s.fontes if f.tipo == "ra_artista"}
+    return list(dict.fromkeys(ids[i] for i, _ in n.show.artistas if i in ids))
 
 
 def _horario(inicio: datetime, definido: bool, agora: datetime) -> str:

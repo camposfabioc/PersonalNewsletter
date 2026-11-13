@@ -1,0 +1,870 @@
+{
+ "data": {
+  "artist": {
+   "name": "Dixon",
+   "events": [
+    {
+     "id": "2527381",
+     "title": "FuturFestival Mexico",
+     "date": "2026-11-13T00:00:00.000",
+     "startTime": "2026-11-13T17:00:00.000",
+     "endTime": "2026-11-14T03:00:00.000",
+     "datePosted": "2026-09-02T16:25:42.427Z",
+     "dateCreated": "2026-09-02T14:00:35.020Z",
+     "isFestival": false,
+     "contentUrl": "/events/2527381",
+     "venue": {
+      "id": "144798",
+      "name": "Parque Fundidora",
+      "area": {
+       "name": "Monterrey",
+       "country": {
+        "name": "Mexico",
+        "urlCode": "MX"
+       }
+      }
+     },
+     "area": {
+      "name": "Monterrey",
+      "country": {
+       "name": "Mexico",
+       "urlCode": "MX"
+      }
+     },
+     "artists": [
+      {
+       "id": "54013",
+       "name": "AAAA"
+      },
+      {
+       "id": "45485",
+       "name": "Adiel"
+      },
+      {
+       "id": "35064",
+       "name": "Quest"
+      },
+      {
+       "id": "80711",
+       "name": "Airrica"
+      },
+      {
+       "id": "67631",
+       "name": "Yulia Niko"
+      },
+      {
+       "id": "21891",
+       "name": "ANNA"
+      },
+      {
+       "id": "91128",
+       "name": "Deer Jade"
+      },
+      {
+       "id": "99675",
+       "name": "Cabizbajo"
+      },
+      {
+       "id": "379",
+       "name": "Carl Craig"
+      },
+      {
+       "id": "75839",
+       "name": "Carlita"
+      },
+      {
+       "id": "85915",
+       "name": "Chloé Caillet"
+      },
+      {
+       "id": "87519",
+       "name": "Cloonee"
+      },
+      {
+       "id": "83286",
+       "name": "Colossio"
+      },
+      {
+       "id": "627",
+       "name": "Damian Lazarus"
+      },
+      {
+       "id": "42653",
+       "name": "Dennis Cruz"
+      },
+      {
+       "id": "17805",
+       "name": "DJ Tennis"
+      },
+      {
+       "id": "684",
+       "name": "Diplo"
+      },
+      {
+       "id": "758",
+       "name": "Dixon"
+      },
+      {
+       "id": "65049",
+       "name": "DJ Holographic"
+      },
+      {
+       "id": "6671",
+       "name": "Echonomist"
+      },
+      {
+       "id": "27357",
+       "name": "FJAAK"
+      },
+      {
+       "id": "93180",
+       "name": "Francis Mercier"
+      },
+      {
+       "id": "109470",
+       "name": "Mahmut Orhan"
+      },
+      {
+       "id": "77174",
+       "name": "Iñigo Vontier"
+      },
+      {
+       "id": "94204",
+       "name": "PAURRO"
+      },
+      {
+       "id": "30480",
+       "name": "Jackson"
+      },
+      {
+       "id": "136008",
+       "name": "Lilya Mandre"
+      },
+      {
+       "id": "134378",
+       "name": "Kawas"
+      },
+      {
+       "id": "84447",
+       "name": "KI/KI"
+      },
+      {
+       "id": "65366",
+       "name": "Lilly Palmer"
+      },
+      {
+       "id": "18948",
+       "name": "Maceo Plex"
+      },
+      {
+       "id": "582",
+       "name": "Tiga"
+      },
+      {
+       "id": "87521",
+       "name": "Marie Montexier"
+      },
+      {
+       "id": "95823",
+       "name": "Massano"
+      },
+      {
+       "id": "53340",
+       "name": "Volkoder"
+      },
+      {
+       "id": "5824",
+       "name": "Metrika"
+      },
+      {
+       "id": "105375",
+       "name": "OMRI."
+      },
+      {
+       "id": "117388",
+       "name": "Opuntia"
+      },
+      {
+       "id": "959",
+       "name": "Paco Osuna"
+      },
+      {
+       "id": "135776",
+       "name": "Rafael (IS)"
+      },
+      {
+       "id": "981",
+       "name": "Skream"
+      },
+      {
+       "id": "110702",
+       "name": "Tripolism"
+      },
+      {
+       "id": "78946",
+       "name": "Vintage Culture"
+      },
+      {
+       "id": "91569",
+       "name": "YOUniverse"
+      },
+      {
+       "id": "1515",
+       "name": "Marcel Dettmann"
+      }
+     ]
+    },
+    {
+     "id": "2542748",
+     "title": "Polaris Festival 2026",
+     "date": "2026-11-20T00:00:00.000",
+     "startTime": "2026-11-20T16:00:00.000",
+     "endTime": "2026-11-28T02:00:00.000",
+     "datePosted": "2026-09-22T09:07:40.977Z",
+     "dateCreated": "2026-09-22T08:13:03.427Z",
+     "isFestival": false,
+     "contentUrl": "/events/2542748",
+     "venue": {
+      "id": "168943",
+      "name": "Verbier",
+      "area": {
+       "name": "All",
+       "country": {
+        "name": "Switzerland",
+        "urlCode": "CH"
+       }
+      }
+     },
+     "area": {
+      "name": "All",
+      "country": {
+       "name": "Switzerland",
+       "urlCode": "CH"
+      }
+     },
+     "artists": [
+      {
+       "id": "569",
+       "name": "Armand Van Helden"
+      },
+      {
+       "id": "379",
+       "name": "Carl Craig"
+      },
+      {
+       "id": "61073",
+       "name": "Charlotte de Witte"
+      },
+      {
+       "id": "160",
+       "name": "Chris Liebing"
+      },
+      {
+       "id": "869",
+       "name": "Deetron"
+      },
+      {
+       "id": "758",
+       "name": "Dixon"
+      },
+      {
+       "id": "1879",
+       "name": "DJ Deep"
+      },
+      {
+       "id": "59155",
+       "name": "Flo Real"
+      },
+      {
+       "id": "8341",
+       "name": "Horse Meat Disco"
+      },
+      {
+       "id": "84309",
+       "name": "Inox Traxx"
+      },
+      {
+       "id": "56786",
+       "name": "Jayda G"
+      },
+      {
+       "id": "38599",
+       "name": "Jimi Jules"
+      },
+      {
+       "id": "59110",
+       "name": "Juli Lee"
+      },
+      {
+       "id": "107929",
+       "name": "Khadija (DE)"
+      },
+      {
+       "id": "100341",
+       "name": "Kirollus"
+      },
+      {
+       "id": "25394",
+       "name": "Laolu"
+      },
+      {
+       "id": "39080",
+       "name": "Lloyd Nwagboso"
+      },
+      {
+       "id": "16939",
+       "name": "Mike Banks"
+      },
+      {
+       "id": "1330",
+       "name": "A Guy Called Gerald"
+      },
+      {
+       "id": "127113",
+       "name": "meera"
+      },
+      {
+       "id": "958",
+       "name": "Moodymann"
+      },
+      {
+       "id": "1731",
+       "name": "Move D"
+      },
+      {
+       "id": "1513",
+       "name": "Prosumer"
+      },
+      {
+       "id": "6428",
+       "name": "Reznik"
+      },
+      {
+       "id": "497",
+       "name": "St Germain"
+      },
+      {
+       "id": "100103",
+       "name": "UFO95"
+      },
+      {
+       "id": "59767",
+       "name": "Yasmin"
+      }
+     ]
+    },
+    {
+     "id": "2571671",
+     "title": "Dixon |  20 YEARS OF Beatgate | Kastel ",
+     "date": "2026-11-28T00:00:00.000",
+     "startTime": "2026-11-28T22:00:00.000",
+     "endTime": "2026-11-29T05:00:00.000",
+     "datePosted": "2026-10-28T13:54:21.310Z",
+     "dateCreated": "2026-10-28T13:54:21.163Z",
+     "isFestival": false,
+     "contentUrl": "/events/2571671",
+     "venue": {
+      "id": "177412",
+      "name": "Kastel",
+      "area": {
+       "name": "Istanbul",
+       "country": {
+        "name": "Turkey",
+        "urlCode": "TK"
+       }
+      }
+     },
+     "area": {
+      "name": "Istanbul",
+      "country": {
+       "name": "Turkey",
+       "urlCode": "TK"
+      }
+     },
+     "artists": [
+      {
+       "id": "758",
+       "name": "Dixon"
+      },
+      {
+       "id": "29950",
+       "name": "Volkan Gunduz"
+      }
+     ]
+    },
+    {
+     "id": "2551502",
+     "title": "Factory Basel",
+     "date": "2026-12-02T00:00:00.000",
+     "startTime": "2026-12-02T22:00:00.000",
+     "endTime": "2026-12-07T06:00:00.000",
+     "datePosted": "2026-10-01T23:10:23.417Z",
+     "dateCreated": "2026-10-01T23:10:23.320Z",
+     "isFestival": false,
+     "contentUrl": "/events/2551502",
+     "venue": {
+      "id": "193830",
+      "name": "Factory Town",
+      "area": {
+       "name": "Miami",
+       "country": {
+        "name": "United States of America",
+        "urlCode": "US"
+       }
+      }
+     },
+     "area": {
+      "name": "Miami",
+      "country": {
+       "name": "United States of America",
+       "urlCode": "US"
+      }
+     },
+     "artists": [
+      {
+       "id": "63888",
+       "name": "Adam Ten"
+      },
+      {
+       "id": "109988",
+       "name": "Aline Umber"
+      },
+      {
+       "id": "55097",
+       "name": "Ammo Avenue"
+      },
+      {
+       "id": "93785",
+       "name": "ANNĒ"
+      },
+      {
+       "id": "109939",
+       "name": "Annie Lew"
+      },
+      {
+       "id": "55947",
+       "name": "Bastian Bux"
+      },
+      {
+       "id": "153346",
+       "name": "Beltran"
+      },
+      {
+       "id": "60223",
+       "name": "Ben Sterling"
+      },
+      {
+       "id": "135178",
+       "name": "Broodoo Ramses"
+      },
+      {
+       "id": "9618",
+       "name": "BLOND:ISH"
+      },
+      {
+       "id": "172891",
+       "name": "Cam Stockman"
+      },
+      {
+       "id": "75839",
+       "name": "Carlita"
+      },
+      {
+       "id": "147949",
+       "name": "ChaseWest"
+      },
+      {
+       "id": "81367",
+       "name": "Chlär"
+      },
+      {
+       "id": "85915",
+       "name": "Chloé Caillet"
+      },
+      {
+       "id": "280",
+       "name": "Chris Lake"
+      },
+      {
+       "id": "87795",
+       "name": "Coffintexts"
+      },
+      {
+       "id": "64434",
+       "name": "D.Dan"
+      },
+      {
+       "id": "782",
+       "name": "Dennis Ferrer"
+      },
+      {
+       "id": "684",
+       "name": "Diplo"
+      },
+      {
+       "id": "758",
+       "name": "Dixon"
+      },
+      {
+       "id": "65049",
+       "name": "DJ Holographic"
+      },
+      {
+       "id": "31222",
+       "name": "DJ Minx"
+      },
+      {
+       "id": "105286",
+       "name": "DJ TOOL"
+      },
+      {
+       "id": "19845",
+       "name": "Eats Everything"
+      },
+      {
+       "id": "143070",
+       "name": "Ferra Black"
+      },
+      {
+       "id": "13998",
+       "name": "FLETCH"
+      },
+      {
+       "id": "17453",
+       "name": "Franky Rizardo"
+      },
+      {
+       "id": "180672",
+       "name": "GENNARO"
+      },
+      {
+       "id": "112351",
+       "name": "Gordo"
+      },
+      {
+       "id": "66408",
+       "name": "HAAi"
+      },
+      {
+       "id": "165966",
+       "name": "HALFPINT"
+      },
+      {
+       "id": "101378",
+       "name": "HoneyLuv"
+      },
+      {
+       "id": "118815",
+       "name": "Jamback"
+      },
+      {
+       "id": "64189",
+       "name": "Jay de Lys"
+      },
+      {
+       "id": "10188",
+       "name": "Jesse Perez"
+      },
+      {
+       "id": "38599",
+       "name": "Jimi Jules"
+      },
+      {
+       "id": "52890",
+       "name": "Jubilee"
+      },
+      {
+       "id": "118747",
+       "name": "Julian Fijma"
+      },
+      {
+       "id": "92199",
+       "name": "Jyoty"
+      },
+      {
+       "id": "129681",
+       "name": "Krol"
+      },
+      {
+       "id": "573",
+       "name": "Luciano"
+      },
+      {
+       "id": "153969",
+       "name": "Luke Dean_"
+      },
+      {
+       "id": "139267",
+       "name": "Mai iachetti"
+      },
+      {
+       "id": "104443",
+       "name": "Make A Dance"
+      },
+      {
+       "id": "87896",
+       "name": "Malone"
+      },
+      {
+       "id": "76335",
+       "name": "Mason Collective"
+      },
+      {
+       "id": "98015",
+       "name": "Max Dean"
+      },
+      {
+       "id": "97436",
+       "name": "Maxi Meraki"
+      },
+      {
+       "id": "85077",
+       "name": "Miguelle"
+      },
+      {
+       "id": "85658",
+       "name": "TONS"
+      },
+      {
+       "id": "2860",
+       "name": "Mike Servito"
+      },
+      {
+       "id": "141395",
+       "name": "Moorhaus"
+      },
+      {
+       "id": "148720",
+       "name": "Omar+"
+      },
+      {
+       "id": "105375",
+       "name": "OMRI."
+      },
+      {
+       "id": "959",
+       "name": "Paco Osuna"
+      },
+      {
+       "id": "37323",
+       "name": "Palms Trax"
+      },
+      {
+       "id": "60105",
+       "name": "Paula Tape"
+      },
+      {
+       "id": "45775",
+       "name": "PAWSA"
+      },
+      {
+       "id": "67043",
+       "name": "Pressure Point"
+      },
+      {
+       "id": "90643",
+       "name": "Prospa"
+      },
+      {
+       "id": "161111",
+       "name": "Rafael"
+      },
+      {
+       "id": "5011",
+       "name": "Rampa"
+      },
+      {
+       "id": "52423",
+       "name": "Rony Seikaly"
+      },
+      {
+       "id": "83736",
+       "name": "Rossi"
+      },
+      {
+       "id": "109759",
+       "name": "salute"
+      },
+      {
+       "id": "57077",
+       "name": "Sedef Adasï"
+      },
+      {
+       "id": "1013",
+       "name": "Seth Troxler"
+      },
+      {
+       "id": "50261",
+       "name": "SHDW"
+      },
+      {
+       "id": "87653",
+       "name": "Sister System"
+      },
+      {
+       "id": "1665",
+       "name": "Solomun"
+      },
+      {
+       "id": "164422",
+       "name": "TEED"
+      },
+      {
+       "id": "2259",
+       "name": "The Martinez Brothers"
+      },
+      {
+       "id": "582",
+       "name": "Tiga"
+      },
+      {
+       "id": "102981",
+       "name": "Tommy Phillips"
+      },
+      {
+       "id": "55848",
+       "name": "UNiiQU3"
+      },
+      {
+       "id": "145125",
+       "name": "Zack Fox"
+      }
+     ]
+    },
+    {
+     "id": "2557159",
+     "title": "Rüfüs Du Sol [DJ SET], Dixon B2B Jimi Jules + more",
+     "date": "2027-01-03T00:00:00.000",
+     "startTime": "2027-01-03T16:00:00.000",
+     "endTime": "2027-01-03T23:00:00.000",
+     "datePosted": "2026-10-08T16:54:10.620Z",
+     "dateCreated": "2026-10-08T16:54:10.493Z",
+     "isFestival": false,
+     "contentUrl": "/events/2557159",
+     "venue": {
+      "id": "278813",
+      "name": "Pier 80 Warehouse",
+      "area": {
+       "name": "San Francisco/Oakland",
+       "country": {
+        "name": "United States of America",
+        "urlCode": "US"
+       }
+      }
+     },
+     "area": {
+      "name": "San Francisco/Oakland",
+      "country": {
+       "name": "United States of America",
+       "urlCode": "US"
+      }
+     },
+     "artists": [
+      {
+       "id": "68057",
+       "name": "Rüfüs Du Sol"
+      },
+      {
+       "id": "758",
+       "name": "Dixon"
+      },
+      {
+       "id": "38599",
+       "name": "Jimi Jules"
+      },
+      {
+       "id": "96714",
+       "name": "Julya Karma"
+      },
+      {
+       "id": "118217",
+       "name": "RICHE"
+      }
+     ]
+    },
+    {
+     "id": "2583695",
+     "title": "Dixon / TBC / Argia",
+     "date": "2027-01-05T00:00:00.000",
+     "startTime": "2027-01-05T23:59:00.000",
+     "endTime": "2027-01-06T08:00:00.000",
+     "datePosted": "2026-11-12T15:29:41.720Z",
+     "dateCreated": "2026-11-12T11:22:00.300Z",
+     "isFestival": false,
+     "contentUrl": "/events/2583695",
+     "venue": {
+      "id": "4987",
+      "name": "Mondo",
+      "area": {
+       "name": "Madrid",
+       "country": {
+        "name": "Spain",
+        "urlCode": "ES"
+       }
+      }
+     },
+     "area": {
+      "name": "Madrid",
+      "country": {
+       "name": "Spain",
+       "urlCode": "ES"
+      }
+     },
+     "artists": [
+      {
+       "id": "758",
+       "name": "Dixon"
+      },
+      {
+       "id": "83210",
+       "name": "Argia"
+      }
+     ]
+    },
+    {
+     "id": "2580404",
+     "title": "Primavera Bits 2027 Barcelona",
+     "date": "2027-06-06T00:00:00.000",
+     "startTime": "2027-06-06T15:00:00.000",
+     "endTime": "2027-06-06T23:00:00.000",
+     "datePosted": "2026-11-09T12:00:54.980Z",
+     "dateCreated": "2026-11-09T12:00:54.797Z",
+     "isFestival": false,
+     "contentUrl": "/events/2580404",
+     "venue": {
+      "id": "5503",
+      "name": "Parc del Fòrum",
+      "area": {
+       "name": "Barcelona",
+       "country": {
+        "name": "Spain",
+        "urlCode": "ES"
+       }
+      }
+     },
+     "area": {
+      "name": "Barcelona",
+      "country": {
+       "name": "Spain",
+       "urlCode": "ES"
+      }
+     },
+     "artists": [
+      {
+       "id": "55",
+       "name": "Richie Hawtin"
+      },
+      {
+       "id": "829",
+       "name": "Four Tet"
+      },
+      {
+       "id": "758",
+       "name": "Dixon"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

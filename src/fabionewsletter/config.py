@@ -127,6 +127,17 @@ class FonteRaArtista(_FonteBase):
         return f"ra_artista:{self.artista_id}"
 
 
+class FonteRaPromotor(_FonteBase):
+    """Festival, festa ou selo que organiza eventos (no RA, "promoter")."""
+
+    tipo: Literal["ra_promotor"]
+    promotor_id: str
+
+    @property
+    def chave(self) -> str:
+        return f"ra_promotor:{self.promotor_id}"
+
+
 class FonteRaClub(_FonteBase):
     tipo: Literal["ra_club"]
     club_id: str
@@ -143,10 +154,20 @@ Fonte = Annotated[
     | FonteDeezerSelo
     | FonteMusicBrainz
     | FonteRaArtista
+    | FonteRaPromotor
     | FonteRaClub,
     Field(discriminator="tipo"),
 ]
-TIPOS_DE_FONTE = ("espn", "rss", "deezer", "deezer_selo", "musicbrainz", "ra_artista", "ra_club")
+TIPOS_DE_FONTE = (
+    "espn",
+    "rss",
+    "deezer",
+    "deezer_selo",
+    "musicbrainz",
+    "ra_artista",
+    "ra_promotor",
+    "ra_club",
+)
 
 
 # --- Assuntos e Seguidos ------------------------------------------------------------------

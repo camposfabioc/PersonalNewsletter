@@ -87,6 +87,10 @@ MIGRACOES: list[str] = [
         PRIMARY KEY (edicao_id, posicao)
     );
     """,
+    # 5 — shows ficam no acervo até acontecer, para o "já visto" valer (passo 2.8)
+    """
+    ALTER TABLE candidatas ADD COLUMN expira TEXT;
+    """,
 ]
 
 
@@ -315,7 +319,8 @@ class Estado:
     ) -> int:
         """Guarda (ou atualiza) as candidatas; devolve quantas eram novas. `visto_em` e
         `momento` ficam os da primeira coleta; o conteúdo é o da mais recente.
-        `momento(quando, visto_em, fonte_nova=...)`: fonte_nova = Fonte sem nada no acervo."""
+        `momento(quando, visto_em, fonte_nova=..., tipo=...)`: fonte_nova = Fonte sem nada no
+        acervo."""
         visto = _iso(agora)
         novas = 0
         novidades = list(novidades)
@@ -324,12 +329,13 @@ class Estado:
             for n in novidades:
                 cursor = self._db.execute(
                     """INSERT INTO candidatas
-                         (chave, fonte, assunto, quando, visto_em, momento, novidade)
-                       VALUES (?, ?, ?, ?, ?, ?, ?)
+                         (chave, fonte, assunto, quando, visto_em, momento, novidade, expira)
+                       VALUES (?, ?, ?, ?, ?, ?, ?, ?)
                        ON CONFLICT (chave, fonte) DO UPDATE SET
                          assunto = excluded.assunto,
                          quando = excluded.quando,
-                         novidade = excluded.novidade
+                         novidade = excluded.novidade,
+                         expira = excluded.expira
                        RETURNING visto_em""",
                     (
                         n.chave,
@@ -337,8 +343,13 @@ class Estado:
                         n.assunto,
                         _iso(n.quando),
                         visto,
-                        _iso(momento(n.quando, agora, fonte_nova=n.fonte not in conhecidas)),
+                        _iso(
+                            momento(
+                                n.quando, agora, fonte_nova=n.fonte not in conhecidas, tipo=n.tipo
+                            )
+                        ),
                         json.dumps(para_dict(n), ensure_ascii=False),
+                        _iso(n.expira) if n.expira else None,
                     ),
                 )
                 novas += cursor.fetchone()[0] == visto
@@ -374,10 +385,14 @@ class Estado:
                 saida[(chave, fonte)] = _data(r[0])
         return saida
 
-    def apagar_candidatas(self, antes: datetime) -> int:
+    def apagar_candidatas(self, antes: datetime, agora: datetime | None = None) -> int:
+        """Apaga as candidatas com momento até `antes`, menos as que ainda não expiraram em
+        `agora` (shows que ainda vão acontecer)."""
+        agora = agora or antes
         with self._transacao():
             return self._db.execute(
-                "DELETE FROM candidatas WHERE momento <= ?", (_iso(antes),)
+                "DELETE FROM candidatas WHERE momento <= ? AND (expira IS NULL OR expira <= ?)",
+                (_iso(antes), _iso(agora)),
             ).rowcount
 
     # --- Cache de embeddings ------------------------------------------------------------

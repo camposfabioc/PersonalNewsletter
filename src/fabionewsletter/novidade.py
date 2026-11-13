@@ -5,10 +5,10 @@ from __future__ import annotations
 import re
 import unicodedata
 from dataclasses import asdict, dataclass
-from datetime import date, datetime
+from datetime import date, datetime, time, timedelta
 from typing import Any, Literal
 
-TipoNovidade = Literal["jogo", "jogo_hoje", "noticia", "lancamento"]
+TipoNovidade = Literal["jogo", "jogo_hoje", "noticia", "lancamento", "show"]
 
 
 @dataclass(frozen=True)
@@ -79,6 +79,22 @@ class Lancamento:
     selo: str | None = None
 
 
+@dataclass(frozen=True)
+class Show:
+    """Evento do Resident Advisor (passo 2.8): show de artista, festival, festa ou noite de club."""
+
+    evento_id: str
+    titulo: str  # título do evento no RA
+    data: date  # dia de início, na hora local do evento
+    fim: date
+    local: str  # venue ("TBA" quando não divulgado)
+    cidade: str  # área do RA ("Amsterdam", "All" = país inteiro)
+    pais: str  # código do RA ("NL", "ES"; quase sempre ISO, "UK" e "TK" não)
+    pais_nome: str  # nome em inglês, como vem do RA
+    artistas: tuple[tuple[str, str], ...] = ()  # line-up: (id no RA, nome)
+    festival: bool = False
+
+
 def normalizar(texto: str) -> str:
     """Sem acento nem maiúsculas; qualquer outro caractere vira "-" (o MusicBrainz grafa "TB‐203"
     com hífen Unicode, a Deezer com "-")."""
@@ -107,6 +123,17 @@ class Novidade:
     jogo: Jogo | None = None
     noticia: Noticia | None = None
     lancamento: Lancamento | None = None
+    show: Show | None = None
+
+    @property
+    def expira(self) -> datetime | None:
+        """Até quando a candidata fica no acervo mesmo velha: o show, até acontecer (ver
+        `acervo.py`)."""
+        if self.show is None:
+            return None
+        return datetime.combine(
+            self.show.fim + timedelta(days=1), time(0), tzinfo=self.quando.tzinfo
+        )
 
 
 # --- JSON (acervo) ------------------------------------------------------------------------
@@ -120,6 +147,9 @@ def para_dict(n: Novidade) -> dict[str, Any]:
         d["jogo"]["inicio"] = n.jogo.inicio.isoformat()
     if n.lancamento:
         d["lancamento"]["data"] = n.lancamento.data.isoformat()
+    if n.show:
+        d["show"]["data"] = n.show.data.isoformat()
+        d["show"]["fim"] = n.show.fim.isoformat()
     return d
 
 
@@ -145,5 +175,15 @@ def de_dict(d: dict[str, Any]) -> Novidade:
         lan = d["lancamento"]
         d["lancamento"] = Lancamento(
             **{**lan, "artistas": tuple(lan["artistas"]), "data": date.fromisoformat(lan["data"])}
+        )
+    if d.get("show"):
+        sh = d["show"]
+        d["show"] = Show(
+            **{
+                **sh,
+                "data": date.fromisoformat(sh["data"]),
+                "fim": date.fromisoformat(sh["fim"]),
+                "artistas": tuple(tuple(a) for a in sh["artistas"]),
+            }
         )
     return Novidade(**d)
