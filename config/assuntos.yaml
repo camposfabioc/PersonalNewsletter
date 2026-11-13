@@ -4,7 +4,7 @@
 
 orcamento_minutos:
   diaria: 5
-  sabado: 15
+  sabado: 30  # generoso para a 1ª Edição de sábado (leitor, 13/11); ajustar no 2.10
 
 # Ordem inicial (spec 5.3). As Preferências ajustam com o tempo.
 prioridade:
@@ -119,7 +119,7 @@ assuntos:
     emoji: 🎮
     edicoes:
       diaria: {so_seguidos: true}  # só lançamentos de jogos Seguidos (4.1)
-      sabado: {teto: 5, janela: semana}  # top 5 notícias da semana (+ lançamentos, 4.1)
+      sabado: {teto: 15, janela: semana}  # era 5 (62 de 67 ficavam de fora); generoso até o 2.10
     # Decisões do leitor (12/11): notícias de qualquer plataforma; entram anúncios e trailers
     # (inclui datas e adiamentos), reviews, vendas e marcos, ofertas e PS Plus, hardware; saem
     # negócios e estúdios, regulação, AI e polêmicas, atualizações e DLC, prêmios, rumores,
