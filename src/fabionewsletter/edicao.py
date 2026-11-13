@@ -25,7 +25,17 @@ from .dedup import deduplicar
 from .embeddings import Embeddings, ErroDeEmbedding
 from .estado import Estado, NovidadeEntregue
 from .filtro import filtrar
-from .fontes import deezer, espn, espn_rodada, gematsu, musicbrainz, partyflock, ra, rss
+from .fontes import (
+    deezer,
+    espn,
+    espn_rodada,
+    gematsu,
+    github,
+    musicbrainz,
+    partyflock,
+    ra,
+    rss,
+)
 from .formato import Mensagem, formatar_edicao
 from .janela import FUSO, Janela, janela_da_edicao, tipo_da_edicao
 from .novidade import Novidade
@@ -42,6 +52,7 @@ COLETORES: dict[str, Coletor] = {
     "espn_rodada": espn_rodada.coletar,
     "rss": rss.coletar,
     "gematsu": gematsu.coletar,
+    "github_trending": github.coletar,
     "deezer": deezer.coletar,
     "deezer_selo": deezer.coletar_selo,
     "musicbrainz": musicbrainz.coletar,

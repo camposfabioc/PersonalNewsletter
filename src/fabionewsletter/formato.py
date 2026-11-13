@@ -110,6 +110,11 @@ def _item(numero: int, n: Novidade, agora: datetime, cfg: Config) -> str:
         return f"{numero}. {_jogo_da_rodada(n, cfg)}"
     if n.tipo == "lancamento_jogo" and n.lancamento_jogo:
         return f"{numero}. {_lancamento_de_jogo(n, agora)}"
+    if n.tipo == "projeto" and n.projeto:
+        p = n.projeto
+        estrelas = f"+{p.estrelas_periodo:,} ★ na semana".replace(",", ".")
+        descricao = f" — {p.descricao}" if p.descricao else ""
+        return f"{numero}. {_link(p.repo, n.url)}{escapar(descricao)} <i>({estrelas})</i>"
     if n.tipo == "jogo" and n.jogo:
         linhas = [f"{numero}. {_link(n.jogo.placar, n.url, negrito=True)}"]
         linhas += [RECUO + escapar(x) for x in (n.jogo.frase, n.jogo.destaques) if x]

@@ -2,9 +2,9 @@
 
 1. **Pontuar** dentro de cada Assunto: primeiro Novidades de Seguidos, depois importância (em
    quantos veículos a história saiu) e, no empate, a mais recente. É a ordem de exibição.
-2. **Teto** por Assunto na Edição (`teto` no YAML: AI 5/dia, Games 15 no sábado…): conta só
-   **notícias**; o que passa do teto fica omitido. Lançamentos, shows e jogos não disputam o
-   teto (os lançamentos de games da semana vêm além das notícias, passo 4.1).
+2. **Teto** por Assunto na Edição (`teto` no YAML: AI 5/dia, Games 15 no sábado…): o que passa
+   do teto fica omitido. Os lançamentos de games (`FORA_DO_TETO`) não disputam o teto: vêm
+   além das notícias de Games (passo 4.1).
 3. **Orçamento**: percorre os Assuntos na ordem de prioridade e inclui enquanto cabe; o que não
    cabe é omitido (um item longo não impede que um curto depois dele entre). A primeira
    Novidade sempre entra.
@@ -25,6 +25,7 @@ from dataclasses import dataclass, field
 from .config import Config
 from .novidade import Novidade
 
+FORA_DO_TETO = frozenset({"lancamento_jogo"})
 PALAVRAS_POR_MINUTO = 200
 SEGUNDOS_POR_ITEM = 4.0
 
@@ -43,12 +44,12 @@ def cortar(novidades: Sequence[Novidade], cfg: Config, tipo: str) -> Corte:
         itens = sorted((n for n in novidades if n.assunto == assunto_id), key=_pontuacao)
         participacao = cfg.assuntos[assunto_id].edicoes.get(tipo)
         teto = participacao.teto if participacao and participacao.teto else len(itens)
-        noticias = 0
+        no_teto = 0
         for n in itens:
             custo = segundos_de_leitura(n)
             cabe = corte.segundos + custo <= limite or not corte.escolhidas
-            dentro_do_teto = n.tipo != "noticia" or noticias < teto
-            noticias += n.tipo == "noticia"
+            dentro_do_teto = n.tipo in FORA_DO_TETO or no_teto < teto
+            no_teto += n.tipo not in FORA_DO_TETO
             if dentro_do_teto and cabe:
                 corte.escolhidas.append(n)
                 corte.segundos += custo
@@ -66,7 +67,10 @@ def segundos_de_leitura(n: Novidade) -> float:
 
 
 def _pontuacao(n: Novidade) -> tuple:
-    importancia = n.noticia.importancia if n.noticia else 1
+    if n.projeto:  # Projetos de AI: estrelas ganhas na semana
+        importancia = n.projeto.estrelas_periodo
+    else:
+        importancia = n.noticia.importancia if n.noticia else 1
     # sorted() é crescente: negativos põem o maior primeiro
     return (n.seguido is None, -importancia, -n.quando.timestamp())
 

@@ -109,6 +109,17 @@ class FonteGematsu(_FonteBase):
         return f"gematsu:{self.jogo or 'todos'}"
 
 
+class FonteGithubTrending(_FonteBase):
+    """Repositórios em alta no GitHub (Projetos de AI, passo 4.4)."""
+
+    tipo: Literal["github_trending"]
+    periodo: Literal["daily", "weekly", "monthly"] = "weekly"
+
+    @property
+    def chave(self) -> str:
+        return f"github_trending:{self.periodo}"
+
+
 class FonteRss(_FonteBase):
     tipo: Literal["rss"]
     url: Annotated[str, Field(pattern=r"^https?://")]
@@ -193,6 +204,7 @@ Fonte = Annotated[
     | FonteEspnRodada
     | FonteRss
     | FonteGematsu
+    | FonteGithubTrending
     | FonteDeezer
     | FonteDeezerSelo
     | FonteMusicBrainz
@@ -207,6 +219,7 @@ TIPOS_DE_FONTE = (
     "espn_rodada",
     "rss",
     "gematsu",
+    "github_trending",
     "deezer",
     "deezer_selo",
     "musicbrainz",

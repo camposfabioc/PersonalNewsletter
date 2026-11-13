@@ -76,6 +76,8 @@ assuntos:
     emoji: 🛠️
     edicoes:
       sabado: {teto: 5, janela: semana}  # repos/ferramentas mais falados da semana
+    fontes:
+      - {tipo: github_trending, periodo: weekly}  # passo 4.4: ordem = estrelas ganhas na semana
 
   milhas:
     nome: Milhas

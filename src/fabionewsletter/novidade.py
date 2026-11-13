@@ -9,7 +9,14 @@ from datetime import date, datetime, time, timedelta
 from typing import Any, Literal
 
 TipoNovidade = Literal[
-    "jogo", "jogo_hoje", "jogo_rodada", "noticia", "lancamento", "lancamento_jogo", "show"
+    "jogo",
+    "jogo_hoje",
+    "jogo_rodada",
+    "noticia",
+    "lancamento",
+    "lancamento_jogo",
+    "show",
+    "projeto",
 ]
 
 
@@ -93,6 +100,17 @@ class LancamentoJogo:
 
 
 @dataclass(frozen=True)
+class Projeto:
+    """Repositório em alta no GitHub (passo 4.4)."""
+
+    repo: str  # "dono/nome"
+    descricao: str
+    estrelas_periodo: int  # ganhas no período do Trending (semana)
+    estrelas: int = 0
+    linguagem: str | None = None
+
+
+@dataclass(frozen=True)
 class Show:
     """Evento do Resident Advisor (passo 2.8): show de artista, festival, festa ou noite de club."""
 
@@ -138,6 +156,7 @@ class Novidade:
     lancamento: Lancamento | None = None
     show: Show | None = None
     lancamento_jogo: LancamentoJogo | None = None
+    projeto: Projeto | None = None
 
     @property
     def expira(self) -> datetime | None:
@@ -192,6 +211,8 @@ def de_dict(d: dict[str, Any]) -> Novidade:
         d["lancamento"] = Lancamento(
             **{**lan, "artistas": tuple(lan["artistas"]), "data": date.fromisoformat(lan["data"])}
         )
+    if d.get("projeto"):
+        d["projeto"] = Projeto(**d["projeto"])
     if d.get("lancamento_jogo"):
         lj = d["lancamento_jogo"]
         d["lancamento_jogo"] = LancamentoJogo(
