@@ -20,6 +20,8 @@ assuntos:
     edicoes:
       diaria:
       sabado:  # + rodada da Premier League do fim de semana (passo 2.11)
+    fontes:
+      - {tipo: espn_rodada, liga: eng.1}  # só no sábado: jogos de sábado a segunda
 
   shows:
     nome: Shows

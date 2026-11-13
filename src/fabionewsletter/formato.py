@@ -71,14 +71,21 @@ def _mensagem(assunto_id: str, itens: list[Novidade], cfg: Config, agora: dateti
 
     resultados = sorted((n for n in itens if n.tipo == "jogo"), key=lambda n: n.quando)
     agenda = sorted((n for n in itens if n.tipo == "jogo_hoje"), key=lambda n: n.quando)
-    outras = [n for n in itens if n.tipo not in ("jogo", "jogo_hoje") and n.show is None]
+    rodada = sorted((n for n in itens if n.tipo == "jogo_rodada"), key=lambda n: n.quando)
+    jogos = ("jogo", "jogo_hoje", "jogo_rodada")
+    outras = [n for n in itens if n.tipo not in jogos and n.show is None]
     # Shows por data, com os que têm Seguido no line-up do club primeiro.
     outras += sorted(
         (n for n in itens if n.show is not None),
         key=lambda n: (not _seguidos_no_lineup(n, cfg), n.show.data),
     )
 
-    blocos = [(None, resultados), ("Hoje", agenda), (None, outras)]
+    blocos = [
+        (None, resultados),
+        ("Hoje", agenda),
+        (_titulo_da_rodada(rodada), rodada),
+        (None, outras),
+    ]
     for subtitulo, grupo in blocos:
         if not grupo:
             continue
@@ -93,6 +100,8 @@ def _mensagem(assunto_id: str, itens: list[Novidade], cfg: Config, agora: dateti
 def _item(numero: int, n: Novidade, agora: datetime, cfg: Config) -> str:
     if n.tipo == "show" and n.show:
         return f"{numero}. {_show(n, agora, cfg)}"
+    if n.tipo == "jogo_rodada" and n.jogo:
+        return f"{numero}. {_jogo_da_rodada(n, cfg)}"
     if n.tipo == "jogo" and n.jogo:
         linhas = [f"{numero}. {_link(n.jogo.placar, n.url, negrito=True)}"]
         linhas += [RECUO + escapar(x) for x in (n.jogo.frase, n.jogo.destaques) if x]
@@ -133,6 +142,34 @@ def _show(n: Novidade, agora: datetime, cfg: Config) -> str:
         lugar.append(PAISES.get(s.pais) or s.pais_nome or s.pais)
     texto = f"⭐ {nome} — {s.titulo}" if n.fonte.startswith("ra_artista:") else f"⭐ {s.titulo}"
     return f"{_link(texto, n.url)} <i>({escapar(', '.join(lugar))} · {dia})</i>"
+
+
+SITUACOES = {"Postponed": "adiado", "Canceled": "cancelado", "Abandoned": "interrompido"}
+
+
+def _titulo_da_rodada(rodada: list[Novidade]) -> str | None:
+    if not rodada:
+        return None
+    ligas = {n.jogo.competicao for n in rodada if n.jogo}
+    return f"Rodada: {ligas.pop()}" if len(ligas) == 1 else "Rodada"
+
+
+def _jogo_da_rodada(n: Novidade, cfg: Config) -> str:
+    """Ex.: "sáb 13:30 Manchester City × Fulham". ⭐ no jogo de time Seguido; jogo adiado ou
+    cancelado mostra isso no lugar da hora."""
+    j = n.jogo
+    local = j.inicio.astimezone(FUSO)
+    if j.status in SITUACOES:
+        quando = f"{DIAS[local.weekday()]} {SITUACOES[j.status]}"
+    elif not j.horario_definido:
+        quando = f"{DIAS[local.weekday()]} horário a definir"
+    else:
+        quando = f"{DIAS[local.weekday()]} {local:%H:%M}"
+    times = {
+        f.time for s in cfg.seguidos for f in s.fontes if f.tipo == "espn" and f.esporte == "soccer"
+    }
+    estrela = "⭐ " if {j.mandante_id, j.visitante_id} & times else ""
+    return f"{quando} {_link(f'{estrela}{j.mandante} × {j.visitante}', n.url)}"
 
 
 def _seguidos_no_lineup(n: Novidade, cfg: Config) -> list[str]:

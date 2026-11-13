@@ -8,7 +8,7 @@ from dataclasses import asdict, dataclass
 from datetime import date, datetime, time, timedelta
 from typing import Any, Literal
 
-TipoNovidade = Literal["jogo", "jogo_hoje", "noticia", "lancamento", "show"]
+TipoNovidade = Literal["jogo", "jogo_hoje", "jogo_rodada", "noticia", "lancamento", "show"]
 
 
 @dataclass(frozen=True)

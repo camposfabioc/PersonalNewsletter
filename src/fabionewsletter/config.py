@@ -83,6 +83,17 @@ class FonteEspn(_FonteBase):
         return f"espn:{self.esporte}/{self.liga}/{self.time}"
 
 
+class FonteEspnRodada(_FonteBase):
+    """Rodada da liga no fim de semana, só no sábado (passo 2.11)."""
+
+    tipo: Literal["espn_rodada"]
+    liga: str = "eng.1"
+
+    @property
+    def chave(self) -> str:
+        return f"espn_rodada:{self.liga}"
+
+
 class FonteRss(_FonteBase):
     tipo: Literal["rss"]
     url: Annotated[str, Field(pattern=r"^https?://")]
@@ -164,6 +175,7 @@ class FonteRaClub(_FonteBase):
 
 Fonte = Annotated[
     FonteEspn
+    | FonteEspnRodada
     | FonteRss
     | FonteDeezer
     | FonteDeezerSelo
@@ -176,6 +188,7 @@ Fonte = Annotated[
 ]
 TIPOS_DE_FONTE = (
     "espn",
+    "espn_rodada",
     "rss",
     "deezer",
     "deezer_selo",

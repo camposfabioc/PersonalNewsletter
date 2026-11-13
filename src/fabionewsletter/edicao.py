@@ -25,7 +25,7 @@ from .dedup import deduplicar
 from .embeddings import Embeddings, ErroDeEmbedding
 from .estado import Estado, NovidadeEntregue
 from .filtro import filtrar
-from .fontes import deezer, espn, musicbrainz, partyflock, ra, rss
+from .fontes import deezer, espn, espn_rodada, musicbrainz, partyflock, ra, rss
 from .formato import Mensagem, formatar_edicao
 from .janela import FUSO, Janela, janela_da_edicao, tipo_da_edicao
 from .novidade import Novidade
@@ -39,6 +39,7 @@ Coletor = Callable[[Any, Seguido | None, Janela, httpx.Client], list[Novidade]]
 # Tipos de Fonte já implementados; os outros do YAML são pulados até ganharem coletor.
 COLETORES: dict[str, Coletor] = {
     "espn": espn.coletar,
+    "espn_rodada": espn_rodada.coletar,
     "rss": rss.coletar,
     "deezer": deezer.coletar,
     "deezer_selo": deezer.coletar_selo,
