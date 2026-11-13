@@ -173,3 +173,42 @@ def test_do_ambiente_exige_token_e_chat(monkeypatch):
     monkeypatch.setenv("TELEGRAM_CHAT_ID", "42")
     with pytest.raises(ErroTelegram, match="TELEGRAM_BOT_TOKEN"):
         Telegram.do_ambiente()
+
+
+# --- leitura ------------------------------------------------------------------------------
+
+
+def test_atualizacoes_pede_so_mensagens_e_toques_com_long_polling():
+    falso = FalsoTelegram(httpx.Response(200, json={"ok": True, "result": [{"update_id": 5}]}))
+
+    assert _bot(falso).atualizacoes(5, espera=50) == [{"update_id": 5}]
+    assert falso.chamadas == [
+        (
+            "getUpdates",
+            {"offset": 5, "timeout": 50, "allowed_updates": ["message", "callback_query"]},
+        )
+    ]
+
+
+def test_long_polling_nao_estoura_o_tempo_limite_do_cliente():
+    tempos = []
+
+    def transporte(request):
+        tempos.append(request.extensions["timeout"]["read"])
+        envio = request.url.path.endswith("sendMessage")
+        return httpx.Response(200, json={"ok": True, "result": {"message_id": 1} if envio else []})
+
+    bot = Telegram(TOKEN, 42, cliente=httpx.Client(transport=httpx.MockTransport(transporte)))
+    bot.atualizacoes(0, espera=50)
+    bot.enviar("oi")
+
+    assert tempos[0] > 50
+    assert tempos[1] == 5.0  # padrão do httpx.Client nos outros métodos
+
+
+def test_responder_toque():
+    falso = FalsoTelegram(httpx.Response(200, json={"ok": True, "result": True}))
+    _bot(falso).responder_toque("cq1", "Anotado")
+    assert falso.chamadas == [
+        ("answerCallbackQuery", {"callback_query_id": "cq1", "text": "Anotado"})
+    ]

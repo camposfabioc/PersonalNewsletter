@@ -1,5 +1,7 @@
-"""Linha de comando: `fabionewsletter edition [--dry-run] [--agora ISO] [--forcar]` e
-`fabionewsletter collect` (coleta periódica para o acervo, rodada pelo cron)."""
+"""Linha de comando: `fabionewsletter edition [--dry-run] [--agora ISO] [--forcar]`,
+`fabionewsletter collect` (coleta periódica para o acervo, rodada pelo cron) e
+`fabionewsletter replies [--escutar]` (toques e mensagens do leitor; o serviço do systemd
+roda com `--escutar`)."""
 
 from __future__ import annotations
 
@@ -14,6 +16,7 @@ from pathlib import Path
 from dotenv import load_dotenv
 
 from . import edicao, traducao
+from .bot import Bot
 from .config import ErroDeConfiguracao, carregar
 from .embeddings import Embeddings, Ollama
 from .estado import CAMINHO_PADRAO, Estado
@@ -55,7 +58,31 @@ def _parser() -> argparse.ArgumentParser:
     c = sub.add_parser("collect", help="coleta as Fontes acumuláveis para o acervo")
     c.add_argument("--agora", type=_data, help="ISO 8601 (padrão: agora em Amsterdam)")
     c.set_defaults(comando=_collect)
+
+    r = sub.add_parser("replies", help="lê os toques nos botões e as mensagens do leitor")
+    r.add_argument("--escutar", action="store_true", help="fica em laço (long polling)")
+    r.set_defaults(comando=_replies)
     return p
+
+
+def _replies(args: argparse.Namespace) -> int:
+    try:
+        telegram = Telegram.do_ambiente()
+    except ErroTelegram as e:
+        print(e, file=sys.stderr)
+        return 2
+    with Estado(args.banco) as estado:
+        bot = Bot(telegram, estado)
+        if args.escutar:
+            bot.escutar()
+            return 0
+        try:
+            n = bot.passada()
+        except ErroTelegram as e:
+            print(f"Leitura falhou: {e}", file=sys.stderr)
+            return 1
+    print(f"{n} resposta(s) do leitor tratada(s).", file=sys.stderr)
+    return 0
 
 
 def _collect(args: argparse.Namespace) -> int:

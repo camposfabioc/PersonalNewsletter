@@ -12,4 +12,8 @@ git pull --ff-only
 
 # Valida o YAML e as Fontes sem enviar nem gravar nada.
 .venv/bin/fabionewsletter edition --dry-run --forcar > /dev/null
+# O serviço do bot (deploy/fabionewsletter-bot.service) só vê código novo ao reiniciar.
+if systemctl --user is-enabled --quiet fabionewsletter-bot 2>/dev/null; then
+    systemctl --user restart fabionewsletter-bot
+fi
 echo "ok: $(git log -1 --format='%h %s')"

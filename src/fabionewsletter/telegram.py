@@ -126,14 +126,45 @@ class Telegram:
             ids.append(self.chamar("sendMessage", payload)["message_id"])
         return ids
 
-    def chamar(self, metodo: str, payload: dict[str, Any] | None = None) -> Any:
+    @property
+    def chat_id(self) -> str:
+        return str(self._chat_id)
+
+    def atualizacoes(self, offset: int, espera: int = 0) -> list[dict[str, Any]]:
+        """`getUpdates` a partir de `offset` (confirma os anteriores). `espera` > 0 é long
+        polling: a chamada fica aberta até chegar algo ou passarem `espera` segundos."""
+        return self.chamar(
+            "getUpdates",
+            {
+                "offset": offset,
+                "timeout": espera,
+                "allowed_updates": ["message", "callback_query"],
+            },
+            tempo_limite=espera + 15,
+        )
+
+    def responder_toque(self, toque_id: str, texto: str | None = None) -> None:
+        """`answerCallbackQuery`: tira o reloginho do botão; `texto` aparece num aviso."""
+        payload: dict[str, Any] = {"callback_query_id": toque_id}
+        if texto:
+            payload["text"] = texto
+        self.chamar("answerCallbackQuery", payload)
+
+    def chamar(
+        self,
+        metodo: str,
+        payload: dict[str, Any] | None = None,
+        *,
+        tempo_limite: float | None = None,
+    ) -> Any:
         """Chama um método da Bot API, repetindo em 429 (respeitando retry_after),
         5xx e falhas de rede. Devolve `result`."""
+        extra: dict[str, Any] = {} if tempo_limite is None else {"timeout": tempo_limite}
         ultimo_erro = ""
         for tentativa in range(1, self._tentativas + 1):
             espera = float(tentativa)
             try:
-                resposta = self._cliente.post(f"{self._url}/{metodo}", json=payload or {})
+                resposta = self._cliente.post(f"{self._url}/{metodo}", json=payload or {}, **extra)
                 dados = resposta.json()
             except (httpx.HTTPError, ValueError) as e:
                 # A mensagem do httpx pode conter a URL, e a URL contém o token.

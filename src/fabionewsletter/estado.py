@@ -1,5 +1,5 @@
-"""Estado persistente no SQLite do Pi: Edições, Novidades entregues, saúde das Fontes e o
-acervo de candidatas coletadas.
+"""Estado persistente no SQLite do Pi: Edições, Novidades entregues, saúde das Fontes, o
+acervo de candidatas coletadas e o offset do bot.
 
 Migrações versionadas por `PRAGMA user_version`: abrir o banco aplica só as que faltam, então
 pode rodar quantas vezes quiser. Datas são guardadas em ISO 8601 UTC; a API só aceita
@@ -99,6 +99,13 @@ MIGRACOES: list[str] = [
         traducao  TEXT NOT NULL,
         criada_em TEXT NOT NULL,
         PRIMARY KEY (modelo, original)
+    );
+    """,
+    # 7 — marcadores do bot: offset do getUpdates (passo 3.1)
+    """
+    CREATE TABLE bot (
+        chave TEXT PRIMARY KEY,
+        valor TEXT NOT NULL
     );
     """,
 ]
@@ -318,6 +325,21 @@ class Estado:
             "SELECT * FROM saude_fontes WHERE falhas_seguidas >= ? ORDER BY fonte", (minimo,)
         )
         return [_saude(linha) for linha in linhas]
+
+    # --- Bot ---------------------------------------------------------------------------
+
+    def offset_do_bot(self) -> int:
+        """Próximo `update_id` a pedir ao Telegram (0 = tudo o que estiver pendente)."""
+        linha = self._db.execute("SELECT valor FROM bot WHERE chave = 'offset'").fetchone()
+        return int(linha[0]) if linha else 0
+
+    def guardar_offset_do_bot(self, offset: int) -> None:
+        with self._transacao():
+            self._db.execute(
+                """INSERT INTO bot (chave, valor) VALUES ('offset', ?)
+                   ON CONFLICT (chave) DO UPDATE SET valor = excluded.valor""",
+                (str(offset),),
+            )
 
     # --- Acervo de candidatas -----------------------------------------------------------
 

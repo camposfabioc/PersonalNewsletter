@@ -1,0 +1,20 @@
+# Serviço de usuário no Pi: lê os toques nos botões e as mensagens do leitor (passo 3.1).
+# Instalação (uma vez):
+#   sudo loginctl enable-linger user          # sobe no boot sem sessão aberta
+#   mkdir -p ~/.config/systemd/user
+#   ln -sf ~/FabioNewsletter/deploy/fabionewsletter-bot.service ~/.config/systemd/user/
+#   systemctl --user daemon-reload
+#   systemctl --user enable --now fabionewsletter-bot
+# Log: journalctl --user -u fabionewsletter-bot
+[Unit]
+Description=FabioNewsletter: botões e mensagens do bot do Telegram
+
+[Service]
+WorkingDirectory=%h/FabioNewsletter
+ExecStart=%h/FabioNewsletter/.venv/bin/fabionewsletter replies --escutar
+Restart=always
+RestartSec=30
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=default.target
