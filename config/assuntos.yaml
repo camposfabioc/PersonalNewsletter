@@ -249,30 +249,32 @@ seguidos:
       - {tipo: espn, esporte: soccer, liga: all, time: "148"}
 
   # --- Artistas ---------------------------------------------------------------------------
-  - {id: deadmau5, nome: deadmau5, assunto: musica, fontes: [{tipo: deezer, artista_id: 142381}, {tipo: ra_artista, artista_id: "1739", assunto: shows}]}
-  - {id: flume, nome: Flume, assunto: musica, fontes: [{tipo: deezer, artista_id: 1164295}, {tipo: ra_artista, artista_id: "37879", assunto: shows}]}
-  - {id: solomun, nome: Solomun, assunto: musica, fontes: [{tipo: deezer, artista_id: 179975}, {tipo: ra_artista, artista_id: "1665", assunto: shows}]}
-  - {id: worakls, nome: Worakls, assunto: musica, fontes: [{tipo: deezer, artista_id: 354661}, {tipo: ra_artista, artista_id: "13248", assunto: shows}]}
-  - {id: fkj, nome: FKJ, assunto: musica, fontes: [{tipo: deezer, artista_id: 4738512}, {tipo: ra_artista, artista_id: "43390", assunto: shows}]}
-  - {id: eric-prydz, nome: Eric Prydz, assunto: musica, fontes: [{tipo: deezer, artista_id: 30}, {tipo: ra_artista, artista_id: "805", assunto: shows}]}
-  - {id: dixon, nome: Dixon, assunto: musica, fontes: [{tipo: deezer, artista_id: 515476}, {tipo: ra_artista, artista_id: "758", assunto: shows}]}  # Deezer: o da Innervisions (há 4 perfis "Dixon")
-  - {id: ame, nome: Âme, assunto: musica, fontes: [{tipo: deezer, artista_id: 9085}, {tipo: ra_artista, artista_id: "698", assunto: shows}]}  # também "Âme (DJ)" / "Âme Live"; Deezer: créditos de "Love Is The Dance" (Innervisions)
-  - {id: jimi-jules, nome: Jimi Jules, assunto: musica, fontes: [{tipo: deezer, artista_id: 4314576}, {tipo: ra_artista, artista_id: "38599", assunto: shows}]}
-  - {id: dj-tennis, nome: DJ Tennis, assunto: musica, fontes: [{tipo: deezer, artista_id: 5564476}, {tipo: ra_artista, artista_id: "17805", assunto: shows}]}
-  - {id: trikk, nome: Trikk, assunto: musica, fontes: [{tipo: deezer, artista_id: 1610486}, {tipo: ra_artista, artista_id: "35914", assunto: shows}]}
-  - {id: echonomist, nome: Echonomist, assunto: musica, fontes: [{tipo: deezer, artista_id: 278210}, {tipo: ra_artista, artista_id: "6671", assunto: shows}]}
-  - {id: palms-trax, nome: Palms Trax, assunto: musica, fontes: [{tipo: deezer, artista_id: 7494214}, {tipo: ra_artista, artista_id: "37323", assunto: shows}]}
-  - {id: manoletough, nome: Manoletough, assunto: musica, fontes: [{tipo: deezer, artista_id: 813109}, {tipo: ra_artista, artista_id: "2565", assunto: shows}]}  # Deezer: "Mano Le Tough" na Deezer
-  - {id: joe-claussell, nome: Joe Claussell, assunto: musica, fontes: [{tipo: deezer, artista_id: 14376}, {tipo: deezer, artista_id: 2810171}, {tipo: deezer, artista_id: 1216547}, {tipo: ra_artista, artista_id: "2007", assunto: shows}]}  # Deezer: três perfis na Deezer
-  - {id: motor-city-drum-ensemble, nome: Motor City Drum Ensemble, assunto: musica, fontes: [{tipo: deezer, artista_id: 263457}, {tipo: ra_artista, artista_id: "5418", assunto: shows}]}  # Danilo Plessow
-  - {id: seth-troxler, nome: Seth Troxler, assunto: musica, fontes: [{tipo: deezer, artista_id: 63773}, {tipo: ra_artista, artista_id: "1013", assunto: shows}]}
-  - {id: hardt-antoine, nome: Hardt Antoine, assunto: musica, fontes: [{tipo: deezer, artista_id: 89432592}, {tipo: ra_artista, artista_id: "80887", assunto: shows}]}
-  - {id: trixon, nome: Trixon, assunto: musica, fontes: [{tipo: deezer, artista_id: 346494171}, {tipo: ra_artista, artista_id: "179968", assunto: shows}]}  # Deezer: "Tri/xon": lançou "Looking For You" com Dixon, Jimi Jules e Trikk (Innervisions)
-  - {id: avangart-tabldot, nome: Avangart Tabldot, assunto: musica, fontes: [{tipo: deezer, artista_id: 121355312}, {tipo: ra_artista, artista_id: "106127", assunto: shows}]}
-  - {id: carlita, nome: Carlita, assunto: musica, fontes: [{tipo: deezer, artista_id: 5435357}, {tipo: ra_artista, artista_id: "75839", assunto: shows}]}  # Deezer: confirmado em 13/11 ("fabric presents Carlita", "Telepathy")
-  - {id: ivory, nome: Ivory, assunto: musica, fontes: [{tipo: deezer, artista_id: 12630767}, {tipo: ra_artista, artista_id: "23928", assunto: shows}]}  # Deezer: "Ivory (IT)": remix de "Love Is The Dance" do Âme (Innervisions)
-  - {id: julya-karma, nome: Julya Karma, assunto: musica, fontes: [{tipo: deezer, artista_id: 204037117}, {tipo: ra_artista, artista_id: "96714", assunto: shows}]}
-  - {id: jamie-jones, nome: Jamie Jones, assunto: musica, fontes: [{tipo: deezer, artista_id: 15419}, {tipo: ra_artista, artista_id: "853", assunto: shows}]}
+  # Shows dos DJs: Europa central + Reino Unido (decisão do leitor em 13/11; antes só NL).
+  # A lista fica no primeiro (`&europa`) e os outros repetem (`*europa`). Códigos do RA: "UK".
+  - {id: deadmau5, nome: deadmau5, assunto: musica, paises: &europa [NL, BE, LU, DE, AT, CH, LI, CZ, PL, SK, HU, SI, UK], fontes: [{tipo: deezer, artista_id: 142381}, {tipo: ra_artista, artista_id: "1739", assunto: shows}]}
+  - {id: flume, nome: Flume, assunto: musica, paises: *europa, fontes: [{tipo: deezer, artista_id: 1164295}, {tipo: ra_artista, artista_id: "37879", assunto: shows}]}
+  - {id: solomun, nome: Solomun, assunto: musica, paises: *europa, fontes: [{tipo: deezer, artista_id: 179975}, {tipo: ra_artista, artista_id: "1665", assunto: shows}]}
+  - {id: worakls, nome: Worakls, assunto: musica, paises: *europa, fontes: [{tipo: deezer, artista_id: 354661}, {tipo: ra_artista, artista_id: "13248", assunto: shows}]}
+  - {id: fkj, nome: FKJ, assunto: musica, paises: *europa, fontes: [{tipo: deezer, artista_id: 4738512}, {tipo: ra_artista, artista_id: "43390", assunto: shows}]}
+  - {id: eric-prydz, nome: Eric Prydz, assunto: musica, paises: *europa, fontes: [{tipo: deezer, artista_id: 30}, {tipo: ra_artista, artista_id: "805", assunto: shows}]}
+  - {id: dixon, nome: Dixon, assunto: musica, paises: *europa, fontes: [{tipo: deezer, artista_id: 515476}, {tipo: ra_artista, artista_id: "758", assunto: shows}]}  # Deezer: o da Innervisions (há 4 perfis "Dixon")
+  - {id: ame, nome: Âme, assunto: musica, paises: *europa, fontes: [{tipo: deezer, artista_id: 9085}, {tipo: ra_artista, artista_id: "698", assunto: shows}]}  # também "Âme (DJ)" / "Âme Live"; Deezer: créditos de "Love Is The Dance" (Innervisions)
+  - {id: jimi-jules, nome: Jimi Jules, assunto: musica, paises: *europa, fontes: [{tipo: deezer, artista_id: 4314576}, {tipo: ra_artista, artista_id: "38599", assunto: shows}]}
+  - {id: dj-tennis, nome: DJ Tennis, assunto: musica, paises: *europa, fontes: [{tipo: deezer, artista_id: 5564476}, {tipo: ra_artista, artista_id: "17805", assunto: shows}]}
+  - {id: trikk, nome: Trikk, assunto: musica, paises: *europa, fontes: [{tipo: deezer, artista_id: 1610486}, {tipo: ra_artista, artista_id: "35914", assunto: shows}]}
+  - {id: echonomist, nome: Echonomist, assunto: musica, paises: *europa, fontes: [{tipo: deezer, artista_id: 278210}, {tipo: ra_artista, artista_id: "6671", assunto: shows}]}
+  - {id: palms-trax, nome: Palms Trax, assunto: musica, paises: *europa, fontes: [{tipo: deezer, artista_id: 7494214}, {tipo: ra_artista, artista_id: "37323", assunto: shows}]}
+  - {id: manoletough, nome: Manoletough, assunto: musica, paises: *europa, fontes: [{tipo: deezer, artista_id: 813109}, {tipo: ra_artista, artista_id: "2565", assunto: shows}]}  # Deezer: "Mano Le Tough" na Deezer
+  - {id: joe-claussell, nome: Joe Claussell, assunto: musica, paises: *europa, fontes: [{tipo: deezer, artista_id: 14376}, {tipo: deezer, artista_id: 2810171}, {tipo: deezer, artista_id: 1216547}, {tipo: ra_artista, artista_id: "2007", assunto: shows}]}  # Deezer: três perfis na Deezer
+  - {id: motor-city-drum-ensemble, nome: Motor City Drum Ensemble, assunto: musica, paises: *europa, fontes: [{tipo: deezer, artista_id: 263457}, {tipo: ra_artista, artista_id: "5418", assunto: shows}]}  # Danilo Plessow
+  - {id: seth-troxler, nome: Seth Troxler, assunto: musica, paises: *europa, fontes: [{tipo: deezer, artista_id: 63773}, {tipo: ra_artista, artista_id: "1013", assunto: shows}]}
+  - {id: hardt-antoine, nome: Hardt Antoine, assunto: musica, paises: *europa, fontes: [{tipo: deezer, artista_id: 89432592}, {tipo: ra_artista, artista_id: "80887", assunto: shows}]}
+  - {id: trixon, nome: Trixon, assunto: musica, paises: *europa, fontes: [{tipo: deezer, artista_id: 346494171}, {tipo: ra_artista, artista_id: "179968", assunto: shows}]}  # Deezer: "Tri/xon": lançou "Looking For You" com Dixon, Jimi Jules e Trikk (Innervisions)
+  - {id: avangart-tabldot, nome: Avangart Tabldot, assunto: musica, paises: *europa, fontes: [{tipo: deezer, artista_id: 121355312}, {tipo: ra_artista, artista_id: "106127", assunto: shows}]}
+  - {id: carlita, nome: Carlita, assunto: musica, paises: *europa, fontes: [{tipo: deezer, artista_id: 5435357}, {tipo: ra_artista, artista_id: "75839", assunto: shows}]}  # Deezer: confirmado em 13/11 ("fabric presents Carlita", "Telepathy")
+  - {id: ivory, nome: Ivory, assunto: musica, paises: *europa, fontes: [{tipo: deezer, artista_id: 12630767}, {tipo: ra_artista, artista_id: "23928", assunto: shows}]}  # Deezer: "Ivory (IT)": remix de "Love Is The Dance" do Âme (Innervisions)
+  - {id: julya-karma, nome: Julya Karma, assunto: musica, paises: *europa, fontes: [{tipo: deezer, artista_id: 204037117}, {tipo: ra_artista, artista_id: "96714", assunto: shows}]}
+  - {id: jamie-jones, nome: Jamie Jones, assunto: musica, paises: *europa, fontes: [{tipo: deezer, artista_id: 15419}, {tipo: ra_artista, artista_id: "853", assunto: shows}]}
 
   # --- Selos (lançamentos em Música, eventos em Shows) -------------------------------------
   # Lançamentos: Deezer (`selo` como aparece lá, passo 2.7c) e MusicBrainz como complemento

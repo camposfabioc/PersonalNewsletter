@@ -21,9 +21,11 @@ TIPOS_DE_LANCAMENTO = {"single": "single", "ep": "EP", "album": "álbum", "compi
 DIAS = ("seg", "ter", "qua", "qui", "sex", "sáb", "dom")
 # Códigos do RA (quase ISO); fora daqui vale o nome em inglês que vem do RA.
 PAISES = {
-    "AR": "Argentina", "BE": "Bélgica", "BR": "Brasil", "CH": "Suíça", "CO": "Colômbia",
-    "DE": "Alemanha", "ES": "Espanha", "FR": "França", "IT": "Itália", "MX": "México",
-    "PT": "Portugal", "TK": "Turquia", "UK": "Reino Unido", "US": "EUA",
+    "AR": "Argentina", "AT": "Áustria", "BE": "Bélgica", "BR": "Brasil", "CH": "Suíça",
+    "CO": "Colômbia", "CZ": "Tchéquia", "DE": "Alemanha", "DK": "Dinamarca", "ES": "Espanha",
+    "FR": "França", "HU": "Hungria", "IE": "Irlanda", "IT": "Itália", "LI": "Liechtenstein",
+    "LU": "Luxemburgo", "MX": "México", "PL": "Polônia", "PT": "Portugal", "SI": "Eslovênia",
+    "SK": "Eslováquia", "TK": "Turquia", "UK": "Reino Unido", "US": "EUA",
 }  # fmt: skip
 RECUO = "   "
 
