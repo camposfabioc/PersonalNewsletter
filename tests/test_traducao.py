@@ -121,7 +121,7 @@ def test_edicao_mostra_a_traducao_e_registra_o_original(tmp_path):
     class Telegram:
         textos: list = []
 
-        def enviar(self, texto, *, silenciosa=False):
+        def enviar(self, texto, *, silenciosa=False, teclado=None):
             self.textos.append(texto)
             return [1]
 

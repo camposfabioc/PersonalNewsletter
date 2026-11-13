@@ -20,6 +20,7 @@ import httpx
 
 from . import acervo
 from .agrupamento import MEMORIA, Entregue, Raridade, agrupar
+from .botoes import teclado_numerado
 from .config import Config, Participacao, Seguido
 from .dedup import deduplicar
 from .embeddings import Embeddings, ErroDeEmbedding
@@ -40,6 +41,7 @@ from .formato import Mensagem, formatar_edicao
 from .janela import FUSO, Janela, janela_da_edicao, tipo_da_edicao
 from .novidade import Novidade
 from .orcamento import aviso_de_omitidas, cortar
+from .telegram import Teclado
 from .traducao import ErroDeTraducao, Tradutor, traduzir_holandes
 
 log = logging.getLogger(__name__)
@@ -69,7 +71,9 @@ ACUMULAVEIS: frozenset[str] = frozenset(
 
 
 class Mensageiro(Protocol):
-    def enviar(self, texto: str, *, silenciosa: bool = False) -> list[int]: ...
+    def enviar(
+        self, texto: str, *, silenciosa: bool = False, teclado: Teclado | None = None
+    ) -> list[int]: ...
 
 
 @dataclass
@@ -180,8 +184,14 @@ def executar(
             return resultado
 
         for i, mensagem in enumerate(resultado.mensagens):
-            mensageiro.enviar(mensagem.texto, silenciosa=i > 0)  # só a 1ª notifica
+            # Só a 1ª notifica. O teclado vai na última parte da mensagem (a que o leitor toca).
+            ids = mensageiro.enviar(
+                mensagem.texto,
+                silenciosa=i > 0,
+                teclado=teclado_numerado(len(mensagem.novidades)) or None,
+            )
             enviadas.extend(mensagem.novidades)
+            estado.guardar_itens(ids[-1], mensagem.novidades, agora)
         estado.registrar_entrega(
             tipo, janela.inicio, janela.fim, _entregues(enviadas), agora, corte.omitidas
         )

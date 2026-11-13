@@ -212,3 +212,25 @@ def test_responder_toque():
     assert falso.chamadas == [
         ("answerCallbackQuery", {"callback_query_id": "cq1", "text": "Anotado"})
     ]
+
+
+def test_trocar_teclado():
+    falso = FalsoTelegram(httpx.Response(200, json={"ok": True, "result": True}))
+    _bot(falso).trocar_teclado(7, [[Botao("👍", "f:1:u"), Botao("↩", "v")]])
+    assert falso.chamadas == [
+        (
+            "editMessageReplyMarkup",
+            {
+                "chat_id": 42,
+                "message_id": 7,
+                "reply_markup": {
+                    "inline_keyboard": [
+                        [
+                            {"text": "👍", "callback_data": "f:1:u"},
+                            {"text": "↩", "callback_data": "v"},
+                        ]
+                    ]
+                },
+            },
+        )
+    ]

@@ -74,6 +74,14 @@ def dividir(texto: str, limite: int = LIMITE) -> list[str]:
     return partes
 
 
+def _marcado(teclado: Teclado) -> dict[str, Any]:
+    return {
+        "inline_keyboard": [
+            [{"text": b.texto, "callback_data": b.dados} for b in linha] for linha in teclado
+        ]
+    }
+
+
 class Telegram:
     def __init__(
         self,
@@ -117,14 +125,20 @@ class Telegram:
                 "link_preview_options": {"is_disabled": not previa_links},
             }
             if teclado and i == len(partes) - 1:
-                payload["reply_markup"] = {
-                    "inline_keyboard": [
-                        [{"text": b.texto, "callback_data": b.dados} for b in linha]
-                        for linha in teclado
-                    ]
-                }
+                payload["reply_markup"] = _marcado(teclado)
             ids.append(self.chamar("sendMessage", payload)["message_id"])
         return ids
+
+    def trocar_teclado(self, mensagem_id: int, teclado: Teclado) -> None:
+        """Troca só os botões de uma mensagem já enviada (`editMessageReplyMarkup`)."""
+        self.chamar(
+            "editMessageReplyMarkup",
+            {
+                "chat_id": self._chat_id,
+                "message_id": mensagem_id,
+                "reply_markup": _marcado(teclado),
+            },
+        )
 
     @property
     def chat_id(self) -> str:

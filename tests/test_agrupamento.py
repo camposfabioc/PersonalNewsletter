@@ -197,7 +197,7 @@ class FalsoTelegram:
     def __init__(self):
         self.enviadas = []
 
-    def enviar(self, texto, *, silenciosa=False):
+    def enviar(self, texto, *, silenciosa=False, teclado=None):
         self.enviadas.append(texto)
         return [1]
 

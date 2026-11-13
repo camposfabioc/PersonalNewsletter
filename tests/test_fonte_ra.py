@@ -270,7 +270,7 @@ def test_show_novo_chega_uma_vez_na_diaria(tmp_path):
         def __init__(self):
             self.textos = []
 
-        def enviar(self, texto, *, silenciosa=False):
+        def enviar(self, texto, *, silenciosa=False, teclado=None):
             self.textos.append(texto)
             return [len(self.textos)]
 

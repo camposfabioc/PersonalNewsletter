@@ -83,13 +83,15 @@ def _novidade(seguido, chave, encerrado=True):
 class FalsoTelegram:
     def __init__(self, falhar_na=None):
         self.enviadas = []
+        self.teclados = []
         self.falhar_na = falhar_na
 
-    def enviar(self, texto, *, silenciosa=False):
+    def enviar(self, texto, *, silenciosa=False, teclado=None):
         if self.falhar_na is not None and len(self.enviadas) == self.falhar_na:
             self.falhar_na = None
             raise RuntimeError("Telegram fora do ar")
         self.enviadas.append((texto, silenciosa))
+        self.teclados.append(teclado)
         return [len(self.enviadas)]
 
 
@@ -530,3 +532,29 @@ def test_cli_collect_grava_o_acervo(tmp_path, monkeypatch, capsys):
     with Estado(banco) as e:
         [(n, _)] = e.candidatas(QUI - timedelta(days=1), QUI)
         assert n.titulo == "Vista pela coleta"
+
+
+def test_mensagem_vai_com_botoes_e_os_itens_ficam_guardados(estado):
+    coletores, _ = _coletores(
+        spurs=[_novidade("Spurs", "jogo:1")], chelsea=[_novidade("Chelsea", "jogo:2")]
+    )
+    tg = FalsoTelegram()
+
+    _executar(estado, coletores, tg)
+
+    [teclado] = tg.teclados
+    assert [b.dados for b in teclado[0]] == ["n:1", "n:2"]
+    mensagem_id = 1  # o FalsoTelegram numera as mensagens a partir de 1
+    assert estado.total_de_itens(mensagem_id) == 2
+    assert {estado.item(mensagem_id, n).chave for n in (1, 2)} == {"jogo:1", "jogo:2"}
+
+
+def test_edicao_vazia_e_dry_run_nao_levam_botoes(estado):
+    coletores, _ = _coletores()
+    tg = FalsoTelegram()
+    _executar(estado, coletores, tg)
+    assert tg.teclados == [None]
+
+    coletores, _ = _coletores(spurs=[_novidade("Spurs", "jogo:9")])
+    r = _executar(estado, coletores, None, dry_run=True, forcar=True)
+    assert r.mensagens and estado.total_de_itens(1) == 0

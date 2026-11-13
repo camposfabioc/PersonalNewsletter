@@ -15,7 +15,7 @@ from pathlib import Path
 
 from dotenv import load_dotenv
 
-from . import edicao, traducao
+from . import botoes, edicao, traducao
 from .bot import Bot
 from .config import ErroDeConfiguracao, carregar
 from .embeddings import Embeddings, Ollama
@@ -72,7 +72,7 @@ def _replies(args: argparse.Namespace) -> int:
         print(e, file=sys.stderr)
         return 2
     with Estado(args.banco) as estado:
-        bot = Bot(telegram, estado)
+        bot = Bot(telegram, estado, botoes.tratador(telegram, estado))
         if args.escutar:
             bot.escutar()
             return 0

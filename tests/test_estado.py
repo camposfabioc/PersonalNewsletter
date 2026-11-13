@@ -136,3 +136,37 @@ def test_saude_conta_falhas_seguidas_e_sucesso_zera(estado):
 
 def test_fonte_desconhecida(estado):
     assert estado.saude("rss:https://x") is None
+
+
+# --- itens enviados e Feedback ------------------------------------------------------------
+
+
+def test_itens_numerados_a_partir_de_1_e_feedback_vale_o_ultimo(estado):
+    from fabionewsletter.novidade import Novidade
+
+    def nov(chave):
+        return Novidade(
+            chave=chave,
+            tipo="noticia",
+            assunto="ai",
+            fonte="rss:x",
+            quando=SEG,
+            titulo=f"t {chave}",
+        )
+
+    estado.guardar_itens(50, [nov("a"), nov("b")], SEG)
+
+    assert estado.total_de_itens(50) == 2
+    assert estado.item(50, 2).chave == "b"
+    assert estado.item(50, 3) is None
+    assert estado.item(51, 1) is None
+
+    estado.registrar_feedback(50, 1, "bom", TER)
+    estado.registrar_feedback(50, 1, "ruim", QUA)
+    estado.registrar_feedback(50, 2, "silenciar", QUA)
+    assert estado.reacoes_da_mensagem(50) == {1: "ruim", 2: "silenciar"}
+
+
+def test_feedback_de_item_inexistente_e_recusado(estado):
+    with pytest.raises(sqlite3.IntegrityError):
+        estado.registrar_feedback(99, 1, "bom", SEG)

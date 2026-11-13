@@ -1,5 +1,5 @@
 """Estado persistente no SQLite do Pi: Edições, Novidades entregues, saúde das Fontes, o
-acervo de candidatas coletadas e o offset do bot.
+acervo de candidatas coletadas, o offset do bot e o Feedback por botão.
 
 Migrações versionadas por `PRAGMA user_version`: abrir o banco aplica só as que faltam, então
 pode rodar quantas vezes quiser. Datas são guardadas em ISO 8601 UTC; a API só aceita
@@ -108,6 +108,30 @@ MIGRACOES: list[str] = [
         valor TEXT NOT NULL
     );
     """,
+    # 8 — itens numerados de cada mensagem enviada e Feedback por botão (passo 3.2)
+    """
+    CREATE TABLE itens_enviados (
+        mensagem_id INTEGER NOT NULL,   -- message_id do Telegram (o do teclado)
+        numero      INTEGER NOT NULL,   -- o número do botão
+        chave       TEXT NOT NULL,
+        assunto     TEXT NOT NULL,
+        tipo        TEXT NOT NULL,
+        seguido     TEXT,
+        fonte       TEXT NOT NULL,
+        titulo      TEXT NOT NULL,
+        enviado_em  TEXT NOT NULL,
+        PRIMARY KEY (mensagem_id, numero)
+    );
+    CREATE TABLE feedback (
+        id          INTEGER PRIMARY KEY,
+        mensagem_id INTEGER NOT NULL,
+        numero      INTEGER NOT NULL,
+        reacao      TEXT NOT NULL CHECK (reacao IN ('bom', 'ruim', 'silenciar')),
+        criado_em   TEXT NOT NULL,
+        FOREIGN KEY (mensagem_id, numero) REFERENCES itens_enviados (mensagem_id, numero)
+    );
+    CREATE INDEX feedback_item ON feedback (mensagem_id, numero, id);
+    """,
 ]
 
 
@@ -130,6 +154,21 @@ class Edicao:
     registrada_em: datetime
     status: Literal["entregue", "falhou"]
     erro: str | None
+
+
+@dataclass(frozen=True)
+class ItemEnviado:
+    mensagem_id: int
+    numero: int
+    chave: str
+    assunto: str
+    tipo: str
+    seguido: str | None
+    fonte: str
+    titulo: str
+
+
+Reacao = Literal["bom", "ruim", "silenciar"]
 
 
 @dataclass(frozen=True)
@@ -340,6 +379,54 @@ class Estado:
                    ON CONFLICT (chave) DO UPDATE SET valor = excluded.valor""",
                 (str(offset),),
             )
+
+    # --- Itens enviados e Feedback ------------------------------------------------------
+
+    def guardar_itens(
+        self, mensagem_id: int, novidades: Iterable[Novidade], agora: datetime
+    ) -> None:
+        """Registra que `novidades[i]` é o item número i + 1 da mensagem `mensagem_id`."""
+        with self._transacao():
+            self._db.executemany(
+                """INSERT OR REPLACE INTO itens_enviados
+                   (mensagem_id, numero, chave, assunto, tipo, seguido, fonte, titulo, enviado_em)
+                   VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)""",
+                [
+                    (mensagem_id, i, n.chave, n.assunto, n.tipo, n.seguido, n.fonte, n.titulo)
+                    + (_iso(agora),)
+                    for i, n in enumerate(novidades, start=1)
+                ],
+            )
+
+    def item(self, mensagem_id: int, numero: int) -> ItemEnviado | None:
+        linha = self._db.execute(
+            """SELECT mensagem_id, numero, chave, assunto, tipo, seguido, fonte, titulo
+               FROM itens_enviados WHERE mensagem_id = ? AND numero = ?""",
+            (mensagem_id, numero),
+        ).fetchone()
+        return ItemEnviado(**dict(linha)) if linha else None
+
+    def total_de_itens(self, mensagem_id: int) -> int:
+        return self._db.execute(
+            "SELECT COUNT(*) FROM itens_enviados WHERE mensagem_id = ?", (mensagem_id,)
+        ).fetchone()[0]
+
+    def registrar_feedback(
+        self, mensagem_id: int, numero: int, reacao: Reacao, agora: datetime
+    ) -> None:
+        with self._transacao():
+            self._db.execute(
+                "INSERT INTO feedback (mensagem_id, numero, reacao, criado_em) VALUES (?, ?, ?, ?)",
+                (mensagem_id, numero, reacao, _iso(agora)),
+            )
+
+    def reacoes_da_mensagem(self, mensagem_id: int) -> dict[int, Reacao]:
+        """A reação mais recente a cada item da mensagem (o leitor pode mudar de ideia)."""
+        linhas = self._db.execute(
+            "SELECT numero, reacao FROM feedback WHERE mensagem_id = ? ORDER BY id",
+            (mensagem_id,),
+        )
+        return {r["numero"]: r["reacao"] for r in linhas}
 
     # --- Acervo de candidatas -----------------------------------------------------------
 
