@@ -2,8 +2,9 @@
 
 1. **Pontuar** dentro de cada Assunto: primeiro Novidades de Seguidos, depois importância (em
    quantos veículos a história saiu) e, no empate, a mais recente. É a ordem de exibição.
-2. **Teto** por Assunto na Edição (`teto` no YAML: AI 5/dia, Games 5 no sábado…): o que passa
-   do teto fica omitido.
+2. **Teto** por Assunto na Edição (`teto` no YAML: AI 5/dia, Games 15 no sábado…): conta só
+   **notícias**; o que passa do teto fica omitido. Lançamentos, shows e jogos não disputam o
+   teto (os lançamentos de games da semana vêm além das notícias, passo 4.1).
 3. **Orçamento**: percorre os Assuntos na ordem de prioridade e inclui enquanto cabe; o que não
    cabe é omitido (um item longo não impede que um curto depois dele entre). A primeira
    Novidade sempre entra.
@@ -42,10 +43,13 @@ def cortar(novidades: Sequence[Novidade], cfg: Config, tipo: str) -> Corte:
         itens = sorted((n for n in novidades if n.assunto == assunto_id), key=_pontuacao)
         participacao = cfg.assuntos[assunto_id].edicoes.get(tipo)
         teto = participacao.teto if participacao and participacao.teto else len(itens)
-        for i, n in enumerate(itens):
+        noticias = 0
+        for n in itens:
             custo = segundos_de_leitura(n)
             cabe = corte.segundos + custo <= limite or not corte.escolhidas
-            if i < teto and cabe:
+            dentro_do_teto = n.tipo != "noticia" or noticias < teto
+            noticias += n.tipo == "noticia"
+            if dentro_do_teto and cabe:
                 corte.escolhidas.append(n)
                 corte.segundos += custo
             else:

@@ -48,6 +48,8 @@ def _riqueza(n: Novidade) -> int:
     Seguido vale mais que o do club (vai para Shows, com ⭐)."""
     if n.show is not None:
         return 0 if n.fonte.startswith("ra_club:") else 1
+    if n.lancamento_jogo is not None:  # o mesmo artigo do Gematsu como lançamento
+        return 2 if n.seguido else 1
     if n.jogo is None:
         return 0
     return sum(x is not None for x in (n.jogo.frase, n.jogo.destaques))

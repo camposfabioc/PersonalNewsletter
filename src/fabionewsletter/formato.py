@@ -9,7 +9,7 @@ from __future__ import annotations
 import html
 from collections.abc import Iterable, Sequence
 from dataclasses import dataclass
-from datetime import datetime
+from datetime import date, datetime
 
 from .config import Config
 from .janela import FUSO
@@ -72,7 +72,12 @@ def _mensagem(assunto_id: str, itens: list[Novidade], cfg: Config, agora: dateti
     resultados = sorted((n for n in itens if n.tipo == "jogo"), key=lambda n: n.quando)
     agenda = sorted((n for n in itens if n.tipo == "jogo_hoje"), key=lambda n: n.quando)
     rodada = sorted((n for n in itens if n.tipo == "jogo_rodada"), key=lambda n: n.quando)
-    jogos = ("jogo", "jogo_hoje", "jogo_rodada")
+    # Lançamentos de games: Seguidos primeiro, depois pela data de lançamento.
+    lancamentos = sorted(
+        (n for n in itens if n.tipo == "lancamento_jogo"),
+        key=lambda n: (n.seguido is None, n.lancamento_jogo.data or date.max, n.quando),
+    )
+    jogos = ("jogo", "jogo_hoje", "jogo_rodada", "lancamento_jogo")
     outras = [n for n in itens if n.tipo not in jogos and n.show is None]
     # Shows por data, com os que têm Seguido no line-up do club primeiro.
     outras += sorted(
@@ -84,6 +89,7 @@ def _mensagem(assunto_id: str, itens: list[Novidade], cfg: Config, agora: dateti
         (None, resultados),
         ("Hoje", agenda),
         (_titulo_da_rodada(rodada), rodada),
+        ("Lançamentos" if lancamentos and len(lancamentos) < len(itens) else None, lancamentos),
         (None, outras),
     ]
     for subtitulo, grupo in blocos:
@@ -102,6 +108,8 @@ def _item(numero: int, n: Novidade, agora: datetime, cfg: Config) -> str:
         return f"{numero}. {_show(n, agora, cfg)}"
     if n.tipo == "jogo_rodada" and n.jogo:
         return f"{numero}. {_jogo_da_rodada(n, cfg)}"
+    if n.tipo == "lancamento_jogo" and n.lancamento_jogo:
+        return f"{numero}. {_lancamento_de_jogo(n, agora)}"
     if n.tipo == "jogo" and n.jogo:
         linhas = [f"{numero}. {_link(n.jogo.placar, n.url, negrito=True)}"]
         linhas += [RECUO + escapar(x) for x in (n.jogo.frase, n.jogo.destaques) if x]
@@ -142,6 +150,25 @@ def _show(n: Novidade, agora: datetime, cfg: Config) -> str:
         lugar.append(PAISES.get(s.pais) or s.pais_nome or s.pais)
     texto = f"⭐ {nome} — {s.titulo}" if n.fonte.startswith("ra_artista:") else f"⭐ {s.titulo}"
     return f"{_link(texto, n.url)} <i>({escapar(', '.join(lugar))} · {dia})</i>"
+
+
+def _lancamento_de_jogo(n: Novidade, agora: datetime) -> str:
+    """Ex.: "⭐ Dome Keeper (14/12 · PS5, Switch)", "X (adiado para 19/02/2027 · …)"."""
+    lj = n.lancamento_jogo
+    if lj.data:
+        dia = f"{lj.data:%d/%m}"
+        if lj.data.year != agora.astimezone(FUSO).year:
+            dia += f"/{lj.data.year}"
+    else:
+        dia = lj.data_texto
+    quando = {
+        "adiado": f"adiado para {dia}",
+        "antecipado": f"antecipado para {dia}",
+        "disponivel": "já disponível",
+    }.get(lj.situacao, dia)
+    detalhe = " · ".join(x for x in (quando, ", ".join(lj.plataformas)) if x)
+    estrela = "⭐ " if n.seguido else ""
+    return f"{_link(estrela + lj.jogo, n.url)} <i>({escapar(detalhe)})</i>"
 
 
 SITUACOES = {"Postponed": "adiado", "Canceled": "cancelado", "Abandoned": "interrompido"}

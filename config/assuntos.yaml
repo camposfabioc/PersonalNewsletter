@@ -159,6 +159,7 @@ assuntos:
         # opinião, enquetes e curiosidades
         - '^(poll|feature|talking point|opinion|random|reminder):|what we.ve been playing|\bponder|\bhopes\b|\bwish\b|\bvote\b|\bfans\b|traffic spikes|festival|concert|\b(merch|takeover)\b'
     fontes:
+      - {tipo: gematsu}  # datas de lançamento e adiamentos de PS5/Switch (passo 4.1); antes do RSS geral
       - {tipo: rss, nome: Gematsu, url: "https://www.gematsu.com/feed"}
       - {tipo: rss, nome: Eurogamer, url: "https://www.eurogamer.net/feed"}
       - {tipo: rss, nome: VGC, url: "https://www.videogameschronicle.com/feed/"}

@@ -94,6 +94,21 @@ class FonteEspnRodada(_FonteBase):
         return f"espn_rodada:{self.liga}"
 
 
+class FonteGematsu(_FonteBase):
+    """Datas de lançamento e adiamentos (passo 4.1). No Assunto: todos; num Seguido: só o jogo."""
+
+    tipo: Literal["gematsu"]
+    url: Annotated[str, Field(pattern=r"^https?://")] = (
+        "https://www.gematsu.com/tag/release-dates/feed"
+    )
+    plataformas: list[str] = ["PS5", "Switch", "Switch 2"]
+    jogo: str | None = None  # padrão: o nome (e os apelidos) do Seguido
+
+    @property
+    def chave(self) -> str:
+        return f"gematsu:{self.jogo or 'todos'}"
+
+
 class FonteRss(_FonteBase):
     tipo: Literal["rss"]
     url: Annotated[str, Field(pattern=r"^https?://")]
@@ -177,6 +192,7 @@ Fonte = Annotated[
     FonteEspn
     | FonteEspnRodada
     | FonteRss
+    | FonteGematsu
     | FonteDeezer
     | FonteDeezerSelo
     | FonteMusicBrainz
@@ -190,6 +206,7 @@ TIPOS_DE_FONTE = (
     "espn",
     "espn_rodada",
     "rss",
+    "gematsu",
     "deezer",
     "deezer_selo",
     "musicbrainz",

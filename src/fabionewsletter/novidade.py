@@ -8,7 +8,9 @@ from dataclasses import asdict, dataclass
 from datetime import date, datetime, time, timedelta
 from typing import Any, Literal
 
-TipoNovidade = Literal["jogo", "jogo_hoje", "jogo_rodada", "noticia", "lancamento", "show"]
+TipoNovidade = Literal[
+    "jogo", "jogo_hoje", "jogo_rodada", "noticia", "lancamento", "lancamento_jogo", "show"
+]
 
 
 @dataclass(frozen=True)
@@ -80,6 +82,17 @@ class Lancamento:
 
 
 @dataclass(frozen=True)
+class LancamentoJogo:
+    """Data de lançamento ou adiamento de um jogo (Gematsu, passo 4.1)."""
+
+    jogo: str
+    situacao: str  # "lanca", "adiado", "antecipado", "disponivel"
+    data: date | None  # None quando o anúncio não traz um dia ("later in 2027")
+    data_texto: str  # como veio no título ("December 10", "January 18, 2027")
+    plataformas: tuple[str, ...] = ()
+
+
+@dataclass(frozen=True)
 class Show:
     """Evento do Resident Advisor (passo 2.8): show de artista, festival, festa ou noite de club."""
 
@@ -124,6 +137,7 @@ class Novidade:
     noticia: Noticia | None = None
     lancamento: Lancamento | None = None
     show: Show | None = None
+    lancamento_jogo: LancamentoJogo | None = None
 
     @property
     def expira(self) -> datetime | None:
@@ -147,6 +161,8 @@ def para_dict(n: Novidade) -> dict[str, Any]:
         d["jogo"]["inicio"] = n.jogo.inicio.isoformat()
     if n.lancamento:
         d["lancamento"]["data"] = n.lancamento.data.isoformat()
+    if n.lancamento_jogo and n.lancamento_jogo.data:
+        d["lancamento_jogo"]["data"] = n.lancamento_jogo.data.isoformat()
     if n.show:
         d["show"]["data"] = n.show.data.isoformat()
         d["show"]["fim"] = n.show.fim.isoformat()
@@ -175,6 +191,15 @@ def de_dict(d: dict[str, Any]) -> Novidade:
         lan = d["lancamento"]
         d["lancamento"] = Lancamento(
             **{**lan, "artistas": tuple(lan["artistas"]), "data": date.fromisoformat(lan["data"])}
+        )
+    if d.get("lancamento_jogo"):
+        lj = d["lancamento_jogo"]
+        d["lancamento_jogo"] = LancamentoJogo(
+            **{
+                **lj,
+                "data": date.fromisoformat(lj["data"]) if lj.get("data") else None,
+                "plataformas": tuple(lj["plataformas"]),
+            }
         )
     if d.get("show"):
         sh = d["show"]
