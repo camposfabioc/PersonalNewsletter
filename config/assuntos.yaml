@@ -267,7 +267,7 @@ seguidos:
   - {id: hardt-antoine, nome: Hardt Antoine, assunto: musica, fontes: [{tipo: deezer, artista_id: 89432592}]}
   - {id: trixon, nome: Trixon, assunto: musica, fontes: [{tipo: deezer, artista_id: 346494171}]}  # Deezer: "Tri/xon": lançou "Looking For You" com Dixon, Jimi Jules e Trikk (Innervisions)
   - {id: avangart-tabldot, nome: Avangart Tabldot, assunto: musica, fontes: [{tipo: deezer, artista_id: 121355312}]}
-  - {id: carlita, nome: Carlita, assunto: musica, fontes: [{tipo: deezer, artista_id: 5435357}]}  # Deezer: o perfil com mais fãs; confirmar
+  - {id: carlita, nome: Carlita, assunto: musica, fontes: [{tipo: deezer, artista_id: 5435357}]}  # Deezer: confirmado em 13/11 ("fabric presents Carlita", "Telepathy")
   - {id: ivory, nome: Ivory, assunto: musica, fontes: [{tipo: deezer, artista_id: 12630767}]}  # Deezer: "Ivory (IT)": remix de "Love Is The Dance" do Âme (Innervisions)
   - {id: julya-karma, nome: Julya Karma, assunto: musica, fontes: [{tipo: deezer, artista_id: 204037117}]}
   - {id: jamie-jones, nome: Jamie Jones, assunto: musica, fontes: [{tipo: deezer, artista_id: 15419}]}
