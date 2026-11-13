@@ -67,12 +67,13 @@ def _parser() -> argparse.ArgumentParser:
 
 def _replies(args: argparse.Namespace) -> int:
     try:
+        cfg = carregar(args.config)
         telegram = Telegram.do_ambiente()
-    except ErroTelegram as e:
+    except (ErroDeConfiguracao, ErroTelegram) as e:
         print(e, file=sys.stderr)
         return 2
     with Estado(args.banco) as estado:
-        bot = Bot(telegram, estado, botoes.tratador(telegram, estado))
+        bot = Bot(telegram, estado, botoes.tratador(telegram, estado, cfg))
         if args.escutar:
             bot.escutar()
             return 0

@@ -140,6 +140,19 @@ class Telegram:
             },
         )
 
+    def editar_texto(self, mensagem_id: int, texto: str, teclado: Teclado | None = None) -> None:
+        """Troca o texto (HTML) de uma mensagem já enviada; sem `teclado`, os botões saem."""
+        payload: dict[str, Any] = {
+            "chat_id": self._chat_id,
+            "message_id": mensagem_id,
+            "text": texto,
+            "parse_mode": "HTML",
+            "link_preview_options": {"is_disabled": True},
+        }
+        if teclado:
+            payload["reply_markup"] = _marcado(teclado)
+        self.chamar("editMessageText", payload)
+
     @property
     def chat_id(self) -> str:
         return str(self._chat_id)

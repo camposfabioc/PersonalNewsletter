@@ -41,6 +41,7 @@ from .formato import Mensagem, formatar_edicao
 from .janela import FUSO, Janela, janela_da_edicao, tipo_da_edicao
 from .novidade import Novidade
 from .orcamento import aviso_de_omitidas, cortar
+from .preferencias import Preferencias
 from .telegram import Teclado
 from .traducao import ErroDeTraducao, Tradutor, traduzir_holandes
 
@@ -173,9 +174,12 @@ def executar(
         )
         resultado.falhas.update(coleta.falhas)
         candidatas += _do_acervo(cfg, estado, tipo, janela, agora, coleta, coletores, acumulaveis)
+        preferencias = Preferencias.do_estado(estado)
+        cfg = preferencias.aplicar(cfg)  # Assuntos reordenados pelos votos do leitor
         novidades = deduplicar(filtrar(candidatas, cfg), estado.ja_entregues)
+        novidades = [n for n in novidades if not preferencias.silencia(n)]
         novidades = _agrupar(cfg, estado, novidades, agora, embeddings, resultado.falhas)
-        corte = cortar(novidades, cfg, tipo)
+        corte = cortar(novidades, cfg, tipo, preferencias)
         resultado.omitidas, resultado.segundos = corte.omitidas, corte.segundos
         escolhidas = _traduzir(corte.escolhidas, tradutor, estado, agora, dry_run, resultado.falhas)
         rodape = [aviso_de_omitidas(len(corte.omitidas))] if corte.omitidas else []

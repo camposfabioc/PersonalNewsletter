@@ -1,5 +1,5 @@
 """Estado persistente no SQLite do Pi: Edições, Novidades entregues, saúde das Fontes, o
-acervo de candidatas coletadas, o offset do bot e o Feedback por botão.
+acervo de candidatas coletadas, o offset do bot, o Feedback por botão e os silêncios.
 
 Migrações versionadas por `PRAGMA user_version`: abrir o banco aplica só as que faltam, então
 pode rodar quantas vezes quiser. Datas são guardadas em ISO 8601 UTC; a API só aceita
@@ -132,6 +132,19 @@ MIGRACOES: list[str] = [
     );
     CREATE INDEX feedback_item ON feedback (mensagem_id, numero, id);
     """,
+    # 9 — silêncios (passo 3.3); o veículo do item, para silenciar por veículo
+    """
+    ALTER TABLE itens_enviados ADD COLUMN veiculo TEXT;
+    CREATE TABLE silencios (
+        id         INTEGER PRIMARY KEY,
+        assunto    TEXT NOT NULL,
+        tipo       TEXT NOT NULL CHECK (tipo IN ('seguido', 'veiculo', 'assunto')),
+        alvo       TEXT NOT NULL,   -- id do Seguido, nome do veículo ou id do Assunto
+        descricao  TEXT NOT NULL,   -- como o leitor vê ("Chelsea (Esportes)")
+        criado_em  TEXT NOT NULL,
+        desfeito_em TEXT            -- NULL = ativo
+    );
+    """,
 ]
 
 
@@ -166,6 +179,21 @@ class ItemEnviado:
     seguido: str | None
     fonte: str
     titulo: str
+    veiculo: str | None = None
+
+
+TipoDeSilencio = Literal["seguido", "veiculo", "assunto"]
+
+
+@dataclass(frozen=True)
+class Silencio:
+    id: int
+    assunto: str
+    tipo: TipoDeSilencio
+    alvo: str
+    descricao: str
+    criado_em: datetime
+    desfeito_em: datetime | None = None
 
 
 Reacao = Literal["bom", "ruim", "silenciar"]
@@ -389,18 +417,29 @@ class Estado:
         with self._transacao():
             self._db.executemany(
                 """INSERT OR REPLACE INTO itens_enviados
-                   (mensagem_id, numero, chave, assunto, tipo, seguido, fonte, titulo, enviado_em)
-                   VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)""",
+                   (mensagem_id, numero, chave, assunto, tipo, seguido, fonte, titulo, veiculo,
+                    enviado_em)
+                   VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)""",
                 [
-                    (mensagem_id, i, n.chave, n.assunto, n.tipo, n.seguido, n.fonte, n.titulo)
-                    + (_iso(agora),)
+                    (
+                        mensagem_id,
+                        i,
+                        n.chave,
+                        n.assunto,
+                        n.tipo,
+                        n.seguido,
+                        n.fonte,
+                        n.titulo,
+                        n.noticia.veiculo if n.noticia else None,
+                        _iso(agora),
+                    )
                     for i, n in enumerate(novidades, start=1)
                 ],
             )
 
     def item(self, mensagem_id: int, numero: int) -> ItemEnviado | None:
         linha = self._db.execute(
-            """SELECT mensagem_id, numero, chave, assunto, tipo, seguido, fonte, titulo
+            """SELECT mensagem_id, numero, chave, assunto, tipo, seguido, fonte, titulo, veiculo
                FROM itens_enviados WHERE mensagem_id = ? AND numero = ?""",
             (mensagem_id, numero),
         ).fetchone()
@@ -427,6 +466,63 @@ class Estado:
             (mensagem_id,),
         )
         return {r["numero"]: r["reacao"] for r in linhas}
+
+    def saldos_de_feedback(self) -> dict[tuple[str, str | None], int]:
+        """👍 menos 👎 por (Assunto, Seguido); o Seguido é None nos itens sem Seguido. Conta a
+        reação mais recente a cada item (mudar de ideia não vale duas vezes); 🔇 não entra."""
+        linhas = self._db.execute(
+            """SELECT i.assunto, i.seguido,
+                      SUM(CASE f.reacao WHEN 'bom' THEN 1 WHEN 'ruim' THEN -1 ELSE 0 END)
+               FROM feedback f
+               JOIN itens_enviados i ON i.mensagem_id = f.mensagem_id AND i.numero = f.numero
+               WHERE f.id = (SELECT MAX(id) FROM feedback
+                             WHERE mensagem_id = f.mensagem_id AND numero = f.numero)
+               GROUP BY i.assunto, i.seguido"""
+        )
+        return {(r[0], r[1]): r[2] for r in linhas}
+
+    # --- Silêncios ----------------------------------------------------------------------
+
+    def silenciar(
+        self,
+        assunto: str,
+        tipo: TipoDeSilencio,
+        alvo: str,
+        descricao: str,
+        agora: datetime,
+    ) -> tuple[int, bool]:
+        """Silencia; devolve (id, novo). Se já havia um igual ativo, devolve o dele."""
+        with self._transacao():
+            existente = self._db.execute(
+                """SELECT id FROM silencios
+                   WHERE assunto = ? AND tipo = ? AND alvo = ? AND desfeito_em IS NULL""",
+                (assunto, tipo, alvo),
+            ).fetchone()
+            if existente:
+                return existente[0], False
+            cursor = self._db.execute(
+                """INSERT INTO silencios (assunto, tipo, alvo, descricao, criado_em)
+                   VALUES (?, ?, ?, ?, ?)""",
+                (assunto, tipo, alvo, descricao, _iso(agora)),
+            )
+            return cursor.lastrowid, True
+
+    def desfazer_silencio(self, silencio_id: int, agora: datetime) -> Silencio | None:
+        """Desfaz e devolve o silêncio; None se não existe ou já estava desfeito."""
+        with self._transacao():
+            r = self._db.execute(
+                "UPDATE silencios SET desfeito_em = ? WHERE id = ? AND desfeito_em IS NULL",
+                (_iso(agora), silencio_id),
+            )
+        return self.silencio(silencio_id) if r.rowcount else None
+
+    def silencio(self, silencio_id: int) -> Silencio | None:
+        linha = self._db.execute("SELECT * FROM silencios WHERE id = ?", (silencio_id,)).fetchone()
+        return _silencio(linha) if linha else None
+
+    def silencios_ativos(self) -> list[Silencio]:
+        linhas = self._db.execute("SELECT * FROM silencios WHERE desfeito_em IS NULL ORDER BY id")
+        return [_silencio(linha) for linha in linhas]
 
     # --- Acervo de candidatas -----------------------------------------------------------
 
@@ -599,6 +695,18 @@ def _edicao(r: sqlite3.Row) -> Edicao:
         registrada_em=_data(r["registrada_em"]),
         status=r["status"],
         erro=r["erro"],
+    )
+
+
+def _silencio(r: sqlite3.Row) -> Silencio:
+    return Silencio(
+        id=r["id"],
+        assunto=r["assunto"],
+        tipo=r["tipo"],
+        alvo=r["alvo"],
+        descricao=r["descricao"],
+        criado_em=_data(r["criado_em"]),
+        desfeito_em=_data(r["desfeito_em"]),
     )
 
 

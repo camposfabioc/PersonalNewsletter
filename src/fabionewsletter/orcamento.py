@@ -1,7 +1,8 @@
 """Pontuação, tetos e Orçamento de Leitura (passo 2.6; spec 5.3, 5.4 e 7.5–7.6).
 
-1. **Pontuar** dentro de cada Assunto: primeiro Novidades de Seguidos, depois importância (em
-   quantos veículos a história saiu) e, no empate, a mais recente. É a ordem de exibição.
+1. **Pontuar** dentro de cada Assunto: primeiro Novidades de Seguidos (os de mais 👍 antes),
+   depois importância (em quantos veículos a história saiu) e, no empate, a mais recente. É a
+   ordem de exibição.
 2. **Teto** por Assunto na Edição (`teto` no YAML: AI 5/dia, Games 15 no sábado…): o que passa
    do teto fica omitido. Os lançamentos de games (`FORA_DO_TETO`) não disputam o teto: vêm
    além das notícias de Games (passo 4.1).
@@ -24,6 +25,7 @@ from dataclasses import dataclass, field
 
 from .config import Config
 from .novidade import Novidade
+from .preferencias import Preferencias
 
 FORA_DO_TETO = frozenset({"lancamento_jogo"})
 PALAVRAS_POR_MINUTO = 200
@@ -37,11 +39,21 @@ class Corte:
     segundos: float = 0.0  # tempo estimado das escolhidas
 
 
-def cortar(novidades: Sequence[Novidade], cfg: Config, tipo: str) -> Corte:
+def cortar(
+    novidades: Sequence[Novidade],
+    cfg: Config,
+    tipo: str,
+    preferencias: Preferencias | None = None,
+) -> Corte:
+    """`cfg.prioridade` já vem reordenada pelas Preferências (`Preferencias.aplicar`)."""
+    preferencias = preferencias or Preferencias()
     corte = Corte()
     limite = cfg.orcamento_minutos[tipo] * 60
     for assunto_id in _ordem_dos_assuntos(novidades, cfg):
-        itens = sorted((n for n in novidades if n.assunto == assunto_id), key=_pontuacao)
+        itens = sorted(
+            (n for n in novidades if n.assunto == assunto_id),
+            key=lambda n: _pontuacao(n, preferencias),
+        )
         participacao = cfg.assuntos[assunto_id].edicoes.get(tipo)
         teto = participacao.teto if participacao and participacao.teto else len(itens)
         no_teto = 0
@@ -66,13 +78,18 @@ def segundos_de_leitura(n: Novidade) -> float:
     return palavras * 60 / PALAVRAS_POR_MINUTO + SEGUNDOS_POR_ITEM
 
 
-def _pontuacao(n: Novidade) -> tuple:
+def _pontuacao(n: Novidade, preferencias: Preferencias) -> tuple:
     if n.projeto:  # Projetos de AI: estrelas ganhas na semana
         importancia = n.projeto.estrelas_periodo
     else:
         importancia = n.noticia.importancia if n.noticia else 1
     # sorted() é crescente: negativos põem o maior primeiro
-    return (n.seguido is None, -importancia, -n.quando.timestamp())
+    return (
+        n.seguido is None,
+        -preferencias.peso_do_seguido(n),
+        -importancia,
+        -n.quando.timestamp(),
+    )
 
 
 def _ordem_dos_assuntos(novidades: Sequence[Novidade], cfg: Config) -> list[str]:

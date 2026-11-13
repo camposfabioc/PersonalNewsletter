@@ -558,3 +558,51 @@ def test_edicao_vazia_e_dry_run_nao_levam_botoes(estado):
     coletores, _ = _coletores(spurs=[_novidade("Spurs", "jogo:9")])
     r = _executar(estado, coletores, None, dry_run=True, forcar=True)
     assert r.mensagens and estado.total_de_itens(1) == 0
+
+
+# --- Preferências (passo 3.3) -------------------------------------------------------------
+
+
+def test_seguido_silenciado_some_da_proxima_edicao(estado):
+    coletores, _ = _coletores(
+        spurs=[_novidade("Spurs", "jogo:1")], chelsea=[_novidade("Chelsea", "jogo:2")]
+    )
+    estado.silenciar(
+        "esportes", "seguido", "Chelsea", "Chelsea (Esportes)", QUI
+    )  # o fake grava o nome
+    tg = FalsoTelegram()
+
+    r = _executar(estado, coletores, tg)
+
+    [(texto, _)] = tg.enviadas
+    assert "Spurs A" in texto and "Chelsea" not in texto
+    assert estado.ja_entregues(["jogo:1", "jogo:2"]) == {"jogo:1"}  # silenciado não é entregue
+    assert r.enviada
+
+
+def test_silencio_desfeito_traz_o_seguido_de_volta(estado):
+    coletores, _ = _coletores(chelsea=[_novidade("Chelsea", "jogo:2")])
+    silencio_id, _ = estado.silenciar("esportes", "seguido", "Chelsea", "Chelsea", QUI)
+    estado.desfazer_silencio(silencio_id, QUI)
+    tg = FalsoTelegram()
+
+    _executar(estado, coletores, tg)
+
+    assert "Chelsea A" in tg.enviadas[0][0]
+
+
+def test_votos_reordenam_os_assuntos_na_mensagem(estado):
+    show = _novidade("Show", "show:1")
+    show = show.__class__(**{**show.__dict__, "assunto": "shows", "tipo": "show"})
+    coletores, _ = _coletores(spurs=[_novidade("Spurs", "jogo:1"), show])
+    # Esportes é o 1º da prioridade; 4 👎 (1 posição por 3 votos) passam Shows na frente.
+    itens = [_novidade("Spurs", f"velho:{i}") for i in range(4)]
+    estado.guardar_itens(99, [n.__class__(**{**n.__dict__, "seguido": None}) for n in itens], QUI)
+    for i in range(1, 5):
+        estado.registrar_feedback(99, i, "ruim", QUI)
+    tg = FalsoTelegram()
+
+    _executar(estado, coletores, tg)
+
+    assert ["Shows" in t[0] for t in tg.enviadas] == [True, False]
+    assert "Spurs" in tg.enviadas[1][0]

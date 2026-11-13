@@ -234,3 +234,23 @@ def test_trocar_teclado():
             },
         )
     ]
+
+
+def test_editar_texto_com_e_sem_teclado():
+    falso = FalsoTelegram(
+        httpx.Response(200, json={"ok": True, "result": True}),
+        httpx.Response(200, json={"ok": True, "result": True}),
+    )
+    bot = _bot(falso)
+    bot.editar_texto(7, "<b>feito</b>")
+    bot.editar_texto(8, "lista", [[Botao("↩ 1", "u:1")]])
+
+    (_, sem), (_, com) = falso.chamadas
+    assert sem == {
+        "chat_id": 42,
+        "message_id": 7,
+        "text": "<b>feito</b>",
+        "parse_mode": "HTML",
+        "link_preview_options": {"is_disabled": True},
+    }  # sem reply_markup: os botões saem
+    assert com["reply_markup"] == {"inline_keyboard": [[{"text": "↩ 1", "callback_data": "u:1"}]]}
