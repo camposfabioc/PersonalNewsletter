@@ -13,12 +13,12 @@ from __future__ import annotations
 import logging
 from collections.abc import Callable, Iterable
 from dataclasses import dataclass, field, replace
-from datetime import datetime
+from datetime import datetime, timedelta
 from typing import Any, Protocol
 
 import httpx
 
-from . import acervo
+from . import acervo, afinidade
 from .agrupamento import MEMORIA, Entregue, Raridade, agrupar
 from .botoes import teclado_numerado
 from .config import Config, Participacao, Seguido
@@ -65,6 +65,7 @@ COLETORES: dict[str, Coletor] = {
     "ra_club": ra.coletar,
     "partyflock": partyflock.coletar,
 }
+MEMORIA_DO_FEEDBACK = timedelta(days=60)  # 👍/👎 mais antigos deixam de pesar
 # Os que publicam conteúdo com data e passam pelo acervo; o resto é consultado na hora.
 ACUMULAVEIS: frozenset[str] = frozenset(
     {"rss", "gematsu", "ra_artista", "ra_promotor", "ra_club", "partyflock"}
@@ -179,6 +180,9 @@ def executar(
         novidades = deduplicar(filtrar(candidatas, cfg), estado.ja_entregues)
         novidades = [n for n in novidades if not preferencias.silencia(n)]
         novidades = _agrupar(cfg, estado, novidades, agora, embeddings, resultado.falhas)
+        preferencias = _com_afinidade(
+            preferencias, cfg, estado, novidades, agora, embeddings, resultado.falhas
+        )
         corte = cortar(novidades, cfg, tipo, preferencias)
         resultado.omitidas, resultado.segundos = corte.omitidas, corte.segundos
         escolhidas = _traduzir(corte.escolhidas, tradutor, estado, agora, dry_run, resultado.falhas)
@@ -301,6 +305,36 @@ def _do_acervo(
         if _janela_da(participacao, janela).contem(momento):
             saida.append(n)
     return saida
+
+
+def _com_afinidade(
+    preferencias: Preferencias,
+    cfg: Config,
+    estado: Estado,
+    novidades: list[Novidade],
+    agora: datetime,
+    embeddings: Embeddings | None,
+    falhas: dict[str, str],
+) -> Preferencias:
+    """Acrescenta a afinidade das notícias com os 👍/👎 recentes. Sem reação, sem embeddings ou
+    com o Ollama fora do ar, a Edição sai sem ela (o Ollama fora vai para `falhas`)."""
+    if embeddings is None:
+        return preferencias
+    sem = frozenset(a for a, assunto in cfg.assuntos.items() if not assunto.agrupar)
+    reacoes = [
+        r for r in estado.reacoes_a_noticias(agora - MEMORIA_DO_FEEDBACK) if r.assunto not in sem
+    ]
+    noticias = [n for n in novidades if n.tipo == "noticia" and n.assunto not in sem]
+    if not reacoes or not noticias:
+        return preferencias
+    titulos = list(dict.fromkeys([n.titulo for n in noticias] + [r.titulo for r in reacoes]))
+    try:
+        vetores = dict(zip(titulos, embeddings.vetores(titulos, agora), strict=True))
+    except ErroDeEmbedding as e:
+        falhas["embeddings"] = str(e)
+        log.warning("sem afinidade com o Feedback: %s", e)
+        return preferencias
+    return replace(preferencias, afinidades=afinidade.calcular(noticias, reacoes, vetores, sem))
 
 
 def _agrupar(

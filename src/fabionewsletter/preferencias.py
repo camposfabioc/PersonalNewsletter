@@ -6,6 +6,8 @@ Duas fontes, ambas no SQLite:
 - **Votos** (👍/👎): o saldo de cada item vale para o Seguido (se o item tem) ou para o
   Assunto. Seguido com saldo maior vem antes dentro do Assunto na hora de cortar; Assunto
   desce ou sobe uma posição a cada `VOTOS_POR_POSICAO` votos líquidos.
+- **Afinidade** (passo 3.4, `afinidade.py`): notícias parecidas com as que o leitor reagiu
+  sobem (👍) ou descem (👎) no corte. Calculada na Edição, com os embeddings.
 """
 
 from __future__ import annotations
@@ -24,6 +26,7 @@ VOTOS_POR_POSICAO = 3
 class Preferencias:
     silencios: frozenset[tuple[str, str, str]] = frozenset()  # (assunto, tipo, alvo)
     saldos: Mapping[tuple[str, str | None], int] = field(default_factory=dict)
+    afinidades: Mapping[str, float] = field(default_factory=dict)  # chave da Novidade → ±
 
     @classmethod
     def do_estado(cls, estado: Estado) -> Preferencias:
@@ -42,6 +45,10 @@ class Preferencias:
     def peso_do_seguido(self, n: Novidade) -> int:
         """Saldo de votos do Seguido da Novidade (0 se ela não tem Seguido)."""
         return self.saldos.get((n.assunto, n.seguido), 0) if n.seguido else 0
+
+    def afinidade(self, n: Novidade) -> float:
+        """Quanto a Novidade se parece com o que o leitor curtiu (+) ou não (−)."""
+        return self.afinidades.get(n.chave, 0.0)
 
     def aplicar(self, cfg: Config) -> Config:
         """A Config com os Assuntos reordenados pelos votos (os empates ficam como no YAML)."""

@@ -182,6 +182,15 @@ class ItemEnviado:
     veiculo: str | None = None
 
 
+@dataclass(frozen=True)
+class ReacaoAoItem:
+    """👍 (+1) ou 👎 (−1) a uma notícia entregue (a última reação a cada item)."""
+
+    assunto: str
+    titulo: str
+    sinal: int
+
+
 TipoDeSilencio = Literal["seguido", "veiculo", "assunto"]
 
 
@@ -480,6 +489,20 @@ class Estado:
                GROUP BY i.assunto, i.seguido"""
         )
         return {(r[0], r[1]): r[2] for r in linhas}
+
+    def reacoes_a_noticias(self, desde: datetime) -> list[ReacaoAoItem]:
+        """👍/👎 a notícias, dadas depois de `desde` (para o aprendizado por similaridade)."""
+        linhas = self._db.execute(
+            """SELECT i.assunto, i.titulo, f.reacao
+               FROM feedback f
+               JOIN itens_enviados i ON i.mensagem_id = f.mensagem_id AND i.numero = f.numero
+               WHERE i.tipo = 'noticia' AND f.reacao IN ('bom', 'ruim') AND f.criado_em > ?
+                 AND f.id = (SELECT MAX(id) FROM feedback
+                             WHERE mensagem_id = f.mensagem_id AND numero = f.numero)
+               ORDER BY f.id""",
+            (_iso(desde),),
+        )
+        return [ReacaoAoItem(r[0], r[1], 1 if r[2] == "bom" else -1) for r in linhas]
 
     # --- Silêncios ----------------------------------------------------------------------
 
