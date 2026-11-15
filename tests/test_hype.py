@@ -1,3 +1,4 @@
+from dataclasses import replace
 from datetime import UTC, date, datetime
 
 from fabionewsletter.config import Config
@@ -126,3 +127,18 @@ def test_hype_sobrevive_ao_json_do_acervo():
     antigo = para_dict(n)
     del antigo["lancamento_jogo"]["hype"]  # gravado antes do campo existir
     assert de_dict(antigo).lancamento_jogo.hype == 0
+
+
+def test_empate_de_hype_fica_com_o_que_sai_primeiro_e_sem_data_por_ultimo():
+    lancamentos = [
+        _lancamento("Cedo Game", date(2026, 11, 16)),
+        _lancamento("Meio Game", date(2026, 12, 1)),
+        _lancamento("Tarde Game", date(2027, 5, 1)),
+    ]
+    sem_data = _lancamento("Sem Data Game")
+    sem_data = replace(sem_data, lancamento_jogo=replace(sem_data.lancamento_jogo, data=None))
+
+    corte = cortar([sem_data, *reversed(lancamentos)], CFG, "sabado")
+
+    assert [n.lancamento_jogo.jogo for n in corte.escolhidas] == ["Cedo Game", "Meio Game"]
+    assert [n.lancamento_jogo.jogo for n in corte.omitidas] == ["Tarde Game", "Sem Data Game"]
