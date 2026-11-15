@@ -87,6 +87,7 @@ def test_agenda_vai_ate_o_domingo_da_semana_que_vem():
 
 SHOWS = [
     _show("passado", date(2026, 11, 13)),
+    _show("virada", date(2026, 11, 13), date(2026, 11, 14)),  # sexta à noite, acabou às 6h
     _show("hoje", date(2026, 11, 14)),
     _show("festival", date(2026, 11, 12), date(2026, 11, 15)),  # começou ontem, acaba amanhã
     _show("segunda", date(2026, 11, 16)),

@@ -323,7 +323,10 @@ def _do_acervo(
         if participacao.so_seguidos and n.seguido is None:
             continue
         if n.show is not None and tipo == "sabado":
-            if n.show.fim >= hoje and n.show.data <= fim_da_agenda(agora):
+            # Começa hoje ou depois, ou ainda está rolando (festival de vários dias). Festa que
+            # começou ontem e acabou às 6h de hoje (`fim` = hoje) já passou.
+            em_curso = n.show.data >= hoje or n.show.fim > hoje
+            if em_curso and n.show.data <= fim_da_agenda(agora):
                 saida.append(n)
         elif _janela_da(participacao, janela).contem(momento):
             saida.append(n)
