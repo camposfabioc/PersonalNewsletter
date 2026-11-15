@@ -18,7 +18,7 @@ from typing import Any, Protocol
 
 import httpx
 
-from . import acervo, afinidade
+from . import acervo, afinidade, hype
 from .agrupamento import MEMORIA, Entregue, Raridade, agrupar
 from .botoes import teclado_numerado
 from .config import Config, Participacao, Seguido
@@ -38,7 +38,7 @@ from .fontes import (
     rss,
 )
 from .formato import Mensagem, formatar_edicao
-from .janela import FUSO, Janela, janela_da_edicao, tipo_da_edicao
+from .janela import FUSO, Janela, fim_da_agenda, janela_da_edicao, tipo_da_edicao
 from .novidade import Novidade
 from .orcamento import aviso_de_omitidas, cortar
 from .preferencias import Preferencias
@@ -178,8 +178,9 @@ def executar(
         candidatas += _do_acervo(cfg, estado, tipo, janela, agora, coleta, coletores, acumulaveis)
         preferencias = Preferencias.do_estado(estado)
         cfg = preferencias.aplicar(cfg)  # Assuntos reordenados pelos votos do leitor
-        novidades = deduplicar(filtrar(candidatas, cfg), estado.ja_entregues)
+        novidades = deduplicar(filtrar(candidatas, cfg), _ja_entregues(estado, tipo))
         novidades = [n for n in novidades if not preferencias.silencia(n)]
+        novidades = hype.aplicar(novidades, candidatas)
         novidades = _agrupar(cfg, estado, novidades, agora, embeddings, resultado.falhas)
         preferencias = _com_afinidade(
             preferencias, cfg, estado, novidades, agora, embeddings, resultado.falhas
@@ -306,6 +307,12 @@ def _do_acervo(
         )
         lidas.setdefault((n.chave, n.fonte), (n, m))
 
+    if tipo == "sabado":
+        # Shows do sábado são agenda: valem pela data do evento, não pelo dia em que chegaram.
+        for n, m in estado.shows_do_acervo(agora):
+            lidas.setdefault((n.chave, n.fonte), (n, m))
+    hoje = agora.astimezone(FUSO).date()
+
     ativas = {f.chave for _, f in _fontes_acumulaveis(cfg, coletores, acumulaveis)}
     saida = []
     for n, momento in lidas.values():
@@ -315,9 +322,27 @@ def _do_acervo(
             continue
         if participacao.so_seguidos and n.seguido is None:
             continue
-        if _janela_da(participacao, janela).contem(momento):
+        if n.show is not None and tipo == "sabado":
+            if n.show.fim >= hoje and n.show.data <= fim_da_agenda(agora):
+                saida.append(n)
+        elif _janela_da(participacao, janela).contem(momento):
             saida.append(n)
     return saida
+
+
+def _ja_entregues(estado: Estado, tipo: str) -> Callable[[Iterable[str]], set[str]]:
+    """Na Edição de Sábado os shows são agenda: um show que só saiu como anúncio na Diária
+    entra de novo; só a agenda de um sábado anterior (ou nada) o impede."""
+    if tipo != "sabado":
+        return estado.ja_entregues
+
+    def reconhece(chaves: Iterable[str]) -> set[str]:
+        chaves = list(chaves)
+        shows = [c for c in chaves if c.startswith("show:")]
+        outras = [c for c in chaves if not c.startswith("show:")]
+        return estado.ja_entregues(outras) | estado.ja_na_agenda(shows)
+
+    return reconhece
 
 
 def _com_afinidade(

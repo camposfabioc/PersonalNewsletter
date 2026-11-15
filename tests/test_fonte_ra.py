@@ -238,11 +238,13 @@ def test_formato_do_club_com_seguido_no_lineup_primeiro():
     )
     [msg] = formatar_edicao([comum, com_dixon], CFG, AGORA)
     linhas = msg.texto.split("\n")
+    assert linhas[0] == "<b>🎵 Música · Clubs</b>"
     assert linhas[2] == (
-        '1. <a href="https://ra.co/events/2583987">Thuishaven: Thuishaven with Mees Salomé 5HRS</a>'
-        " <i>(sáb 20/02/2027 · com ⭐ Dixon)</i>"
+        '1. <a href="https://ra.co/events/2583987">Thuishaven with Mees Salomé 5HRS</a>'
+        " <i>(sáb 20/02/2027 · com ⭐ Dixon)</i>"  # o título já diz o club: sem "Thuishaven:"
     )
-    assert linhas[3].startswith("2. ") and linhas[3].endswith("<i>(dom 13/12)</i>")
+    assert linhas[3] == "   Mees Salomé, ⭐ Dixon"  # line-up embaixo
+    assert linhas[4].startswith("2. ") and linhas[4].endswith("<i>(dom 13/12)</i>")
 
 
 # --- Edição: a coleta periódica vê, a Diária entrega uma vez ---------------------------------

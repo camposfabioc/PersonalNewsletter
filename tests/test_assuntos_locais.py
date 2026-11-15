@@ -1,4 +1,4 @@
-"""Eindhoven e Taubaté (passo 4.2): feeds reais de 13/11 com o Filtro do YAML."""
+"""Eindhoven (passo 4.2): feeds reais de 13/11 com o Filtro do YAML. (Taubaté saiu em 15/11.)"""
 
 from datetime import datetime, timedelta
 from pathlib import Path
@@ -19,8 +19,6 @@ ARQUIVOS = {
     "www.ed.nl": "ed_eindhoven.xml",
     "www.dutchnews.nl": "dutchnews_eindhoven.xml",
     "www.eindhoven.nl": "gemeente_eindhoven.xml",
-    "g1.globo.com": "g1_vale.xml",
-    "www.vale360news.com.br": "vale360_taubate.xml",
 }
 
 
@@ -51,22 +49,11 @@ def test_eindhoven_so_o_que_cita_a_cidade_e_sem_futebol_do_psv():
     assert {n.noticia.idioma for n in passaram} == {"nl", "en"}
 
 
-def test_taubate_so_o_que_cita_taubate():
-    passaram = filtrar(_coletar("taubate"), CFG)
-    assert len(passaram) >= 15
-    assert all("taubat" in (n.titulo + n.noticia.resumo).lower() for n in passaram)
-    assert {n.noticia.veiculo for n in passaram} == {"g1 Vale do Paraíba", "Vale360"}
+def test_sabado_traz_no_maximo_cinco():
+    corte = cortar(filtrar(_coletar("eindhoven"), CFG), CFG, "sabado")
+    assert sum(n.assunto == "eindhoven" for n in corte.escolhidas) == 5
 
 
-def test_sabado_traz_no_maximo_cinco_de_cada():
-    novidades = filtrar(_coletar("eindhoven") + _coletar("taubate"), CFG)
-    corte = cortar(novidades, CFG, "sabado")
-    por_assunto = {
-        a: sum(n.assunto == a for n in corte.escolhidas) for a in ("eindhoven", "taubate")
-    }
-    assert por_assunto == {"eindhoven": 5, "taubate": 5}
-
-
-def test_eindhoven_e_taubate_so_no_sabado():
-    for assunto_id in ("eindhoven", "taubate"):
-        assert set(CFG.assuntos[assunto_id].edicoes) == {"sabado"}
+def test_eindhoven_so_no_sabado_e_taubate_nao_existe_mais():
+    assert set(CFG.assuntos["eindhoven"].edicoes) == {"sabado"}
+    assert "taubate" not in CFG.assuntos and "taubate" not in CFG.prioridade

@@ -647,6 +647,35 @@ class Estado:
                 novas += cursor.fetchone()[0] == visto
         return novas
 
+    def shows_do_acervo(self, agora: datetime) -> list[tuple[Novidade, datetime]]:
+        """(Novidade, momento) de todos os shows que ainda não passaram, seja qual for o dia em
+        que chegaram ao acervo: a agenda do sábado vale pela data do evento."""
+        linhas = self._db.execute(
+            """SELECT novidade, momento FROM candidatas
+               WHERE expira IS NOT NULL AND expira > ? ORDER BY momento, chave, fonte""",
+            (_iso(agora),),
+        )
+        return [(de_dict(json.loads(r[0])), _data(r[1])) for r in linhas]
+
+    def ja_na_agenda(self, chaves: Iterable[str]) -> set[str]:
+        """Chaves que já saíram numa Edição de Sábado (na agenda de shows de outro sábado)."""
+        chaves = list(dict.fromkeys(chaves))
+        encontradas: set[str] = set()
+        for i in range(0, len(chaves), 500):
+            lote = chaves[i : i + 500]
+            marcas = ",".join("?" * len(lote))
+            encontradas.update(
+                r[0]
+                for r in self._db.execute(
+                    f"""SELECT DISTINCT i.chave FROM itens_enviados i
+                        JOIN edicoes e ON e.id = i.edicao_id
+                        WHERE e.tipo = 'sabado' AND e.status = 'entregue'
+                          AND i.chave IN ({marcas})""",
+                    lote,
+                )
+            )
+        return encontradas
+
     def fontes_no_acervo(self, fontes: Iterable[str]) -> set[str]:
         return self._fontes_no_acervo(set(fontes))
 

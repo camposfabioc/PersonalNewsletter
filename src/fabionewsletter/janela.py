@@ -8,7 +8,7 @@ o horário de verão muda (71 ou 73 horas reais).
 from __future__ import annotations
 
 from dataclasses import dataclass
-from datetime import UTC, datetime, timedelta
+from datetime import UTC, date, datetime, timedelta
 from typing import Literal
 from zoneinfo import ZoneInfo
 
@@ -51,6 +51,14 @@ def janela_da_edicao(agora: datetime, fim_da_ultima: datetime | None) -> Janela:
     else:
         inicio = min(max(_utc(fim_da_ultima), teto), fim)
     return Janela(inicio=inicio, fim=fim, inicio_semana=_utc(dias_antes(agora, SEMANA_DIAS)))
+
+
+def fim_da_agenda(agora: datetime) -> date:
+    """Último dia da agenda de shows do sábado: o domingo da semana que vem (sábado + 8 dias).
+    A agenda vai de hoje até aí; a do sábado seguinte já começa dentro dela, e o que saiu numa
+    agenda não volta na outra (`Estado.ja_na_agenda`)."""
+    hoje = agora.astimezone(FUSO).date()
+    return hoje + timedelta(days=(6 - hoje.weekday()) % 7 + 7)
 
 
 def tipo_da_edicao(agora: datetime) -> Literal["diaria", "sabado"]:

@@ -8,7 +8,7 @@ orcamento_minutos:
 
 # Ordem inicial (spec 5.3). As Preferências ajustam com o tempo.
 prioridade:
-  [esportes, shows, ai, projetos-ai, milhas, games, espaco, eindhoven, taubate, cripto, musica]
+  [esportes, shows, ai, projetos-ai, milhas, games, espaco, eindhoven, cripto, musica]
 
 # edicoes: em quais Edições o Assunto entra (spec 5.2).
 #   teto: máximo de Novidades · so_seguidos: só Novidades de Seguidos
@@ -123,7 +123,8 @@ assuntos:
     emoji: 🎮
     edicoes:
       diaria: {so_seguidos: true}  # só lançamentos de jogos Seguidos (4.1)
-      sabado: {teto: 15, janela: semana}  # era 5 (62 de 67 ficavam de fora); generoso até o 2.10
+      # 15/11: top 5 notícias + top 5 lançamentos (os mais citados na imprensa: hype.py)
+      sabado: {teto: 5, teto_lancamentos: 5, janela: semana}
     # Decisões do leitor (12/11): notícias de qualquer plataforma; entram anúncios e trailers
     # (inclui datas e adiamentos), reviews, vendas e marcos, ofertas e PS Plus, hardware; saem
     # negócios e estúdios, regulação, AI e polêmicas, atualizações e DLC, prêmios, rumores,
@@ -213,18 +214,6 @@ assuntos:
       - {tipo: rss, nome: ED, idioma: nl, url: "https://www.ed.nl/eindhoven/rss.xml"}  # ~50/dia
       - {tipo: rss, nome: Gemeente Eindhoven, idioma: nl, url: "https://www.eindhoven.nl/nieuws/rss"}
       - {tipo: rss, nome: DutchNews, url: "https://www.dutchnews.nl/?s=eindhoven&feed=rss2"}  # busca do WordPress
-
-  taubate:
-    nome: Taubaté
-    emoji: 🏡
-    edicoes:
-      sabado: {teto: 5, janela: semana}  # top 5 da semana: agrupamento + importância
-    # Passo 4.2. Prefeitura bloqueia robôs (403); Portal R3 com a tag parada desde 2023.
-    filtro:
-      incluir: ['taubate']
-    fontes:
-      - {tipo: rss, nome: g1 Vale do Paraíba, idioma: pt, url: "https://g1.globo.com/rss/g1/sp/vale-do-paraiba-regiao/"}  # ~100/semana, ~15 de Taubaté
-      - {tipo: rss, nome: Vale360, idioma: pt, url: "https://www.vale360news.com.br/tag/taubate/feed/"}
 
   cripto:
     nome: Cripto

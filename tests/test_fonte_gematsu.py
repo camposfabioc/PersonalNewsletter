@@ -127,16 +127,19 @@ def test_jogo_seguido_so_o_dele_e_ligado_ao_seguido():
     assert len(dome) == 1 and dome[0].seguido == "dome-keeper"
 
 
-def test_lancamentos_nao_disputam_o_teto_de_noticias():
+def test_lancamentos_tem_teto_proprio_e_nao_disputam_o_das_noticias():
     lancamentos = filtrar(_coletar(), CFG)
+    assert len(lancamentos) > 5
     noticias = [
         n.__class__(**{**n.__dict__, "tipo": "noticia", "chave": f"x{i}", "lancamento_jogo": None})
         for i, n in enumerate(lancamentos * 2)
     ]
     corte = cortar(lancamentos + noticias, CFG, "sabado")
     escolhidas = [n for n in corte.escolhidas if n.assunto == "games"]
-    assert sum(n.tipo == "noticia" for n in escolhidas) == 15
-    assert sum(n.tipo == "lancamento_jogo" for n in escolhidas) == len(lancamentos)
+    assert sum(n.tipo == "noticia" for n in escolhidas) == 5  # teto: 5
+    assert sum(n.tipo == "lancamento_jogo" for n in escolhidas) == 5  # teto_lancamentos: 5
+    omitidos = [n for n in corte.omitidas if n.tipo == "lancamento_jogo"]
+    assert len(omitidos) == len(lancamentos) - 5
 
 
 def test_formato():

@@ -2,6 +2,10 @@
 
 Uma mensagem por Assunto, na ordem de prioridade; Novidades numeradas por mensagem (os números
 são os botões de Feedback do passo 3.2). Seção vazia some; Edição vazia vira uma linha.
+
+Os eventos de clubs (Resident Advisor, `ra_club:`) saem numa mensagem à parte, depois da do
+Assunto ("🎵 Música · Clubs"), cada um com o line-up embaixo. No sábado, os shows e os clubs
+são uma agenda e levam o subtítulo "Agenda até dom 22/11" (`janela.fim_da_agenda`).
 """
 
 from __future__ import annotations
@@ -12,8 +16,8 @@ from dataclasses import dataclass
 from datetime import date, datetime
 
 from .config import Config
-from .janela import FUSO
-from .novidade import Novidade
+from .janela import FUSO, fim_da_agenda, tipo_da_edicao
+from .novidade import Novidade, normalizar
 from .telegram import escapar
 
 EDICAO_VAZIA = "Nada novo hoje ✌️"
@@ -28,6 +32,7 @@ PAISES = {
     "SK": "Eslováquia", "TK": "Turquia", "UK": "Reino Unido", "US": "EUA",
 }  # fmt: skip
 RECUO = "   "
+LINEUP_MAXIMO = 5  # nomes do line-up de um club (na ordem de destaque do RA) + os Seguidos
 
 
 @dataclass(frozen=True)
@@ -48,11 +53,20 @@ def formatar_edicao(
     for n in novidades:
         por_assunto.setdefault(n.assunto, []).append(n)
 
+    agenda_ate = fim_da_agenda(agora) if tipo_da_edicao(agora) == "sabado" else None
     mensagens = []
     for assunto_id in cfg.prioridade:
         itens = por_assunto.get(assunto_id)
-        if itens:
-            mensagens.append(_mensagem(assunto_id, itens, cfg, agora))
+        if not itens:
+            continue
+        clubs = [n for n in itens if _de_club(n)]
+        resto = [n for n in itens if not _de_club(n)]
+        if resto:
+            mensagens.append(_mensagem(assunto_id, resto, cfg, agora, agenda_ate))
+        if clubs:
+            mensagens.append(
+                _mensagem(assunto_id, clubs, cfg, agora, agenda_ate, sufixo=" · Clubs")
+            )
     if not mensagens:
         mensagens = [Mensagem(assunto=None, texto=EDICAO_VAZIA, novidades=())]
 
@@ -80,9 +94,20 @@ def formatar_resto(omitidas: Sequence[Novidade], cfg: Config, quando: datetime) 
     return "\n\n".join(partes)
 
 
-def _mensagem(assunto_id: str, itens: list[Novidade], cfg: Config, agora: datetime) -> Mensagem:
+def _de_club(n: Novidade) -> bool:
+    return n.show is not None and n.fonte.startswith("ra_club:")
+
+
+def _mensagem(
+    assunto_id: str,
+    itens: list[Novidade],
+    cfg: Config,
+    agora: datetime,
+    agenda_ate: date | None = None,
+    sufixo: str = "",
+) -> Mensagem:
     assunto = cfg.assuntos[assunto_id]
-    titulo = f"{assunto.emoji} {assunto.nome}" if assunto.emoji else assunto.nome
+    titulo = (f"{assunto.emoji} {assunto.nome}" if assunto.emoji else assunto.nome) + sufixo
     partes = [f"<b>{escapar(titulo)}</b>"]
     ordem: list[Novidade] = []
 
@@ -97,10 +122,15 @@ def _mensagem(assunto_id: str, itens: list[Novidade], cfg: Config, agora: dateti
     jogos = ("jogo", "jogo_hoje", "jogo_rodada", "lancamento_jogo")
     outras = [n for n in itens if n.tipo not in jogos and n.show is None]
     # Shows por data, com os que têm Seguido no line-up do club primeiro.
-    outras += sorted(
+    shows = sorted(
         (n for n in itens if n.show is not None),
         key=lambda n: (not _seguidos_no_lineup(n, cfg), n.show.data),
     )
+    do_sabado = (
+        f"Agenda até {DIAS[agenda_ate.weekday()]} {agenda_ate:%d/%m}" if agenda_ate else None
+    )
+    if not do_sabado:
+        outras += shows
 
     blocos = [
         (None, resultados),
@@ -108,6 +138,7 @@ def _mensagem(assunto_id: str, itens: list[Novidade], cfg: Config, agora: dateti
         (_titulo_da_rodada(rodada), rodada),
         ("Lançamentos" if lancamentos and len(lancamentos) < len(itens) else None, lancamentos),
         (None, outras),
+        (do_sabado, shows if do_sabado else []),
     ]
     for subtitulo, grupo in blocos:
         if not grupo:
@@ -122,7 +153,9 @@ def _mensagem(assunto_id: str, itens: list[Novidade], cfg: Config, agora: dateti
 
 def _item(numero: int, n: Novidade, agora: datetime, cfg: Config) -> str:
     if n.tipo == "show" and n.show:
-        return f"{numero}. {_show(n, agora, cfg)}"
+        linha = f"{numero}. {_show(n, agora, cfg)}"
+        lineup = _lineup(n, cfg)
+        return f"{linha}\n{RECUO}{lineup}" if lineup else linha
     if n.tipo == "jogo_rodada" and n.jogo:
         return f"{numero}. {_jogo_da_rodada(n, cfg)}"
     if n.tipo == "lancamento_jogo" and n.lancamento_jogo:
@@ -165,7 +198,9 @@ def _show(n: Novidade, agora: datetime, cfg: Config) -> str:
         detalhe = dia
         if destaques := _seguidos_no_lineup(n, cfg):
             detalhe += " · com " + ", ".join(f"⭐ {d}" for d in destaques)
-        return f"{_link(f'{nome}: {s.titulo}', n.url)} <i>({escapar(detalhe)})</i>"
+        # "Thuishaven with Gaskin" já diz o club: sem o prefixo repetido.
+        texto = s.titulo if normalizar(nome) in normalizar(s.titulo) else f"{nome}: {s.titulo}"
+        return f"{_link(texto, n.url)} <i>({escapar(detalhe)})</i>"
     lugar = [s.local]
     if s.cidade and s.cidade != "All":
         lugar.append(s.cidade)
@@ -222,12 +257,34 @@ def _jogo_da_rodada(n: Novidade, cfg: Config) -> str:
     return f"{quando} {_link(f'{estrela}{j.mandante} × {j.visitante}', n.url)}"
 
 
+def _ids_seguidos(cfg: Config) -> dict[str, str]:
+    """id no RA → nome, dos artistas Seguidos."""
+    return {f.artista_id: s.nome for s in cfg.seguidos for f in s.fontes if f.tipo == "ra_artista"}
+
+
 def _seguidos_no_lineup(n: Novidade, cfg: Config) -> list[str]:
     """Artistas Seguidos (pelo id no RA) no line-up de um evento de club."""
-    if not n.show or not n.fonte.startswith("ra_club:"):
+    if not _de_club(n):
         return []
-    ids = {f.artista_id: s.nome for s in cfg.seguidos for f in s.fontes if f.tipo == "ra_artista"}
+    ids = _ids_seguidos(cfg)
     return list(dict.fromkeys(ids[i] for i, _ in n.show.artistas if i in ids))
+
+
+def _lineup(n: Novidade, cfg: Config) -> str:
+    """Line-up de um evento de club, na ordem de destaque do RA: os `LINEUP_MAXIMO` primeiros
+    (mais os Seguidos que ficariam de fora, com ⭐) e "+N" para o resto. Vazio se o evento não
+    tem line-up ou se o título já cita todos os nomes ("Thuishaven with Enzo Siragusa")."""
+    if not _de_club(n) or not n.show.artistas:
+        return ""
+    artistas = list(n.show.artistas)
+    seguidos = _ids_seguidos(cfg)
+    mostrados = artistas[:LINEUP_MAXIMO] + [a for a in artistas[LINEUP_MAXIMO:] if a[0] in seguidos]
+    resto = len(artistas) - len(mostrados)
+    titulo = normalizar(n.show.titulo)
+    if not resto and all(normalizar(nome) in titulo for _, nome in mostrados):
+        return ""
+    nomes = ", ".join(("⭐ " if i in seguidos else "") + escapar(nome) for i, nome in mostrados)
+    return f"{nomes} +{resto}" if resto else nomes
 
 
 def _horario(inicio: datetime, definido: bool, agora: datetime) -> str:

@@ -98,6 +98,7 @@ class LancamentoJogo:
     data: date | None  # None quando o anúncio não traz um dia ("later in 2027")
     data_texto: str  # como veio no título ("December 10", "January 18, 2027")
     plataformas: tuple[str, ...] = ()
+    hype: int = 0  # veículos que citaram o jogo na semana; preenchido na Edição (hype.py)
 
 
 @dataclass(frozen=True)

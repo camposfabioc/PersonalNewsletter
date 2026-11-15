@@ -236,6 +236,8 @@ class Participacao(_Modelo):
     """Como um Assunto entra numa Edição."""
 
     teto: PositiveInt | None = None  # máximo de Novidades do Assunto nessa Edição
+    # Games: máximo de lançamentos de jogos (contam à parte do `teto`; sem isto, todos entram)
+    teto_lancamentos: PositiveInt | None = None
     so_seguidos: bool = False  # só Novidades de Seguidos (ex.: Games na Diária)
     janela: Literal["desde_ultima", "semana"] = "desde_ultima"
 
