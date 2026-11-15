@@ -149,7 +149,7 @@ def test_formato_igual_ao_dos_festivais_do_ra():
     )
 
 
-def test_evento_anunciado_para_2027_nao_entra_na_diaria(tmp_path):
+def test_evento_novo_chega_uma_vez_e_o_ja_marcado_nao(tmp_path):
     cfg = Config.model_validate(
         {
             "orcamento_minutos": {"diaria": 5, "sabado": 15},
@@ -160,9 +160,7 @@ def test_evento_anunciado_para_2027_nao_entra_na_diaria(tmp_path):
     )
     pagina = (FIXTURES / PAGINAS["10211"]).read_text()
     so_o_festival = pagina.replace("zongenoten-festival-nl", "x").replace("Zongenoten", "X")
-    so_o_festival = so_o_festival.replace(
-        'content="2027-09-1', 'content="2025-09-1'
-    )  # início e fim
+    so_o_festival = so_o_festival.replace('content="2027-09-11', 'content="2025-09-11')
     paginas = {"10211": so_o_festival}
 
     def coletar(fonte, seguido, janela, http):
@@ -185,10 +183,10 @@ def test_evento_anunciado_para_2027_nao_entra_na_diaria(tmp_path):
         edicao.executar(cfg, estado, http, quinta, mensageiro=tg, coletores=coletores)
         assert tg.textos == ["Nada novo hoje ✌️"]  # o Bontgenoten já estava marcado
 
-        paginas.clear()  # o Zongenoten 2027 aparece no Partyflock: longe demais para a Diária
+        paginas.clear()  # o Zongenoten 2027 aparece no Partyflock
         tg = Telegram()
         edicao.executar(cfg, estado, http, AGORA, mensageiro=tg, coletores=coletores)
-        assert tg.textos == ["Nada novo hoje ✌️"]
+        assert "Zongenoten Festival" in tg.textos[0] and "Bontgenoten Festival" not in tg.textos[0]
 
 
 def _fontes_do_yaml():

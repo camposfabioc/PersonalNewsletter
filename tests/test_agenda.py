@@ -1,6 +1,5 @@
 """Agenda de shows e clubs no sábado (feedback de 14/11) e o formato dos clubs."""
 
-from dataclasses import replace
 from datetime import date, datetime, timedelta
 
 import httpx
@@ -140,26 +139,34 @@ def test_sabado_lista_os_shows_da_semana_mesmo_anunciados_ha_semanas(estado):
     assert "Agenda até dom 22/11" in r.mensagens[0].texto  # e não vem o de 2027 nem o de 23/11
 
 
-def test_diaria_so_traz_shows_dos_proximos_7_dias_mesmo_anunciados_ha_semanas(estado):
-    _semear(estado)
-    anunciado_ontem_para_2027 = replace(_show("novo", date(2027, 5, 16)), quando=SEX)
+def test_diaria_traz_todo_show_assim_que_anunciado_com_a_data_que_for(estado):
+    novos = [*SHOWS, _show("novo", date(2027, 5, 16))]
+    estado.guardar_candidatas(novos, SEX - timedelta(hours=3), lambda q, visto, **kw: visto)
 
-    r = _executar(estado, agora=SEX, shows=[anunciado_ontem_para_2027], dry_run=True)
+    r = _executar(estado, agora=SEX, dry_run=True)
 
-    # sexta 13/11: de hoje (o "passado" do sábado é de 13/11) até sex 20/11. Nada de 2027, de
-    # 22/11 ("domingo") nem de 23/11.
-    assert sorted(_eventos(r)) == ["festival", "hoje", "passado", "segunda", "virada"]
-    assert r.mensagens[0].texto.split("\n")[2] == "<i>Próximos 7 dias (até sex 20/11)</i>"
+    # tudo o que ainda não passou: de 13/11 (hoje) a 2027, sem limite de data
+    assert sorted(_eventos(r)) == sorted(n.show.evento_id for n in novos)
+    assert r.mensagens[0].texto.split("\n")[2] == "<i>Novos anúncios</i>"
 
 
-def test_diaria_nao_repete_o_que_ja_saiu_na_agenda_do_sabado(estado):
-    _semear(estado)
-    _executar(estado, mensageiro=FalsoTelegram())  # sábado 14/11: agenda sai de verdade
+def test_diaria_nao_traz_o_que_foi_anunciado_ha_semanas(estado):
+    _semear(estado)  # anunciados há 40 dias, e ainda nunca entregues
 
-    r = _executar(estado, agora=SAB + timedelta(days=3), dry_run=True)  # terça 17/11
+    r = _executar(estado, agora=SEX, dry_run=True)
 
-    # até ter 24/11: o que já saiu no sábado (até dom 22/11) não volta; sobra "depois" (23/11)
-    assert _eventos(r) == ["depois"]
+    assert _eventos(r) == []
+
+
+def test_anuncio_de_sexta_a_noite_chega_na_segunda_e_o_da_agenda_nao_repete(estado):
+    # Anunciados na sexta às 20:00, depois da Diária e antes da Edição de Sábado (que é agenda).
+    estado.guardar_candidatas(SHOWS, SAB - timedelta(hours=12), lambda q, visto, **kw: visto)
+    _executar(estado, mensageiro=FalsoTelegram())  # sábado 14/11: sai a agenda da semana
+
+    r = _executar(estado, agora=SAB + timedelta(days=2), dry_run=True)  # segunda 16/11
+
+    # os da agenda (14 a 22/11) já saíram; sobram o de 23/11 e o de 2027, que o sábado não traz
+    assert sorted(_eventos(r)) == ["2027", "depois"]
 
 
 def test_show_so_anunciado_na_diaria_entra_na_agenda(estado):
@@ -301,11 +308,11 @@ def test_lineup_escapa_html():
     assert msg.texto.split("\n")[-1] == "   A &amp; B &lt;live&gt;, C"
 
 
-def test_shows_de_seguidos_levam_o_subtitulo_do_periodo():
+def test_shows_de_seguidos_levam_o_subtitulo_de_agenda_ou_de_anuncios():
     show = _show("s1", date(2026, 11, 16))
 
     [sabado] = formatar_edicao([show], CFG, SAB)
     [diaria] = formatar_edicao([show], CFG, SEX)
 
     assert sabado.texto.startswith("<b>🎧 Shows</b>\n\n<i>Agenda até dom 22/11</i>\n1. ")
-    assert diaria.texto.startswith("<b>🎧 Shows</b>\n\n<i>Próximos 7 dias (até sex 20/11)</i>\n1. ")
+    assert diaria.texto.startswith("<b>🎧 Shows</b>\n\n<i>Novos anúncios</i>\n1. ")

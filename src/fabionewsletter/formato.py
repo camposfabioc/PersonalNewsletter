@@ -5,8 +5,8 @@ são os botões de Feedback do passo 3.2). Seção vazia some; Edição vazia vi
 
 Os eventos de clubs (Resident Advisor, `ra_club:`) saem numa mensagem à parte, depois da do
 Assunto ("🎵 Música · Clubs"), cada um com o line-up embaixo. No sábado, os shows e os clubs
-são uma agenda e levam o subtítulo "Agenda até dom 22/11"; na Diária, "Próximos 7 dias (até sex
-20/11)" (`janela.fim_dos_shows`).
+são uma agenda e levam o subtítulo "Agenda até dom 22/11" (`janela.fim_da_agenda`); na Diária
+são anúncios novos, de qualquer data, com o subtítulo "Novos anúncios".
 """
 
 from __future__ import annotations
@@ -17,7 +17,7 @@ from dataclasses import dataclass
 from datetime import date, datetime
 
 from .config import Config
-from .janela import FUSO, fim_dos_shows, tipo_da_edicao
+from .janela import FUSO, fim_da_agenda, tipo_da_edicao
 from .novidade import Novidade, normalizar
 from .telegram import escapar
 
@@ -54,12 +54,11 @@ def formatar_edicao(
     for n in novidades:
         por_assunto.setdefault(n.assunto, []).append(n)
 
-    tipo = tipo_da_edicao(agora)
-    ate = fim_dos_shows(agora, tipo)
-    dia = f"{DIAS[ate.weekday()]} {ate:%d/%m}"
-    subtitulo_dos_shows = (
-        f"Agenda até {dia}" if tipo == "sabado" else f"Próximos 7 dias (até {dia})"
-    )
+    if tipo_da_edicao(agora) == "sabado":
+        ate = fim_da_agenda(agora)
+        subtitulo_dos_shows = f"Agenda até {DIAS[ate.weekday()]} {ate:%d/%m}"
+    else:
+        subtitulo_dos_shows = "Novos anúncios"
     mensagens = []
     for assunto_id in cfg.prioridade:
         itens = por_assunto.get(assunto_id)

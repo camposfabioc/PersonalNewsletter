@@ -61,14 +61,6 @@ def fim_da_agenda(agora: datetime) -> date:
     return hoje + timedelta(days=(6 - hoje.weekday()) % 7 + 7)
 
 
-def fim_dos_shows(agora: datetime, tipo: str) -> date:
-    """Até quando os shows valem na Edição `tipo`: no sábado, a agenda (`fim_da_agenda`); na
-    Diária, os próximos `SEMANA_DIAS` dias. Mais longe que isso, o show espera chegar perto."""
-    if tipo == "sabado":
-        return fim_da_agenda(agora)
-    return agora.astimezone(FUSO).date() + timedelta(days=SEMANA_DIAS)
-
-
 def tipo_da_edicao(agora: datetime) -> Literal["diaria", "sabado"]:
     return "sabado" if _exigir_fuso(agora).astimezone(FUSO).weekday() == 5 else "diaria"
 

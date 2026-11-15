@@ -221,7 +221,7 @@ def test_formato_dos_shows():
     festival = next(n for n in _coletar(AWAKENINGS) if n.show.festival)
     [msg] = formatar_edicao([festival, madrid], CFG, AGORA)
     assert msg.texto == (
-        "<b>🎧 Shows</b>\n\n<i>Próximos 7 dias (até sex 20/11)</i>\n"
+        "<b>🎧 Shows</b>\n\n<i>Novos anúncios</i>\n"
         '1. <a href="https://ra.co/events/2583695">⭐ Dixon — Dixon / TBC / Argia</a>'
         " <i>(Mondo, Madrid, Espanha · ter 05/01/2027)</i>\n"
         '2. <a href="https://ra.co/events/2543921">⭐ Awakenings Festival 2027</a>'
@@ -239,7 +239,7 @@ def test_formato_do_club_com_seguido_no_lineup_primeiro():
     [msg] = formatar_edicao([comum, com_dixon], CFG, AGORA)
     linhas = msg.texto.split("\n")
     assert linhas[0] == "<b>🎵 Música · Clubs</b>"
-    assert linhas[2] == "<i>Próximos 7 dias (até sex 20/11)</i>"
+    assert linhas[2] == "<i>Novos anúncios</i>"
     assert linhas[3] == (
         '1. <a href="https://ra.co/events/2583987">Thuishaven with Mees Salomé 5HRS</a>'
         " <i>(sáb 20/02/2027 · com ⭐ Dixon)</i>"  # o título já diz o club: sem "Thuishaven:"
@@ -251,7 +251,7 @@ def test_formato_do_club_com_seguido_no_lineup_primeiro():
 # --- Edição: a coleta periódica vê, a Diária entrega uma vez ---------------------------------
 
 
-def test_show_anunciado_para_2027_nao_entra_na_diaria(tmp_path):
+def test_show_novo_chega_uma_vez_na_diaria(tmp_path):
     cfg = Config.model_validate(
         {
             "orcamento_minutos": {"diaria": 5, "sabado": 15},
@@ -285,13 +285,16 @@ def test_show_anunciado_para_2027_nao_entra_na_diaria(tmp_path):
         edicao.executar(cfg, estado, http, quinta, mensageiro=tg, coletores=coletores)
         assert tg.textos == ["Nada novo hoje ✌️"]  # 1ª coleta: anúncios antigos não entram
 
-        # O UPCLOSE aparece no RA (anunciado em maio, show em 2027): longe demais para a Diária
-        # (só os próximos 7 dias) e para a agenda do sábado (até o domingo da semana que vem).
+        # O UPCLOSE aparece no RA (anunciado em maio): é novidade na sexta, uma vez só.
         respostas.pop("39167")
-        for dia in (AGORA, AGORA + timedelta(days=1)):
-            tg = Telegram()
-            edicao.executar(cfg, estado, http, dia, mensageiro=tg, coletores=coletores)
-            assert tg.textos == ["Nada novo hoje ✌️"]
+        tg = Telegram()
+        edicao.executar(cfg, estado, http, AGORA, mensageiro=tg, coletores=coletores)
+        assert "UPCLOSE 2027" in tg.textos[0] and "Awakenings Festival" not in tg.textos[0]
+
+        tg = Telegram()
+        sabado = AGORA + timedelta(days=1)
+        edicao.executar(cfg, estado, http, sabado, mensageiro=tg, coletores=coletores)
+        assert tg.textos == ["Nada novo hoje ✌️"]
 
 
 # --- YAML e ao vivo -------------------------------------------------------------------------
