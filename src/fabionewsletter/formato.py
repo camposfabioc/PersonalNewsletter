@@ -5,7 +5,8 @@ são os botões de Feedback do passo 3.2). Seção vazia some; Edição vazia vi
 
 Os eventos de clubs (Resident Advisor, `ra_club:`) saem numa mensagem à parte, depois da do
 Assunto ("🎵 Música · Clubs"), cada um com o line-up embaixo. No sábado, os shows e os clubs
-são uma agenda e levam o subtítulo "Agenda até dom 22/11" (`janela.fim_da_agenda`).
+são uma agenda e levam o subtítulo "Agenda até dom 22/11"; na Diária, "Próximos 7 dias (até sex
+20/11)" (`janela.fim_dos_shows`).
 """
 
 from __future__ import annotations
@@ -16,7 +17,7 @@ from dataclasses import dataclass
 from datetime import date, datetime
 
 from .config import Config
-from .janela import FUSO, fim_da_agenda, tipo_da_edicao
+from .janela import FUSO, fim_dos_shows, tipo_da_edicao
 from .novidade import Novidade, normalizar
 from .telegram import escapar
 
@@ -53,7 +54,12 @@ def formatar_edicao(
     for n in novidades:
         por_assunto.setdefault(n.assunto, []).append(n)
 
-    agenda_ate = fim_da_agenda(agora) if tipo_da_edicao(agora) == "sabado" else None
+    tipo = tipo_da_edicao(agora)
+    ate = fim_dos_shows(agora, tipo)
+    dia = f"{DIAS[ate.weekday()]} {ate:%d/%m}"
+    subtitulo_dos_shows = (
+        f"Agenda até {dia}" if tipo == "sabado" else f"Próximos 7 dias (até {dia})"
+    )
     mensagens = []
     for assunto_id in cfg.prioridade:
         itens = por_assunto.get(assunto_id)
@@ -62,10 +68,10 @@ def formatar_edicao(
         clubs = [n for n in itens if _de_club(n)]
         resto = [n for n in itens if not _de_club(n)]
         if resto:
-            mensagens.append(_mensagem(assunto_id, resto, cfg, agora, agenda_ate))
+            mensagens.append(_mensagem(assunto_id, resto, cfg, agora, subtitulo_dos_shows))
         if clubs:
             mensagens.append(
-                _mensagem(assunto_id, clubs, cfg, agora, agenda_ate, sufixo=" · Clubs")
+                _mensagem(assunto_id, clubs, cfg, agora, subtitulo_dos_shows, sufixo=" · Clubs")
             )
     if not mensagens:
         mensagens = [Mensagem(assunto=None, texto=EDICAO_VAZIA, novidades=())]
@@ -103,7 +109,7 @@ def _mensagem(
     itens: list[Novidade],
     cfg: Config,
     agora: datetime,
-    agenda_ate: date | None = None,
+    subtitulo_dos_shows: str | None = None,
     sufixo: str = "",
 ) -> Mensagem:
     assunto = cfg.assuntos[assunto_id]
@@ -126,11 +132,6 @@ def _mensagem(
         (n for n in itens if n.show is not None),
         key=lambda n: (not _seguidos_no_lineup(n, cfg), n.show.data),
     )
-    do_sabado = (
-        f"Agenda até {DIAS[agenda_ate.weekday()]} {agenda_ate:%d/%m}" if agenda_ate else None
-    )
-    if not do_sabado:
-        outras += shows
 
     blocos = [
         (None, resultados),
@@ -138,7 +139,7 @@ def _mensagem(
         (_titulo_da_rodada(rodada), rodada),
         ("Lançamentos" if lancamentos and len(lancamentos) < len(itens) else None, lancamentos),
         (None, outras),
-        (do_sabado, shows if do_sabado else []),
+        (subtitulo_dos_shows, shows),
     ]
     for subtitulo, grupo in blocos:
         if not grupo:

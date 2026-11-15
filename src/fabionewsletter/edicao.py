@@ -38,7 +38,7 @@ from .fontes import (
     rss,
 )
 from .formato import Mensagem, formatar_edicao
-from .janela import FUSO, Janela, fim_da_agenda, janela_da_edicao, tipo_da_edicao
+from .janela import FUSO, Janela, fim_dos_shows, janela_da_edicao, tipo_da_edicao
 from .novidade import Novidade
 from .orcamento import aviso_de_omitidas, cortar
 from .preferencias import Preferencias
@@ -307,11 +307,12 @@ def _do_acervo(
         )
         lidas.setdefault((n.chave, n.fonte), (n, m))
 
-    if tipo == "sabado":
-        # Shows do sábado são agenda: valem pela data do evento, não pelo dia em que chegaram.
-        for n, m in estado.shows_do_acervo(agora):
-            lidas.setdefault((n.chave, n.fonte), (n, m))
+    # Shows valem pela data do evento, não pelo dia em que chegaram ao acervo: no sábado, a
+    # agenda da semana; na Diária, o que entrou nos próximos 7 dias e ainda não saiu.
+    for n, m in estado.shows_do_acervo(agora):
+        lidas.setdefault((n.chave, n.fonte), (n, m))
     hoje = agora.astimezone(FUSO).date()
+    limite_dos_shows = fim_dos_shows(agora, tipo)
 
     ativas = {f.chave for _, f in _fontes_acumulaveis(cfg, coletores, acumulaveis)}
     saida = []
@@ -322,11 +323,11 @@ def _do_acervo(
             continue
         if participacao.so_seguidos and n.seguido is None:
             continue
-        if n.show is not None and tipo == "sabado":
+        if n.show is not None:
             # Começa hoje ou depois, ou ainda está rolando (festival de vários dias). Festa que
             # começou ontem e acabou às 6h de hoje (`fim` = hoje) já passou.
             em_curso = n.show.data >= hoje or n.show.fim > hoje
-            if em_curso and n.show.data <= fim_da_agenda(agora):
+            if em_curso and n.show.data <= limite_dos_shows:
                 saida.append(n)
         elif _janela_da(participacao, janela).contem(momento):
             saida.append(n)

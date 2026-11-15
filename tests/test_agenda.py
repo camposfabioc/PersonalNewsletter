@@ -140,14 +140,26 @@ def test_sabado_lista_os_shows_da_semana_mesmo_anunciados_ha_semanas(estado):
     assert "Agenda até dom 22/11" in r.mensagens[0].texto  # e não vem o de 2027 nem o de 23/11
 
 
-def test_diaria_continua_pelo_anuncio_novo(estado):
-    _semear(estado)  # anunciados há 40 dias: nenhum cai na janela de ontem
-    recem_anunciado = replace(_show("novo", date(2027, 5, 16)), quando=SEX - timedelta(hours=2))
+def test_diaria_so_traz_shows_dos_proximos_7_dias_mesmo_anunciados_ha_semanas(estado):
+    _semear(estado)
+    anunciado_ontem_para_2027 = replace(_show("novo", date(2027, 5, 16)), quando=SEX)
 
-    r = _executar(estado, agora=SEX, shows=[recem_anunciado], dry_run=True)
+    r = _executar(estado, agora=SEX, shows=[anunciado_ontem_para_2027], dry_run=True)
 
-    assert _eventos(r) == ["novo"]  # com a data que for: anúncio é anúncio
-    assert "Agenda" not in r.mensagens[0].texto
+    # sexta 13/11: de hoje (o "passado" do sábado é de 13/11) até sex 20/11. Nada de 2027, de
+    # 22/11 ("domingo") nem de 23/11.
+    assert sorted(_eventos(r)) == ["festival", "hoje", "passado", "segunda", "virada"]
+    assert r.mensagens[0].texto.split("\n")[2] == "<i>Próximos 7 dias (até sex 20/11)</i>"
+
+
+def test_diaria_nao_repete_o_que_ja_saiu_na_agenda_do_sabado(estado):
+    _semear(estado)
+    _executar(estado, mensageiro=FalsoTelegram())  # sábado 14/11: agenda sai de verdade
+
+    r = _executar(estado, agora=SAB + timedelta(days=3), dry_run=True)  # terça 17/11
+
+    # até ter 24/11: o que já saiu no sábado (até dom 22/11) não volta; sobra "depois" (23/11)
+    assert _eventos(r) == ["depois"]
 
 
 def test_show_so_anunciado_na_diaria_entra_na_agenda(estado):
@@ -289,11 +301,11 @@ def test_lineup_escapa_html():
     assert msg.texto.split("\n")[-1] == "   A &amp; B &lt;live&gt;, C"
 
 
-def test_shows_de_seguidos_levam_o_subtitulo_da_agenda_so_no_sabado():
+def test_shows_de_seguidos_levam_o_subtitulo_do_periodo():
     show = _show("s1", date(2026, 11, 16))
 
     [sabado] = formatar_edicao([show], CFG, SAB)
     [diaria] = formatar_edicao([show], CFG, SEX)
 
     assert sabado.texto.startswith("<b>🎧 Shows</b>\n\n<i>Agenda até dom 22/11</i>\n1. ")
-    assert "Agenda" not in diaria.texto and diaria.texto.startswith("<b>🎧 Shows</b>\n\n1. ")
+    assert diaria.texto.startswith("<b>🎧 Shows</b>\n\n<i>Próximos 7 dias (até sex 20/11)</i>\n1. ")
