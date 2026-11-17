@@ -91,7 +91,7 @@
   "esperado": "manter"
  },
  {
-  "fonte": "https://www.esa.int/rssfeed/TopNews",
+  "fonte": "https://www.esa.int/rss/news.rss",
   "titulo": "Hera spies a half-hidden asteroid moonlet",
   "tags": [],
   "resumo": "Another early preview of the Didymos binary asteroid system from ESA’s Hera mission for planetary defence. Acquired from 56 km away, this image shows one face of the main 780-m-diameter Didymos asteroid. A small part of its 151-m-diameter Dimorphos moonlet is also visible, peeking out from near the ",
@@ -99,7 +99,7 @@
   "motivo": "Marte/asteroides/telescópios/céu"
  },
  {
-  "fonte": "https://www.esa.int/rssfeed/TopNews",
+  "fonte": "https://www.esa.int/rss/news.rss",
   "titulo": "European orbiter detects hints of volcanic activity on Mars",
   "tags": [],
   "resumo": "New evidence from gas seeping above volcanic rifts suggests Mars is not geologically dead deep inside, but merely sleeping.",
@@ -107,7 +107,7 @@
   "motivo": "Marte/asteroides/telescópios/céu"
  },
  {
-  "fonte": "https://www.esa.int/rssfeed/TopNews",
+  "fonte": "https://www.esa.int/rss/news.rss",
   "titulo": "Key outcomes of the 350th ESA Council meeting",
   "tags": [],
   "resumo": "ESA Member States advanced key strategic priorities for Europe’s space ambitions, with discussions spanning space exploration, ESA-EU relations and preparations for upcoming ministerial meetings.",
@@ -115,7 +115,7 @@
   "motivo": "política/economia espacial"
  },
  {
-  "fonte": "https://www.esa.int/rssfeed/TopNews",
+  "fonte": "https://www.esa.int/rss/news.rss",
   "titulo": "Euclid discovers new comet",
   "tags": [],
   "resumo": "The European Space Agency’s Euclid space telescope has discovered its first previously unknown comet, in images taken between 16 and 24 September 2026.",
@@ -123,7 +123,7 @@
   "motivo": "Marte/asteroides/telescópios/céu"
  },
  {
-  "fonte": "https://www.esa.int/rssfeed/TopNews",
+  "fonte": "https://www.esa.int/rss/news.rss",
   "titulo": "A call to boost European space exploration",
   "tags": [],
   "resumo": "The Call sets out a shared vision for strengthening Europe's role in human and robotic space exploration and provides political guidance for preparations ahead of the Intermediate Ministerial Meeting in Rome on 15 December.",
@@ -131,7 +131,7 @@
   "motivo": "política/economia espacial"
  },
  {
-  "fonte": "https://www.esa.int/rssfeed/TopNews",
+  "fonte": "https://www.esa.int/rss/news.rss",
   "titulo": "ESA brings public and private capital together to accelerate Europe’s space economy",
   "tags": [],
   "resumo": "Paris, 18 September 2026 – Access to appropriate finance is becoming a strategic enabler of Europe’s space ambitions. At ESA Headquarters in Paris, investors, financial institutions, industry leaders, European institutions and policymakers, representing close to 200 participants, came together for t",
@@ -139,7 +139,7 @@
   "motivo": "política/economia espacial"
  },
  {
-  "fonte": "https://www.esa.int/rssfeed/TopNews",
+  "fonte": "https://www.esa.int/rss/news.rss",
   "titulo": "Webb reveals stunning panorama of star formation",
   "tags": [],
   "resumo": "This starry view of the nearby star-forming region IC 348 is one of the largest images from the NASA/ESA/CSA James Webb Space Telescope released to the public so far. Using Webb, astronomers searched IC 348 for brown dwarfs, which are less massive than the smallest stars. The researchers discovered ",
@@ -147,7 +147,7 @@
   "motivo": "Marte/asteroides/telescópios/céu"
  },
  {
-  "fonte": "https://www.esa.int/rssfeed/TopNews",
+  "fonte": "https://www.esa.int/rss/news.rss",
   "titulo": "Europe's space future in focus at the International Space Summit",
   "tags": [],
   "resumo": "The International Space Summit, taking place in Paris, France, on 9 and 10 September, will bring together world leaders, ministers, industry representatives and astronauts at a pivotal moment for the future of space. ESA Director General Josef Aschbacher will invite European leaders to reflect on th",
@@ -155,7 +155,7 @@
   "motivo": "política/economia espacial"
  },
  {
-  "fonte": "https://www.esa.int/rssfeed/TopNews",
+  "fonte": "https://www.esa.int/rss/news.rss",
   "titulo": "First contracts kick off European Launcher Challenge",
   "tags": [],
   "resumo": "The first European Launcher Challenge contracts between the European Space Agency (ESA) and launch service providers have been signed. The European Launcher Challenge is ESA’s initiative to expand European launch...",
@@ -163,7 +163,7 @@
   "motivo": "lançamento comercial/militar"
  },
  {
-  "fonte": "https://www.esa.int/rssfeed/TopNews",
+  "fonte": "https://www.esa.int/rss/news.rss",
   "titulo": "Watch the total solar eclipse with ESA in León",
   "tags": [],
   "resumo": "Discover the science behind one of nature's most extraordinary phenomena and experience a total solar eclipse with the European Space Agency (ESA), the City of León and the University of León.Quick links:- Overview of all ESA eclipse activities & resources- Event in León, Spain: daytime programme an",
@@ -171,7 +171,7 @@
   "motivo": "Marte/asteroides/telescópios/céu"
  },
  {
-  "fonte": "https://www.esa.int/rssfeed/TopNews",
+  "fonte": "https://www.esa.int/rss/news.rss",
   "titulo": "ESA welcomes new UK space and defence gateway",
   "tags": [],
   "resumo": "His Majesty King Charles III visited the UK’s largest space cluster on 10 July to launch a new initiative designed to shape the future of the space and defence economy.",
@@ -179,7 +179,7 @@
   "motivo": "política/economia espacial"
  },
  {
-  "fonte": "https://www.esa.int/rssfeed/TopNews",
+  "fonte": "https://www.esa.int/rss/news.rss",
   "titulo": "ESA’s Euclid captures the Milky Way’s crowded heart",
   "tags": [],
   "resumo": "For just one day, our dark Universe detective, Euclid, turned its gaze towards the light: the extremely bright inner region of our Milky Way galaxy, known as the galactic bulge....",
@@ -187,21 +187,21 @@
   "motivo": "Marte/asteroides/telescópios/céu"
  },
  {
-  "fonte": "https://www.esa.int/rssfeed/Our_Activities/Human_Spaceflight",
+  "fonte": "https://www.esa.int/rss/human-and-robotic-exploration.rss",
   "titulo": "ESA astronaut reserve celebrates completion of training",
   "tags": [],
   "resumo": "Several Members of ESA’s astronaut reserve have returned to the European Astronaut Centre (EAC) in Cologne, Germany, for a special ceremony celebrating the completion of their Astronaut Reserve Training (ART)",
   "esperado": "manter"
  },
  {
-  "fonte": "https://www.esa.int/rssfeed/Our_Activities/Human_Spaceflight",
+  "fonte": "https://www.esa.int/rss/human-and-robotic-exploration.rss",
   "titulo": "One geology step closer to the Moon",
   "tags": [],
   "resumo": "As we prepare to return to the Moon, Europe’s leading geology training for astronauts PANGAEA celebrates its 10th anniversary turning extraordinary places on Earth into classrooms for space exploration.",
   "esperado": "manter"
  },
  {
-  "fonte": "https://www.esa.int/rssfeed/Our_Activities/Human_Spaceflight",
+  "fonte": "https://www.esa.int/rss/human-and-robotic-exploration.rss",
   "titulo": "ExoMars rover twin rehearses first drive",
   "tags": [],
   "resumo": "Before the Rosalind Franklin rover can explore Mars, it must first get off its lander.",
@@ -209,7 +209,7 @@
   "motivo": "Marte/asteroides/telescópios/céu"
  },
  {
-  "fonte": "https://www.esa.int/rssfeed/Our_Activities/Human_Spaceflight",
+  "fonte": "https://www.esa.int/rss/human-and-robotic-exploration.rss",
   "titulo": "European rover trains for Mars in the desert",
   "tags": [],
   "resumo": "For eight days, a Mars rover prototype travelled 220 metres across a barren landscape, following commands from a science team some 1200 kilometres away.",
@@ -217,14 +217,14 @@
   "motivo": "Marte/asteroides/telescópios/céu"
  },
  {
-  "fonte": "https://www.esa.int/rssfeed/Our_Activities/Human_Spaceflight",
+  "fonte": "https://www.esa.int/rss/human-and-robotic-exploration.rss",
   "titulo": "Farewell to the Fluid Science Laboratory after 18 years in orbit",
   "tags": [],
   "resumo": "On 9 October, astronauts on the International Space Station begin supporting the final decommissioning of ESA's Fluid Science Laboratory (FSL), one of the longest-serving scientific facilities inside Europe's Columbus laboratory.",
   "esperado": "manter"
  },
  {
-  "fonte": "https://www.esa.int/rssfeed/Our_Activities/Human_Spaceflight",
+  "fonte": "https://www.esa.int/rss/human-and-robotic-exploration.rss",
   "titulo": "Adrianos Golemis",
   "tags": [],
   "resumo": "",
@@ -232,28 +232,28 @@
   "motivo": "sem resumo (só um nome)"
  },
  {
-  "fonte": "https://www.esa.int/rssfeed/Our_Activities/Human_Spaceflight",
+  "fonte": "https://www.esa.int/rss/human-and-robotic-exploration.rss",
   "titulo": "Shaping Europe’s future in low Earth orbit",
   "tags": [],
   "resumo": "For more than 25 years, the International Space Station (ISS) has been humankind's home in space. It has enabled scientists to conduct research in weightlessness, helped astronauts learn how to live and work in orbit and provided engineers with experience that is shaping future exploration.",
   "esperado": "manter"
  },
  {
-  "fonte": "https://www.esa.int/rssfeed/Our_Activities/Human_Spaceflight",
+  "fonte": "https://www.esa.int/rss/human-and-robotic-exploration.rss",
   "titulo": "ESA investigates potential future European-led orbital outpost",
   "tags": [],
   "resumo": "As part of the preparation for the end of utilisation of the International Space Station (ISS), the European Space Agency (ESA) awarded a contract to two European industrial consortia to conduct preliminary studies assessing the feasibility to develop a future European-led orbital outpost. These stu",
   "esperado": "manter"
  },
  {
-  "fonte": "https://www.esa.int/rssfeed/Our_Activities/Human_Spaceflight",
+  "fonte": "https://www.esa.int/rss/human-and-robotic-exploration.rss",
   "titulo": "How ESA astronauts return from space",
   "tags": [],
   "resumo": "When an astronaut from the European Space Agency (ESA) returns from space, the mission is far from over.",
   "esperado": "manter"
  },
  {
-  "fonte": "https://www.esa.int/rssfeed/Our_Activities/Human_Spaceflight",
+  "fonte": "https://www.esa.int/rss/human-and-robotic-exploration.rss",
   "titulo": "Third spacewalk completed for Sophie Adenot",
   "tags": [],
   "resumo": "ESA astronaut Sophie Adenot and NASA astronaut Jessica Meir successfully completed US EVA-99 at 21:29 CEST on Tuesday 1 September. It was Sophie’s third spacewalk, and the 33rd conducted by a European astronaut.",

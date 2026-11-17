@@ -36,7 +36,10 @@ class ErroDeFonte(Exception):
 
 
 def cliente_http() -> httpx.Client:
-    return httpx.Client(timeout=20, headers={"User-Agent": USER_AGENT}, follow_redirects=True)
+    # HTTP/2: o Portal do Bitcoin (Cloudflare) responde 403 a clientes HTTP/1.1.
+    return httpx.Client(
+        timeout=20, headers={"User-Agent": USER_AGENT}, follow_redirects=True, http2=True
+    )
 
 
 def buscar(

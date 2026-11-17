@@ -9,7 +9,7 @@ description = "Edição diária no Telegram com as Novidades dos Assuntos e Segu
 requires-python = ">=3.13"
 dependencies = [
     "feedparser>=6",
-    "httpx>=0.27",
+    "httpx[http2]>=0.27",
     "pydantic>=2.7",
     "python-dotenv>=1",
     "pyyaml>=6",

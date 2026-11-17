@@ -193,8 +193,8 @@ assuntos:
         - 'council|capital|summit|defen[cs]e|superiority|a call to'
     fontes:
       - {tipo: rss, nome: NASA Artemis, url: "https://www.nasa.gov/missions/artemis/feed/"}
-      - {tipo: rss, nome: ESA, url: "https://www.esa.int/rssfeed/TopNews"}
-      - {tipo: rss, nome: ESA, url: "https://www.esa.int/rssfeed/Our_Activities/Human_Spaceflight"}
+      - {tipo: rss, nome: ESA, url: "https://www.esa.int/rss/news.rss"}
+      - {tipo: rss, nome: ESA, url: "https://www.esa.int/rss/human-and-robotic-exploration.rss"}
       - {tipo: rss, nome: NASASpaceflight, url: "https://www.nasaspaceflight.com/feed/"}
       - {tipo: rss, nome: Space.com, url: "https://www.space.com/feeds/tag/moon"}
       - {tipo: rss, nome: Space.com, url: "https://www.space.com/feeds/tag/artemis"}
