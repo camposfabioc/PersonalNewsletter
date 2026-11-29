@@ -339,7 +339,12 @@ def _do_acervo(
             # começou ontem e acabou às 6h de hoje (`fim` = hoje) já passou.
             em_curso = n.show.data >= hoje or n.show.fim > hoje
             if tipo == "sabado":
-                entra = n.show.data <= fim_da_agenda(agora)
+                # Agenda da semana + o que um DJ Seguido confirmou nesta semana, em qualquer
+                # data (inclusive ano que vem). Na Diária ele já saiu como anúncio; aqui é o
+                # resumo da semana, e o que saiu num sábado não volta no outro (`ja_na_agenda`).
+                entra = n.show.data <= fim_da_agenda(agora) or (
+                    n.fonte.startswith("ra_artista:") and janela.contem(momento, semana=True)
+                )
             else:
                 entra = anuncios_desde < momento <= janela.fim
             if em_curso and entra:

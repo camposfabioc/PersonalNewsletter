@@ -158,15 +158,45 @@ def test_diaria_nao_traz_o_que_foi_anunciado_ha_semanas(estado):
     assert _eventos(r) == []
 
 
-def test_anuncio_de_sexta_a_noite_chega_na_segunda_e_o_da_agenda_nao_repete(estado):
-    # Anunciados na sexta às 20:00, depois da Diária e antes da Edição de Sábado (que é agenda).
+def test_sabado_traz_o_que_um_dj_seguido_confirmou_na_semana_mesmo_para_2027(estado):
+    # Anunciados na sexta às 20:00, depois da Diária e antes da Edição de Sábado.
     estado.guardar_candidatas(SHOWS, SAB - timedelta(hours=12), lambda q, visto, **kw: visto)
-    _executar(estado, mensageiro=FalsoTelegram())  # sábado 14/11: sai a agenda da semana
 
-    r = _executar(estado, agora=SAB + timedelta(days=2), dry_run=True)  # segunda 16/11
+    r = _executar(estado, dry_run=True)
 
-    # os da agenda (14 a 22/11) já saíram; sobram o de 23/11 e o de 2027, que o sábado não traz
-    assert sorted(_eventos(r)) == ["2027", "depois"]
+    # a agenda (14 a 22/11) e, por cima, os anunciados na semana de qualquer data
+    assert sorted(_eventos(r)) == ["2027", "depois", "domingo", "festival", "hoje", "segunda"]
+    texto = r.mensagens[0].texto
+    assert texto.index("Agenda até dom 22/11") < texto.index("Novos anúncios da semana")
+    assert texto.index("Novos anúncios da semana") < texto.index("Evento 2027")
+
+
+def test_anuncio_da_semana_sai_no_sabado_e_nao_volta_na_diaria_nem_no_proximo(estado):
+    estado.guardar_candidatas(SHOWS, SAB - timedelta(hours=12), lambda q, visto, **kw: visto)
+    _executar(estado, mensageiro=FalsoTelegram())
+
+    segunda = _executar(estado, agora=SAB + timedelta(days=2), dry_run=True)
+    sabado = _executar(estado, agora=SAB + timedelta(days=7), dry_run=True)
+
+    assert _eventos(segunda) == []
+    assert _eventos(sabado) == []  # nem "depois" (23/11), que a agenda anterior não cobria
+
+
+def test_anuncio_de_antes_da_semana_nao_entra_se_for_depois_da_agenda(estado):
+    _semear(estado)  # visto há 30 dias: "depois" e "2027" não são desta semana
+
+    r = _executar(estado, dry_run=True)
+
+    assert "2027" not in _eventos(r) and "depois" not in _eventos(r)
+
+
+def test_anuncio_da_semana_so_vale_para_dj_seguido_nao_para_club(estado):
+    club = _show("clube-2027", date(2027, 3, 5), fonte="ra_club:1", seguido="melkweg")
+    estado.guardar_candidatas([club], SAB - timedelta(hours=12), lambda q, visto, **kw: visto)
+
+    r = _executar(estado, dry_run=True)
+
+    assert _eventos(r) == []
 
 
 def test_show_so_anunciado_na_diaria_entra_na_agenda(estado):
@@ -316,3 +346,15 @@ def test_shows_de_seguidos_levam_o_subtitulo_de_agenda_ou_de_anuncios():
 
     assert sabado.texto.startswith("<b>🎧 Shows</b>\n\n<i>Agenda até dom 22/11</i>\n1. ")
     assert diaria.texto.startswith("<b>🎧 Shows</b>\n\n<i>Novos anúncios</i>\n1. ")
+
+
+def test_sabado_separa_a_agenda_dos_anuncios_da_semana():
+    agenda = _show("s1", date(2026, 11, 16))
+    futuro = _show("s2", date(2027, 5, 16))
+
+    [msg] = formatar_edicao([futuro, agenda], CFG, SAB)
+
+    linhas = msg.texto.split("\n")
+    assert linhas[2] == "<i>Agenda até dom 22/11</i>" and "Evento s1" in linhas[3]
+    assert linhas[5] == "<i>Novos anúncios da semana</i>" and "Evento s2" in linhas[6]
+    assert [n.show.evento_id for n in msg.novidades] == ["s1", "s2"]

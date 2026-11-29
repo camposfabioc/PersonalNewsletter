@@ -5,8 +5,9 @@ são os botões de Feedback do passo 3.2). Seção vazia some; Edição vazia vi
 
 Os eventos de clubs (Resident Advisor, `ra_club:`) saem numa mensagem à parte, depois da do
 Assunto ("🎵 Música · Clubs"), cada um com o line-up embaixo. No sábado, os shows e os clubs
-são uma agenda e levam o subtítulo "Agenda até dom 22/11" (`janela.fim_da_agenda`); na Diária
-são anúncios novos, de qualquer data, com o subtítulo "Novos anúncios".
+são uma agenda e levam o subtítulo "Agenda até dom 22/11" (`janela.fim_da_agenda`); os shows de
+DJs Seguidos confirmados na semana para depois dessa data saem embaixo, em "Novos anúncios da
+semana". Na Diária são anúncios novos, de qualquer data, com o subtítulo "Novos anúncios".
 """
 
 from __future__ import annotations
@@ -54,9 +55,10 @@ def formatar_edicao(
     for n in novidades:
         por_assunto.setdefault(n.assunto, []).append(n)
 
+    agenda_ate = None
     if tipo_da_edicao(agora) == "sabado":
-        ate = fim_da_agenda(agora)
-        subtitulo_dos_shows = f"Agenda até {DIAS[ate.weekday()]} {ate:%d/%m}"
+        agenda_ate = fim_da_agenda(agora)
+        subtitulo_dos_shows = f"Agenda até {DIAS[agenda_ate.weekday()]} {agenda_ate:%d/%m}"
     else:
         subtitulo_dos_shows = "Novos anúncios"
     mensagens = []
@@ -67,10 +69,20 @@ def formatar_edicao(
         clubs = [n for n in itens if _de_club(n)]
         resto = [n for n in itens if not _de_club(n)]
         if resto:
-            mensagens.append(_mensagem(assunto_id, resto, cfg, agora, subtitulo_dos_shows))
+            mensagens.append(
+                _mensagem(assunto_id, resto, cfg, agora, subtitulo_dos_shows, agenda_ate=agenda_ate)
+            )
         if clubs:
             mensagens.append(
-                _mensagem(assunto_id, clubs, cfg, agora, subtitulo_dos_shows, sufixo=" · Clubs")
+                _mensagem(
+                    assunto_id,
+                    clubs,
+                    cfg,
+                    agora,
+                    subtitulo_dos_shows,
+                    sufixo=" · Clubs",
+                    agenda_ate=agenda_ate,
+                )
             )
     if not mensagens:
         mensagens = [Mensagem(assunto=None, texto=EDICAO_VAZIA, novidades=())]
@@ -110,6 +122,7 @@ def _mensagem(
     agora: datetime,
     subtitulo_dos_shows: str | None = None,
     sufixo: str = "",
+    agenda_ate: date | None = None,
 ) -> Mensagem:
     assunto = cfg.assuntos[assunto_id]
     titulo = (f"{assunto.emoji} {assunto.nome}" if assunto.emoji else assunto.nome) + sufixo
@@ -132,6 +145,9 @@ def _mensagem(
         key=lambda n: (not _seguidos_no_lineup(n, cfg), n.show.data),
     )
 
+    # No sábado, o que cai depois da agenda são anúncios da semana (DJs Seguidos).
+    depois = [n for n in shows if agenda_ate and n.show.data > agenda_ate]
+    shows = [n for n in shows if n not in depois]
     blocos = [
         (None, resultados),
         ("Hoje", agenda),
@@ -139,6 +155,7 @@ def _mensagem(
         ("Lançamentos" if lancamentos and len(lancamentos) < len(itens) else None, lancamentos),
         (None, outras),
         (subtitulo_dos_shows, shows),
+        ("Novos anúncios da semana", sorted(depois, key=lambda n: n.show.data)),
     ]
     for subtitulo, grupo in blocos:
         if not grupo:
