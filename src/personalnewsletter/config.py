@@ -6,6 +6,7 @@ O arquivo é YAML (ver `config/assuntos.yaml`). `carregar()` lê e valida; qualq
 
 from __future__ import annotations
 
+import logging
 import re
 from pathlib import Path
 from typing import Annotated, Any, Literal
@@ -23,6 +24,8 @@ from pydantic import (
 
 Edicao = Literal["diaria", "sabado"]
 Slug = Annotated[str, Field(pattern=r"^[a-z0-9][a-z0-9_-]*$")]
+
+log = logging.getLogger(__name__)
 
 
 class ErroDeConfiguracao(Exception):
@@ -368,21 +371,39 @@ class _LoaderSemChaveRepetida(yaml.SafeLoader):
         return super().construct_mapping(node, deep=deep)
 
 
-def carregar(caminho: Path | str) -> Config:
-    caminho = Path(caminho)
+def _ler_yaml(caminho: Path) -> Any:
     try:
-        dados = yaml.load(caminho.read_text(encoding="utf-8"), Loader=_LoaderSemChaveRepetida)
+        return yaml.load(caminho.read_text(encoding="utf-8"), Loader=_LoaderSemChaveRepetida)
     except OSError as e:
         raise ErroDeConfiguracao(f"{caminho}: não consegui ler o arquivo: {e}") from None
     except yaml.YAMLError as e:
         raise ErroDeConfiguracao(f"{caminho}: YAML inválido: {e}") from None
+
+
+def carregar(caminho: Path | str, seguidos: Path | str | None = None) -> Config:
+    """Lê e valida a configuração.
+
+    Os Assuntos e Filtros ficam em `caminho`. Os Seguidos (pessoais, fora do git) vêm de
+    `seguidos` ou, se omitido, de um `seguidos.yaml` ao lado de `caminho`, quando existir.
+    """
+    caminho = Path(caminho)
+    dados = _ler_yaml(caminho)
     if not isinstance(dados, dict):
         raise ErroDeConfiguracao(f"{caminho}: o arquivo deve ser um mapa YAML no nível de cima")
+    arquivo_seguidos = Path(seguidos) if seguidos else caminho.with_name("seguidos.yaml")
+    if "seguidos" not in dados and (seguidos or arquivo_seguidos.exists()):
+        extra = _ler_yaml(arquivo_seguidos)
+        if not isinstance(extra, dict) or set(extra) - {"seguidos"}:
+            raise ErroDeConfiguracao(f"{arquivo_seguidos}: deve ter só a chave `seguidos`")
+        dados["seguidos"] = extra.get("seguidos") or []
     try:
-        return Config.model_validate(dados)
+        cfg = Config.model_validate(dados)
     except ValidationError as e:
         linhas = "\n".join(f"  - {linha}" for linha in _descrever_erros(e, dados))
         raise ErroDeConfiguracao(f"{caminho}: configuração inválida:\n{linhas}") from None
+    if not cfg.seguidos:
+        log.warning("nenhum Seguido: copie config/seguidos.example.yaml para config/seguidos.yaml")
+    return cfg
 
 
 def _descrever_erros(erro: ValidationError, dados: Any) -> list[str]:

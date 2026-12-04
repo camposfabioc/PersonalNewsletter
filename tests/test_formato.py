@@ -7,14 +7,15 @@ from datetime import UTC, datetime
 from pathlib import Path
 
 import pytest
+from conftest import config_de_teste
 
-from personalnewsletter.config import Config, carregar
+from personalnewsletter.config import Config
 from personalnewsletter.formato import EDICAO_VAZIA, formatar_edicao
 from personalnewsletter.janela import FUSO
 from personalnewsletter.novidade import Jogo, Novidade
 
 SNAPSHOTS = Path(__file__).parent / "snapshots"
-CFG = carregar(Path(__file__).parent.parent / "config" / "assuntos.yaml")
+CFG = config_de_teste()
 AGORA = datetime(2026, 11, 12, 8, 0, tzinfo=FUSO)
 
 

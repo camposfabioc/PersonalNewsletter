@@ -29,3 +29,6 @@ logs/
 .vscode/
 *.swp
 .DS_Store
+
+# Seguidos pessoais (modelo em config/seguidos.example.yaml)
+config/seguidos.yaml

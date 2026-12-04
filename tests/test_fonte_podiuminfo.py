@@ -3,15 +3,16 @@ from pathlib import Path
 
 import httpx
 import pytest
+from conftest import config_de_teste
 
-from personalnewsletter.config import Config, carregar
+from personalnewsletter.config import Config
 from personalnewsletter.filtro import filtrar, seguido_citado
 from personalnewsletter.fontes import rss
 from personalnewsletter.janela import FUSO, Janela
 
 # Feed real de 13/11 (10 anúncios, nenhum de Seguido) + 3 itens sintéticos marcados no arquivo.
 FEED = Path(__file__).parent / "fixtures" / "podiuminfo" / "news.xml"
-CFG = carregar(Path(__file__).parent.parent / "config" / "assuntos.yaml")
+CFG = config_de_teste()
 AGORA = datetime(2026, 11, 13, 8, 0, tzinfo=FUSO)
 
 

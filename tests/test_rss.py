@@ -4,6 +4,7 @@ from pathlib import Path
 import feedparser
 import httpx
 import pytest
+from conftest import config_de_teste
 
 from personalnewsletter.config import FonteRss, Seguido
 from personalnewsletter.fontes import ErroDeFonte, rss
@@ -183,9 +184,8 @@ def test_ao_vivo_feeds_continuam_legiveis(url):
 
 
 def _feeds_do_yaml():
-    from personalnewsletter.config import carregar
 
-    cfg = carregar(Path(__file__).parent.parent / "config" / "assuntos.yaml")
+    cfg = config_de_teste()
     fontes = [f for a in cfg.assuntos.values() for f in a.fontes]
     fontes += [f for s in cfg.seguidos for f in s.fontes]
     return sorted({f.url for f in fontes if f.tipo == "rss"})

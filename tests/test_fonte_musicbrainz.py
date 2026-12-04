@@ -5,6 +5,7 @@ from pathlib import Path
 
 import httpx
 import pytest
+from conftest import config_de_teste
 from test_fonte_deezer import buscar_fixture as buscar_deezer
 
 from personalnewsletter import edicao
@@ -241,9 +242,8 @@ def test_musicbrainz_entra_no_sabado(tmp_path):
 
 
 def _selos_do_yaml():
-    from personalnewsletter.config import carregar
 
-    cfg = carregar(Path(__file__).parent.parent / "config" / "assuntos.yaml")
+    cfg = config_de_teste()
     return [(s.id, f.selo_mbid) for s in cfg.seguidos for f in s.fontes if f.tipo == "musicbrainz"]
 
 

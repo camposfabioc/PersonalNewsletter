@@ -5,11 +5,12 @@ from pathlib import Path
 
 import httpx
 import pytest
+from conftest import config_de_teste
 from test_fonte_musicbrainz import SLACKER
 from test_fonte_musicbrainz import buscar_fixture as buscar_mb
 
 from personalnewsletter import edicao
-from personalnewsletter.config import Config, FonteDeezerSelo, Seguido, carregar
+from personalnewsletter.config import Config, FonteDeezerSelo, Seguido
 from personalnewsletter.dedup import deduplicar
 from personalnewsletter.estado import Estado
 from personalnewsletter.fontes import ErroDeFonte, Ritmo, deezer, musicbrainz
@@ -175,7 +176,7 @@ def test_selo_entra_no_sabado_pela_edicao(tmp_path):
 
 
 def test_no_yaml_a_deezer_vem_antes_do_musicbrainz_em_todo_selo():
-    cfg = carregar(Path(__file__).parent.parent / "config" / "assuntos.yaml")
+    cfg = config_de_teste()
     selos = [s for s in cfg.seguidos if any(f.tipo == "musicbrainz" for f in s.fontes)]
     assert selos
     for s in selos:
@@ -184,7 +185,7 @@ def test_no_yaml_a_deezer_vem_antes_do_musicbrainz_em_todo_selo():
 
 
 def _selos_do_yaml():
-    cfg = carregar(Path(__file__).parent.parent / "config" / "assuntos.yaml")
+    cfg = config_de_teste()
     return [(s.id, f) for s in cfg.seguidos for f in s.fontes if f.tipo == "deezer_selo"]
 
 

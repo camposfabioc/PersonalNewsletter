@@ -5,9 +5,10 @@ from pathlib import Path
 
 import httpx
 import pytest
+from conftest import config_de_teste
 
 from personalnewsletter import edicao
-from personalnewsletter.config import Config, FonteEspnRodada, carregar
+from personalnewsletter.config import Config, FonteEspnRodada
 from personalnewsletter.estado import Estado
 from personalnewsletter.fontes import ErroDeFonte, espn_rodada
 from personalnewsletter.formato import formatar_edicao
@@ -131,7 +132,7 @@ def test_resposta_sem_events_vira_erro():
 
 
 def test_yaml_rodada_da_premier_league_em_esportes():
-    cfg = carregar(Path(__file__).parent.parent / "config" / "assuntos.yaml")
+    cfg = config_de_teste()
     assert [f.chave for f in cfg.assuntos["esportes"].fontes] == ["espn_rodada:eng.1"]
 
 

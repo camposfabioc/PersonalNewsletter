@@ -4,15 +4,15 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 import httpx
+from conftest import config_de_teste
 
-from personalnewsletter.config import carregar
 from personalnewsletter.filtro import filtrar
 from personalnewsletter.fontes import rss
 from personalnewsletter.janela import FUSO, Janela
 from personalnewsletter.orcamento import cortar
 
 FIXTURES = Path(__file__).parent / "fixtures" / "local"
-CFG = carregar(Path(__file__).parent.parent / "config" / "assuntos.yaml")
+CFG = config_de_teste()
 AGORA = datetime(2026, 11, 13, 12, 0, tzinfo=FUSO)
 SEMANA = Janela(AGORA - timedelta(days=30), AGORA, AGORA - timedelta(days=30))
 ARQUIVOS = {

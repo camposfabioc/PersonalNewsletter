@@ -4,8 +4,9 @@ from pathlib import Path
 
 import httpx
 import pytest
+from conftest import config_de_teste
 
-from personalnewsletter.config import Config, FonteGithubTrending, carregar
+from personalnewsletter.config import Config, FonteGithubTrending
 from personalnewsletter.fontes import ErroDeFonte, github
 from personalnewsletter.formato import formatar_edicao
 from personalnewsletter.janela import FUSO, Janela
@@ -13,7 +14,7 @@ from personalnewsletter.orcamento import cortar
 
 # github.com/trending?since=weekly em 13/11 (14 repositórios).
 PAGINA = Path(__file__).parent / "fixtures" / "github" / "trending_weekly.html"
-CFG = carregar(Path(__file__).parent.parent / "config" / "assuntos.yaml")
+CFG = config_de_teste()
 AGORA = datetime(2026, 11, 14, 8, 0, tzinfo=FUSO)
 JANELA = Janela(AGORA - timedelta(days=7), AGORA, AGORA - timedelta(days=7))
 FONTE = FonteGithubTrending(tipo="github_trending", assunto="projetos-ai")

@@ -5,9 +5,10 @@ from pathlib import Path
 
 import httpx
 import pytest
+from conftest import config_de_teste
 
 from personalnewsletter import edicao
-from personalnewsletter.config import Config, Filtro, FonteRss, carregar
+from personalnewsletter.config import Config, Filtro, FonteRss
 from personalnewsletter.estado import Estado
 from personalnewsletter.filtro import filtrar, motivo, partes, passa
 from personalnewsletter.fontes import rss
@@ -15,7 +16,7 @@ from personalnewsletter.janela import FUSO, janela_da_edicao
 from personalnewsletter.novidade import Noticia, Novidade
 
 RAIZ = Path(__file__).parent.parent
-CFG = carregar(RAIZ / "config" / "assuntos.yaml")
+CFG = config_de_teste()
 MILHAS = CFG.assuntos["milhas"].filtro
 FIXTURES = Path(__file__).parent / "fixtures" / "filtro"
 

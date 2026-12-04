@@ -4,9 +4,10 @@ from pathlib import Path
 
 import httpx
 import pytest
+from conftest import config_de_teste
 
 from personalnewsletter import edicao
-from personalnewsletter.config import Config, Seguido, carregar
+from personalnewsletter.config import Config, Seguido
 from personalnewsletter.estado import Estado
 from personalnewsletter.fontes import ErroDeFonte, Ritmo, partyflock
 from personalnewsletter.formato import formatar_edicao
@@ -190,7 +191,7 @@ def test_evento_novo_chega_uma_vez_e_o_ja_marcado_nao(tmp_path):
 
 
 def _fontes_do_yaml():
-    cfg = carregar(Path(__file__).parent.parent / "config" / "assuntos.yaml")
+    cfg = config_de_teste()
     return [(s, f) for s in cfg.seguidos for f in s.fontes if f.tipo == "partyflock"]
 
 

@@ -3,8 +3,9 @@ from pathlib import Path
 
 import httpx
 import pytest
+from conftest import config_de_teste
 
-from personalnewsletter.config import Config, FonteGematsu, Seguido, carregar
+from personalnewsletter.config import Config, FonteGematsu, Seguido
 from personalnewsletter.dedup import deduplicar
 from personalnewsletter.filtro import filtrar
 from personalnewsletter.fontes import gematsu, rss
@@ -14,7 +15,7 @@ from personalnewsletter.orcamento import cortar
 
 # Feed real de 13/11 (20 anúncios de 11 a 13/11).
 FEED = Path(__file__).parent / "fixtures" / "gematsu" / "release_dates.xml"
-CFG = carregar(Path(__file__).parent.parent / "config" / "assuntos.yaml")
+CFG = config_de_teste()
 AGORA = datetime(2026, 11, 13, 12, 0, tzinfo=FUSO)
 SEMANA = Janela(AGORA - timedelta(days=7), AGORA, AGORA - timedelta(days=7))
 NOV13 = date(2026, 11, 13)

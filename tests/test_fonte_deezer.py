@@ -5,6 +5,7 @@ from pathlib import Path
 
 import httpx
 import pytest
+from conftest import config_de_teste
 
 from personalnewsletter import edicao
 from personalnewsletter.config import Config, FonteDeezer, Seguido
@@ -188,9 +189,8 @@ def test_musica_so_e_consultada_no_sabado_e_com_a_semana(tmp_path):
 
 
 def _ids_do_yaml():
-    from personalnewsletter.config import carregar
 
-    cfg = carregar(Path(__file__).parent.parent / "config" / "assuntos.yaml")
+    cfg = config_de_teste()
     return [(s.id, f.artista_id) for s in cfg.seguidos for f in s.fontes if f.tipo == "deezer"]
 
 

@@ -6,12 +6,12 @@ from pathlib import Path
 
 import httpx
 import pytest
+from conftest import config_de_teste
 
 from personalnewsletter import acervo, edicao
 from personalnewsletter.config import (
     Config,
     Seguido,
-    carregar,
 )
 from personalnewsletter.dedup import deduplicar
 from personalnewsletter.estado import Estado
@@ -301,12 +301,12 @@ def test_show_novo_chega_uma_vez_na_diaria(tmp_path):
 
 
 def _fontes_do_yaml():
-    cfg = carregar(Path(__file__).parent.parent / "config" / "assuntos.yaml")
+    cfg = config_de_teste()
     return [(s.id, f) for s in cfg.seguidos for f in s.fontes if f.tipo.startswith("ra_")]
 
 
 def test_yaml_artistas_e_selos_mandam_os_shows_para_shows():
-    cfg = carregar(Path(__file__).parent.parent / "config" / "assuntos.yaml")
+    cfg = config_de_teste()
     for s in cfg.seguidos:
         for f in s.fontes:
             if f.tipo in ("ra_artista", "ra_promotor"):
@@ -325,7 +325,7 @@ def test_ao_vivo_todo_id_do_ra_existe(seguido, fonte):
 
 
 def test_yaml_shows_dos_djs_na_europa_ocidental_e_central():
-    cfg = carregar(Path(__file__).parent.parent / "config" / "assuntos.yaml")
+    cfg = config_de_teste()
     djs = [s for s in cfg.seguidos if any(f.tipo == "ra_artista" for f in s.fontes)]
     assert len(djs) == 23  # Tri/xon (Trikk + Dixon) só tem lançamentos
     assert all(s.id != "trixon" for s in djs)
