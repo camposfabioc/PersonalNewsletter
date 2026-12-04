@@ -1,4 +1,4 @@
-# FabioNewsletter
+# PersonalNewsletter
 
 Um resumo diário que substitui o ato de seguir perfis em redes sociais: em vez de abrir o feed, o leitor recebe só as novidades que importam, agrupadas por assunto, num orçamento de ~5 minutos de leitura.
 

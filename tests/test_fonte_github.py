@@ -5,11 +5,11 @@ from pathlib import Path
 import httpx
 import pytest
 
-from fabionewsletter.config import Config, FonteGithubTrending, carregar
-from fabionewsletter.fontes import ErroDeFonte, github
-from fabionewsletter.formato import formatar_edicao
-from fabionewsletter.janela import FUSO, Janela
-from fabionewsletter.orcamento import cortar
+from personalnewsletter.config import Config, FonteGithubTrending, carregar
+from personalnewsletter.fontes import ErroDeFonte, github
+from personalnewsletter.formato import formatar_edicao
+from personalnewsletter.janela import FUSO, Janela
+from personalnewsletter.orcamento import cortar
 
 # github.com/trending?since=weekly em 13/11 (14 repositórios).
 PAGINA = Path(__file__).parent / "fixtures" / "github" / "trending_weekly.html"
@@ -84,7 +84,7 @@ def test_formato():
 
 @pytest.mark.live
 def test_ao_vivo_trending_ainda_tem_o_formato_esperado():
-    from fabionewsletter.fontes import cliente_http
+    from personalnewsletter.fontes import cliente_http
 
     with cliente_http() as http:
         novidades = github.coletar(FONTE, None, JANELA, http)

@@ -2,7 +2,7 @@ import textwrap
 
 import pytest
 
-from fabionewsletter.config import ErroDeConfiguracao, FonteEspn, carregar
+from personalnewsletter.config import ErroDeConfiguracao, FonteEspn, carregar
 
 VALIDO = """
 orcamento_minutos: {diaria: 5, sabado: 15}

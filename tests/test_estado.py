@@ -4,7 +4,7 @@ from zoneinfo import ZoneInfo
 
 import pytest
 
-from fabionewsletter.estado import MIGRACOES, Estado, NovidadeEntregue, Resto
+from personalnewsletter.estado import MIGRACOES, Estado, NovidadeEntregue, Resto
 
 AMS = ZoneInfo("Europe/Amsterdam")
 SEG = datetime(2026, 11, 9, 8, 0, tzinfo=AMS)
@@ -142,7 +142,7 @@ def test_fonte_desconhecida(estado):
 
 
 def test_itens_numerados_a_partir_de_1_e_feedback_vale_o_ultimo(estado):
-    from fabionewsletter.novidade import Novidade
+    from personalnewsletter.novidade import Novidade
 
     def nov(chave):
         return Novidade(
@@ -176,7 +176,7 @@ def test_feedback_de_item_inexistente_e_recusado(estado):
 
 
 def test_resto_ligado_a_ultima_mensagem_da_edicao_e_marcado_entregue(estado):
-    from fabionewsletter.novidade import Cobertura, Noticia, Novidade
+    from personalnewsletter.novidade import Cobertura, Noticia, Novidade
 
     def nov(chave, **kw):
         return Novidade(

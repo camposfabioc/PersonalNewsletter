@@ -2,11 +2,11 @@ from datetime import UTC, datetime, timedelta
 
 import pytest
 
-from fabionewsletter.config import Config
-from fabionewsletter.estado import Estado
-from fabionewsletter.novidade import Noticia, Novidade
-from fabionewsletter.orcamento import cortar
-from fabionewsletter.preferencias import VOTOS_POR_POSICAO, Preferencias
+from personalnewsletter.config import Config
+from personalnewsletter.estado import Estado
+from personalnewsletter.novidade import Noticia, Novidade
+from personalnewsletter.orcamento import cortar
+from personalnewsletter.preferencias import VOTOS_POR_POSICAO, Preferencias
 
 AGORA = datetime(2026, 11, 13, 8, 0, tzinfo=UTC)
 

@@ -4,15 +4,15 @@ from datetime import UTC, datetime, timedelta
 import httpx
 import pytest
 
-from fabionewsletter import edicao
-from fabionewsletter.afinidade import LIMIAR, calcular
-from fabionewsletter.config import Config
-from fabionewsletter.embeddings import Embeddings, ErroDeEmbedding
-from fabionewsletter.estado import Estado, ReacaoAoItem
-from fabionewsletter.janela import FUSO
-from fabionewsletter.novidade import Noticia, Novidade
-from fabionewsletter.orcamento import cortar
-from fabionewsletter.preferencias import Preferencias
+from personalnewsletter import edicao
+from personalnewsletter.afinidade import LIMIAR, calcular
+from personalnewsletter.config import Config
+from personalnewsletter.embeddings import Embeddings, ErroDeEmbedding
+from personalnewsletter.estado import Estado, ReacaoAoItem
+from personalnewsletter.janela import FUSO
+from personalnewsletter.novidade import Noticia, Novidade
+from personalnewsletter.orcamento import cortar
+from personalnewsletter.preferencias import Preferencias
 
 AGORA = datetime(2026, 11, 13, 8, 0, tzinfo=UTC)
 
@@ -151,7 +151,7 @@ def test_afinidade_nao_vence_uma_historia_com_mais_veiculos():
 
 
 def _cobertura(veiculo):
-    from fabionewsletter.novidade import Cobertura
+    from personalnewsletter.novidade import Cobertura
 
     return (Cobertura(chave="c", fonte="rss:y", veiculo=veiculo, titulo="t"),)
 

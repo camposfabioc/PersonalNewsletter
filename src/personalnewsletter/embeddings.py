@@ -60,7 +60,7 @@ class Ollama:
         return cls(
             http,
             url=os.environ.get("OLLAMA_URL", URL_PADRAO),
-            modelo=os.environ.get("FABIONEWSLETTER_EMBEDDINGS", MODELO_PADRAO),
+            modelo=os.environ.get("PERSONALNEWSLETTER_EMBEDDINGS", MODELO_PADRAO),
         )
 
     def calcular(self, textos: Sequence[str]) -> list[Vetor]:

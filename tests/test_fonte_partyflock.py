@@ -5,12 +5,12 @@ from pathlib import Path
 import httpx
 import pytest
 
-from fabionewsletter import edicao
-from fabionewsletter.config import Config, Seguido, carregar
-from fabionewsletter.estado import Estado
-from fabionewsletter.fontes import ErroDeFonte, Ritmo, partyflock
-from fabionewsletter.formato import formatar_edicao
-from fabionewsletter.janela import FUSO, Janela
+from personalnewsletter import edicao
+from personalnewsletter.config import Config, Seguido, carregar
+from personalnewsletter.estado import Estado
+from personalnewsletter.fontes import ErroDeFonte, Ritmo, partyflock
+from personalnewsletter.formato import formatar_edicao
+from personalnewsletter.janela import FUSO, Janela
 
 # Páginas reais de organização em 13/11.
 FIXTURES = Path(__file__).parent / "fixtures" / "partyflock"
@@ -212,7 +212,7 @@ def test_yaml_organizacoes_do_partyflock():
     ("seguido", "fonte"), _fontes_do_yaml(), ids=lambda x: getattr(x, "id", "")
 )
 def test_ao_vivo_organizacao_existe(seguido, fonte):
-    from fabionewsletter.fontes import cliente_http
+    from personalnewsletter.fontes import cliente_http
 
     with cliente_http() as http:
         pagina = partyflock.baixar(http, f"{partyflock.SITE}/organization/{fonte.organizacao_id}")

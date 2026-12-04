@@ -5,19 +5,19 @@ from pathlib import Path
 import httpx
 import pytest
 
-from fabionewsletter import acervo, edicao
-from fabionewsletter.agrupamento import (
+from personalnewsletter import acervo, edicao
+from personalnewsletter.agrupamento import (
     LIMIAR,
     Entregue,
     Raridade,
     agrupar,
     mesma_historia,
 )
-from fabionewsletter.config import Config
-from fabionewsletter.embeddings import PREFIXO, Embeddings, ErroDeEmbedding
-from fabionewsletter.estado import Estado
-from fabionewsletter.janela import FUSO
-from fabionewsletter.novidade import Noticia, Novidade
+from personalnewsletter.config import Config
+from personalnewsletter.embeddings import PREFIXO, Embeddings, ErroDeEmbedding
+from personalnewsletter.estado import Estado
+from personalnewsletter.janela import FUSO
+from personalnewsletter.novidade import Noticia, Novidade
 
 CALIBRACAO = json.loads(
     (Path(__file__).parent / "fixtures" / "agrupamento" / "pares.json").read_text()
@@ -259,7 +259,7 @@ def test_mesmo_veiculo_nao_se_junta_mesmo_com_titulo_de_molde():
 
 
 def test_mesmo_link_de_duas_fontes_conta_na_importancia():
-    from fabionewsletter.dedup import deduplicar
+    from personalnewsletter.dedup import deduplicar
 
     anthropic = _n("Introducing Claude Fable 5.2", "rss:anthropic", "Anthropic", assunto="ai")
     hn = _n("Claude Fable 5.2 and Mythos 5.2", "rss:hn", "Hacker News", assunto="ai")

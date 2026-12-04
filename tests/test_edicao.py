@@ -5,12 +5,12 @@ from datetime import UTC, datetime, timedelta
 import httpx
 import pytest
 
-from fabionewsletter import acervo, cli, edicao
-from fabionewsletter.config import Config
-from fabionewsletter.estado import Estado
-from fabionewsletter.formato import EDICAO_VAZIA
-from fabionewsletter.janela import FUSO
-from fabionewsletter.novidade import Jogo, Noticia, Novidade
+from personalnewsletter import acervo, cli, edicao
+from personalnewsletter.config import Config
+from personalnewsletter.estado import Estado
+from personalnewsletter.formato import EDICAO_VAZIA
+from personalnewsletter.janela import FUSO
+from personalnewsletter.novidade import Jogo, Noticia, Novidade
 
 QUI = datetime(2026, 11, 12, 8, 0, tzinfo=FUSO)
 

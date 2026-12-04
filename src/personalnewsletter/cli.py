@@ -1,6 +1,6 @@
-"""Linha de comando: `fabionewsletter edition [--dry-run] [--agora ISO] [--forcar]`,
-`fabionewsletter collect` (coleta periódica para o acervo, rodada pelo cron) e
-`fabionewsletter replies [--escutar]` (toques e mensagens do leitor; o serviço do systemd
+"""Linha de comando: `personalnewsletter edition [--dry-run] [--agora ISO] [--forcar]`,
+`personalnewsletter collect` (coleta periódica para o acervo, rodada pelo cron) e
+`personalnewsletter replies [--escutar]` (toques e mensagens do leitor; o serviço do systemd
 roda com `--escutar`)."""
 
 from __future__ import annotations
@@ -42,7 +42,7 @@ def main(argv: list[str] | None = None) -> int:
 
 
 def _parser() -> argparse.ArgumentParser:
-    p = argparse.ArgumentParser(prog="fabionewsletter")
+    p = argparse.ArgumentParser(prog="personalnewsletter")
     p.add_argument("--config", type=Path, default=CONFIG_PADRAO)
     p.add_argument("--banco", type=Path, default=CAMINHO_PADRAO, help="SQLite de estado")
     p.add_argument("--env", type=Path, default=Path(".env"))

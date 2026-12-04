@@ -62,7 +62,7 @@ class Ollama:
         return cls(
             http,
             url=os.environ.get("OLLAMA_URL", URL_PADRAO),
-            modelo=os.environ.get("FABIONEWSLETTER_TRADUCAO", MODELO_PADRAO),
+            modelo=os.environ.get("PERSONALNEWSLETTER_TRADUCAO", MODELO_PADRAO),
         )
 
     def traduzir(self, titulos: Sequence[str]) -> list[str]:

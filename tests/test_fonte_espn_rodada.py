@@ -6,12 +6,12 @@ from pathlib import Path
 import httpx
 import pytest
 
-from fabionewsletter import edicao
-from fabionewsletter.config import Config, FonteEspnRodada, carregar
-from fabionewsletter.estado import Estado
-from fabionewsletter.fontes import ErroDeFonte, espn_rodada
-from fabionewsletter.formato import formatar_edicao
-from fabionewsletter.janela import FUSO, janela_da_edicao
+from personalnewsletter import edicao
+from personalnewsletter.config import Config, FonteEspnRodada, carregar
+from personalnewsletter.estado import Estado
+from personalnewsletter.fontes import ErroDeFonte, espn_rodada
+from personalnewsletter.formato import formatar_edicao
+from personalnewsletter.janela import FUSO, janela_da_edicao
 
 # Rodada real de 21–23/11 (scoreboard por dia, gravado em 13/11).
 FIXTURES = Path(__file__).parent / "fixtures" / "espn_rodada"
@@ -137,7 +137,7 @@ def test_yaml_rodada_da_premier_league_em_esportes():
 
 @pytest.mark.live
 def test_ao_vivo_scoreboard_por_dia_responde():
-    from fabionewsletter.fontes import buscar_json, cliente_http
+    from personalnewsletter.fontes import buscar_json, cliente_http
 
     with cliente_http() as http:
         dados = buscar_json(http, URL, {"dates": "20261121"})

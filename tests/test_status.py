@@ -3,13 +3,13 @@ from datetime import UTC, datetime, timedelta
 import httpx
 import pytest
 
-from fabionewsletter import edicao
-from fabionewsletter.bot import Texto
-from fabionewsletter.botoes import Botoes
-from fabionewsletter.config import Config
-from fabionewsletter.estado import Estado
-from fabionewsletter.janela import FUSO
-from fabionewsletter.status import avisos_de_fontes, montar_status, nomes_das_fontes
+from personalnewsletter import edicao
+from personalnewsletter.bot import Texto
+from personalnewsletter.botoes import Botoes
+from personalnewsletter.config import Config
+from personalnewsletter.estado import Estado
+from personalnewsletter.janela import FUSO
+from personalnewsletter.status import avisos_de_fontes, montar_status, nomes_das_fontes
 
 AGORA = datetime(2026, 11, 13, 8, 0, tzinfo=FUSO)
 PORTAL = "rss:https://portaldobitcoin.uol.com.br/feed/"
@@ -156,7 +156,7 @@ def _executar(estado, **kw):
 
 
 def test_rodape_da_edicao_traz_a_fonte_com_duas_falhas(estado):
-    from fabionewsletter.novidade import Noticia, Novidade
+    from personalnewsletter.novidade import Noticia, Novidade
 
     def coletar(fonte, seguido, janela, http):
         if fonte.chave == PORTAL:

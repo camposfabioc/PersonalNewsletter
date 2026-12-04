@@ -4,9 +4,9 @@ from datetime import UTC, datetime, timedelta
 
 import pytest
 
-from fabionewsletter import acervo
-from fabionewsletter.estado import MIGRACOES, Estado
-from fabionewsletter.novidade import Jogo, Noticia, Novidade, de_dict, para_dict
+from personalnewsletter import acervo
+from personalnewsletter.estado import MIGRACOES, Estado
+from personalnewsletter.novidade import Jogo, Noticia, Novidade, de_dict, para_dict
 
 AGORA = datetime(2026, 11, 12, 7, 0, tzinfo=UTC)
 

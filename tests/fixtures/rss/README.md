@@ -15,5 +15,5 @@ Feeds reais gravados em 12/11/2026 (~17:40 Amsterdam), sem edição:
 `casos.xml` é escrito à mão: data `-0300` e `+0100`, entradas sem data/link/título, link com
 `utm_*` e fragmento, entidades HTML, categoria em branco e um "The post-" que não é rodapé.
 
-Para regravar: `curl -sL -A "FabioNewsletter/0.1 (+uso pessoal)" -o <arquivo> <url>` e ajustar
+Para regravar: `curl -sL -A "personalnewsletter/0.1 (+uso pessoal)" -o <arquivo> <url>` e ajustar
 os valores esperados em `tests/test_rss.py` a partir do arquivo novo.

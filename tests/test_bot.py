@@ -1,9 +1,9 @@
 import httpx
 import pytest
 
-from fabionewsletter.bot import Bot, Texto, Toque, evento, tratador_padrao
-from fabionewsletter.estado import Estado
-from fabionewsletter.telegram import ErroTelegram
+from personalnewsletter.bot import Bot, Texto, Toque, evento, tratador_padrao
+from personalnewsletter.estado import Estado
+from personalnewsletter.telegram import ErroTelegram
 
 LEITOR = "42"
 

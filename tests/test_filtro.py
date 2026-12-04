@@ -6,13 +6,13 @@ from pathlib import Path
 import httpx
 import pytest
 
-from fabionewsletter import edicao
-from fabionewsletter.config import Config, Filtro, FonteRss, carregar
-from fabionewsletter.estado import Estado
-from fabionewsletter.filtro import filtrar, motivo, partes, passa
-from fabionewsletter.fontes import rss
-from fabionewsletter.janela import FUSO, janela_da_edicao
-from fabionewsletter.novidade import Noticia, Novidade
+from personalnewsletter import edicao
+from personalnewsletter.config import Config, Filtro, FonteRss, carregar
+from personalnewsletter.estado import Estado
+from personalnewsletter.filtro import filtrar, motivo, partes, passa
+from personalnewsletter.fontes import rss
+from personalnewsletter.janela import FUSO, janela_da_edicao
+from personalnewsletter.novidade import Noticia, Novidade
 
 RAIZ = Path(__file__).parent.parent
 CFG = carregar(RAIZ / "config" / "assuntos.yaml")

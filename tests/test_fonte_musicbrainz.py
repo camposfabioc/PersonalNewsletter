@@ -7,13 +7,13 @@ import httpx
 import pytest
 from test_fonte_deezer import buscar_fixture as buscar_deezer
 
-from fabionewsletter import edicao
-from fabionewsletter.config import Config, FonteMusicBrainz, Seguido
-from fabionewsletter.dedup import deduplicar
-from fabionewsletter.estado import Estado
-from fabionewsletter.fontes import ErroDeFonte, buscar_json, musicbrainz
-from fabionewsletter.janela import FUSO, Janela, janela_da_edicao
-from fabionewsletter.novidade import chave_de_lancamento
+from personalnewsletter import edicao
+from personalnewsletter.config import Config, FonteMusicBrainz, Seguido
+from personalnewsletter.dedup import deduplicar
+from personalnewsletter.estado import Estado
+from personalnewsletter.fontes import ErroDeFonte, buscar_json, musicbrainz
+from personalnewsletter.janela import FUSO, Janela, janela_da_edicao
+from personalnewsletter.novidade import chave_de_lancamento
 
 # Listagens reais de 12/11 (enxugadas: só os campos que a Fonte lê).
 FIXTURES = Path(__file__).parent / "fixtures" / "musicbrainz"
@@ -152,8 +152,8 @@ def test_chave_igual_a_da_deezer_mesmo_com_hifen_unicode():
 
 
 def test_lancamento_de_artista_seguido_no_selo_seguido_chega_uma_vez_com_o_link_da_deezer():
-    from fabionewsletter.config import FonteDeezer
-    from fabionewsletter.fontes import deezer
+    from personalnewsletter.config import FonteDeezer
+    from personalnewsletter.fontes import deezer
 
     jimi_fonte = FonteDeezer(tipo="deezer", artista_id=4314576)
     jimi = Seguido(id="jimi-jules", nome="Jimi Jules", assunto="musica", fontes=[jimi_fonte])
@@ -241,7 +241,7 @@ def test_musicbrainz_entra_no_sabado(tmp_path):
 
 
 def _selos_do_yaml():
-    from fabionewsletter.config import carregar
+    from personalnewsletter.config import carregar
 
     cfg = carregar(Path(__file__).parent.parent / "config" / "assuntos.yaml")
     return [(s.id, f.selo_mbid) for s in cfg.seguidos for f in s.fontes if f.tipo == "musicbrainz"]
@@ -250,7 +250,7 @@ def _selos_do_yaml():
 @pytest.mark.live
 @pytest.mark.parametrize(("seguido", "mbid"), _selos_do_yaml())
 def test_ao_vivo_todo_selo_do_yaml_existe_e_tem_lancamentos(seguido, mbid):
-    from fabionewsletter.fontes import cliente_http
+    from personalnewsletter.fontes import cliente_http
 
     with cliente_http() as http:
         lancamentos = musicbrainz._lancamentos(http, mbid, buscar_json, musicbrainz.RITMO)

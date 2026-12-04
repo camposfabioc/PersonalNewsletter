@@ -2,7 +2,7 @@ from datetime import UTC, datetime, timedelta
 
 import pytest
 
-from fabionewsletter.janela import FUSO, janela_da_edicao, tipo_da_edicao
+from personalnewsletter.janela import FUSO, janela_da_edicao, tipo_da_edicao
 
 
 def ams(*args, **kwargs):

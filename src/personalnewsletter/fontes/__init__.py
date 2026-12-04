@@ -8,7 +8,7 @@ from typing import Any
 
 import httpx
 
-USER_AGENT = "FabioNewsletter/0.1 (+uso pessoal)"
+USER_AGENT = "PersonalNewsletter/0.1 (+uso pessoal)"
 
 
 class Ritmo:

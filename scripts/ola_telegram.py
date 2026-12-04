@@ -5,7 +5,7 @@ Uso: .venv/bin/python scripts/ola_telegram.py
 
 from dotenv import load_dotenv
 
-from fabionewsletter.telegram import Botao, Telegram, escapar
+from personalnewsletter.telegram import Botao, Telegram, escapar
 
 load_dotenv()
 bot = Telegram.do_ambiente()

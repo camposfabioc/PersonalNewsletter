@@ -8,10 +8,10 @@ from pathlib import Path
 
 import pytest
 
-from fabionewsletter.config import Config, carregar
-from fabionewsletter.formato import EDICAO_VAZIA, formatar_edicao
-from fabionewsletter.janela import FUSO
-from fabionewsletter.novidade import Jogo, Novidade
+from personalnewsletter.config import Config, carregar
+from personalnewsletter.formato import EDICAO_VAZIA, formatar_edicao
+from personalnewsletter.janela import FUSO
+from personalnewsletter.novidade import Jogo, Novidade
 
 SNAPSHOTS = Path(__file__).parent / "snapshots"
 CFG = carregar(Path(__file__).parent.parent / "config" / "assuntos.yaml")
@@ -190,7 +190,7 @@ def test_horario_dos_jogos_de_hoje(inicio, esperado):
 def test_resto_compacto_agrupa_por_assunto_na_ordem_e_escapa():
     from datetime import datetime
 
-    from fabionewsletter.formato import formatar_resto
+    from personalnewsletter.formato import formatar_resto
 
     def n(chave, titulo, assunto, url=None):
         return Novidade(

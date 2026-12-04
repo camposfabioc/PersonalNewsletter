@@ -7,18 +7,18 @@ from pathlib import Path
 import httpx
 import pytest
 
-from fabionewsletter import acervo, edicao
-from fabionewsletter.config import (
+from personalnewsletter import acervo, edicao
+from personalnewsletter.config import (
     Config,
     Seguido,
     carregar,
 )
-from fabionewsletter.dedup import deduplicar
-from fabionewsletter.estado import Estado
-from fabionewsletter.fontes import ErroDeFonte, Ritmo, ra
-from fabionewsletter.formato import formatar_edicao
-from fabionewsletter.janela import FUSO, Janela
-from fabionewsletter.novidade import de_dict, para_dict
+from personalnewsletter.dedup import deduplicar
+from personalnewsletter.estado import Estado
+from personalnewsletter.fontes import ErroDeFonte, Ritmo, ra
+from personalnewsletter.formato import formatar_edicao
+from personalnewsletter.janela import FUSO, Janela
+from personalnewsletter.novidade import de_dict, para_dict
 
 # Respostas reais do RA em 13/11 (consulta da própria Fonte).
 FIXTURES = Path(__file__).parent / "fixtures" / "ra"
@@ -318,7 +318,7 @@ def test_yaml_artistas_e_selos_mandam_os_shows_para_shows():
 @pytest.mark.live
 @pytest.mark.parametrize(("seguido", "fonte"), _fontes_do_yaml())
 def test_ao_vivo_todo_id_do_ra_existe(seguido, fonte):
-    from fabionewsletter.fontes import cliente_http
+    from personalnewsletter.fontes import cliente_http
 
     with cliente_http() as http:
         ra.eventos(fonte, http)  # ErroDeFonte se o id não existir

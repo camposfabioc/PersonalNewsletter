@@ -2,8 +2,8 @@ from datetime import UTC, datetime
 
 import pytest
 
-from fabionewsletter.bot import Texto, Toque
-from fabionewsletter.botoes import (
+from personalnewsletter.bot import Texto, Toque
+from personalnewsletter.botoes import (
     SEM_BOTOES,
     SEM_SILENCIOS,
     SO_BOTOES,
@@ -11,10 +11,10 @@ from fabionewsletter.botoes import (
     teclado_numerado,
     teclado_submenu,
 )
-from fabionewsletter.config import Config
-from fabionewsletter.estado import Estado
-from fabionewsletter.novidade import Noticia, Novidade
-from fabionewsletter.telegram import ErroTelegram
+from personalnewsletter.config import Config
+from personalnewsletter.estado import Estado
+from personalnewsletter.novidade import Noticia, Novidade
+from personalnewsletter.telegram import ErroTelegram
 
 CFG = Config.model_validate(
     {

@@ -5,11 +5,11 @@ from pathlib import Path
 
 import httpx
 
-from fabionewsletter.config import carregar
-from fabionewsletter.filtro import filtrar
-from fabionewsletter.fontes import rss
-from fabionewsletter.janela import FUSO, Janela
-from fabionewsletter.orcamento import cortar
+from personalnewsletter.config import carregar
+from personalnewsletter.filtro import filtrar
+from personalnewsletter.fontes import rss
+from personalnewsletter.janela import FUSO, Janela
+from personalnewsletter.orcamento import cortar
 
 FIXTURES = Path(__file__).parent / "fixtures" / "local"
 CFG = carregar(Path(__file__).parent.parent / "config" / "assuntos.yaml")

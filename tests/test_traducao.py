@@ -4,11 +4,11 @@ from datetime import UTC, datetime, timedelta
 import httpx
 import pytest
 
-from fabionewsletter import edicao, traducao
-from fabionewsletter.config import Config
-from fabionewsletter.estado import Estado
-from fabionewsletter.janela import FUSO, Janela
-from fabionewsletter.novidade import Noticia, Novidade
+from personalnewsletter import edicao, traducao
+from personalnewsletter.config import Config
+from personalnewsletter.estado import Estado
+from personalnewsletter.janela import FUSO, Janela
+from personalnewsletter.novidade import Noticia, Novidade
 
 AGORA = datetime(2026, 11, 14, 8, 0, tzinfo=FUSO)
 

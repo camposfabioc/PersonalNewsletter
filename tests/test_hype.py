@@ -1,10 +1,10 @@
 from dataclasses import replace
 from datetime import UTC, date, datetime
 
-from fabionewsletter.config import Config
-from fabionewsletter.hype import aplicar
-from fabionewsletter.novidade import LancamentoJogo, Noticia, Novidade
-from fabionewsletter.orcamento import cortar
+from personalnewsletter.config import Config
+from personalnewsletter.hype import aplicar
+from personalnewsletter.novidade import LancamentoJogo, Noticia, Novidade
+from personalnewsletter.orcamento import cortar
 
 AGORA = datetime(2026, 11, 14, 8, 0, tzinfo=UTC)
 
@@ -120,7 +120,7 @@ def test_lancamento_de_jogo_seguido_vem_antes_do_mais_citado():
 
 
 def test_hype_sobrevive_ao_json_do_acervo():
-    from fabionewsletter.novidade import de_dict, para_dict
+    from personalnewsletter.novidade import de_dict, para_dict
 
     n = aplicar([_lancamento("Dome Keeper")], [_noticia("Dome Keeper review", "VGC")])[0]
     assert de_dict(para_dict(n)).lancamento_jogo.hype == 1

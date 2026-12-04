@@ -1,6 +1,6 @@
 import pytest
 
-from fabionewsletter.fontes import Ritmo, deezer
+from personalnewsletter.fontes import Ritmo, deezer
 
 
 @pytest.fixture(autouse=True)

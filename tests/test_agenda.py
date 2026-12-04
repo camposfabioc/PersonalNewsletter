@@ -5,12 +5,12 @@ from datetime import date, datetime, timedelta
 import httpx
 import pytest
 
-from fabionewsletter import edicao
-from fabionewsletter.config import Config
-from fabionewsletter.estado import Estado
-from fabionewsletter.formato import formatar_edicao
-from fabionewsletter.janela import FUSO, fim_da_agenda
-from fabionewsletter.novidade import Lancamento, Novidade, Show
+from personalnewsletter import edicao
+from personalnewsletter.config import Config
+from personalnewsletter.estado import Estado
+from personalnewsletter.formato import formatar_edicao
+from personalnewsletter.janela import FUSO, fim_da_agenda
+from personalnewsletter.novidade import Lancamento, Novidade, Show
 
 SAB = datetime(2026, 11, 14, 8, 0, tzinfo=FUSO)
 SEX = SAB - timedelta(days=1)
@@ -239,7 +239,7 @@ def test_shows_do_acervo_so_os_que_ainda_nao_passaram(estado):
 
 
 def _entregue(n):
-    from fabionewsletter.estado import NovidadeEntregue
+    from personalnewsletter.estado import NovidadeEntregue
 
     return NovidadeEntregue(n.chave, n.assunto, n.tipo, n.titulo, n.url, n.seguido)
 

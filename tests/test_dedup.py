@@ -2,9 +2,9 @@ from dataclasses import replace
 from datetime import UTC, datetime, timedelta
 from zoneinfo import ZoneInfo
 
-from fabionewsletter.dedup import deduplicar
-from fabionewsletter.estado import Estado, NovidadeEntregue
-from fabionewsletter.novidade import Jogo, Novidade
+from personalnewsletter.dedup import deduplicar
+from personalnewsletter.estado import Estado, NovidadeEntregue
+from personalnewsletter.novidade import Jogo, Novidade
 
 AMS = ZoneInfo("Europe/Amsterdam")
 

@@ -1,5 +1,5 @@
-import fabionewsletter
+import personalnewsletter
 
 
 def test_pacote_importa():
-    assert fabionewsletter.__version__
+    assert personalnewsletter.__version__

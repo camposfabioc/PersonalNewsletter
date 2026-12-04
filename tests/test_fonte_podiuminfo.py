@@ -4,10 +4,10 @@ from pathlib import Path
 import httpx
 import pytest
 
-from fabionewsletter.config import Config, carregar
-from fabionewsletter.filtro import filtrar, seguido_citado
-from fabionewsletter.fontes import rss
-from fabionewsletter.janela import FUSO, Janela
+from personalnewsletter.config import Config, carregar
+from personalnewsletter.filtro import filtrar, seguido_citado
+from personalnewsletter.fontes import rss
+from personalnewsletter.janela import FUSO, Janela
 
 # Feed real de 13/11 (10 anúncios, nenhum de Seguido) + 3 itens sintéticos marcados no arquivo.
 FEED = Path(__file__).parent / "fixtures" / "podiuminfo" / "news.xml"
@@ -90,7 +90,7 @@ def test_cita_seguidos_so_no_filtro_do_assunto():
 
 @pytest.mark.live
 def test_ao_vivo_feed_do_podiuminfo_responde():
-    from fabionewsletter.fontes import cliente_http
+    from personalnewsletter.fontes import cliente_http
 
     with cliente_http() as http:
         entradas = rss.buscar_entradas(http, _podiuminfo().url)

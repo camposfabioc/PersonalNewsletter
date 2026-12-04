@@ -8,12 +8,12 @@ import pytest
 from test_fonte_musicbrainz import SLACKER
 from test_fonte_musicbrainz import buscar_fixture as buscar_mb
 
-from fabionewsletter import edicao
-from fabionewsletter.config import Config, FonteDeezerSelo, Seguido, carregar
-from fabionewsletter.dedup import deduplicar
-from fabionewsletter.estado import Estado
-from fabionewsletter.fontes import ErroDeFonte, Ritmo, deezer, musicbrainz
-from fabionewsletter.janela import FUSO, Janela, janela_da_edicao
+from personalnewsletter import edicao
+from personalnewsletter.config import Config, FonteDeezerSelo, Seguido, carregar
+from personalnewsletter.dedup import deduplicar
+from personalnewsletter.estado import Estado
+from personalnewsletter.fontes import ErroDeFonte, Ritmo, deezer, musicbrainz
+from personalnewsletter.janela import FUSO, Janela, janela_da_edicao
 
 # Busca real de 12/11 (64 álbuns) e os detalhes dos 20 de maior id, enxugados.
 FIXTURES = Path(__file__).parent / "fixtures" / "deezer_selo"
@@ -191,7 +191,7 @@ def _selos_do_yaml():
 @pytest.mark.live
 @pytest.mark.parametrize(("seguido", "fonte"), _selos_do_yaml())
 def test_ao_vivo_a_busca_do_selo_acha_albuns_dele(seguido, fonte):
-    from fabionewsletter.fontes import cliente_http
+    from personalnewsletter.fontes import cliente_http
 
     with cliente_http() as http:
         consultar = deezer._consultor(http, deezer.buscar_json, Ritmo(0.1))

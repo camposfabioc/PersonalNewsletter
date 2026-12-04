@@ -6,13 +6,13 @@ from pathlib import Path
 import httpx
 import pytest
 
-from fabionewsletter import edicao
-from fabionewsletter.config import Config, FonteDeezer, Seguido
-from fabionewsletter.dedup import deduplicar
-from fabionewsletter.estado import Estado
-from fabionewsletter.fontes import ErroDeFonte, deezer
-from fabionewsletter.formato import formatar_edicao
-from fabionewsletter.janela import FUSO, janela_da_edicao
+from personalnewsletter import edicao
+from personalnewsletter.config import Config, FonteDeezer, Seguido
+from personalnewsletter.dedup import deduplicar
+from personalnewsletter.estado import Estado
+from personalnewsletter.fontes import ErroDeFonte, deezer
+from personalnewsletter.formato import formatar_edicao
+from personalnewsletter.janela import FUSO, janela_da_edicao
 
 FIXTURES = Path(__file__).parent / "fixtures" / "deezer"
 ARTISTAS = {4314576: "jimi_jules", 179975: "solomun", 30: "eric_prydz"}
@@ -188,7 +188,7 @@ def test_musica_so_e_consultada_no_sabado_e_com_a_semana(tmp_path):
 
 
 def _ids_do_yaml():
-    from fabionewsletter.config import carregar
+    from personalnewsletter.config import carregar
 
     cfg = carregar(Path(__file__).parent.parent / "config" / "assuntos.yaml")
     return [(s.id, f.artista_id) for s in cfg.seguidos for f in s.fontes if f.tipo == "deezer"]
@@ -197,7 +197,7 @@ def _ids_do_yaml():
 @pytest.mark.live
 @pytest.mark.parametrize(("seguido", "artista_id"), _ids_do_yaml())
 def test_ao_vivo_todo_artista_do_yaml_existe_e_tem_lancamentos(seguido, artista_id):
-    from fabionewsletter.fontes import cliente_http
+    from personalnewsletter.fontes import cliente_http
 
     with cliente_http() as http:
         consultar = deezer._consultor(http, deezer.buscar_json, deezer.Ritmo(0.1))

@@ -3,7 +3,7 @@ import json
 import httpx
 import pytest
 
-from fabionewsletter.telegram import (
+from personalnewsletter.telegram import (
     LIMITE,
     Botao,
     ErroTelegram,

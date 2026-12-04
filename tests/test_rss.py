@@ -5,9 +5,9 @@ import feedparser
 import httpx
 import pytest
 
-from fabionewsletter.config import FonteRss, Seguido
-from fabionewsletter.fontes import ErroDeFonte, rss
-from fabionewsletter.janela import FUSO, janela_da_edicao
+from personalnewsletter.config import FonteRss, Seguido
+from personalnewsletter.fontes import ErroDeFonte, rss
+from personalnewsletter.janela import FUSO, janela_da_edicao
 
 FIXTURES = Path(__file__).parent / "fixtures" / "rss"
 
@@ -176,14 +176,14 @@ def test_feed_vazio_e_so_nada_novo():
     ],
 )
 def test_ao_vivo_feeds_continuam_legiveis(url):
-    from fabionewsletter.fontes import cliente_http
+    from personalnewsletter.fontes import cliente_http
 
     with cliente_http() as http:
         assert rss.buscar_entradas(http, url)
 
 
 def _feeds_do_yaml():
-    from fabionewsletter.config import carregar
+    from personalnewsletter.config import carregar
 
     cfg = carregar(Path(__file__).parent.parent / "config" / "assuntos.yaml")
     fontes = [f for a in cfg.assuntos.values() for f in a.fontes]
@@ -194,7 +194,7 @@ def _feeds_do_yaml():
 @pytest.mark.live
 @pytest.mark.parametrize("url", _feeds_do_yaml())
 def test_ao_vivo_todo_feed_do_yaml_responde_com_entradas(url):
-    from fabionewsletter.fontes import cliente_http
+    from personalnewsletter.fontes import cliente_http
 
     with cliente_http() as http:
         assert rss.buscar_entradas(http, url)

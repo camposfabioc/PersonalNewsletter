@@ -6,9 +6,9 @@ from pathlib import Path
 import httpx
 import pytest
 
-from fabionewsletter.config import FonteEspn, Seguido
-from fabionewsletter.fontes import ErroDeFonte, buscar_json, espn
-from fabionewsletter.janela import FUSO, janela_da_edicao
+from personalnewsletter.config import FonteEspn, Seguido
+from personalnewsletter.fontes import ErroDeFonte, buscar_json, espn
+from personalnewsletter.janela import FUSO, janela_da_edicao
 
 FIXTURES = Path(__file__).parent / "fixtures" / "espn"
 
@@ -246,7 +246,7 @@ def test_buscar_json_resposta_que_nao_e_json():
 @pytest.mark.live
 @pytest.mark.parametrize("fonte", [SPURS, CHELSEA, SAO_PAULO, PSV], ids=lambda f: f.chave)
 def test_ao_vivo_a_espn_ainda_responde_no_formato_esperado(fonte):
-    from fabionewsletter.fontes import cliente_http
+    from personalnewsletter.fontes import cliente_http
 
     agora = datetime.now(FUSO)
     with cliente_http() as http:

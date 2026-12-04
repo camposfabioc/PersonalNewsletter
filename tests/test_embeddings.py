@@ -6,7 +6,7 @@ from datetime import UTC, datetime, timedelta
 import httpx
 import pytest
 
-from fabionewsletter.embeddings import (
+from personalnewsletter.embeddings import (
     PREFIXO,
     RETENCAO,
     Embeddings,
@@ -14,7 +14,7 @@ from fabionewsletter.embeddings import (
     Ollama,
     similaridade,
 )
-from fabionewsletter.estado import Estado
+from personalnewsletter.estado import Estado
 
 AGORA = datetime(2026, 11, 12, 7, 0, tzinfo=UTC)
 

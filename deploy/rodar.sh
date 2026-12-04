@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Wrapper de cron. No Pi, crontab do usuário:
-#   0 8 * * *     $HOME/FabioNewsletter/deploy/rodar.sh            # Edição
-#   40 */3 * * *  $HOME/FabioNewsletter/deploy/rodar.sh collect    # coleta para o acervo
+#   0 8 * * *     $HOME/PersonalNewsletter/deploy/rodar.sh            # Edição
+#   40 */3 * * *  $HOME/PersonalNewsletter/deploy/rodar.sh collect    # coleta para o acervo
 # Sem subcomando é `edition`; argumentos extras vão para o subcomando (ex.: --dry-run).
 set -euo pipefail
 
@@ -13,7 +13,7 @@ if [[ "${1:-}" == "edition" || "${1:-}" == "collect" ]]; then
     shift
 fi
 
-ESTADO_LOG="${FABIONEWSLETTER_LOG_DIR:-$HOME/.local/state/fabionewsletter}"
+ESTADO_LOG="${PERSONALNEWSLETTER_LOG_DIR:-$HOME/.local/state/personalnewsletter}"
 LOG="$ESTADO_LOG/$COMANDO.log"
 mkdir -p "$ESTADO_LOG" data
 
@@ -33,5 +33,5 @@ fi
 {
     echo "=== $(date -Is) $COMANDO $* ==="
     # A CLI lê .env, config/assuntos.yaml e data/estado.sqlite relativos a este diretório.
-    .venv/bin/fabionewsletter "$COMANDO" "$@"
+    .venv/bin/personalnewsletter "$COMANDO" "$@"
 } >> "$LOG" 2>&1

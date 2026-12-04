@@ -5,10 +5,10 @@ from pathlib import Path
 
 import httpx
 
-from fabionewsletter.config import FonteEspn, Seguido
-from fabionewsletter.fontes import espn
-from fabionewsletter.janela import FUSO, janela_da_edicao
-from fabionewsletter.novidade import Jogo
+from personalnewsletter.config import FonteEspn, Seguido
+from personalnewsletter.fontes import espn
+from personalnewsletter.janela import FUSO, janela_da_edicao
+from personalnewsletter.novidade import Jogo
 
 FIXTURES = Path(__file__).parent / "fixtures" / "espn"
 

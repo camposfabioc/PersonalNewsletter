@@ -4,13 +4,13 @@ from datetime import UTC, datetime, timedelta
 import httpx
 import pytest
 
-from fabionewsletter import edicao
-from fabionewsletter.config import Config
-from fabionewsletter.estado import Estado, Resto
-from fabionewsletter.formato import formatar_edicao
-from fabionewsletter.janela import FUSO
-from fabionewsletter.novidade import Cobertura, Jogo, Noticia, Novidade
-from fabionewsletter.orcamento import (
+from personalnewsletter import edicao
+from personalnewsletter.config import Config
+from personalnewsletter.estado import Estado, Resto
+from personalnewsletter.formato import formatar_edicao
+from personalnewsletter.janela import FUSO
+from personalnewsletter.novidade import Cobertura, Jogo, Noticia, Novidade
+from personalnewsletter.orcamento import (
     PALAVRAS_POR_MINUTO,
     SEGUNDOS_POR_ITEM,
     aviso_de_omitidas,

@@ -6,10 +6,10 @@ import feedparser
 import httpx
 import pytest
 
-from fabionewsletter.config import FonteEspn, Seguido
-from fabionewsletter.fontes import espn, relato, rss
-from fabionewsletter.janela import FUSO, janela_da_edicao
-from fabionewsletter.novidade import Jogo
+from personalnewsletter.config import FonteEspn, Seguido
+from personalnewsletter.fontes import espn, relato, rss
+from personalnewsletter.janela import FUSO, janela_da_edicao
+from personalnewsletter.novidade import Jogo
 
 FIXTURES = Path(__file__).parent / "fixtures"
 GAZETA = FIXTURES / "relatos" / "gazeta_sao_paulo.xml"
@@ -148,7 +148,7 @@ def test_gazeta_fora_do_ar_mantem_o_resultado_sem_relato():
 
 @pytest.mark.live
 def test_ao_vivo_feed_da_gazeta_responde():
-    from fabionewsletter.fontes import cliente_http
+    from personalnewsletter.fontes import cliente_http
 
     with cliente_http() as http:
         assert rss.buscar_entradas(http, URL_GAZETA)
