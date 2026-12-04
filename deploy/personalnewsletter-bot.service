@@ -1,6 +1,6 @@
 # Serviço de usuário no Pi: lê os toques nos botões e as mensagens do leitor (passo 3.1).
 # Instalação (uma vez):
-#   sudo loginctl enable-linger user          # sobe no boot sem sessão aberta
+#   sudo loginctl enable-linger "$USER"         # sobe no boot sem sessão aberta
 #   mkdir -p ~/.config/systemd/user
 #   ln -sf ~/PersonalNewsletter/deploy/personalnewsletter-bot.service ~/.config/systemd/user/
 #   systemctl --user daemon-reload
