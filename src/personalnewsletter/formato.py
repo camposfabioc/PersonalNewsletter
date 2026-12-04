@@ -1,4 +1,4 @@
-"""Formatação da Edição em HTML do Telegram (spec 5.4 e 5.5).
+"""Formatação da Edição em HTML do Telegram.
 
 Uma mensagem por Assunto, na ordem de prioridade; Novidades numeradas por mensagem (os números
 são os botões de Feedback). Seção vazia some; Edição vazia vira uma linha.
@@ -95,7 +95,7 @@ def formatar_edicao(
 
 
 def formatar_resto(omitidas: Sequence[Novidade], cfg: Config, quando: datetime) -> str:
-    """O "ver o resto" (spec 5.4): as omitidas de uma Edição, compactas: uma linha por título
+    """O "ver o resto": as omitidas de uma Edição, compactas: uma linha por título
     (com link), agrupadas por Assunto na ordem da Edição, sem numeração nem botões."""
     por_assunto: dict[str, list[Novidade]] = {}
     for n in omitidas:

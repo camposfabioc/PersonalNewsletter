@@ -1,4 +1,4 @@
-"""Fonte RSS/Atom genérica (spec 6): busca o feed, normaliza as entradas e recorta pela janela.
+"""Fonte RSS/Atom genérica: busca o feed, normaliza as entradas e recorta pela janela.
 
 O feedparser já devolve as datas em UTC, venham elas em `+0000`, `GMT`, `-0300` ou ISO 8601.
 Entrada sem título, link ou data é ignorada; um feed com entradas mas nenhuma utilizável é erro

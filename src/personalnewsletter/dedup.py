@@ -1,4 +1,4 @@
-"""Deduplicação determinística (spec 7.4): uma Novidade por chave, e nada que já foi entregue.
+"""Deduplicação determinística: uma Novidade por chave, e nada que já foi entregue.
 
 A chave vem da Fonte (jogo = tipo + data + times), então o mesmo jogo coletado pelas Fontes de
 dois Seguidos (PSV × Chelsea na Champions) tem a mesma chave. A deduplicação de notícias por

@@ -1,4 +1,4 @@
-"""Botões de Feedback das mensagens da Edição (spec 8.2).
+"""Botões de Feedback das mensagens da Edição.
 
 Cada mensagem de Assunto leva uma linha de números `[1] [2] [3]…`, um por Novidade. Tocar num
 número troca o teclado pelo submenu `👍 👎 🔇 ↩` daquele item; 👍/👎/🔇 registram o Feedback e

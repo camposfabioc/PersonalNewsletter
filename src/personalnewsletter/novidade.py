@@ -65,7 +65,7 @@ class Cobertura:
 @dataclass(frozen=True)
 class Noticia:
     veiculo: str  # nome da Fonte ("Ars Technica") ou o host do feed
-    idioma: str  # "pt", "en", "nl": holandês é traduzido na formatação (spec 5.5)
+    idioma: str  # "pt", "en", "nl": holandês é traduzido na formatação
     resumo: str = ""  # texto puro, cortado; para o Filtro e os embeddings
     tags: tuple[str, ...] = ()  # categorias do feed (o Filtro também olha aqui)
     cobertura: tuple[Cobertura, ...] = ()  # outras Fontes com a mesma história

@@ -1,4 +1,4 @@
-"""Orquestrador da Edição (spec 7): janela → coletar → dedup → formatar → enviar → registrar.
+"""Orquestrador da Edição: janela → coletar → dedup → formatar → enviar → registrar.
 
 Falha de uma Fonte não derruba a Edição (fica na saúde das Fontes). Falha geral vira uma linha
 de aviso no Telegram e uma Edição com status "falhou", que não move a janela.

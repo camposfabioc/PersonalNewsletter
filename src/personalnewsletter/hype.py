@@ -1,4 +1,4 @@
-"""Hype de lançamentos de jogos: quem aparece mais na imprensa (spec 5.4).
+"""Hype de lançamentos de jogos: quem aparece mais na imprensa.
 
 O Gematsu traz ~65 lançamentos por semana, a maioria indie. Para o sábado escolher os 5 mais
 famosos, o "hype" de um jogo é em **quantos veículos diferentes** os feeds de Games o citaram

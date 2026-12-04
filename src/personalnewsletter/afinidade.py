@@ -1,4 +1,4 @@
-"""Aprendizado por similaridade (spec 8.2): 👍/👎 deslocam a pontuação de notícias
+"""Aprendizado por similaridade: 👍/👎 deslocam a pontuação de notícias
 parecidas com as que o leitor reagiu.
 
 `afinidade` de uma notícia = soma, sobre as reações do leitor no mesmo Assunto, de

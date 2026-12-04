@@ -1,4 +1,4 @@
-"""Janela de novidade de uma Edição (spec 5.1).
+"""Janela de novidade de uma Edição.
 
 A janela vai do fim da última Edição entregue até agora, com teto de 3 dias. Os dias são
 contados no relógio de Amsterdam: "3 dias antes das 08:00" é 08:00, mesmo na semana em que

@@ -1,5 +1,5 @@
 # Assuntos, Seguidos e Fontes do PersonalNewsletter.
-# Vocabulário em GLOSSARY.md; regras em docs/spec.md (seções 5 e 6).
+# Vocabulário em GLOSSARY.md.
 # Validar com: .venv/bin/pytest tests/test_config_real.py
 # Seguidos: config/seguidos.yaml (pessoal, fora do git; modelo em config/seguidos.example.yaml)
 
@@ -7,11 +7,11 @@ orcamento_minutos:
   diaria: 5
   sabado: 30  # generoso para a 1ª Edição de sábado (leitor, 13/11); ajustar no 2.10
 
-# Ordem inicial (spec 5.3). As Preferências ajustam com o tempo.
+# Ordem inicial. As Preferências ajustam com o tempo.
 prioridade:
   [esportes, shows, ai, projetos-ai, milhas, games, espaco, eindhoven, cripto, musica]
 
-# edicoes: em quais Edições o Assunto entra (spec 5.2).
+# edicoes: em quais Edições o Assunto entra.
 #   teto: máximo de Novidades · so_seguidos: só Novidades de Seguidos
 #   janela: desde_ultima (padrão) ou semana
 assuntos:

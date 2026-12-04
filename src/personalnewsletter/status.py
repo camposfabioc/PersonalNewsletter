@@ -1,4 +1,4 @@
-"""Saúde das Fontes e o comando `/status` (spec 5.4 e 8.2).
+"""Saúde das Fontes e o comando `/status`.
 
 - **Rodapé da Edição**: Fonte com `MINIMO_DE_FALHAS` execuções seguidas sem dados vira uma linha
   "⚠️ Portal do Bitcoin sem dados há 2 dias" (no máximo `LIMITE_NO_RODAPE`; o resto vira "+N").

@@ -83,8 +83,7 @@ module that implements a term. Rough translation of the core vocabulary:
 - **Separate bot per project** ([ADR 0003](docs/adr/0003-bot-telegram-separado.md)): two
   processes polling one bot with `getUpdates` would steal each other's messages.
 
-Full specification: [docs/spec.md](docs/spec.md). Research notes with the measurements behind the
-choices: [docs/research/](docs/research/).
+Research notes with the measurements behind the choices: [docs/research/](docs/research/).
 
 ## Results and metrics
 
@@ -142,6 +141,10 @@ and `config/seguidos.yaml` (your Followed items, personal and git-ignored; start
 CI ([.github/workflows/ci.yml](.github/workflows/ci.yml)) runs ruff and `pytest -m "not live"` on
 every push and pull request, plus a gitleaks scan of the full history.
 
+The files in `tests/fixtures/` are recorded public responses from third-party feeds and APIs,
+kept only so the tests run offline. The [MIT license](LICENSE) covers this project's code, not
+that third-party content.
+
 ## Operation
 
 How it runs on the Pi. Paths assume the repo is cloned in `~/PersonalNewsletter`.
@@ -193,6 +196,6 @@ Secrets stay on the Pi: copy `.env` and `config/seguidos.yaml` there by hand, th
 - Some Filters are regexes tuned by hand to one reader's taste; they need retuning for another
   reader. The embedding thresholds were calibrated on a small labeled set (40 pairs).
 - Free-text feedback ("follow X", "less of Y") through the chat is not implemented yet; only
-  buttons are. The design is in [docs/spec.md](docs/spec.md).
+  buttons are.
 - Code, config keys and docs are in Portuguese by design (see the glossary section above).
 - Metrics are from one deployment and a few weeks of use; they are not a benchmark.

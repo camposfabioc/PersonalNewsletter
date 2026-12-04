@@ -1,4 +1,4 @@
-"""Preferências do leitor que moldam a Edição (spec 8.4).
+"""Preferências do leitor que moldam a Edição.
 
 Duas fontes, ambas no SQLite:
 - **Silêncios** (🔇): o que não aparece mais. Três alvos: um Seguido num Assunto, um veículo

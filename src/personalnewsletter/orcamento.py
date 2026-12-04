@@ -1,4 +1,4 @@
-"""Pontuação, tetos e Orçamento de Leitura (spec 5.3, 5.4 e 7.5–7.6).
+"""Pontuação, tetos e Orçamento de Leitura.
 
 1. **Pontuar** dentro de cada Assunto: primeiro Novidades de Seguidos (os de mais 👍 antes),
    depois importância (em quantos veículos a história saiu, mais a afinidade com o que o leitor

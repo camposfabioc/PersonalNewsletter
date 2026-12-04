@@ -1,4 +1,4 @@
-"""Tradução de títulos em holandês para inglês (spec 5.5): `gemma4:e2b` no Ollama do Pi.
+"""Tradução de títulos em holandês para inglês: `gemma4:e2b` no Ollama do Pi.
 
 Só os títulos que já entraram na Edição (depois do corte) são traduzidos, de uma vez, com
 saída em JSON Schema (uma tradução por título, na ordem). A tradução fica em cache no SQLite.

@@ -1,4 +1,4 @@
-"""Filtro de Assunto (spec 7): termos de inclusão e exclusão sobre o conteúdo.
+"""Filtro de Assunto: termos de inclusão e exclusão sobre o conteúdo.
 
 Os termos são regex comparados sem diferenciar maiúsculas **nem acentos** (o texto e os termos
 perdem os acentos antes), então `bonus` casa com "bônus" e `transferencia` com "Transferência".
