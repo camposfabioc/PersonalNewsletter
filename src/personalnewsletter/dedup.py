@@ -2,7 +2,7 @@
 
 A chave vem da Fonte (jogo = tipo + data + times), então o mesmo jogo coletado pelas Fontes de
 dois Seguidos (PSV × Chelsea na Champions) tem a mesma chave. A deduplicação de notícias por
-similaridade é outra etapa (passo 2.5).
+similaridade é outra etapa.
 """
 
 from __future__ import annotations

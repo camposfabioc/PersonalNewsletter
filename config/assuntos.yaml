@@ -1,6 +1,7 @@
 # Assuntos, Seguidos e Fontes do PersonalNewsletter.
-# Vocabulário em GLOSSARY.md; regras em spec.md (seções 5 e 6).
+# Vocabulário em GLOSSARY.md; regras em docs/spec.md (seções 5 e 6).
 # Validar com: .venv/bin/pytest tests/test_config_real.py
+# Seguidos: config/seguidos.yaml (pessoal, fora do git; modelo em config/seguidos.example.yaml)
 
 orcamento_minutos:
   diaria: 5
@@ -19,7 +20,7 @@ assuntos:
     emoji: ⚽🏀
     edicoes:
       diaria:
-      sabado:  # + rodada da Premier League do fim de semana (passo 2.11)
+      sabado:  # + rodada da Premier League do fim de semana
     fontes:
       - {tipo: espn_rodada, liga: eng.1}  # só no sábado: jogos de sábado a segunda
 
@@ -30,7 +31,7 @@ assuntos:
       diaria:
       sabado:
     # Notícias de shows (Podiuminfo, ~3/dia, em holandês) só quando o título cita um artista,
-    # selo ou festival Seguido (nome ou `apelidos`); os clubs ficam de fora (passo 2.9).
+    # selo ou festival Seguido (nome ou `apelidos`); os clubs ficam de fora.
     filtro:
       cita_seguidos: true
     fontes:
@@ -77,7 +78,7 @@ assuntos:
     edicoes:
       sabado: {teto: 10, janela: semana}  # top 10 (leitor, 22/11): repos/ferramentas mais falados da semana
     fontes:
-      - {tipo: github_trending, periodo: weekly}  # passo 4.4: ordem = estrelas ganhas na semana
+      - {tipo: github_trending, periodo: weekly}  # ordem = estrelas ganhas na semana
 
   milhas:
     nome: Milhas
@@ -162,7 +163,7 @@ assuntos:
         # opinião, enquetes e curiosidades
         - '^(poll|feature|talking point|opinion|random|reminder):|what we.ve been playing|\bponder|\bhopes\b|\bwish\b|\bvote\b|\bfans\b|traffic spikes|festival|concert|\b(merch|takeover)\b'
     fontes:
-      - {tipo: gematsu}  # datas de lançamento e adiamentos de PS5/Switch (passo 4.1); antes do RSS geral
+      - {tipo: gematsu}  # datas de lançamento e adiamentos de PS5/Switch; antes do RSS geral
       - {tipo: rss, nome: Gematsu, url: "https://www.gematsu.com/feed"}
       - {tipo: rss, nome: Eurogamer, url: "https://www.eurogamer.net/feed"}
       - {tipo: rss, nome: VGC, url: "https://www.videogameschronicle.com/feed/"}

@@ -1,4 +1,4 @@
-"""Cripto (passo 4.5): feeds reais de 13/11; o top 5 do sábado sai do agrupamento."""
+"""Cripto: feeds reais de 13/11; o top 5 do sábado sai do agrupamento."""
 
 from datetime import datetime, timedelta
 from pathlib import Path

@@ -1,11 +1,11 @@
-"""Pontuação, tetos e Orçamento de Leitura (passo 2.6; spec 5.3, 5.4 e 7.5–7.6).
+"""Pontuação, tetos e Orçamento de Leitura (spec 5.3, 5.4 e 7.5–7.6).
 
 1. **Pontuar** dentro de cada Assunto: primeiro Novidades de Seguidos (os de mais 👍 antes),
    depois importância (em quantos veículos a história saiu, mais a afinidade com o que o leitor
    curtiu, ±1 no máximo) e, no empate, a mais recente. É a ordem de exibição.
 2. **Teto** por Assunto na Edição (`teto` no YAML: AI 5/dia, Games 5 no sábado…): o que passa
    do teto fica omitido. Os lançamentos de games (`FORA_DO_TETO`) não disputam o teto das
-   notícias: vêm além delas (passo 4.1) e têm teto próprio, `teto_lancamentos` (sem ele, todos
+   notícias: vêm além delas e têm teto próprio, `teto_lancamentos` (sem ele, todos
    entram). Entre lançamentos vale o hype (`hype.py`): os mais citados na imprensa; no empate,
    o que sai primeiro.
 3. **Orçamento**: percorre os Assuntos na ordem de prioridade e inclui enquanto cabe; o que não

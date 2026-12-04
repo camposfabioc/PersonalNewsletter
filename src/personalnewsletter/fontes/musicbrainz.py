@@ -1,4 +1,4 @@
-"""Fonte MusicBrainz: lançamentos dos selos Seguidos (passo 2.7b). API pública, sem chave.
+"""Fonte MusicBrainz: lançamentos dos selos Seguidos. API pública, sem chave.
 
 - `ws/2/release?label=<mbid>` lista **todos** os lançamentos do selo, fora de ordem de data
   (páginas de 100); a busca por intervalo de datas não devolve nada. Filtra pela janela.
@@ -11,7 +11,7 @@
 - Chave igual à da Deezer (título + data): o mesmo lançamento chega uma vez, com o link da Deezer
   (os artistas vêm antes dos selos no YAML e, no selo, a Fonte da Deezer vem antes desta).
 
-Complemento da Fonte de selos da Deezer (`deezer.coletar_selo`, passo 2.7c): o MusicBrainz atrasa
+Complemento da Fonte de selos da Deezer (`deezer.coletar_selo`): o MusicBrainz atrasa
 (em 12/11 faltavam os 3 últimos da Diynamic e 56 dos 64 da Slacker 85), mas cobre o teto de 300
 da busca da Deezer e os lançamentos só em vinil.
 """

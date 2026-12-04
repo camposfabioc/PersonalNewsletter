@@ -1,5 +1,5 @@
 """Fonte Partyflock: eventos de festivais e festas holandeses sem perfil no Resident Advisor
-(passo 2.8b). Sem API nem RSS: lê a página da organização, que traz os próximos eventos em
+. Sem API nem RSS: lê a página da organização, que traz os próximos eventos em
 microdados do schema.org (`<tbody itemprop="event">` com `startDate`, `endDate`, `url`, local,
 cidade e país). 1 consulta por segundo.
 

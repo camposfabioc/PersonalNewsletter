@@ -53,7 +53,7 @@ MIGRACOES: list[str] = [
         ultimo_erro     TEXT
     );
     """,
-    # 2 — acervo de candidatas (passo 2.3c): o que a coleta periódica viu, para a Edição ler
+    # 2 — acervo de candidatas: o que a coleta periódica viu, para a Edição ler
     """
     CREATE TABLE candidatas (
         chave       TEXT NOT NULL,
@@ -67,7 +67,7 @@ MIGRACOES: list[str] = [
     );
     CREATE INDEX candidatas_momento ON candidatas (momento);
     """,
-    # 3 — cache de embeddings (passo 2.4)
+    # 3 — cache de embeddings
     """
     CREATE TABLE embeddings (
         modelo     TEXT NOT NULL,
@@ -87,11 +87,11 @@ MIGRACOES: list[str] = [
         PRIMARY KEY (edicao_id, posicao)
     );
     """,
-    # 5 — shows ficam no acervo até acontecer, para o "já visto" valer (passo 2.8)
+    # 5 — shows ficam no acervo até acontecer, para o "já visto" valer
     """
     ALTER TABLE candidatas ADD COLUMN expira TEXT;
     """,
-    # 6 — cache de traduções de títulos (passo 4.3)
+    # 6 — cache de traduções de títulos
     """
     CREATE TABLE traducoes (
         modelo    TEXT NOT NULL,
@@ -101,14 +101,14 @@ MIGRACOES: list[str] = [
         PRIMARY KEY (modelo, original)
     );
     """,
-    # 7 — marcadores do bot: offset do getUpdates (passo 3.1)
+    # 7 — marcadores do bot: offset do getUpdates
     """
     CREATE TABLE bot (
         chave TEXT PRIMARY KEY,
         valor TEXT NOT NULL
     );
     """,
-    # 8 — itens numerados de cada mensagem enviada e Feedback por botão (passo 3.2)
+    # 8 — itens numerados de cada mensagem enviada e Feedback por botão
     """
     CREATE TABLE itens_enviados (
         mensagem_id INTEGER NOT NULL,   -- message_id do Telegram (o do teclado)
@@ -132,7 +132,7 @@ MIGRACOES: list[str] = [
     );
     CREATE INDEX feedback_item ON feedback (mensagem_id, numero, id);
     """,
-    # 9 — silêncios (passo 3.3); o veículo do item, para silenciar por veículo
+    # 9 — silêncios; o veículo do item, para silenciar por veículo
     """
     ALTER TABLE itens_enviados ADD COLUMN veiculo TEXT;
     CREATE TABLE silencios (
@@ -145,7 +145,7 @@ MIGRACOES: list[str] = [
         desfeito_em TEXT            -- NULL = ativo
     );
     """,
-    # 10 — "ver o resto" (passo 3.5): a Edição de cada mensagem e quando o resto foi enviado
+    # 10 — "ver o resto": a Edição de cada mensagem e quando o resto foi enviado
     """
     ALTER TABLE itens_enviados ADD COLUMN edicao_id INTEGER REFERENCES edicoes (id);
     ALTER TABLE edicoes ADD COLUMN resto_enviado_em TEXT;

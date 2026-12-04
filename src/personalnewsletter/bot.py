@@ -1,4 +1,4 @@
-"""Leitura das respostas do leitor no bot (passo 3.1): toques em botões e mensagens de texto.
+"""Leitura das respostas do leitor no bot: toques em botões e mensagens de texto.
 
 `getUpdates` com o offset gravado no SQLite. O offset avança *antes* de tratar cada update,
 então cada um é tratado no máximo uma vez: um toque perdido numa queda o leitor repete, mas

@@ -1,4 +1,4 @@
-# Serviço de usuário no Pi: lê os toques nos botões e as mensagens do leitor (passo 3.1).
+# Serviço de usuário no Pi: lê os toques nos botões e as mensagens do leitor.
 # Instalação (uma vez):
 #   sudo loginctl enable-linger "$USER"         # sobe no boot sem sessão aberta
 #   mkdir -p ~/.config/systemd/user

@@ -1,4 +1,4 @@
-"""Eindhoven (passo 4.2): feeds reais de 13/11 com o Filtro do YAML. (Taubaté saiu em 15/11.)"""
+"""Eindhoven: feeds reais de 13/11 com o Filtro do YAML. (Taubaté saiu em 15/11.)"""
 
 from datetime import datetime, timedelta
 from pathlib import Path

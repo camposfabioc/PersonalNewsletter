@@ -1,4 +1,4 @@
-"""Preferências do leitor que moldam a Edição (spec 8.4, passo 3.3).
+"""Preferências do leitor que moldam a Edição (spec 8.4).
 
 Duas fontes, ambas no SQLite:
 - **Silêncios** (🔇): o que não aparece mais. Três alvos: um Seguido num Assunto, um veículo
@@ -6,7 +6,7 @@ Duas fontes, ambas no SQLite:
 - **Votos** (👍/👎): o saldo de cada item vale para o Seguido (se o item tem) ou para o
   Assunto. Seguido com saldo maior vem antes dentro do Assunto na hora de cortar; Assunto
   desce ou sobe uma posição a cada `VOTOS_POR_POSICAO` votos líquidos.
-- **Afinidade** (passo 3.4, `afinidade.py`): notícias parecidas com as que o leitor reagiu
+- **Afinidade** (`afinidade.py`): notícias parecidas com as que o leitor reagiu
   sobem (👍) ou descem (👎) no corte. Calculada na Edição, com os embeddings.
 """
 

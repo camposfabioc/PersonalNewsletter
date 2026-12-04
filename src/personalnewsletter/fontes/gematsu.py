@@ -1,4 +1,4 @@
-"""Fonte Gematsu: anúncios de data de lançamento e adiamentos de jogos (passo 4.1).
+"""Fonte Gematsu: anúncios de data de lançamento e adiamentos de jogos.
 
 Feed `gematsu.com/tag/release-dates/feed` (~10/dia). Os títulos são quase padronizados:
 "Dome Keeper coming to PS5, Switch on December 14", "The Road of Dust and Sorrow delayed to

@@ -1,4 +1,4 @@
-"""Fonte GitHub Trending: Projetos de AI da semana (passo 4.4).
+"""Fonte GitHub Trending: Projetos de AI da semana.
 
 A página `github.com/trending?since=weekly` (sem API) traz ~15–25 repositórios com as estrelas
 ganhas na semana ("6,055 stars this week"): é o ranking do sábado sem precisar de fotos diárias

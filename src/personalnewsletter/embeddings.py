@@ -1,4 +1,4 @@
-"""Embeddings de texto (passo 2.4): Ollama com `embeddinggemma` no Pi, cache no SQLite.
+"""Embeddings de texto: Ollama com `embeddinggemma` no Pi, cache no SQLite.
 
 Serve ao agrupamento de notícias (2.5): a mesma história em Fontes diferentes, inclusive em
 idiomas diferentes, dá vetores parecidos. Cada texto é calculado uma vez por modelo; o cache

@@ -1,10 +1,10 @@
-"""Botões de Feedback das mensagens da Edição (spec 8.2, passo 3.2).
+"""Botões de Feedback das mensagens da Edição (spec 8.2).
 
 Cada mensagem de Assunto leva uma linha de números `[1] [2] [3]…`, um por Novidade. Tocar num
 número troca o teclado pelo submenu `👍 👎 🔇 ↩` daquele item; 👍/👎/🔇 registram o Feedback e
 voltam aos números (o item reagido ganha o emoji); ↩ volta sem registrar.
 
-🔇 (passo 3.3) age direto só se o item tem Seguido: silencia o Seguido naquele Assunto. Sem
+🔇 age direto só se o item tem Seguido: silencia o Seguido naquele Assunto. Sem
 Seguido, pergunta primeiro: o veículo (se o item é notícia), o Assunto inteiro ou cancelar.
 Todo silêncio vira um aviso com [Desfazer], e `/silencios` lista os ativos.
 
@@ -16,7 +16,7 @@ chave de `itens_enviados`):
     d:<id>             Desfazer, no aviso do silêncio
     u:<id>             Desfazer, na lista do `/silencios` (a lista se redesenha)
     v                  ↩ (ou Cancelar) volta aos números
-    r                  "Ver o resto (+N)": as omitidas da Edição, compactas (passo 3.5)
+    r                  "Ver o resto (+N)": as omitidas da Edição, compactas
 """
 
 from __future__ import annotations

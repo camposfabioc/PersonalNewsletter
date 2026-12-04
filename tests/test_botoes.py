@@ -354,7 +354,7 @@ def test_silencios_sem_nenhum(botoes, tg):
     assert tg.enviadas == [SEM_SILENCIOS]
 
 
-# --- ver o resto (passo 3.5) --------------------------------------------------------------
+# --- ver o resto --------------------------------------------------------------
 
 
 def _omitida(chave, titulo, assunto="milhas", url=None):

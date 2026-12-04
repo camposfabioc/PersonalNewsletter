@@ -1,7 +1,7 @@
 """Formatação da Edição em HTML do Telegram (spec 5.4 e 5.5).
 
 Uma mensagem por Assunto, na ordem de prioridade; Novidades numeradas por mensagem (os números
-são os botões de Feedback do passo 3.2). Seção vazia some; Edição vazia vira uma linha.
+são os botões de Feedback). Seção vazia some; Edição vazia vira uma linha.
 
 Os eventos de clubs (Resident Advisor, `ra_club:`) saem numa mensagem à parte, depois da do
 Assunto ("🎵 Música · Clubs"), cada um com o line-up embaixo. No sábado, os shows e os clubs

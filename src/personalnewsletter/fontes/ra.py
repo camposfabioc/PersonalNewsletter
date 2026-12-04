@@ -1,5 +1,5 @@
 """Fonte Resident Advisor: eventos de artistas, promotores (festivais, festas, selos) e clubs
-Seguidos (passo 2.8). GraphQL não oficial em `ra.co/graphql`, sem chave.
+Seguidos. GraphQL não oficial em `ra.co/graphql`, sem chave.
 
 - `artist|promoter|venue(id) { events(type: LATEST) }` traz os eventos futuros (e o de hoje),
   com line-up, venue, área e país. Uma consulta por Fonte, 1 por segundo no módulo inteiro.

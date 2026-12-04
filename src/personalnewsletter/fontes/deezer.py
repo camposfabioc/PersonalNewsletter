@@ -1,4 +1,4 @@
-"""Fonte Deezer: lançamentos dos artistas (passo 2.7) e dos selos (2.7c) Seguidos. API pública,
+"""Fonte Deezer: lançamentos dos artistas e dos selos (2.7c) Seguidos. API pública,
 sem chave.
 
 Artistas (`deezer`):

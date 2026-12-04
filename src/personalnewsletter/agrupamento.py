@@ -1,4 +1,4 @@
-"""Agrupamento de notícias (passo 2.5): a mesma história em Fontes diferentes vira uma linha.
+"""Agrupamento de notícias: a mesma história em Fontes diferentes vira uma linha.
 
 **Mesma história** é decidido por dois sinais, calibrados em 40 pares reais rotulados
 (tests/fixtures/agrupamento/pares.json; notas em docs/research/2026-11-12-agrupamento.md):

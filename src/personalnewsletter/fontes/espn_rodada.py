@@ -1,4 +1,4 @@
-"""Rodada da liga no fim de semana (passo 2.11): só na Edição de Sábado, os jogos de sábado a
+"""Rodada da liga no fim de semana: só na Edição de Sábado, os jogos de sábado a
 segunda com dia e horário de Amsterdam. Hoje: Premier League (`eng.1`).
 
 - Scoreboard da ESPN por dia: `.../soccer/{liga}/scoreboard?dates=AAAAMMDD`. Em 13/11 o

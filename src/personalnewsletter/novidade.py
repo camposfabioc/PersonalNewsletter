@@ -53,7 +53,7 @@ class Jogo:
 
 @dataclass(frozen=True)
 class Cobertura:
-    """A mesma história em outra Fonte (passo 2.5)."""
+    """A mesma história em outra Fonte."""
 
     chave: str
     fonte: str
@@ -69,7 +69,7 @@ class Noticia:
     resumo: str = ""  # texto puro, cortado; para o Filtro e os embeddings
     tags: tuple[str, ...] = ()  # categorias do feed (o Filtro também olha aqui)
     cobertura: tuple[Cobertura, ...] = ()  # outras Fontes com a mesma história
-    titulo_traduzido: str | None = None  # holandês → inglês, só para exibir (passo 4.3)
+    titulo_traduzido: str | None = None  # holandês → inglês, só para exibir
 
     @property
     def importancia(self) -> int:
@@ -91,7 +91,7 @@ class Lancamento:
 
 @dataclass(frozen=True)
 class LancamentoJogo:
-    """Data de lançamento ou adiamento de um jogo (Gematsu, passo 4.1)."""
+    """Data de lançamento ou adiamento de um jogo (Gematsu)."""
 
     jogo: str
     situacao: str  # "lanca", "adiado", "antecipado", "disponivel"
@@ -103,7 +103,7 @@ class LancamentoJogo:
 
 @dataclass(frozen=True)
 class Projeto:
-    """Repositório em alta no GitHub (passo 4.4)."""
+    """Repositório em alta no GitHub."""
 
     repo: str  # "dono/nome"
     descricao: str
@@ -114,7 +114,7 @@ class Projeto:
 
 @dataclass(frozen=True)
 class Show:
-    """Evento do Resident Advisor (passo 2.8): show de artista, festival, festa ou noite de club."""
+    """Evento do Resident Advisor: show de artista, festival, festa ou noite de club."""
 
     evento_id: str
     titulo: str  # título do evento no RA

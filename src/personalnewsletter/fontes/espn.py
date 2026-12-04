@@ -24,7 +24,7 @@ log = logging.getLogger(__name__)
 
 BASE = "https://site.api.espn.com/apis/site/v2/sports"
 # Um jogo que começou pouco antes do fim da janela anterior podia não ter acabado ainda;
-# olhar um pouco para trás e deixar o "já entregue" (passo 1.7) cortar o que se repetir.
+# olhar um pouco para trás e deixar o "já entregue" cortar o que se repetir.
 MARGEM_RESULTADO = timedelta(hours=4)
 
 
@@ -75,7 +75,7 @@ def _com_relatos(saida: list[Novidade], fonte: FonteEspn, http: httpx.Client) ->
     return resultado
 
 
-# --- frase e destaques do jogo (passo 1.6) ------------------------------------------------
+# --- frase e destaques do jogo ------------------------------------------------
 
 
 def url_resumo(fonte: FonteEspn, jogo: Jogo) -> str:

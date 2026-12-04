@@ -560,7 +560,7 @@ def test_edicao_vazia_e_dry_run_nao_levam_botoes(estado):
     assert r.mensagens and estado.total_de_itens(1) == 0
 
 
-# --- Preferências (passo 3.3) -------------------------------------------------------------
+# --- Preferências -------------------------------------------------------------
 
 
 def test_seguido_silenciado_some_da_proxima_edicao(estado):

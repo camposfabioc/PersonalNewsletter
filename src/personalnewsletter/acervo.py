@@ -1,4 +1,4 @@
-"""Acervo de candidatas (passo 2.3c): a coleta roda a cada poucas horas e a Edição lê daqui.
+"""Acervo de candidatas: a coleta roda a cada poucas horas e a Edição lê daqui.
 
 Vários feeds guardam menos de um dia de histórico (Gematsu: 20 itens ≈ 23 h; ED Eindhoven:
 30 itens ≈ 6 h). Coletando só às 08:00, a Diária perderia notícias e o sábado teria um dia em
@@ -14,7 +14,7 @@ Na **primeira coleta de uma Fonte** (feed recém-adicionado, ou o primeiro `coll
 sempre a data de publicação: senão os 2 dias de histórico do feed entrariam todos de uma vez
 na Edição seguinte.
 
-**Shows** (Resident Advisor, passo 2.8) contam sempre a partir de quando foram vistos, sem
+**Shows** (Resident Advisor) contam sempre a partir de quando foram vistos, sem
 limite de atraso: o artista Seguido entra no line-up de um festival anunciado meses antes, e o
 `datePosted` do evento não muda. A primeira coleta da Fonte continua usando o `datePosted`. Para
 o "já visto" valer até o show, a candidata fica no acervo até o evento passar (`Novidade.expira`),

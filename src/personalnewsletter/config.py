@@ -49,7 +49,7 @@ class Filtro(_Modelo):
     tags: list[str] = []  # categorias exatas do feed; se houver, o conteúdo precisa de uma delas
     # Só no Filtro do Assunto: o título precisa citar um Seguido cujos eventos vão para este
     # Assunto (nome ou apelido); a Novidade fica ligada a ele. Ex.: notícias do Podiuminfo em
-    # Shows só de artistas, selos e festivais Seguidos (passo 2.9).
+    # Shows só de artistas, selos e festivais Seguidos.
     cita_seguidos: bool = False
 
     @field_validator("incluir", "excluir")
@@ -87,7 +87,7 @@ class FonteEspn(_FonteBase):
 
 
 class FonteEspnRodada(_FonteBase):
-    """Rodada da liga no fim de semana, só no sábado (passo 2.11)."""
+    """Rodada da liga no fim de semana, só no sábado."""
 
     tipo: Literal["espn_rodada"]
     liga: str = "eng.1"
@@ -98,7 +98,7 @@ class FonteEspnRodada(_FonteBase):
 
 
 class FonteGematsu(_FonteBase):
-    """Datas de lançamento e adiamentos (passo 4.1). No Assunto: todos; num Seguido: só o jogo."""
+    """Datas de lançamento e adiamentos. No Assunto: todos; num Seguido: só o jogo."""
 
     tipo: Literal["gematsu"]
     url: Annotated[str, Field(pattern=r"^https?://")] = (
@@ -113,7 +113,7 @@ class FonteGematsu(_FonteBase):
 
 
 class FonteGithubTrending(_FonteBase):
-    """Repositórios em alta no GitHub (Projetos de AI, passo 4.4)."""
+    """Repositórios em alta no GitHub (Projetos de AI)."""
 
     tipo: Literal["github_trending"]
     periodo: Literal["daily", "weekly", "monthly"] = "weekly"
@@ -251,7 +251,7 @@ class Assunto(_Modelo):
     edicoes: Annotated[dict[Edicao, Participacao], Field(min_length=1)]
     filtro: Filtro = Filtro()
     fontes: list[Fonte] = []
-    agrupar: bool = True  # juntar a mesma história de Fontes diferentes (passo 2.5)
+    agrupar: bool = True  # juntar a mesma história de Fontes diferentes
 
     @field_validator("edicoes", mode="before")
     @classmethod
