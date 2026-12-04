@@ -25,7 +25,7 @@ flowchart LR
     N --> B["Reading budget<br/>score, per-Subject caps,<br/>5 min daily / 30 min Saturday"]
     B --> E[Edition<br/>Telegram, one message per Subject]
     E -- "buttons: 👍 👎 🔇" --> FB[Feedback]
-    FB -- "confirmed" --> P[Preferences]
+    FB --> P[Preferences]
     P -- "reorder, mute,<br/>similarity boost" --> B
     DB[(SQLite<br/>state, candidate archive,<br/>embedding cache)] <--> N
     DB <--> FB
@@ -96,7 +96,8 @@ Measured on the author's setup, not benchmarks of a general system.
 | Duplicate clustering | 34/40 hand-labeled pairs correct, **0 false merges** (22 same-story, 18 different-but-neighboring pairs) |
 | Filters | Milhas filter validated against 162 labeled real titles; the other Subjects have their own fixtures in `tests/fixtures/filtro/` |
 | Embeddings on a Raspberry Pi 5 | `embeddinggemma` 300M, 556 titles in 29 s (batch of 32), about 660 MB RAM while loaded, freed right after |
-| Simulated Saturday Edition | about 9.4 min of reading, 2 min 14 s end to end on the Pi |
+| Saturday Edition (simulated run on the Pi, 13 Nov 2026) | about 9.4 min of reading, 2 min 14 s end to end |
+| Daily Edition dry run (laptop, 4 Dec 2026, example config) | about 36 s end to end, dominated by network calls |
 | Runtime cost | no API fees: sources are free/public, models run locally |
 
 ## Getting started
@@ -111,9 +112,12 @@ cp config/seguidos.example.yaml config/seguidos.yaml   # your Followed items (gi
 .venv/bin/personalnewsletter edition --dry-run          # prints the Edition, sends nothing
 ```
 
-`--dry-run` calls the real sources but needs no Telegram credentials. Without a local Ollama
-(`OLLAMA_URL`, default `http://localhost:11434`) the Edition just skips clustering and
-translation.
+`--dry-run` calls the real sources (about 30 s) but needs no Telegram credentials and sends and
+stores nothing. The Edition is printed to the terminal. Ollama is optional: if nothing answers at
+`OLLAMA_URL` (default `http://localhost:11434`), or the `embeddinggemma:300m-qat-q8_0` model is not
+pulled, the Edition is still produced without clustering or translation and says so in a
+`⚠️ Fonte embeddings falhou` line at the end. That warning is expected on a bare machine; run
+`ollama pull embeddinggemma:300m-qat-q8_0` to remove it.
 
 To send for real, create a bot with BotFather, then:
 
@@ -124,7 +128,8 @@ cp .env.example .env     # fill in TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID
 
 Configuration lives in two files: `config/assuntos.yaml` (Subjects, Sources and Filters, tracked)
 and `config/seguidos.yaml` (your Followed items, personal and git-ignored; start from
-`config/seguidos.example.yaml`, all names in it are made up).
+`config/seguidos.example.yaml`). The tests do not read your file: they use a fixed list in
+`tests/fixtures/config/seguidos.yaml` whose IDs match the recorded API responses.
 
 ## Testing
 

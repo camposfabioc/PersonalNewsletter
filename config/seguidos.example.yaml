@@ -1,36 +1,34 @@
 # Modelo dos seus Seguidos. Copie para config/seguidos.yaml (fora do git) e edite:
 #   cp config/seguidos.example.yaml config/seguidos.yaml
-# Todos os nomes e IDs abaixo são inventados.
 #
 # Um Seguido é algo específico que você acompanha dentro de um Assunto (config/assuntos.yaml).
 # `fontes` diz de onde vêm as Novidades dele; `paises` limita onde shows/eventos valem
 # (padrão [NL]; "*" = qualquer lugar); `apelidos` são outras grafias do nome nas notícias.
+#
+# O único Seguido ativo usa o ID público de um time na ESPN, só para a primeira execução
+# funcionar sem erro. Troque pelos seus. Os outros tipos de Fonte estão comentados.
 seguidos:
-  - id: exemplo-fc
-    nome: Exemplo FC
+  - id: chelsea
+    nome: Chelsea
     assunto: esportes
     fontes:
-      - {tipo: espn, esporte: soccer, liga: all, time: "0000"}  # ID do time na ESPN
+      - {tipo: espn, esporte: soccer, liga: all, time: "363"}  # ID do time na ESPN
 
-  - id: dj-exemplo
-    nome: DJ Exemplo
-    assunto: musica
-    apelidos: [D. Exemplo]
-    paises: [NL, BE, DE]
-    fontes:
-      - {tipo: deezer, artista_id: 1}                   # lançamentos
-      - {tipo: ra_artista, artista_id: "1", assunto: shows}  # shows (Resident Advisor)
-
-  - id: selo-exemplo
-    nome: Selo Exemplo
-    assunto: musica
-    paises: ["*"]
-    fontes:
-      - {tipo: deezer_selo, selo: Selo Exemplo}
-      - {tipo: ra_promotor, promotor_id: "1", assunto: shows}
-
-  - id: festival-exemplo
-    nome: Festival Exemplo
-    assunto: shows
-    fontes:
-      - {tipo: ra_promotor, promotor_id: "2"}
+  # Artista: lançamentos (Deezer) e shows (Resident Advisor), em Música e Shows.
+  # - id: meu-dj
+  #   nome: Meu DJ
+  #   assunto: musica
+  #   apelidos: [Outra Grafia]
+  #   paises: [NL, BE, DE]
+  #   fontes:
+  #     - {tipo: deezer, artista_id: 123456}                    # ID na URL do artista na Deezer
+  #     - {tipo: ra_artista, artista_id: "1234", assunto: shows} # ID na URL do artista no RA
+  #
+  # Selo: lançamentos (Deezer) e eventos (promotor no RA).
+  # - id: meu-selo
+  #   nome: Meu Selo
+  #   assunto: musica
+  #   paises: ["*"]
+  #   fontes:
+  #     - {tipo: deezer_selo, selo: Meu Selo}
+  #     - {tipo: ra_promotor, promotor_id: "1234", assunto: shows}

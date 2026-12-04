@@ -3,7 +3,7 @@ title = "PersonalNewsletter"
 [extend]
 useDefault = true
 
-# Recorded ESPN API responses contain numeric content keys that look like API keys.
+# A recorded ESPN API response has numeric content keys that look like API keys.
 [[allowlists]]
-description = "Recorded API fixtures"
-paths = ['''tests/fixtures/''']
+description = "Recorded ESPN response"
+paths = ['''tests/fixtures/espn/summary_eng\.1_401879239\.json''']
