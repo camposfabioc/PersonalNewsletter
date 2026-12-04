@@ -4,6 +4,7 @@ from datetime import UTC, datetime, timedelta
 
 import httpx
 import pytest
+from conftest import RAIZ
 
 from personalnewsletter import acervo, cli, edicao
 from personalnewsletter.config import Config
@@ -269,9 +270,16 @@ def test_cli_dry_run_imprime_a_edicao(tmp_path, monkeypatch, capsys):
         edicao, "COLETORES", {"espn": lambda f, s, j, h: [_novidade(s.nome, f"jogo:{s.id}")]}
     )
     banco = tmp_path / "estado.sqlite"
+    config = tmp_path / "assuntos.yaml"
+    config.write_bytes((RAIZ / "config" / "assuntos.yaml").read_bytes())
+    (tmp_path / "seguidos.yaml").write_bytes(
+        (RAIZ / "tests" / "fixtures" / "config" / "seguidos.yaml").read_bytes()
+    )
 
     codigo = cli.main(
         [
+            "--config",
+            str(config),
             "--banco",
             str(banco),
             "--env",
