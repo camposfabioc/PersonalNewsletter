@@ -54,10 +54,13 @@ def test_pagina_sem_repositorios_e_erro():
         _coletar("<html><title>Just a moment...</title></html>")
 
 
-def test_sabado_traz_os_cinco_com_mais_estrelas():
-    corte = cortar(_coletar(), CFG, "sabado")
+def test_sabado_traz_os_dez_com_mais_estrelas():
+    novidades = _coletar()
+    corte = cortar(novidades, CFG, "sabado")
     escolhidos = [n.projeto.repo for n in corte.escolhidas]
-    assert len(escolhidos) == 5 and escolhidos[0] == "cloudflare/security-audit-skill"
+    assert len(novidades) > 10  # a fixture tem mais de 10 de AI: o teto é que corta
+    assert escolhidos == [n.projeto.repo for n in novidades[:10]]
+    assert escolhidos[0] == "cloudflare/security-audit-skill"
 
 
 def test_formato():

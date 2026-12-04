@@ -75,7 +75,7 @@ assuntos:
     nome: Projetos de AI
     emoji: 🛠️
     edicoes:
-      sabado: {teto: 5, janela: semana}  # repos/ferramentas mais falados da semana
+      sabado: {teto: 10, janela: semana}  # top 10 (leitor, 22/11): repos/ferramentas mais falados da semana
     fontes:
       - {tipo: github_trending, periodo: weekly}  # passo 4.4: ordem = estrelas ganhas na semana
 
